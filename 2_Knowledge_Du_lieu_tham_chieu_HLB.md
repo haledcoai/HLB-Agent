@@ -335,6 +335,7 @@ Anchor text:
 
 Người viết chỉ đặt chỗ `[ẢNH]`; chọn, cắt, kích thước ảnh và chú thích là việc của `tao-anh` (`quy_trinh/anh.md`).
 
+- **Viết lại bài cũ: xem ảnh bài cũ trước khi đặt chỗ ảnh** (người dùng chốt 14/12/2026). Chạy `python tools/tao_anh.py anh-bai-cu <file_bai.md>`, mở từng ảnh xem nó cho thấy gì. Ảnh cũ nào còn đúng ý một đoạn của bài mới thì đặt chỗ ảnh ở đoạn đó, nội dung và alt tả đúng cái ảnh cũ cho thấy, rồi ghi ở phần C mục ảnh: `<tên file chỗ ảnh> = ảnh bài cũ media <ID>`. Chỉ đặt chỗ ảnh mới cho đoạn không có ảnh cũ hợp. Ảnh cũ sai nội dung bài mới (số liệu cũ, chữ "tốt nhất", cảnh ngoài phạm vi) thì không dùng.
 - **Số lượng:** tối thiểu 1 ảnh cho mỗi phần nội dung. H2 không có H3 cần 1 ảnh; H2 chia H3 thì mỗi H3 ưu tiên 1 ảnh. FAQ, kết bài không cần.
 - **Vị trí:** ảnh cần đọc kèm hướng dẫn đặt phía trên hoặc ngay cạnh đoạn mô tả; ảnh minh họa, chứng minh kết quả đặt sau đoạn nội dung.
 - **Chỉ đặt chỗ ảnh có thể là ảnh thật** (một sản phẩm, một loại đèn, một cảnh lắp đặt) hoặc sơ đồ, bảng có số trong bài. Không đặt ảnh "trang kết quả tìm kiếm Google", "danh sách nguồn", ảnh khái niệm trừu tượng. **Ảnh đại diện** là ảnh sản phẩm hoặc cảnh thật, không phải bảng, sơ đồ.

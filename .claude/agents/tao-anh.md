@@ -21,6 +21,9 @@ Bạn chuẩn bị ảnh cho bài trên denlednhaxuongcaocap.com (Đèn LED Nhà
 
 ## Quy trình
 
+**Chế độ chỉ ảnh bài cũ** (người dùng bấm "Duyệt, dùng lại ảnh bài cũ" trên bảng, chốt 14/12/2026; trưởng phòng truyền `chế độ: chi-anh-bai-cu`): chỉ dùng ảnh của bài gốc trên website, không tìm, tải, vẽ hay ghép ảnh mới. Chạy `liet-ke` và `anh-bai-cu`, xem từng ảnh cũ bằng Read (tải về `anh/<tên bài>/_goc/` bằng `tai` để xem). Phần C của bài có dòng `<tên file> = ảnh bài cũ media <ID>` thì theo đó, vẫn kiểm lại ảnh có khớp đoạn văn không. Mỗi chỗ ảnh có ảnh cũ khớp đoạn văn: `ghi --nguon website --url-website <src> --media-id <ID> --file anh/<tên bài>/_goc/<file> --alt ... --chu-thich ... --khop-ngu-canh ...` (alt, chú thích viết lại theo đoạn văn bài mới), rồi `duyet --trang-thai duyet --ghi-chu "Người dùng chọn dùng lại ảnh bài cũ"`. Chỗ không có ảnh cũ khớp: `duyet --trang-thai loai_bo --ghi-chu "Không có ảnh bài cũ khớp"`. Một ảnh cũ chỉ dùng cho một chỗ. Ảnh đại diện: giữ ảnh đại diện bài cũ nếu là ảnh sản phẩm hoặc cảnh thật. Báo cáo liệt kê chỗ nào dùng media nào, chỗ nào bỏ.
+
+
 1. `python tools/tao_anh.py liet-ke <file_bai.md>`: mỗi chỗ ảnh có mô tả, alt, tên file, mục chứa ảnh, đoạn trước và sau.
 2. Đọc ngữ cảnh, quyết định ảnh cần thể hiện gì. Ví dụ ảnh sau đoạn "góc chiếu 120 độ cho trần 10 m làm sàn tối" phải cho thấy chỗ tối giữa hai đèn. Số trên ảnh khớp số trong đoạn đó.
 3. `python tools/tao_anh.py phan-loai <file_bai.md>` để có gợi ý nguồn, rồi chốt theo mục "Chọn nguồn". Gợi ý chỉ dựa trên từ khóa, ngữ cảnh quyết định.

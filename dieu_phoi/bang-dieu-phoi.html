@@ -623,6 +623,7 @@ function actionHtml(r) {
       <textarea id="note-${esc(r.id)}" data-note="${esc(r.id)}" placeholder="Ví dụ: câu hỏi 1 giữ MF 0,8; đoạn mở bài nói thẳng số đèn cho xưởng 1.000 m2" ${dis}>${esc(note)}</textarea>
       <div class="actions">
         <button class="btn ok" type="button" data-act="duyet_bai" ${dis}>Duyệt bài, cho tạo ảnh</button>
+        ${r.id_bai_cu ? `<button class="btn redo" type="button" data-act="duyet_anh_cu" ${dis} title="Agent chỉ ghép ảnh của bài cũ #${esc(r.id_bai_cu)} vào các chỗ ảnh hợp, không làm ảnh mới, không qua bước duyệt ảnh, rồi chèn vào nháp. Chỗ không có ảnh cũ hợp thì bỏ.">Duyệt, dùng lại ảnh bài cũ</button>` : ""}
         <button class="btn redo" type="button" data-act="gop_y_bai" ${dis}>Gửi góp ý, sửa bài</button>
         <button class="btn stop" type="button" data-act="dung" ${dis}>Tạm dừng</button>
       </div><div class="msg err" data-err hidden></div></div>`;
@@ -642,7 +643,7 @@ function actionHtml(r) {
         <button class="btn ok" type="button" data-act="tra_loi" ${dis}>Gửi trả lời, cho Agent làm tiếp</button>
         <button class="btn stop" type="button" data-act="dung" ${dis}>Tạm dừng</button>
       </div><div class="msg err" data-err hidden></div></div>`;
-  if (t === "san_sang_dang") return `<div class="panel"><p>Bản nháp đã đủ bài và ảnh. Mở wp-admin, xóa khối GHI CHÚ BIÊN TẬP rồi tự bấm đăng.</p>${MO_LAI(r, dis, note)}</div>`;
+  if (t === "san_sang_dang") return `<div class="panel"><p>${r.anh_bai_cu ? "Bản nháp đã có bài và ảnh dùng lại từ bài cũ (chỗ ảnh bỏ ghi ở câu hỏi của Agent). Mở wp-admin kiểm tra lần cuối rồi tự bấm đăng." : "Bản nháp đã đủ bài và ảnh. Mở wp-admin kiểm tra lần cuối rồi tự bấm đăng."}</p>${MO_LAI(r, dis, note)}</div>`;
   return "";
 }
 
@@ -992,7 +993,7 @@ async function act(r, kind, btn) {
   if (kind === "sua_tay") { editOutline = !editOutline; renderDetail(); return; }
   const upd = { cap_nhat: now() };
   let viec = "", queue = false;
-  if (["dung", "huy_dung", "tiep_tuc", "duyet_outline", "gop_y_outline", "duyet_bai", "gop_y_bai", "ap_dung", "anh_xong", "tra_loi"].includes(kind)) {
+  if (["dung", "huy_dung", "tiep_tuc", "duyet_outline", "gop_y_outline", "duyet_bai", "duyet_anh_cu", "gop_y_bai", "ap_dung", "anh_xong", "tra_loi"].includes(kind)) {
     // Kho dữ liệu không có transaction: đọc lại bản mới nhất ngay trước khi ghi, để không ghi đè lich_su Agent vừa thêm
     // và không đổi trạng thái theo bản cũ (ví dụ Agent vừa chuyển tam_dung mà mình bấm "Không dừng nữa")
     try {
@@ -1010,7 +1011,9 @@ async function act(r, kind, btn) {
     if (olEl && olEl.value.trim() !== (r.outline || "").trim()) { upd.outline = olEl.value; viec = "Duyệt outline (đã sửa trực tiếp)"; } else viec = "Duyệt outline";
     upd.trang_thai = "cho_viet"; upd.ghi_chu_duyet_outline = note; queue = true;
   } else if (kind === "gop_y_outline") { upd.trang_thai = "sua_outline"; upd.gop_y_outline = note; viec = "Góp ý outline"; queue = true; }
-  else if (kind === "duyet_bai") { upd.trang_thai = "cho_tao_anh"; upd.ghi_chu_duyet_bai = note; viec = "Duyệt bài"; queue = true; }
+  else if (kind === "duyet_bai") { upd.trang_thai = "cho_tao_anh"; upd.anh_bai_cu = false; upd.ghi_chu_duyet_bai = note; viec = "Duyệt bài"; queue = true; }
+  // Dùng lại ảnh bài cũ (người dùng chốt 14/12/2026): Agent chỉ ghép ảnh bài gốc, bỏ bước duyệt ảnh, xong thì Sẵn sàng đăng
+  else if (kind === "duyet_anh_cu") { upd.trang_thai = "cho_tao_anh"; upd.anh_bai_cu = true; upd.ghi_chu_duyet_bai = note; viec = "Duyệt bài, dùng lại ảnh bài cũ"; queue = true; }
   else if (kind === "gop_y_bai") { upd.trang_thai = "sua_bai"; upd.gop_y_bai = note; upd.gop_y_muc = muc; viec = "Góp ý bài" + (muc.length ? ` (${muc.length} mục: ${muc.map(x => x.muc).join("; ")})` : ""); queue = true; }
   else if (kind === "ap_dung") { upd.trang_thai = "da_duyet_nhap"; upd.duyet_nhap_luc = upd.cap_nhat; upd.ghi_chu_duyet_bai = note; viec = "Duyệt nội dung danh mục, giữ ở Trang nháp"; }
   else if (kind === "anh_xong") { upd.trang_thai = "cho_hoan_thien"; viec = "Báo đã duyệt ảnh xong"; queue = true; }
