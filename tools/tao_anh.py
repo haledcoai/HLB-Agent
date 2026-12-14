@@ -453,6 +453,10 @@ def kiem_chu(args):
 def duyet(args):
     m = doc_manifest(args.article)
     a = next((x for x in m["anh"] if x["ten"] == args.ten), None)
+    if not a and args.trang_thai == "loai_bo" and any(c["ten"] == args.ten for c in doc_cho_anh(args.article)):
+        # Bỏ chỗ ảnh chưa từng ghi (chế độ chỉ ảnh bài cũ, 14/12/2026): tạo mục tối giản
+        a = {"ten": args.ten, "nguon": "website", "dai_dien": False}
+        m["anh"].append(a)
     if not a:
         sys.exit("Danh sách ảnh chưa có %s" % args.ten)
     a["trang_thai"] = args.trang_thai
