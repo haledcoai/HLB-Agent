@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-11T11:06; lý do: Chỉ đổi định dạng heading thành 'H2: Tên' để script đọc được, không đổi chữ outline người dùng duyệt 11/12/2026. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-14T09:17; lý do: Góp ý bài ngày 14/12/2026: mục Cấu tạo mỗi H3 một bộ phận (5 H3), bỏ khối giải thích lm/W, Ra, IP. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 Lưu ý: bản cập nhật bài 2229 (giữ URL https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-la-gi/, id_bai_cu 2229). Bài 1378 không đụng. Phần Giữ/Bỏ ở serp_bao_cao.md mục 6.
 
@@ -18,17 +18,19 @@ H1: Đèn highbay là gì? Cấu tạo, phân loại và cách chọn theo độ
 SEO title: Đèn highbay là gì? Cấu tạo, phân loại, cách chọn đèn | HLB (58 ký tự)
 
 - H2: Đèn highbay là gì
-  - Ghi chú: định nghĩa, ngưỡng trần cao từ khoảng 6 m, nơi dùng (xưởng, kho). Giải thích lm/W, Ra, IP ở lần dùng đầu (giữ ý bài gốc mục 1, 6).
+  - Ghi chú: định nghĩa, ngưỡng trần cao từ khoảng 6 m, nơi dùng (xưởng, kho). Không khối giải thích lm/W, Ra, IP; Ra giải thích ở mục Các loại, IP ở câu mở mục môi trường (góp ý 14/12/2026).
 - H2: Cấu tạo đèn highbay LED
-  - Ghi chú: giữ bài gốc mục 2, gọn.
-  - H3: Chip LED SMD và COB
-    - Ghi chú: khác nhau, nơi hợp.
+  - Ghi chú: câu mở liệt kê 5 bộ phận; mỗi H3 một bộ phận, 2 ý (làm gì, khi chọn xem gì), không tên model, mỗi H3 một ảnh minh họa (góp ý 14/12/2026).
+  - H3: Chip LED
+    - Ghi chú: SMD và COB; khi chọn so quang thông, không chọn theo loại chip.
   - H3: Bộ nguồn (driver)
-    - Ghi chú: vai trò, PF, nguồn lưới 220V.
-  - H3: Chóa, thấu kính và góc chiếu
-    - Ghi chú: góc 60, 90, 120 độ ảnh hưởng thế nào khi trần cao.
-  - H3: Tản nhiệt và móc treo
-    - Ghi chú: vai trò, lưu ý an toàn treo (giải thích an toàn một lần ở đây).
+    - Ghi chú: đổi 220V xoay chiều thành một chiều; quyết định tuổi thọ cả bộ; PF từ 0,9.
+  - H3: Chóa và thấu kính
+    - Ghi chú: góc 60, 90, 120 độ; góc theo chiều cao xem mục chọn theo độ cao.
+  - H3: Thân tản nhiệt
+    - Ghi chú: thân nhôm có cánh; chip quá nóng giảm độ sáng và tuổi thọ.
+  - H3: Móc treo
+    - Ghi chú: cáp hoặc xích, cáp an toàn phụ; an toàn lắp một câu.
 - H2: Đèn highbay khác đèn cao áp ở điểm nào
   - Ghi chú: bảng so sánh (cách phát sáng, khởi động, điện năng kèm mốc, thay thế tương đương); ưu điểm LED gộp vào đây, không lập mục ưu điểm riêng.
 - H2: Đèn highbay khác đèn lowbay ở điểm nào
