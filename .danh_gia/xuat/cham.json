@@ -1598,5 +1598,25 @@
   "thuong_hieu": 15,
   "giong_van": 13,
   "cau_truc": 15
+ },
+ {
+  "ma": "L085",
+  "bai": "den_highbay_la_gi",
+  "loai": "blog",
+  "vong": 1,
+  "ngay": "2026-12-14",
+  "thang_cham": "v3",
+  "nguong": 95,
+  "diem": 95,
+  "diem_tinh": 95,
+  "loi_bat_buoc": 0,
+  "ket_luan": "DAT",
+  "ket_luan_ten": "Đạt",
+  "intent": 15,
+  "du_lieu": 24,
+  "eeat": 15,
+  "thuong_hieu": 15,
+  "giong_van": 12,
+  "cau_truc": 14
  }
 ]

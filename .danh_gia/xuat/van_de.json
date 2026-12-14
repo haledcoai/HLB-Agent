@@ -4198,5 +4198,55 @@
   "bai": "den_highbay_la_gi",
   "vong": 1,
   "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "thuat-ngu-chua-giai-thich",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "UF khong duoc giai thich, MF dung o vi du (dong 150) truoc khi giai thich (dong 163)",
+  "ma": "L085",
+  "bai": "den_highbay_la_gi",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Khong dung ngoai troi lap o muc moi truong (dong 177) va FAQ 1 (dong 212)",
+  "ma": "L085",
+  "bai": "den_highbay_la_gi",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ghep-kho-hieu",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Dong 127 cau ghep Ra mo ho, doc nhu Ra la mot noi dung cua quang thong",
+  "ma": "L085",
+  "bai": "den_highbay_la_gi",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "kien-thuc-chung-chua-chinh-xac",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 216 chan luu va tang pho la cung mot bo phan; dong 87 khong phat tia UV tuyet doi",
+  "ma": "L085",
+  "bai": "den_highbay_la_gi",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "mo-ta-anh-ghi-vat-lieu",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Alt va noi dung anh dong 93 va 196 neu ket luan khong thay duoc tren anh",
+  "ma": "L085",
+  "bai": "den_highbay_la_gi",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
  }
 ]
