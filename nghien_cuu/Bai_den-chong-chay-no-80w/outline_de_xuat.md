@@ -67,3 +67,27 @@
 **8. CTA:** bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng, chiều cao lắp; chúng tôi gợi ý dạng đèn, số lượng và cách bố trí. Chỉ nhắc báo giá, cung cấp model cụ thể khi người dùng xác nhận câu hỏi 1.
 
 **9. Chủ đề nên viết bài riêng:** "giá đèn chống cháy nổ 80w" (khi có sản phẩm và giá niêm yết); "đèn chống cháy nổ Philips" (so sánh theo hãng); trang danh mục đèn chống cháy nổ khi website có sản phẩm.
+
+**10. Ảnh:**
+- **Ảnh bài cũ (ID 3935, 3 ảnh, đã tải về `anh/Bai_den-chong-chay-no-80w/_goc/` và xem):**
+
+| Media ID | Link xem ảnh | Ảnh cho thấy | Dùng ở / Bỏ |
+|---|---|---|---|
+| 3936 | https://denlednhaxuongcaocap.com/?attachment_id=3936 | Đèn highbay tròn vỏ vàng, nhìn nghiêng, có giá treo chữ L, dây cáp ra từ thân, bóng đèn ở tâm | Dùng: mở bài (ảnh đại diện, ảnh sản phẩm thật) |
+| 3937 | https://denlednhaxuongcaocap.com/?attachment_id=3937 | Đèn highbay tròn vỏ vàng, nhìn chính diện, quai treo chữ U, mặt kính mờ phía dưới | Dùng: H3 "Chọn dạng đèn và linh kiện theo khu lắp" (minh họa dạng highbay tròn) |
+| 3938 | https://denlednhaxuongcaocap.com/?attachment_id=3938 | Đèn dạng thẳng (ống) có lồng bảo vệ, hộp đấu dây hai đầu | Dùng: H3 "Chọn dạng đèn và linh kiện theo khu lắp" (minh họa dạng thẳng cho hành lang, đặt cạnh 3937) |
+
+  Không bỏ ảnh nào: cả ba là ảnh sản phẩm thật, đúng dạng đèn bài mới nói. Không gán ảnh nào làm ảnh của model cụ thể (HLEP1, HLEP2, Potech, Paragon) vì ảnh cũ không xác định được model.
+- **Chỗ ảnh mới:**
+  - Mở bài (H1): đã dùng ảnh cũ 3936 làm ảnh đại diện.
+  - H2 Bảng so sánh nhanh 4 đèn chống cháy nổ 80W: không đặt ảnh riêng, ảnh 4 model nằm ở các H3 bên dưới; người dùng quyết nếu muốn thêm ảnh ghép 4 đèn cạnh nhau (khó có ảnh thật: 4 hãng khác nhau, ảnh ghép lấy từ 4 trang hãng).
+  - H3 1. HALEDCO HLEP1-80w: ảnh sản phẩm HLEP1-80w, nhìn chính diện hoặc nghiêng; nguồn dự kiến: ảnh trang hãng HALEDCO (HLB phân phối thương hiệu này).
+  - H3 2. HALEDCO HLEP2-80: ảnh sản phẩm HLEP2-80; nguồn dự kiến: ảnh trang hãng HALEDCO (HLB phân phối).
+  - H3 3. Potech OHBF8231-80: ảnh đèn highbay Potech; nguồn dự kiến: ảnh trang hãng Potech, hãng khác (HLB không bán).
+  - H3 4. Paragon BZD130-80: ảnh đèn Paragon; nguồn dự kiến: ảnh trang hãng Paragon, hãng khác (HLB không bán).
+  - H2 Mẫu đèn chống cháy nổ 80W khác đã gặp nhưng chưa đưa vào danh sách: không đặt ảnh (khó có ảnh thật: đoạn ngắn nêu loại, không gắn một sản phẩm cụ thể, ảnh cửa hàng không dùng được).
+  - H3 Chọn dạng đèn và linh kiện theo khu lắp: ảnh cũ 3937 và 3938 (xem bảng trên).
+  - H3 Đọc nhãn Ex, IP và hồ sơ chứng nhận: ảnh cận nhãn thông số trên thân đèn (khó có ảnh thật: cần nhãn đọc rõ mã Ex và IP; có thể lấy từ ảnh trang hãng HALEDCO nếu hiện nhãn, nếu không thì bỏ chỗ này).
+  - H3 Ví dụ tính số bộ cho kho 10 x 15 m, trần 6 m: sơ đồ Python mặt bằng 10 x 15 m với vị trí các bộ đèn, ghi số bộ và khoảng cách (sơ đồ có số trong bài).
+  - H3 Lỗi hay gặp khi mua và lắp: không đặt ảnh (khó có ảnh thật: ảnh lỗi đấu nối sai khoang hoặc mở khoang nguồn không có nguồn thật, không vẽ thay).
+  - Kết bài và FAQ: không cần ảnh.

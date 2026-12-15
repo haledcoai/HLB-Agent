@@ -69,3 +69,38 @@
 **8. CTA:** bạn gửi loại khu vực (khí, hơi dung môi hay bụi), Zone nếu đã phân loại, kích thước, chiều cao lắp; chúng tôi gợi ý nhóm đèn, số lượng và hồ sơ cần xin. Chỉ nhắc báo giá model Philips ATEX khi người dùng xác nhận câu hỏi 1.
 
 **9. Chủ đề nên viết bài riêng:** "giá đèn chống cháy nổ Philips" (khi có giá Signify hoặc nhà phân phối); "đèn chống cháy nổ Zone 1 và Zone 2" (so sánh theo vùng); trang danh mục đèn chống cháy nổ khi website có sản phẩm.
+
+**10. Ảnh:** (15/12/2026)
+- **Ảnh bài cũ** (ID 3865, đã tải về `anh/Bai_den-chong-chay-no-philips/_goc/` và xem từng ảnh; ảnh đều có chữ mờ denlednhaxuongcaocap, không thấy logo hay tem Philips trên thân đèn nên alt chỉ tả hình dạng):
+
+| Media ID | Link xem ảnh | Ảnh cho thấy gì | Dùng ở heading hoặc bỏ |
+|---|---|---|---|
+| 3867 | https://denlednhaxuongcaocap.com/?attachment_id=3867 | Đèn pha tròn thân vàng, một nguồn sáng ở giữa, có giá treo chữ U, dây điện | Bỏ: trùng dạng với 3868, ảnh cũ gắn nhãn "50w" theo bảng giá 2023 đã bỏ |
+| 3868 | https://denlednhaxuongcaocap.com/?attachment_id=3868 | Đèn pha tròn thân vàng, nhìn nghiêng, một nguồn sáng ở giữa, vỏ tản nhiệt hình nan | Dùng: H3 "Đèn pha, highbay ghi 'chip Philips'" (alt: Đèn pha chống nổ thân vàng dạng tròn, một nguồn sáng ở giữa) |
+| 3869 | https://denlednhaxuongcaocap.com/?attachment_id=3869 | Mặt trước đèn tròn thân vàng, ba nguồn sáng | Bỏ: trùng dạng với 3870, ảnh cũ gắn nhãn "150w" theo bảng giá cũ |
+| 3870 | https://denlednhaxuongcaocap.com/?attachment_id=3870 | Đèn tròn thân vàng nhìn nghiêng, bốn nguồn sáng có mặt kính | Dùng: H3 "Trần cao và chiếu điểm" (alt: Đèn dạng highbay tròn thân vàng bốn nguồn sáng, lắp trần cao) |
+| 3871 | https://denlednhaxuongcaocap.com/?attachment_id=3871 | Bộ đèn tuýp dài thân xanh lục, lồng bảo vệ, hai đầu hộp nối | Bỏ: trùng dạng với 3872, ảnh nền trắng kém rõ hơn |
+| 3872 | https://denlednhaxuongcaocap.com/?attachment_id=3872 | Bộ đèn tuýp dài, lồng bảo vệ bằng dây thép, hộp nối ở hai đầu | Dùng: H3 "Bộ tuýp 1,2 m dùng bóng LED Philips" (alt: Bộ đèn chống nổ dạng tuýp dài có lồng bảo vệ, hộp nối hai đầu) |
+
+  Tổng: dùng 3 ảnh (3868, 3870, 3872), bỏ 3 ảnh (3867, 3869, 3871). Ảnh đại diện lấy ảnh mới (không dùng 3869 như bài cũ vì là ảnh pha vàng không xác nhận được hãng).
+
+- **Chỗ ảnh mới:**
+
+| Heading | Ảnh cần cho thấy gì | Nguồn dự kiến |
+|---|---|---|
+| Ảnh đại diện (đầu bài) | Máng Pacific LED gen5 WT492C nhìn tổng thể | ảnh trang hãng Philips (Signify, WT492C) |
+| H2 Bảng so sánh nhanh ba nhóm đèn chống cháy nổ Philips | Sơ đồ ba nhóm hàng đặt cạnh Zone 1, 2, 22 mà mỗi nhóm dùng được | sơ đồ Python |
+| H3 Pacific LED gen5 WT492C | Máng WT492C ở góc nhìn khác (đầu đèn, nắp, phụ kiện treo) | ảnh trang hãng Philips (Signify, WT492C) |
+| H3 Pacific LED gen4 và GentleSpace ATEX 2/22 | Đèn GentleSpace ATEX dạng highbay | ảnh trang hãng Philips (brochure ATEX 2/22, GentleSpace) |
+| H3 Giới hạn: Philips ATEX chỉ Zone 2 và 22 | Sơ đồ Zone 1, 2, 22 với phần Philips ATEX phủ | sơ đồ Python |
+| H3 Bộ tuýp 1,2 m dùng bóng LED Philips | Ảnh bài cũ 3872 (xem bảng trên) | ảnh bài cũ media 3872 |
+| H3 Đèn pha, highbay ghi "chip Philips" | Ảnh bài cũ 3868 (xem bảng trên) | ảnh bài cũ media 3868 |
+| H3 Hàng ghi "OEM Philips" | Không đặt ảnh | khó có ảnh thật: không có sản phẩm cụ thể để chụp, chỉ chụp màn hình báo giá của cửa hàng khác thì không đưa lên bài |
+| H3 Khu Zone 2 và 22 | Sơ đồ mặt bằng kho 10 x 6 m với vị trí các bộ WT492C theo kết quả tính | sơ đồ Python |
+| H3 Khu Zone 1 | Phòng sơn, bồn chứa hoặc trạm nạp lắp đèn Ex d, Ex e | khó có ảnh thật: HLB chưa có ảnh công trình Zone 1, ảnh trang hãng khác dễ lẫn nhãn Ex không kiểm được |
+| H3 Trần cao và chiếu điểm | Ảnh bài cũ 3870 (xem bảng trên) | ảnh bài cũ media 3870 |
+| H3 Kiểm mã đặt hàng và hồ sơ | Tem hoặc nhãn Ex trên thân đèn, mã đặt hàng | khó có ảnh thật: tem Philips ATEX thật cần mẫu hàng; có ảnh nhãn trên trang Signify thì dùng, không thì bỏ chỗ này |
+| H3 Lỗi hay gặp khi mua | Không đặt ảnh | khó có ảnh thật: lỗi mua hàng không có cảnh để chụp |
+| H2 Chọn đèn chống cháy nổ Philips theo từng trường hợp, FAQ | Không cần ảnh (kết bài, FAQ) | - |
+
+  Tổng: 13 chỗ ảnh mới liệt kê, gồm 3 chỗ dùng ảnh bài cũ, 4 chỗ ảnh trang hãng Philips (kể cả ảnh đại diện), 3 sơ đồ Python, 0 chỗ hãng khác, 4 chỗ khó có ảnh thật (OEM, Zone 1, kiểm mã, lỗi hay gặp).

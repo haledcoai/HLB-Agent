@@ -69,3 +69,36 @@
 **8. CTA:** bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng, chiều cao lắp; chúng tôi gợi ý dạng đèn, số lượng và cách bố trí. Chỉ nhắc báo giá, cung cấp model cụ thể khi người dùng xác nhận câu hỏi 1.
 
 **9. Chủ đề nên viết bài riêng:** "giá đèn chống cháy nổ 100w" (khi có sản phẩm và giá niêm yết; hiện có bài 3979); "đèn chống cháy nổ Philips", "đèn chống cháy nổ Paragon" (so sánh theo hãng); trang danh mục đèn chống cháy nổ khi website có sản phẩm.
+
+**10. Ảnh:**
+
+*Ảnh bài cũ (ID 3874, 8 ảnh, đã xem từng ảnh ở `anh/Bai_den-led-chong-chay-no-100w/_goc/`; mọi ảnh có watermark chữ "DENLEDNHAXUONGCAOCAP" trên ảnh, ảnh dùng lại thì cần lấy bản sạch hoặc chấp nhận watermark):*
+
+| Media ID | Link xem ảnh | Ảnh cho thấy gì | Dùng ở heading / Bỏ |
+|---|---|---|---|
+| 3875 | https://denlednhaxuongcaocap.com/?attachment_id=3875 | Ảnh chụp thật đèn tròn vỏ vàng, nhìn nghiêng, có ty treo và dây | Dùng: H3 "1. HALEDCO HLEP1-100w" (đèn tròn chống nổ, chụp thật; người dùng xác nhận đúng model HLEP1-100w trước khi dùng, nếu không thì chuyển sang H3 "Chọn dạng đèn theo khu lắp") |
+| 3876 | https://denlednhaxuongcaocap.com/?attachment_id=3876 | Highbay UFO màu đen, không có nhãn Ex | Bỏ: là highbay thường, không phải đèn chống nổ, dễ gây hiểu nhầm với nội dung bài |
+| 3878 | https://denlednhaxuongcaocap.com/?attachment_id=3878 | Đèn tròn vỏ vàng nhìn mặt dưới, 3 chip COB | Bỏ: trùng dạng đèn tròn vỏ vàng với 3877, ảnh 3877 thấy rõ ty treo hơn (dự phòng: dùng 3878 nếu muốn minh họa chip COB ở H3 "Chọn dạng đèn theo khu lắp") |
+| 3877 | https://denlednhaxuongcaocap.com/?attachment_id=3877 | Đèn tròn vỏ vàng, ty treo chữ U, mặt kính mờ | Dùng: H3 "Chọn dạng đèn theo khu lắp" (đèn tròn treo trần 4-6 m) |
+| 3879 | https://denlednhaxuongcaocap.com/?attachment_id=3879 | Đèn tròn chống nổ vỏ xám, viền cam, hộp đấu nối phía trên | Dùng: H3 "Đọc nhãn Ex, IP và hồ sơ chứng nhận" (thấy hộp đấu nối, khoang nguồn); ảnh nền đen, cần xử lý nền khi dùng |
+| 6232 | https://denlednhaxuongcaocap.com/?attachment_id=6232 | Đèn bulb chống nổ có lồng bảo vệ, vỏ xanh nhạt | Dùng: H2 "Mẫu đèn chống cháy nổ 100W khác đã gặp nhưng chưa đưa vào danh sách" (loại bulb E40) |
+| 6231 | https://denlednhaxuongcaocap.com/?attachment_id=6231 | Đèn đường LED chống nổ vỏ vàng, 2 module | Bỏ: bài không có H3 về đèn đường; chỉ nhắc 1 loại ở H2 "Mẫu khác", đã có ảnh bulb, tránh dư |
+| 6233 | https://denlednhaxuongcaocap.com/?attachment_id=6233 | Đèn pha LED chống nổ vỏ vàng, mặt phẳng nhiều LED SMD, ty xoay | Dùng: H3 "Chọn dạng đèn theo khu lắp" (đèn pha chiếu hướng) |
+
+Tổng: dùng 5 ảnh (3875, 3877, 3879, 6232, 6233), bỏ 3 ảnh (3876, 3878, 6231).
+
+*Chỗ ảnh mới (theo H2/H3 của mục 4; H2 không H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh, FAQ và kết bài không cần):*
+- H2 "Bảng so sánh nhanh 5 đèn LED chống cháy nổ 100W": khó có ảnh thật. Nội dung là bảng thông số, không có cảnh thật tương ứng; không đặt ảnh vẽ.
+- H3 "1. HALEDCO HLEP1-100w": đèn tròn Ex de nhìn chính diện, thấy nhãn mác nếu có. Nguồn: ảnh sản phẩm trang HALEDCO HLEP1-100w (hãng HLB phân phối); phương án dự phòng là ảnh cũ 3875.
+- H3 "2. Potech OHBF8267-100": highbay chống nổ nhìn toàn thân. Nguồn: ảnh trang hãng Potech (hãng khác).
+- H3 "3. Paragon BZD129-100": đèn pha phòng nổ nhìn toàn thân. Nguồn: ảnh trang hãng Paragon (hãng khác).
+- H3 "4. Athaco HBCN100W-SMD": đèn tròn Exd nhìn toàn thân. Nguồn: ảnh trang hãng Athaco (hãng khác).
+- H3 "5. Duhal DCN1002": đèn tròn công nghiệp, dùng trong nhà. Nguồn: ảnh trang hãng Duhal (hãng khác).
+- H2 "Mẫu đèn chống cháy nổ 100W khác đã gặp nhưng chưa đưa vào danh sách": đèn bulb E40 có lồng bảo vệ. Nguồn: ảnh cũ 6232 (website HLB).
+- H3 "Chọn dạng đèn theo khu lắp": cặp đèn tròn treo trần (ảnh cũ 3877) và đèn pha chiếu hướng (ảnh cũ 6233). Nguồn: ảnh cũ website HLB.
+- H3 "Đọc nhãn Ex, IP và hồ sơ chứng nhận": cận cảnh nhãn thông số Ex trên thân đèn hoặc hộp đấu nối. Nguồn: ảnh cũ 3879 (thấy hộp đấu nối) hoặc ảnh nhãn Ex trên trang hãng (hãng khác).
+- H3 "Ví dụ tính số đèn 100W cho xưởng sơn": khó có ảnh thật. Cảnh xưởng sơn lắp đèn chống nổ không có ảnh thật nguồn rõ ràng; sơ đồ bố trí chỉ vẽ được nên không đặt chỗ ảnh.
+- H3 "Lỗi hay gặp khi mua và lắp": khó có ảnh thật. Lỗi đấu nối, mở khoang nguồn không có ảnh thật được cấp phép; không đặt chỗ ảnh.
+- H2 "Chọn đèn chống cháy nổ 100W theo từng trường hợp": đây là kết bài kèm CTA, không đặt ảnh.
+
+Tóm tắt: ảnh cũ dùng 5, bỏ 3; chỗ ảnh mới 8 (5 ở toplist, 1 ở mục "Mẫu khác", 2 ở H3 chọn dạng đèn và đọc nhãn Ex), trong đó 4 chỗ "hãng khác" (Potech, Paragon, Athaco, Duhal) và 1 chỗ HALEDCO (HLB phân phối); khó có ảnh thật 3 chỗ (bảng so sánh, ví dụ tính, lỗi hay gặp).
