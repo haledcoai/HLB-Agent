@@ -14,7 +14,7 @@
 
 # Top 5 đèn chống cháy nổ 40W đang lên Google và cách chọn
 
-Đèn chống cháy nổ 40W hợp khu lắp nhỏ có khí, hơi hoặc bụi dễ cháy như phòng pha sơn, kho hóa chất, trạm bơm. Có hai dạng: bộ tuýp 1,2 m và đèn tròn. Tên gọi "chống nổ" chưa đủ: đèn phải có nhãn Ex, ký hiệu thiết bị được chứng nhận dùng ở khu nguy hiểm. Bài so sánh 5 mẫu đèn led chống cháy nổ 40W theo quang thông, IP, nhãn Ex, giá và cách chọn.
+Đèn chống cháy nổ 40W hợp khu lắp nhỏ có khí, hơi hoặc bụi dễ cháy, như phòng pha sơn. Có hai dạng: bộ tuýp 1,2 m và đèn tròn. Tên gọi "chống nổ" chưa đủ, đèn cần có nhãn Ex. Bài so sánh 5 mẫu đèn led chống cháy nổ 40W theo quang thông, IP, nhãn Ex và giá.
 
 ## Bảng so sánh nhanh 5 đèn chống cháy nổ 40W
 
@@ -28,7 +28,9 @@ Cấp bảo vệ IP cho biết đèn kín bụi và kín nước tới mức nà
 | Duhal DCN0402 | 2 tuýp T8, 1.370 mm | 4.000 lm | - | - |
 | MPE LE-120T | Bộ tuýp 1.200 mm | 4.000 lm | - | - |
 
-Về đèn chống cháy nổ 40W giá, các mẫu có niêm yết giá lẻ đề xuất nằm trong khoảng 1,3-2,8 triệu đồng. Đây là giá tham khảo tháng 12/2026, thay đổi theo số lượng và thời điểm. Từng mẫu được phân tích ở phần dưới.
+Về giá, các mẫu có niêm yết giá lẻ đề xuất nằm trong khoảng 1,3-2,8 triệu đồng. Đây là giá tham khảo tháng 12/2026, thay đổi theo số lượng và thời điểm. Chênh lệch lớn nhất nằm ở nhãn Ex: chỉ hai trong năm mẫu có nhãn.
+
+[ẢNH: Bộ đèn tuýp dài và đèn tròn đặt cạnh nhau | alt: Bộ đèn tuýp dài và đèn tròn chống cháy nổ 40W đặt cạnh nhau | tên file: bo-den-tuyp-dai-va-den-tron-dat-canh-nhau.jpg]
 
 ## Top 5 đèn chống cháy nổ 40W đang lên Google
 
@@ -36,7 +38,7 @@ Năm mẫu đèn LED chống cháy nổ 40W dưới đây thuộc hai dạng: b�
 
 ### 1. Rạng Đông CN01 1200/40W.PLUS: IP54, 4.000 lm
 
-Thân bộ đèn dài 1.320 mm, hơn tuýp 1,2 m khoảng 12 cm, nên cần đo giá treo trước khi đặt hàng. Thị trường gọi đây là bộ đèn chống nổ 1.2m 40W, nhưng mẫu không có nhãn Ex. Với khu có khí hoặc hơi cháy, bạn cần xin hãng hồ sơ chứng nhận trước khi lắp.
+Thân bộ đèn dài 1.320 mm, hơn tuýp 1,2 m khoảng 12 cm, nên cần đo giá treo trước khi đặt hàng. Thị trường gọi đây là bộ đèn chống nổ 1.2m 40W, nhưng hãng không ghi nhãn Ex. Với khu có khí hoặc hơi cháy, bạn cần xin hãng hồ sơ chứng nhận trước khi lắp.
 
 Rạng Đông bảo hành 3 năm, giá bán lẻ đề xuất khoảng 2,5 triệu đồng.
 
@@ -44,7 +46,7 @@ Rạng Đông bảo hành 3 năm, giá bán lẻ đề xuất khoảng 2,5 tri�
 
 ### 2. HALEDCO HLEP1-40w: Ex de IIC T6 Gb, IP66
 
-Mẫu này vừa có nhãn Ex vừa cho 5.200 lm, mức cao nhất trong bảng, từ một đèn tròn nhỏ gọn, nên cùng một phòng cần ít bộ hơn các mẫu 4.000 lm. Điện áp vào 165-265 VAC khá rộng, hợp khu lưới điện kém ổn định. Chỉ số hoàn màu Ra trên 70 đủ cho trạm bơm, kho chứa; khu cần phân biệt màu nên hỏi thêm phương án Ra cao hơn.
+Mẫu này vừa có nhãn Ex vừa cho 5.200 lm, mức cao nhất trong bảng, từ một đèn tròn nhỏ gọn. Cùng một phòng, số bộ cần ít hơn so với các mẫu 4.000 lm. Điện áp vào 165-265 VAC khá rộng, hợp khu lưới điện kém ổn định. Chỉ số hoàn màu Ra trên 70 đủ cho trạm bơm, kho chứa; khu cần phân biệt màu thì hỏi thêm phương án Ra cao hơn.
 
 HALEDCO là một trong các thương hiệu HLB phân phối. Hãng bảo hành 2 năm, giá bán lẻ đề xuất khoảng 1,3-2,3 triệu đồng.
 
@@ -52,21 +54,21 @@ HALEDCO là một trong các thương hiệu HLB phân phối. Hãng bảo hành
 
 ### 3. Potech OHBF8230-40: Ex d IIC T6, IP66
 
-Đây là đèn highbay chống cháy nổ 40W nặng 2,8 kg, góc chiếu 140 độ, nên treo từ trần cao hơn và vẫn phủ được vùng rộng bên dưới. Chip Cree hoặc Nichia, dải nhiệt độ môi trường từ -30 đến +50 độ C phù hợp khu có biên độ nhiệt lớn. Điện áp vào 100-305 V cho phép dùng ở nơi điện áp dao động mạnh.
+Đây là đèn highbay chống cháy nổ 40W nặng 2,8 kg, góc chiếu 140 độ, treo từ trần cao vẫn phủ được vùng rộng bên dưới. Chip Cree hoặc Nichia. Dải nhiệt độ môi trường từ -30 đến +50 độ C phù hợp khu có biên độ nhiệt lớn, điện áp vào 100-305 V cho phép dùng ở nơi điện áp dao động mạnh.
 
-Mẫu này nặng hơn đèn tròn HALEDCO, nên kiểm tra khả năng chịu tải của giá treo.
+Mẫu này nặng hơn đèn tròn HALEDCO, hãy kiểm tra khả năng chịu tải của giá treo.
 
 [ẢNH: Đèn highbay chống cháy nổ Potech OHBF8230-40 nhìn từ phía trước | alt: Đèn highbay chống cháy nổ 40W Potech OHBF8230-40 | tên file: potech-ohbf8230-40-highbay-nhin-truoc.jpg]
 
 ### 4. Duhal DCN0402: 2 tuýp T8, 1370 mm
 
-Duhal DCN0402 dùng hai bóng tuýp T8 dài 1,2 m trong thân rộng 230 mm, cho 4.000 lm. Chỉ số hoàn màu CRI 83, nhỉnh hơn mức Ra trên 70 của đèn tròn HALEDCO. Mẫu này chỉ dùng trong nhà, không có nhãn Ex hay cấp IP. Hợp với hành lang, phòng kỹ thuật khô cần bộ đèn chống nổ 1.2m 40W dạng tuýp đôi, và khi đã xác nhận được hồ sơ chứng nhận.
+Duhal DCN0402 dùng hai bóng tuýp T8 dài 1,2 m trong thân rộng 230 mm, cho 4.000 lm. Chỉ số hoàn màu CRI 83, nhỉnh hơn mức Ra trên 70 của đèn tròn HALEDCO. Mẫu này chỉ dùng trong nhà, hãng không ghi nhãn Ex hay cấp IP, nên không dùng ở khu cần nhãn Ex. Hợp với hành lang, phòng kỹ thuật khô cần bộ đèn chống nổ 1.2m 40W dạng tuýp đôi.
 
 [ẢNH: Bộ đèn chống nổ Duhal DCN0402 dạng hai tuýp | alt: Bộ đèn chống nổ 1.2m 40W Duhal DCN0402 hai tuýp T8 | tên file: duhal-dcn0402-bo-den-hai-tuyp-t8.jpg]
 
 ### 5. MPE LE-120T: 1,2 m, 4.000 lm
 
-Thân chỉ rộng 90 mm, cao 75 mm, là mẫu gọn nhất trong năm mẫu, nên lắp được ở dãy kệ hoặc hành lang hẹp. Driver tích hợp, hệ số công suất PF trên 0,9, môi trường dùng là trong nhà. Cũng như Rạng Đông và Duhal, mẫu này không có nhãn Ex. Bộ đèn chống nổ 1.2m 40W này chỉ nên dùng ở khu đã xác nhận không thuộc vùng nguy hiểm.
+Thân chỉ rộng 90 mm, cao 75 mm, là mẫu gọn nhất trong năm mẫu, lắp được ở dãy kệ hoặc hành lang hẹp. Driver tích hợp, hệ số công suất PF trên 0,9, môi trường dùng là trong nhà. Hãng không ghi nhãn Ex hay cấp IP, vì vậy bộ đèn chống nổ 1.2m 40W này chỉ dùng ở khu đã xác nhận không thuộc vùng nguy hiểm.
 
 MPE bảo hành 2 năm, giá bán lẻ đề xuất khoảng 2,8 triệu đồng.
 
@@ -76,7 +78,9 @@ Năm mẫu cho thấy rõ khác biệt giữa mẫu có nhãn Ex và mẫu chỉ
 
 ## Mẫu đèn chống cháy nổ 40W khác đã gặp nhưng chưa đưa vào danh sách
 
-Một số loại 40W khác thường do đại lý chào, không kèm tên hãng sản xuất: bộ 2 x 20W ghi Exd II BT, đèn tròn BAT95G-40, đèn bulb E27 có dải công suất. Chúng tôi không đưa vào bảng vì không đối chiếu được thông số với hãng. Nếu nhận báo giá loại này, bạn so từng mục theo phần chọn đèn bên dưới.
+Một số loại 40W khác thường do đại lý chào, không kèm tên hãng sản xuất: bộ 2 x 20W ghi Exd II BT, đèn tròn BAT95G-40, đèn bulb E27 có dải công suất. Nếu nhận báo giá loại này, hãy xin hồ sơ hãng và chứng nhận, rồi so từng mục theo phần chọn đèn bên dưới.
+
+[ẢNH: Bộ đèn hai bóng tuýp có lồng bảo vệ nhìn trực diện | alt: Bộ đèn chống nổ hai bóng tuýp 40W nhìn trực diện | tên file: bo-den-hai-bong-tuyp-nhin-truc-dien.jpg]
 
 Phần tiếp theo hướng dẫn chọn dạng đèn, đọc nhãn và tính số bộ.
 
@@ -86,11 +90,11 @@ Phần tiếp theo hướng dẫn chọn dạng đèn, đọc nhãn và tính s�
 
 Bộ tuýp 1,2 m trải ánh sáng theo chiều dài, hợp hành lang, dãy kệ và phòng kỹ thuật. Đèn tròn hoặc highbay chiếu tập trung xuống vùng bên dưới, hợp trần cao hơn, trạm bơm và khu bồn. Dòng tuýp công suất khác được so ở bài [đèn tuýp LED chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-tuyp-led-chong-chay-no/).
 
-[ẢNH: Bộ đèn dạng tuýp dài có lồng bảo vệ, hai đầu có hộp nối | alt: Bộ đèn tuýp dài có lồng bảo vệ dùng cho hành lang và dãy kệ, dạng bộ đèn chống nổ 40W | tên file: bo-den-tuyp-dai-long-bao-ve-hai-dau-hop-noi.jpg]
+[ẢNH: Bộ đèn dạng tuýp dài có lồng bảo vệ, hai đầu có hộp nối | alt: Bộ đèn tuýp dài có lồng bảo vệ và hộp nối hai đầu, dạng bộ đèn chống nổ 40W | tên file: bo-den-tuyp-dai-long-bao-ve-hai-dau-hop-noi.jpg]
 
-[ẢNH: Đèn tròn thân vàng có tay treo và đầu cáp ở thân | alt: Đèn tròn thân vàng có tay treo, dạng đèn chống nổ 40W cho trần cao | tên file: den-tron-than-vang-tay-treo-dau-cap.jpg]
+[ẢNH: Đèn tròn thân vàng có tay treo và đầu cáp ở thân | alt: Đèn tròn thân vàng có tay treo và đầu cáp, dạng đèn chống nổ 40W | tên file: den-tron-than-vang-tay-treo-dau-cap.jpg]
 
-Hãng chip LED cũng ảnh hưởng tới giá và độ bền. Cree, Nichia, Osram, Bridgelux là các hãng chip có tên tuổi, thường đắt hơn chip phổ thông như Epistar nhưng giữ quang thông ổn định hơn khi chạy liên tục trong thân kín.
+Hãng chip LED cũng ảnh hưởng tới giá và độ bền. Cree, Nichia, Osram, Bridgelux là các hãng chip có tên tuổi. Chip của họ thường đắt hơn chip phổ thông như Epistar nhưng giữ quang thông ổn định hơn khi chạy liên tục trong thân kín.
 
 ### Đọc nhãn Ex, IP và hồ sơ chứng nhận
 
@@ -104,7 +108,7 @@ Lấy nhãn Ex d IIC T6 làm ví dụ.
 
 Chi tiết khái niệm ở bài [đèn chống cháy nổ là gì](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-la-gi/), nội dung các bộ tiêu chuẩn ở bài [tiêu chuẩn đèn chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/tieu-chuan-den-chong-chay-no/).
 
-Cấp IP không thay được nhãn Ex. IP66 chỉ cho biết đèn kín bụi và chịu tia nước mạnh, không cho biết đèn có chịu được nổ bên trong hay không làm cháy khí bên ngoài.
+Cấp IP không thay được nhãn Ex. IP66 chỉ cho biết đèn kín bụi và chịu tia nước mạnh, không cho biết vỏ đèn có chịu được vụ nổ bên trong mà không làm cháy khí bên ngoài.
 
 [ẢNH: Nhãn thông số có ký hiệu Ex trên thân đèn chống nổ | alt: Nhãn có ký hiệu Ex trên thân đèn chống nổ 40W | tên file: nhan-thong-so-ky-hieu-ex-tren-than-den.jpg]
 
@@ -134,21 +138,21 @@ Cần 5 bộ trở lên cho một phòng 48 m², hoặc trần cao hơn, thì n�
 
 ### Lỗi hay gặp khi mua và lắp
 
-- **Mua theo tên gọi:** báo giá ghi "đèn chống nổ" chưa đủ làm căn cứ; khi nhận hàng, đối chiếu nhãn Ex in trên thân đèn với hồ sơ đi kèm.
+- **Mua theo tên gọi:** khi nhận hàng, đối chiếu nhãn Ex in trên thân đèn với hồ sơ đi kèm.
 - **Thay bóng tùy tiện:** bộ tuýp chỉ thay đúng loại bóng hãng quy định, vì chụp chống nổ được chứng nhận cùng cấu hình ban đầu.
 - **Đấu nối sai khoang:** dây điện phải đi vào đúng đầu cáp chống nổ và khoang đấu nối, siết kín, không luồn qua lỗ khác.
 - **Tự mở khoang nguồn:** ngắt điện từ cầu dao trước, chỉ mở khi khu đã được xác nhận không có khí hơi, và giao thợ điện có chuyên môn về thiết bị chống nổ.
 
 [ẢNH: Đầu cáp đồng trên thân đèn chống nổ nhìn gần | alt: Đầu cáp đồng trên thân đèn chống nổ 40W nhìn gần | tên file: dau-cap-dong-tren-than-den-chong-no.jpg]
 
-Biết các lỗi này rồi, bạn có thể ghép tất cả thành lựa chọn theo từng khu.
+Cả bốn lỗi đều bỏ qua cấu hình đã được chứng nhận của đèn, nên hồ sơ và hướng dẫn lắp của hãng là thứ cần đối chiếu trước khi thi công.
 
 ## Chọn đèn chống cháy nổ 40W theo từng trường hợp
 
-Tóm lại, hãy chọn theo nhãn Ex trước rồi mới tới dạng đèn và giá. Đèn chống cháy nổ 40W chỉ phục vụ được khu nhỏ, phần lớn nhu cầu đều xoay quanh việc nhãn Ex đã đủ hay chưa.
+Đèn chống cháy nổ 40W chỉ phục vụ được khu nhỏ; chọn theo nhãn Ex trước, rồi mới tới dạng đèn và giá.
 
-- **Chọn mẫu có nhãn Ex (HALEDCO HLEP1-40w, Potech OHBF8230-40)** khi khu lắp thuộc Zone 1 hoặc Zone 2, hoặc khi hồ sơ dự án yêu cầu thiết bị chống nổ.
-- **Chọn bộ tuýp 1,2 m (Rạng Đông, Duhal, MPE)** khi khu là hành lang, phòng ắc quy, dãy kệ cần ánh sáng trải dài, và đã có xác nhận hồ sơ chứng nhận cho từng model hoặc khu không thuộc vùng nguy hiểm.
+- **Chọn mẫu có nhãn Ex (HALEDCO HLEP1-40w, Potech OHBF8230-40)** khi khu có khí hoặc hơi cháy, như phòng ắc quy có thể tích tụ hydro, thuộc Zone 1 hoặc Zone 2, hoặc khi hồ sơ dự án yêu cầu thiết bị chống nổ.
+- **Chọn bộ tuýp 1,2 m (Rạng Đông, Duhal, MPE)** khi khu là hành lang, phòng kỹ thuật hoặc dãy kệ đã xác nhận không thuộc vùng nguy hiểm; nếu khu có khí hoặc hơi cháy, chọn mẫu có nhãn Ex.
 - **Chọn dạng tròn, highbay** khi trần cao hơn, cần chiếu điểm vùng bơm, bồn; chọn mẫu 5.200 lm khi muốn ít bộ hơn.
 - **Cân nhắc công suất lớn hơn** khi phòng rộng hoặc cần trên 5 bộ cho một khu.
 - **Không cần đèn Ex** khi khu không có khí, hơi, bụi cháy; lúc đó đèn LED nhà xưởng thường như [đèn LED nhà xưởng 50W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/) là phương án gọn hơn.

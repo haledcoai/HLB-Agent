@@ -4248,5 +4248,125 @@
   "bai": "den_highbay_la_gi",
   "vong": 1,
   "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9: ket bai goi y tuyp khong Ex cho phong ac quy, mau thuan muc MPE, Duhal",
+  "ma": "L086",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "tra-loi-nhanh-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "intent",
+  "mo_ta": "I3: mo bai gop tra loi nhanh 79 tu, can 40-60",
+  "ma": "L086",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1: Duhal, MPE ghi chac la khong co cap IP, nguon chi khong neu",
+  "ma": "L086",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "cau-rong-lap-cho",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G1: cau Ve den chong chay no 40W gia guong; cau IP66 va no ben trong kho hieu",
+  "ma": "L086",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2: y ten chong no khong phai nhan Ex lap o sapo, 3 H3, loi hay gap, ket bai",
+  "ma": "L086",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G5: cau tren 35 tu o dong 47, 93; nen rap khuon o cac H3",
+  "ma": "L086",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "ghi-chu-noi-bo-trong-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G10: cau Chung toi khong dua vao bang vi khong doi chieu duoc la quy trinh nghien cuu",
+  "ma": "L086",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "h2-thieu-anh",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S7: H2 Bang so sanh nhanh va H2 Mau khac chua co anh",
+  "ma": "L086",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "mo-ta-anh-ghi-vat-lieu",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S7: alt anh tuyp, den tron ghi cong dung hanh lang, tran cao, anh khong thay duoc",
+  "ma": "L086",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S12: cau ket H2 bang va H3 loi hay gap la cau dan rong",
+  "ma": "L086",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G5: gach Chon mau co nhan Ex dong 154 dai khoang 42 tu",
+  "ma": "L087",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S12: cau chot dong 148 noi qua (bon loi deu bo qua cau hinh); dong 85 cau dan rong",
+  "ma": "L087",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
  }
 ]
