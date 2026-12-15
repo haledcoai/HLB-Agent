@@ -14,7 +14,7 @@
 
 # Đèn chống cháy nổ Philips: loại chính hãng, OEM và cách chọn
 
-Đèn chống cháy nổ Philips chính hãng có thật nhưng chỉ dành cho Zone 2 và 22, tức khu ít khi xuất hiện khí, hơi hoặc bụi cháy. Phần lớn hàng mang tên này trên thị trường là bộ đèn của hãng khác dùng bóng hoặc chip Philips, hoặc hàng ghi OEM. Bài phân biệt ba nhóm, cách chọn theo khu lắp và cách kiểm nhãn Ex, hồ sơ trước khi mua.
+Đèn chống cháy nổ Philips chính hãng có thật nhưng chỉ dành cho Zone 2 và 22, tức khu ít khi xuất hiện khí, hơi hoặc bụi cháy. Nhiều báo giá mang tên này là bộ đèn của hãng khác dùng bóng hoặc chip Philips, hoặc hàng ghi OEM. Bài phân biệt ba nhóm, cách chọn theo khu lắp và cách kiểm nhãn Ex, hồ sơ trước khi mua.
 
 Zone 2 và 22 dùng Philips ATEX, báo giá xin qua Signify. Khu Zone 1 phải sang hãng khác có hồ sơ riêng. Bộ đèn ghi "dùng bóng Philips" hay "OEM Philips" chỉ đáng cân nhắc khi hồ sơ chống nổ ghi đúng model và đúng Zone của khu lắp.
 
@@ -82,8 +82,6 @@ Việc phân vùng do đơn vị thiết kế hoặc bộ phận an toàn của 
 
 [ẢNH: Sơ đồ Zone 1, 2 và 22 với phần Philips ATEX phủ | alt: Sơ đồ Zone 1, 2 và 22 với phần Zone 2 và 22 do Philips ATEX phủ | tên file: so-do-zone-1-2-22-phan-philips-atex-phu.jpg]
 
-Khu Zone 1 vì vậy phải dùng hàng của hãng khác, và loại hay gặp nhất trong báo giá là bộ đèn dùng bóng, chip Philips.
-
 ## Bộ đèn chống nổ hãng khác dùng bóng, chip Philips
 
 Ba dạng sau hay xuất hiện trong báo giá: bộ tuýp 1,2 m, đèn pha hoặc highbay, và hàng ghi OEM.
@@ -108,7 +106,7 @@ OEM nghĩa là nhà máy khác sản xuất theo đơn đặt hàng, và chữ n
 
 Dấu hiệu cần dè chừng: không có model nào tra được trên trang Signify, thông số thiếu (quang thông, nhãn Ex, IP), thân đèn không có tem. Khi nhận báo giá loại này, hãy yêu cầu nhà bán nêu tên nhà sản xuất thật, model, chứng nhận chống nổ của đúng model và ảnh tem. Không đủ thì loại khỏi khu nguy hiểm, chỉ xét cho khu không có khí, bụi cháy.
 
-Phân loại xong, bước tiếp theo là chọn nhóm nào cho khu nào.
+Thiếu model, nhãn Ex, cấp IP hoặc tem là đủ để loại hàng OEM khỏi khu nguy hiểm.
 
 ## Chọn đèn chống cháy nổ Philips theo khu lắp
 
@@ -140,17 +138,15 @@ Số lượng và vị trí chính xác cần mô phỏng bằng DIALux theo m�
 
 Phòng sơn, bồn chứa và trạm nạp cần đèn Ex d hoặc Ex e của hãng có hồ sơ cho Zone 1. Ex d là vỏ chịu nổ: nếu nổ bên trong thì vỏ giữ lửa không lan ra ngoài. Ex e là tăng cường an toàn, giảm nguy cơ phát tia lửa và nóng bề mặt ngay từ thiết kế. Nhãn ghi mức bảo vệ Gb là dấu hiệu đèn dùng được ở Zone 1 và 2.
 
-Bộ đèn dùng bóng Philips lọt vào khu này khi hồ sơ riêng của nó ghi Zone 1.
-
-[ẢNH: Đèn chống nổ Ex d hoặc Ex e lắp tại phòng sơn, bồn chứa hoặc trạm nạp | alt: Đèn chống nổ Ex d lắp tại khu bồn chứa Zone 1 | tên file: den-chong-no-ex-d-lap-khu-bon-chua-zone-1.jpg]
+[ẢNH: Đèn chống nổ Ex d hoặc Ex e lắp tại phòng sơn, bồn chứa hoặc trạm nạp | alt: Đèn chống nổ thân kim loại có hộp nối, lắp trên trần | tên file: den-chong-no-ex-d-lap-khu-bon-chua-zone-1.jpg]
 
 ### Trần cao và chiếu điểm
 
-Trần cao cần quang thông lớn và chùm sáng hẹp để ánh sáng tới sàn. Với Zone 2 và 22, GentleSpace ATEX có gói từ 13.000 lm và các kiểu chùm hẹp, vừa, rộng. Chiếu điểm vùng bơm hoặc bồn ở Zone 1 thì chọn dạng pha của hãng khác, với điều kiện hồ sơ ghi Zone 1.
+Trần cao cần quang thông lớn và chùm sáng hẹp để ánh sáng tới sàn. Với Zone 2 và 22, GentleSpace ATEX có gói từ 13.000 lm và các kiểu chùm hẹp, vừa, rộng. Chiếu điểm vùng bơm hoặc bồn thì chọn dạng đèn pha.
 
 [ẢNH: Đèn dạng highbay tròn thân vàng bốn nguồn sáng, lắp trần cao | alt: Đèn dạng highbay tròn thân vàng bốn nguồn sáng, lắp trần cao | tên file: den-highbay-tron-than-vang-bon-nguon-sang.jpg]
 
-Chọn đúng nhóm theo khu chưa đủ, hàng mua về còn phải kiểm trước khi lắp.
+Hàng đã đúng nhóm vẫn có thể sai hồ sơ, nên bước kiểm mã đặt hàng và chứng nhận phải làm trước khi lắp.
 
 ## Cách kiểm đèn Philips chống nổ trước khi mua
 
@@ -158,11 +154,16 @@ Chọn đúng nhóm theo khu chưa đủ, hàng mua về còn phải kiểm trư
 
 Đèn Philips ATEX thật tra được bằng mã đặt hàng 12 chữ số trên trang Signify, ví dụ WT492C ở trên có mã 910925868707. Tra ra đúng tên, thông số và Zone thì mới khớp với đèn nhận về.
 
-Khi đặt hàng, bạn xin đủ bốn thứ cho đúng model. Thứ nhất là nhãn Ex in trên thân đèn. Thứ hai là chứng nhận ATEX hoặc IECEx (hệ thống chứng nhận quốc tế cho thiết bị Ex). Hai thứ còn lại là CO (chứng nhận xuất xứ) và CQ (chứng nhận chất lượng của lô hàng).
+Khi đặt hàng, bạn xin đủ bốn thứ cho đúng model:
 
-Cấp IP không thay được nhãn Ex: IP66 chỉ cho biết đèn kín bụi và chịu tia nước mạnh, không cho biết vỏ có chịu được vụ nổ bên trong hay không. Khái niệm nhãn Ex đọc ở bài [đèn chống cháy nổ là gì](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-la-gi/).
+- **Nhãn Ex:** in trên thân đèn.
+- **Chứng nhận ATEX hoặc IECEx:** IECEx là hệ thống chứng nhận quốc tế cho thiết bị Ex.
+- **CO:** chứng nhận xuất xứ.
+- **CQ:** chứng nhận chất lượng của lô hàng.
 
-[ẢNH: Nhãn thông số và mã đặt hàng trên thân đèn Philips ATEX | alt: Nhãn thông số và mã đặt hàng trên thân đèn Philips ATEX | tên file: nhan-thong-so-ma-dat-hang-tren-than-den-philips-atex.jpg]
+Cấp IP không thay được nhãn Ex: IP66 không cho biết vỏ có chịu được vụ nổ bên trong hay không. Khái niệm nhãn Ex đọc ở bài [đèn chống cháy nổ là gì](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-la-gi/).
+
+[ẢNH: Nhãn thông số và mã đặt hàng trên thân đèn Philips ATEX | alt: Nhãn thông số và mã đặt hàng in trên thân đèn chống nổ | tên file: nhan-thong-so-ma-dat-hang-tren-than-den-philips-atex.jpg]
 
 ### Lỗi hay gặp khi mua
 
@@ -171,7 +172,7 @@ Cấp IP không thay được nhãn Ex: IP66 chỉ cho biết đèn kín bụi v
 - **Bỏ qua cấp nhiệt T:** T1 đến T6 cho biết nhiệt độ bề mặt tối đa của đèn, T6 là 85 độ C. Cấp T phải thấp hơn nhiệt độ tự bốc cháy của chất trong khu.
 - **Giao đấu nối cho thợ không quen thiết bị Ex:** ngắt điện từ cầu dao, chỉ mở khoang nguồn khi khu đã xác nhận không có khí, hơi, và giao thợ điện có chuyên môn về thiết bị chống nổ.
 
-Kiểm xong hồ sơ, phần còn lại là chọn nhóm đèn hợp từng trường hợp.
+Hồ sơ đủ và đúng model mới là điều kiện để một bộ đèn được xét cho khu nguy hiểm.
 
 ## Chọn đèn chống cháy nổ Philips theo từng trường hợp
 
@@ -182,13 +183,13 @@ Tóm lại, tên Philips trên báo giá chưa nói gì về khả năng chống
 - **Chọn bộ đèn dùng bóng, chip Philips (HTExd120, Zalaa 250W)** khi hồ sơ riêng của bộ đèn khớp Zone, nhóm khí và cấp T của khu. Thiếu một trong ba thì loại.
 - **Loại hàng "OEM Philips" không model** khỏi khu nguy hiểm. Khu không có khí, hơi, bụi cháy chỉ cần đèn nhà xưởng thường.
 
-HLB phân phối đèn LED nhà xưởng của Philips và các hãng khác cho khu không có khí, hơi, bụi cháy. Với khu nguy hiểm, chúng tôi tư vấn chọn nhóm đèn và hồ sơ cần xin. Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), Zone nếu đã phân loại, kích thước và chiều cao lắp, chúng tôi gợi ý nhóm đèn và số lượng. Liên hệ HLB qua hotline 0967569588 để được tư vấn.
+Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), Zone nếu đã phân loại, kích thước và chiều cao lắp. Chúng tôi gợi ý nhóm đèn, số lượng và hồ sơ cần xin. Liên hệ HLB qua hotline 0967569588 để được tư vấn.
 
 ## Câu hỏi thường gặp (FAQ)
 
 ### Đèn chống cháy nổ Philips giá bao nhiêu?
 
-Philips ATEX chưa có bảng giá công khai tại Việt Nam, nên bạn cần xin báo giá theo model và số lượng của dự án. Bộ đèn hãng khác dùng bóng hoặc chip Philips có giá do hãng làm bộ đèn đặt ra, không đại diện cho giá Philips. Khi so báo giá, hãy so cùng nhóm Zone và cùng nhóm khí để các số liệu so được với nhau.
+Philips ATEX chưa có giá niêm yết kèm model, nên bạn cần xin báo giá theo model và số lượng của dự án. Bộ đèn hãng khác dùng bóng hoặc chip Philips có giá do hãng làm bộ đèn đặt ra, không đại diện cho giá Philips. Khi so báo giá, hãy so cùng nhóm Zone và cùng nhóm khí để các số liệu so được với nhau.
 
 ### Đèn LED nhà xưởng Philips thường lắp được ở nhà máy hóa chất không?
 
@@ -265,5 +266,5 @@ Không. Đèn LED nhà xưởng Philips thông thường không phải đèn ch�
 | IP không thay cho nhãn Ex | không thay được nhãn Ex | Cách kiểm đèn Philips chống nổ trước khi mua |
 | Cấp nhiệt T phải thấp hơn nhiệt độ tự bốc cháy | nhiệt độ tự bốc cháy | Cách kiểm đèn Philips chống nổ trước khi mua |
 | An toàn: ngắt điện, thợ chuyên thiết bị Ex | chuyên môn về thiết bị chống nổ | Cách kiểm đèn Philips chống nổ trước khi mua |
-| Philips ATEX chưa có giá công khai tại Việt Nam | chưa có bảng giá công khai | Câu hỏi thường gặp (FAQ) |
+| Philips ATEX chưa có giá công khai tại Việt Nam | chưa có giá niêm yết | Câu hỏi thường gặp (FAQ) |
 | Đèn nhà xưởng Philips thường không dùng ở khu nguy hiểm | không phải đèn chống nổ | Câu hỏi thường gặp (FAQ) |
