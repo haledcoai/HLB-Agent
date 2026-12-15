@@ -1,4 +1,5 @@
 <title>Bảng điều phối HLB</title>
+<script type="application/json" id="claude-artifacts-manifest">{"permissions": ["full-access"]}</script>
 <meta name="claude:search" content="Bảng điều phối việc viết nội dung cho website đèn LED nhà xưởng: nạp từ khóa, duyệt outline, bài viết và ảnh do các Agent làm. Có tab lịch sử chấm điểm và tab Audit website liệt kê lỗi SEO, nội dung, kỹ thuật theo từng trang để giao sửa. Giao diện dạng bảng việc kanban với các chặng và thẻ trạng thái.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
@@ -166,6 +167,8 @@ a.btn.main:hover { color: var(--color_body); }
 .msg.note button { background: none; border: 0; padding: 0; color: var(--color_main); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
 .pausebar { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; background: var(--you_surface); border: 1px solid var(--color_primary); border-radius: var(--radius-lg); padding: 12px 17px; font-weight: 700; }
 .pausebar[hidden] { display: none; }
+.may { font-size: 13px; color: var(--muted); text-align: right; max-width: 46ch; }
+.may .btn { margin-left: 6px; }
 .run .row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
 @media (max-width: 640px) { .run .row { justify-content: flex-start; } }
 .btn.danger { background: var(--danger); color: #fff; }
@@ -285,8 +288,9 @@ select { width: auto; min-width: 220px; max-width: 100%; }
       </div>
     </div>
     <div class="run">
-      <div class="row"><label for="noiChay" style="font-size:13px">Nơi chạy Agent</label> <select id="noiChay" title="Máy: bạn giao việc trong Claude Code trên máy (gõ chạy lượt điều phối). Cloud: bảng gọi lượt chạy trên cloud ngay."><option value="may">Máy của bạn</option><option value="cloud">Cloud</option></select> <button class="btn stop" type="button" id="pauseAll">Tạm dừng toàn bộ</button></div>
+      <div class="row"><label for="noiChay" style="font-size:13px">Nơi chạy Agent</label> <select id="noiChay" title="Máy: ứng dụng Bảng điều phối trên máy tự gọi Agent chạy ngầm (hoặc gõ chạy lượt điều phối trong Claude Code). Cloud: bảng gọi lượt chạy trên cloud ngay."><option value="may">Máy của bạn</option><option value="cloud">Cloud</option></select> <button class="btn stop" type="button" id="pauseAll">Tạm dừng toàn bộ</button></div>
       <small id="runInfo">Agent chạy khi bạn giao việc trên bảng.</small>
+      <div class="may" id="mayBox" hidden></div>
     </div>
   </div>
 </header>
@@ -534,9 +538,9 @@ function nhanHtml(r) {
   const goi = `Đã gửi lệnh cho Agent lúc ${ngayGio(goiLuc(r))}.`;
   if (cfg.tam_dung_tat_ca) return `<div class="stt"><span class="l1">${goi}</span><span class="l2">Agent đang tạm dừng toàn bộ nên chưa nhận việc. Bỏ tạm dừng ở đầu trang để Agent làm.</span></div>`;
   if (r.goi_agent_kq === "dinh_ky") return `<div class="stt"><span class="l1 warn">${goi} Không gọi được Agent.</span><span class="l2">${r.goi_agent_loi ? esc(r.goi_agent_loi) + " " : ""}Việc đã lưu trên bảng. Bấm Gọi lại Agent để thử lại.</span></div>`;
-  if (treNhan(r) && r.goi_agent_kq === "may") return `<div class="stt"><span class="l1 warn">${goi} Máy chưa nhận việc sau hơn 45 phút.</span><span class="l2">Mở Claude Code trong folder dự án, gõ "chạy lượt điều phối". Không ngồi máy thì đổi Nơi chạy sang Cloud ở đầu trang.</span></div>`;
+  if (treNhan(r) && r.goi_agent_kq === "may") return `<div class="stt"><span class="l1 warn">${goi} Máy chưa nhận việc sau hơn 45 phút.</span><span class="l2">${mayHuongDan()} Không ngồi máy thì đổi Nơi chạy sang Cloud ở đầu trang.</span></div>`;
   if (treNhan(r)) return `<div class="stt"><span class="l1 warn">${goi} Agent chưa xác nhận nhận việc sau hơn 10 phút.</span><span class="l2">Bấm Gọi lại Agent.</span></div>`;
-  if (r.goi_agent_kq === "may") return `<div class="stt"><span class="l1">${goi} Chờ máy nhận việc.</span><span class="l2">Mở Claude Code trong folder dự án, gõ "chạy lượt điều phối".</span></div>`;
+  if (r.goi_agent_kq === "may") return `<div class="stt"><span class="l1">${goi} Chờ máy nhận việc.</span><span class="l2">${mayHuongDan()}</span></div>`;
   const cho = r.goi_agent_kq === "ngay" || r.goi_agent_kq === "chua_ro" ? "Agent đã được gọi, sẽ xác nhận nhận việc trong vài phút. Đừng bấm gọi lại trước 10 phút để không mở trùng lượt." : "Đang gọi Agent.";
   return `<div class="stt"><span class="l1">${goi} Chờ Agent xác nhận.</span><span class="l2">${cho}</span></div>`;
 }
@@ -943,6 +947,7 @@ function render() {
   if (aid) { const el = document.getElementById(aid); if (el) { el.focus(); try { el.setSelectionRange(pos, pos); } catch (e) {} } }
   const last = (cfg.lan_chay_cuoi ? `Agent chạy lần cuối ${fmt(cfg.lan_chay_cuoi)}.` : "Agent chạy khi bạn giao việc trên bảng.") + (cfg.moi_truong ? " " + cfg.moi_truong : "");
   $("#runInfo").textContent = last;
+  renderMay();
   const tat = !!cfg.tam_dung_tat_ca;
   { const nc = $("#noiChay"); if (nc && document.activeElement !== nc) nc.value = noiChay(); if (nc) nc.disabled = readOnly; }
   $("#pauseBar").hidden = !tat; $("#pauseAll").hidden = tat; $("#pauseAll").disabled = readOnly; $("#resumeAll").disabled = readOnly;
@@ -953,7 +958,7 @@ const ngu = ms => new Promise(res => setTimeout(res, ms));
 async function fireAgent(reason) {
   fireOk = false; fireLoi = ""; fireChuaRo = false; fireChiTiet = null; fireMay = false;
   if (cfg.tam_dung_tat_ca) return "Agent đang tạm dừng toàn bộ. Việc này sẽ được nhận khi bạn cho Agent chạy lại.";
-  if (noiChay() === "may") { fireMay = true; return `Đã lưu. Mở Claude Code trong folder dự án, gõ "chạy lượt điều phối" để Agent làm.`; }
+  if (noiChay() === "may") { fireMay = true; henMay(); return mayTuChay() ? "Đã lưu. Bảng gọi Agent trên máy trong vài giây." : `Đã lưu. Mở ứng dụng Bảng điều phối trên máy để bảng tự gọi Agent, hoặc gõ "chạy lượt điều phối" trong Claude Code.`; }
   if (!mcp) { try { mcp = await claude.use("mcp"); } catch (e) { mcp = null; } }
   if (!cfg.trigger_id || !mcp) { fireLoi = !cfg.trigger_id ? "Bảng chưa có lịch điều phối (trigger_id)." : "Bảng chưa có quyền gọi Agent."; return fireLoi + " Việc đã lưu trên bảng."; }
   // Gọi hỏng thì tự thử lại một lần sau 3 giây (người dùng chốt 30/11/2026: đưa từ khóa vào là Agent làm luôn).
@@ -1114,6 +1119,97 @@ async function xoaTuKhoa(r, btn, showErr) {
   }
 }
 
+// Bảng cài thành ứng dụng Windows (người dùng chốt 15/12/2026): ở chế độ Máy, bảng tự gọi `python tools/chay_ngam.py goi`
+// khi có việc chờ máy nhận, để người dùng không phải gõ lệnh trong Claude Code. Script giữ khóa chống mở hai lượt.
+// Một lượt chạy xong mà đúng các việc đó vẫn chưa được nhận thì không gọi lại (tránh gọi lặp tốn token), chỉ báo.
+let desktop = null, mayQuyen = "", mayCai = "", mayKhoa = null, mayCuoi = null, mayLoi = "", mayDir = "", mayDangKiem = false, mayHen = null;
+let mayGoiKey = "", mayGoiLuc = 0, mayKet = "";
+try { mayGoiKey = localStorage.getItem("hlb_may_goi_key") || ""; } catch (e) {}
+const MAY_DIR_MAC_DINH = "~/OneDrive/Desktop/AI Agent denlednhaxuong";
+const mayTuChay = () => !!(desktop && desktop.childProcess && mayQuyen === "granted");
+const viecChoMay = () => rows.filter(r => (cls(r) === "agent" && !st(r).run && !daNhan(r)) || choLuotSau(r));
+const mayHuongDan = () => mayTuChay() ? (mayKhoa ? "Máy đang chạy một lượt, việc này được nhận ở lượt đó hoặc lượt ngay sau." : "Bảng sẽ gọi Agent trên máy.")
+  : `Mở ứng dụng Bảng điều phối trên máy để bảng tự gọi Agent, hoặc gõ "chạy lượt điều phối" trong Claude Code.`;
+async function mayThuMuc() {
+  if (mayDir) return mayDir;
+  let d = ""; try { d = localStorage.getItem("hlb_thu_muc") || ""; } catch (e) {}
+  if (!d) d = MAY_DIR_MAC_DINH;
+  if (d.startsWith("~/")) d = (await desktop.os.homedir()).replace(/[\\/]+$/, "") + "/" + d.slice(2);
+  return (mayDir = d);
+}
+async function mayLenh(viec) {
+  const r = await desktop.childProcess.exec("python tools\\chay_ngam.py " + viec, { cwd: await mayThuMuc(), timeout: 60000 });
+  const dong = String(r.stdout || "").trim().split(/\r?\n/).pop();
+  try { return JSON.parse(dong); } catch (e) { throw new Error((r.stderr || r.stdout || "không có kết quả").toString().trim().slice(0, 200)); }
+}
+function henMay() { if (!mayTuChay()) return; clearTimeout(mayHen); mayHen = setTimeout(mayKiem, 4000); }
+async function mayKiem() {
+  if (mayDangKiem) return;
+  if (desktop && desktop.permissions && mayQuyen !== "granted") { try { mayQuyen = await desktop.permissions.state("full-access"); } catch (e) {} }
+  if (!mayTuChay()) { renderMay(); return; }
+  mayDangKiem = true;
+  try {
+    const tt = await mayLenh("trang-thai"); mayKhoa = tt.dang_chay; mayCuoi = tt.luot_cuoi; mayLoi = "";
+    const cho = noiChay() === "may" && !cfg.tam_dung_tat_ca && !readOnly ? viecChoMay() : [];
+    mayKet = "";
+    if (cho.length && !mayKhoa && Date.now() - mayGoiLuc > 3 * 60e3) {
+      const key = cho.map(r => r.id + "@" + goiLuc(r) + "@" + (r.agent_nhan_luc || "")).sort().join("|");
+      if (key === mayGoiKey) mayKet = "Lượt chạy trước đã xong mà vẫn còn việc chưa được nhận. Mở nhật ký để xem lý do, hoặc bấm Gọi lại Agent ở bài đó.";
+      else {
+        const kq = await mayLenh("goi");
+        mayGoiKey = key; mayGoiLuc = Date.now();
+        try { localStorage.setItem("hlb_may_goi_key", key); } catch (e) {}
+        if (kq.ket_qua === "da_goi") flash("Đã gọi Agent chạy ngầm trên máy.");
+      }
+    }
+  } catch (e) { mayLoi = "Không chạy được tools/chay_ngam.py trong " + (mayDir || MAY_DIR_MAC_DINH) + ": " + String((e && e.message) || e).slice(0, 200); }
+  mayDangKiem = false;
+  renderMay();
+}
+function renderMay() {
+  const el = $("#mayBox"); if (!el) return;
+  let h = "";
+  if (desktop && desktop.childProcess) {
+    if (mayQuyen === "granted") {
+      h = mayKhoa ? `Máy đang chạy lượt điều phối từ ${hm(mayKhoa.luc)}.` : "Máy sẵn sàng: bảng tự gọi Agent khi có việc.";
+      if (mayCuoi && mayCuoi.ket_thuc && !mayKhoa) h += ` Lượt cuối xong ${ngayGio(mayCuoi.ket_thuc)}${mayCuoi.ma !== 0 ? ` (mã ${esc(mayCuoi.ma)})` : ""}.`;
+      if (mayKet) h += " " + esc(mayKet);
+      if (mayLoi) h += ` <span style="color:var(--danger)">${esc(mayLoi)}</span>`;
+      h += ` <button class="btn ghost" type="button" data-may="nhat_ky">Mở nhật ký</button>`;
+    } else if (mayQuyen === "denied") h = `Bảng chưa được phép chạy Agent trên máy. <button class="btn ghost" type="button" data-may="quyen_sua">Mở quyền</button>`;
+    else h = `Cho bảng gọi Agent chạy ngầm trên máy khi có việc. <button class="btn ok" type="button" data-may="quyen">Cho phép</button>`;
+  } else if (noiChay() === "may" && mayCai === "available") h = `Cài bảng thành ứng dụng để bảng tự gọi Agent trên máy. <button class="btn ghost" type="button" data-may="cai">Cài thành ứng dụng</button>`;
+  else if (noiChay() === "may" && mayCai === "installed" && desktop && desktop.install && desktop.install.open) h = `Bảng tự gọi Agent khi mở bằng ứng dụng. <button class="btn ghost" type="button" data-may="mo">Mở ứng dụng</button>`;
+  el.hidden = !h; el.innerHTML = h;
+}
+document.addEventListener("click", async e => {
+  const b = e.target && e.target.closest && e.target.closest("[data-may]"); if (!b || !desktop) return;
+  const v = b.dataset.may;
+  try {
+    if (v === "cai") { const r = await desktop.install.request(); if (r === "installed") flash("Đang cài. Mở ứng dụng Bảng điều phối HLB từ menu Start, rồi bấm Cho phép."); }
+    else if (v === "mo") await desktop.install.open();
+    else if (v === "quyen") { const r = await desktop.permissions.request(["full-access"]); mayQuyen = r["full-access"]; if (mayTuChay()) mayKiem(); }
+    else if (v === "quyen_sua") { await desktop.permissions.manage(); mayQuyen = await desktop.permissions.state("full-access"); if (mayTuChay()) mayKiem(); }
+    else if (v === "nhat_ky") await desktop.shell.openPath((await mayThuMuc()) + "/.chay_ngam/" + (mayCuoi && mayCuoi.nhat_ky ? mayCuoi.nhat_ky.replace(/^\.chay_ngam\//, "") : "nhat_ky"));
+  } catch (err) { flash("Chưa làm được: " + String((err && err.message) || err).slice(0, 200)); }
+  renderMay();
+});
+function veIconMay() {
+  const c = document.createElement("canvas"); c.width = c.height = 256; const g = c.getContext("2d");
+  g.fillStyle = "#525cfc"; g.beginPath(); g.roundRect(0, 0, 256, 256, 48); g.fill();
+  g.fillStyle = "#ffba00"; g.fillRect(48, 176, 160, 16);
+  g.fillStyle = "#ffffff"; g.font = "bold 92px Arial"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("HLB", 128, 112);
+  return c.toDataURL("image/png");
+}
+async function khoiDongMay(d) {
+  desktop = d || null; if (!desktop) return;
+  if (desktop.install) { try { mayCai = await desktop.install.state(); } catch (e) {} }
+  if (desktop.app && desktop.app.dock) desktop.app.dock.setIcon(veIconMay()).catch(() => {});
+  if (desktop.permissions) { try { mayQuyen = await desktop.permissions.state("full-access"); } catch (e) {} }
+  renderMay();
+  if (desktop.childProcess) { setInterval(mayKiem, 60e3); mayKiem(); }
+}
+
 async function datDungTatCa(bat, btn) {
   if (!db) return;
   btn.disabled = true;
@@ -1142,7 +1238,7 @@ async function datNoiChay(v, el) {
       flash(cho.length ? await fireAgent("Bảng điều phối: bạn chuyển Nơi chạy sang Cloud.") : "Đã chuyển sang Cloud. Từ giờ bảng gọi lượt chạy trên cloud.");
       for (const id of cho) { try { await db.doc("tu_khoa/" + id).update({ goi_agent_luc: t }); } catch (e) {} }
       if (cho.length) ghiKetQuaGoi(cho);
-    } else flash("Đã chuyển sang Máy. Lịch trên máy sẽ nhận việc (cần máy bật, ứng dụng Claude mở).");
+    } else { flash(mayTuChay() ? "Đã chuyển sang Máy. Bảng tự gọi Agent trên máy khi có việc." : `Đã chuyển sang Máy. Mở ứng dụng Bảng điều phối trên máy để bảng tự gọi Agent, hoặc gõ "chạy lượt điều phối" trong Claude Code.`); henMay(); }
   } catch (e) { flash(e && e.code === "permission_denied" ? "Bạn chỉ có quyền xem trang này." : "Chưa lưu được, thử lại sau ít giây."); }
   el.disabled = false;
 }
@@ -1260,9 +1356,10 @@ fetch("audit.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).the
   // Lỗi ở quyền người xem hay kết nối gọi Agent không được làm đứng trang: vẫn đăng ký dữ liệu bên dưới
   try { const user = await claude.use("user"); if (user && (await user.can("data.write")) === false) readOnly = true; } catch (e) {}
   claude.use("mcp").then(m => { mcp = m; }).catch(() => { mcp = null; });
-  db.collection("tu_khoa").onSnapshot(s => { rows = s.docs.map(d => ({ id: d.id, ...d.data() })); if (!selId) { const f = rows.find(r => cls(r) === "you"); if (f) selId = f.id; } render(); henQuetAnhXong(); },
+  claude.use("desktop").then(khoiDongMay).catch(() => {});
+  db.collection("tu_khoa").onSnapshot(s => { rows = s.docs.map(d => ({ id: d.id, ...d.data() })); if (!selId) { const f = rows.find(r => cls(r) === "you"); if (f) selId = f.id; } render(); henQuetAnhXong(); henMay(); },
     () => { $("#list").innerHTML = `<div class="empty">Mất kết nối dữ liệu. Tải lại trang.</div>`; });
-  db.doc("cau_hinh/chung").onSnapshot(d => { cfg = d.data() || {}; render(); }, () => {});
+  db.doc("cau_hinh/chung").onSnapshot(d => { cfg = d.data() || {}; render(); henMay(); }, () => {});
   db.collection("anh").onSnapshot(q => { anh = q.docs.map(d => ({ id: d.id, ...d.data() })); render(); henQuetAnhXong(); }, () => {});
   db.collection("yeu_cau").onSnapshot(q => { yeuCau = q.docs.map(d => ({ id: d.id, ...d.data() })); render(); }, () => {});
   db.doc("cham_bai/tong_hop").onSnapshot(d => { cham = d.exists ? d.data() : null; render(); }, () => {});
