@@ -1,13 +1,13 @@
 {
   "file": "Bai_den-chong-chay-no-philips.md",
-  "sha256": "26aa11b5146b144572c9d10ac8c894ce4e5fd1a3a946e179513d22d5c88c9c84",
-  "diem": 94,
+  "sha256": "022104f3bc99427cf51e59e2e121d8ef5ec362325c6846f017cb6eaf9f686ef8",
+  "diem": 98,
   "diem_cho_nguoi_dung": 0,
-  "diem_tinh": 94,
+  "diem_tinh": 98,
   "loi_bat_buoc": 0,
   "nguong": 95,
-  "ket_luan": "CAN_SUA",
-  "vong": 1,
-  "che_do": "du",
-  "thoi_gian": "2026-12-15T14:33:57+07:00"
+  "ket_luan": "DAT",
+  "vong": 2,
+  "che_do": "kiem-lai",
+  "thoi_gian": "2026-12-15T14:36:39+07:00"
 }
