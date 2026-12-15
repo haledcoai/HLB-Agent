@@ -13,7 +13,7 @@ Cùng nút, cùng trạng thái với blog đến `cho_duyet_bai`, khác ở bư
 
 | Nhận khi | Việc | Kết thúc |
 |---|---|---|
-| `moi`, `sua_outline` | Giao `agent-danh-muc` chế độ `nghien-cuu`: `danh_muc.py doc <link>`, chia ý Giữ/Bỏ nội dung cũ, SERP, kiểm tra trùng bài blog, outline 7 mục (`viet_danh_muc.md` Bước 1, 2). Ghi vào `serp`, `outline` bằng `dieu_phoi/outline_len_bang.py DM_<slug>.md` như bài blog; `file_bai: "DM_<slug>.md"`, `tieu_de: "Danh mục: <tên>"` | `cho_duyet_outline` |
+| `moi`, `sua_outline` | Giao `agent-danh-muc` chế độ `nghien-cuu`: `danh_muc.py doc <link>`, chia ý Giữ/Bỏ nội dung cũ, SERP, kiểm tra trùng bài blog, outline 8 mục (`viet_danh_muc.md` Bước 1, 2). Ghi vào `serp`, `outline` bằng `dieu_phoi/outline_len_bang.py DM_<slug>.md` như bài blog; `file_bai: "DM_<slug>.md"`, `tieu_de: "Danh mục: <tên>"` | `cho_duyet_outline` |
 | `cho_viet`, `sua_bai` | Giao `agent-danh-muc` chế độ `viet` hoặc `sua`: viết hoặc sửa `DM_<slug>.md`; trưởng phòng chạy vòng duyệt CLAUDE.md (thang danh mục). ĐẠT thì làm `DIEU_PHOI.md` mục 3a, thay bước 1, 2 bằng `danh_muc.py nhap DM_<slug>.md --post` (Trang nháp, ghi `draft_id` là ID trang, `link_nhap`, `link_xem`, `nhap_khop`) | `cho_duyet_bai` |
 | `cho_tao_anh`, `cho_hoan_thien` | Chỉ khi bài có `[ẢNH]`, như blog. Hoàn thiện thì `danh_muc.py nhap --post` để chèn ảnh đã duyệt vào Trang nháp | `da_duyet_nhap` (người dùng đã duyệt bài trước khi làm ảnh) |
 

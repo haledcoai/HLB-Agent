@@ -10,7 +10,7 @@ Mỗi lượt chạy là một phiên mới (từ 28/10/2026). Đọc `dieu_phoi
 
 | Nhân viên (sub agent) | Việc | Gọi khi |
 |---|---|---|
-| `agent-blog` | Chế độ `nghien-cuu` (SERP + outline 9 mục), `viet`, `sua` | `moi`, `sua_outline`, `cho_viet`, `sua_bai`, vòng sửa sau chấm |
+| `agent-blog` | Chế độ `nghien-cuu` (SERP + outline 10 mục), `viet`, `sua` | `moi`, `sua_outline`, `cho_viet`, `sua_bai`, vòng sửa sau chấm |
 | `agent-danh-muc` | Chế độ `nghien-cuu` (Bước 0-2), `viet`, `sua` | Như trên, với từ khóa danh mục |
 | `danh-gia-noi-dung`, `danh-gia-danh-muc` | Chấm, ghi phiếu | Sau mỗi lần viết hoặc sửa |
 | `tao-anh` | Ảnh | `cho_tao_anh`, ảnh `lam_lai`, yêu cầu ảnh `moi` |
@@ -39,7 +39,7 @@ Collection `tu_khoa`, mỗi tài liệu là một nhóm từ khóa:
 | `tu_khoa`, `tu_khoa_phu` (mảng), `id_bai_cu`, `ghi_chu` | Người dùng khi nạp | Một nhóm từ khóa nạp vào là một bài (chốt 22/10/2026, sửa cách ghi trên bảng 10/11/2026): mỗi dòng trong nhóm là một từ khóa, dòng đầu là từ khóa chính (thường có lượng tìm kiếm cao nhất), các dòng sau là từ khóa phụ, liên quan; các nhóm cách nhau bằng dòng trống, mỗi nhóm thành một tài liệu `tu_khoa`. Bảng tự tách: `tu_khoa` là dòng đầu, `tu_khoa_phu` là các dòng sau (dòng có dấu phẩy vẫn tách theo dấu phẩy), `#ID` và link danh mục ở bất kỳ dòng nào trong nhóm đều được nhận. Giữ đúng vai trò này khi lập outline và viết: không đổi từ khóa chính sang từ khóa khác. `tu_khoa_phu` rỗng thì Agent tự chọn ở bước SERP và ghi vào; có sẵn thì xử lý theo `viet_blog/nghien_cuu.md`, Nhóm từ khóa. `id_bai_cu` có giá trị thì là viết lại bài cũ (`--update`) |
 | `trang_thai` | Cả hai | Xem mục 3 |
 | `tien_do` | Agent | Một dòng đang làm gì, ví dụ "Vòng chấm 2" |
-| `serp`, `outline` | Agent (người dùng có thể sửa `outline`) | Markdown: 5 mục SERP, 9 mục outline đúng `viet_blog/nghien_cuu.md` Bước 2 |
+| `serp`, `outline` | Agent (người dùng có thể sửa `outline`) | Markdown: 5 mục SERP, 10 mục outline đúng `viet_blog/nghien_cuu.md` Bước 2 (danh mục 8 mục) |
 | `outline_lan` | Agent | Tăng 1 mỗi lần lập outline |
 | `gop_y_outline`, `ghi_chu_duyet_outline` | Người dùng | Góp ý khi làm lại, ghi chú khi duyệt |
 | `file_bai`, `tieu_de` | Agent | Tên file `Bai_<slug>.md`, tiêu đề H1 |
@@ -50,7 +50,7 @@ Collection `tu_khoa`, mỗi tài liệu là một nhóm từ khóa:
 | `gop_y_bai`, `ghi_chu_duyet_bai` | Người dùng | Góp ý chung, trả lời câu hỏi theo số |
 | `gop_y_muc` | Người dùng | Mảng `{muc, gop_y}`: góp ý gắn với từng mục H2 ("Mở bài" là phần trước H2 đầu tiên) |
 | `anh_tong`, `anh_duyet` | Agent | Số ảnh cần và đã duyệt |
-| `anh_bai_cu` | Bảng | `true` khi người dùng bấm "Duyệt, dùng lại ảnh bài cũ" (chỉ hiện với bài có `id_bai_cu`): chỉ dùng ảnh bài gốc, bỏ bước duyệt ảnh, xem dòng `cho_tao_anh` |
+| `anh_bo` | Bảng | Mảng tên file chỗ ảnh người dùng tích "Bỏ" ở bảng chỗ ảnh khi bấm "Duyệt bài, cho tạo ảnh" (người dùng chốt 15/12/2026), xem dòng `cho_tao_anh` |
 | `ly_do`, `quay_ve` | Agent | Khi dừng `can_xu_ly`: lý do và câu hỏi (markdown), trạng thái quay lại sau khi người dùng trả lời |
 | `tra_loi` | Người dùng | Trả lời cho `ly_do` |
 | `lich_su` | Cả hai | Mảng `{luc, ai: "agent" or "ban", viec}`, chỉ thêm vào cuối |
@@ -83,11 +83,11 @@ Người dùng đẩy trạng thái bằng nút trên bảng. Agent chỉ nhận
 
 | Nhận khi | Đổi sang khi bắt đầu | Việc | Kết thúc |
 |---|---|---|---|
-| `moi` | `dang_nghien_cuu` | Nhận diện blog hay danh mục trước (mục 3c). Giao `agent-blog` chế độ `nghien-cuu` (`agent-danh-muc` với từ khóa danh mục): Bước 1 SERP (5 mục; có `id_bai_cu` thì đọc bài gốc và chia ý Giữ/Bỏ theo Instructions Bước 1, ghi vào `serp`; lưu văn bản bài top bằng `tools/nghien_cuu.py luu-serp`, commit `nghien_cuu/`) rồi Bước 2 outline (9 mục). Đưa lên bảng bằng script, không đọc rồi chép tay (người dùng chốt 30/11/2026): `python dieu_phoi/outline_len_bang.py <bài> --ra <file JSON> --ket-luan <KẾT LUẬN của Agent con>` rồi `ArtifactData update` với `file_path` (kèm `if_version`). Script báo LỖI (thiếu mục, H1 hoặc SEO title sai độ dài, số link nội bộ sai, link haledco.com) thì giao lại Agent con chế độ `nghien-cuu` kèm danh sách LỖI, chỉ sửa outline; lần hai vẫn LỖI thì `can_xu_ly` (`quay_ve: "moi"`), ghi các LỖI vào `ly_do` | `cho_duyet_outline`; hoặc `can_xu_ly` (`quay_ve: "moi"`) nếu SERP khuyên không viết blog, trùng, ngoài phạm vi |
+| `moi` | `dang_nghien_cuu` | Nhận diện blog hay danh mục trước (mục 3c). Giao `agent-blog` chế độ `nghien-cuu` (`agent-danh-muc` với từ khóa danh mục): Bước 1 SERP (5 mục; có `id_bai_cu` thì đọc bài gốc và chia ý Giữ/Bỏ theo Instructions Bước 1, ghi vào `serp`; lưu văn bản bài top bằng `tools/nghien_cuu.py luu-serp`, commit `nghien_cuu/`) rồi Bước 2 outline (10 mục, mục 10 Ảnh chọn ảnh bài cũ và chỗ ảnh mới). Đưa lên bảng bằng script, không đọc rồi chép tay (người dùng chốt 30/11/2026): `python dieu_phoi/outline_len_bang.py <bài> --ra <file JSON> --ket-luan <KẾT LUẬN của Agent con>` rồi `ArtifactData update` với `file_path` (kèm `if_version`). Script báo LỖI (thiếu mục, H1 hoặc SEO title sai độ dài, số link nội bộ sai, link haledco.com) thì giao lại Agent con chế độ `nghien-cuu` kèm danh sách LỖI, chỉ sửa outline; lần hai vẫn LỖI thì `can_xu_ly` (`quay_ve: "moi"`), ghi các LỖI vào `ly_do` | `cho_duyet_outline`; hoặc `can_xu_ly` (`quay_ve: "moi"`) nếu SERP khuyên không viết blog, trùng, ngoài phạm vi |
 | `sua_outline` | `dang_nghien_cuu` | Giao Agent con chế độ `nghien-cuu` kèm `gop_y_outline`: làm lại outline, giữ SERP trừ khi góp ý yêu cầu. Đưa lên bảng bằng `outline_len_bang.py` như dòng `moi` | `cho_duyet_outline` |
 | `cho_viet` | `dang_viet` | Trước khi viết: `ArtifactData get` từ khóa với `out_dir`, chạy `python tools/nghien_cuu.py luu-outline Bai_<slug>.md --tu <file JSON>` (lưu đúng `outline` người dùng đã duyệt). Giao `agent-blog` chế độ `viet` (Bước 3 theo đúng `outline` trên bảng, có thể người dùng đã sửa, Bước 4 tự kiểm tra), truyền kèm `ghi_chu`, `ghi_chu_duyet_outline` (thường là câu trả lời cho mục 6 Câu hỏi của outline) và `tra_loi` nếu có, rồi vòng duyệt CLAUDE.md, sửa giao chế độ `sua` (tối đa 2 vòng). ĐẠT thì làm đủ mục 3a | `cho_duyet_bai`; hoặc `can_xu_ly` (`quay_ve: "sua_bai"`) nếu hết 2 vòng chưa ĐẠT |
 | `sua_bai` | `dang_viet` | Giao `agent-blog` chế độ `sua`: sửa theo `gop_y_muc` (chỉ sửa đúng các mục được góp ý, giữ nguyên chữ các mục khác), `gop_y_bai` và `tra_loi` nếu có. Agent con báo đã đổi heading theo góp ý thì lưu lại outline bằng `nghien_cuu.py luu-outline --ly-do "<góp ý ngày ...>"` rồi chạy lại `kiem_tra_bai.py`. Chấm lại theo CLAUDE.md. ĐẠT thì làm đủ mục 3a với `--draft-id <draft_id>`, `thay_doi` liệt kê từng mục đã sửa | `cho_duyet_bai` |
-| `cho_tao_anh` | `dang_tao_anh` | Gọi `tao-anh`, kiểm đủ ảnh, đưa lên tab Kiểm duyệt hình ảnh của bảng (`quy_trinh/anh.md`). Có `anh_bai_cu: true` (người dùng bấm "Duyệt, dùng lại ảnh bài cũ", chốt 14/12/2026): gọi `tao-anh` chế độ `chi-anh-bai-cu` (chỉ ảnh bài gốc, tự ghi `duyet` hoặc `loai_bo`), không đưa ảnh lên tab Kiểm duyệt, chạy `wp_draft.py --post --update <id_bai_cu> --draft-id <draft_id>`, kiểm REST như mục 3a bước 2 (thêm số thẻ ảnh, alt), ghi `anh_tong`, `anh_duyet`, liệt kê chỗ ảnh đã bỏ vào `cau_hoi` | `cho_duyet_anh`, ghi `anh_tong`, `anh_duyet: 0`; với `anh_bai_cu`: `san_sang_dang` |
+| `cho_tao_anh` | `dang_tao_anh` | Có `anh_bo`: trước tiên chạy `python tools/tao_anh.py duyet <bài> --ten <tên file> --trang-thai loai_bo --ghi-chu "Người dùng bỏ khi duyệt bài"` cho từng tên. Gọi `tao-anh` (ảnh bài cũ chọn ở outline thì `tao-anh` dùng lại và tự ghi `duyet`), kiểm đủ ảnh, đưa lên tab Kiểm duyệt hình ảnh của bảng (`quy_trinh/anh.md`; ảnh `duyet` sẵn cũng lên bảng để bảng đếm đủ). Ghi `anh_tong` = số chỗ `[ẢNH]` trừ chỗ đã `loai_bo`. Không còn ảnh `cho_duyet` (mọi chỗ là ảnh bài cũ hoặc đã bỏ) thì làm luôn việc của `cho_hoan_thien` trong lượt này | `cho_duyet_anh`, ghi `anh_tong`, `anh_duyet`; không còn ảnh chờ duyệt thì `san_sang_dang` |
 | `cho_hoan_thien` | `dang_hoan_thien` | Chèn ảnh đã duyệt vào nháp: làm theo `dieu_phoi/anh.md` | `san_sang_dang` (còn ảnh làm lại thì về `cho_duyet_anh`) |
 
 **Trạng thái và trường cũ không còn dùng:** `bo_qua` (coi như `tam_dung`, `truoc_khi_bo` coi như `truoc_khi_dung`), `cho_ap_dung`, `dang_ap_dung`, `cho_kiem_trang`, `cho_dan_khoi_tren`, `san_sang_ap_dung`, `da_ap_dung`, trường `duyet_ap_dung_luc`, `ap_dung`. Gặp trạng thái cũ chờ Agent thì không ghi gì lên website, chuyển `can_xu_ly` và hỏi người dùng trong `ly_do`; trạng thái cũ chờ người dùng thì coi như chờ người dùng, không làm.
@@ -100,7 +100,7 @@ Người dùng đẩy trạng thái bằng nút trên bảng. Agent chỉ nhận
 3. Không khớp: làm SERP như blog; SERP nghiêng về trang danh mục (Agent Blog trả `CHUYEN_DANH_MUC`) hoặc website không có danh mục khớp: `dieu_phoi/danh_muc.md`.
 4. Ghi `loai`, `link_danh_muc` lên từ khóa, thêm `lich_su` "Nhận diện: từ khóa danh mục <link>" để người dùng thấy.
 
-Từ khóa là danh mục thì các bước sau (outline 7 mục, Trang nháp, ảnh) làm theo `dieu_phoi/danh_muc.md`. Agent không bao giờ ghi lên danh mục sản phẩm (CLAUDE.md, Điều cấm).
+Từ khóa là danh mục thì các bước sau (outline 8 mục, Trang nháp, ảnh) làm theo `dieu_phoi/danh_muc.md`. Agent không bao giờ ghi lên danh mục sản phẩm (CLAUDE.md, Điều cấm).
 
 ### 3b. Tạm dừng, tiếp tục, xóa (người dùng chốt 27/10/2026)
 

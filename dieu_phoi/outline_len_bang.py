@@ -9,8 +9,8 @@ Dùng:
 
 Đọc nghien_cuu/<tên bài>/serp_bao_cao.md và outline_de_xuat.md, chép nguyên văn vào JSON: không qua tay AI
 nên outline trên bảng đúng bản Agent con viết. Với kết luận có lập outline (VIET_BLOG, VIET_DANH_MUC,
-CHUA_CO_DANH_MUC; mặc định theo tên file), outline phải đủ 9 mục
-(bài blog, viet_blog/nghien_cuu.md Bước 2) hoặc 7 mục (danh mục, viet_danh_muc.md Bước 2) và qua các phép kiểm
+CHUA_CO_DANH_MUC; mặc định theo tên file), outline phải đủ 10 mục
+(bài blog, viet_blog/nghien_cuu.md Bước 2) hoặc 8 mục (danh mục, viet_danh_muc.md Bước 2) và qua các phép kiểm
 máy đo được. Các kết luận khác chỉ cần serp_bao_cao.md, outline (nếu có) chép nguyên văn, không kiểm.
 """
 import argparse
@@ -66,7 +66,7 @@ def chia_muc(text, so_muc):
     hoặc '1. **...**'. Trả {số: nội dung mục} và danh sách số mục không thấy."""
     lines = text.splitlines()
     vi_tri, can = {}, 1
-    mau = re.compile(r"^(?:#{1,3}\s+\**\s*(\d)\.|\*\*\s*(\d)\.|(\d)\.\s+\*\*)")
+    mau = re.compile(r"^(?:#{1,3}\s+\**\s*(\d{1,2})\.|\*\*\s*(\d{1,2})\.|(\d{1,2})\.\s+\*\*)")
     for i, line in enumerate(lines):
         if can > so_muc:
             break
@@ -149,7 +149,7 @@ if serp:
         canh_bao.append("serp_bao_cao.md không thấy tiêu đề mục %s (cần đủ 5 mục SERP)" % ", ".join(map(str, thieu)))
 
 if kiem_outline and outline:
-    so_muc = 7 if la_dm else 9
+    so_muc = 8 if la_dm else 10  # mục Ảnh thêm 15/12/2026
     muc, thieu = chia_muc(outline, so_muc)
     if thieu:
         loi.append("Outline thiếu mục %s (cần đủ %d mục, tiêu đề dạng '**1. ...**' hoặc '## 1. ...')" % (

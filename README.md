@@ -37,8 +37,8 @@ Mô hình phòng ban: người dùng giao việc qua Bảng điều phối, **Ag
 
 | Agent | Việc | Model |
 |---|---|---|
-| `agent-blog` | Bài blog: `nghien-cuu` (SERP + outline 9 mục), `viet`, `sua` | sonnet |
-| `agent-danh-muc` | Nội dung danh mục: `nghien-cuu` (outline 7 mục), `viet`, `sua` | sonnet |
+| `agent-blog` | Bài blog: `nghien-cuu` (SERP + outline 10 mục), `viet`, `sua` | sonnet |
+| `agent-danh-muc` | Nội dung danh mục: `nghien-cuu` (outline 8 mục), `viet`, `sua` | sonnet |
 | `danh-gia-noi-dung` | Chấm bài blog 100 điểm, ngưỡng ĐẠT 95, ghi phiếu, không sửa bài | sonnet |
 | `danh-gia-danh-muc` | Chấm nội dung danh mục, ngưỡng ĐẠT 95 (dùng opus vì nội dung lên công khai ngay) | opus |
 | `tao-anh` | Ảnh: ảnh sản phẩm thật, khung cắt từ video, sơ đồ vẽ Python; tự viết alt, chú thích | sonnet |

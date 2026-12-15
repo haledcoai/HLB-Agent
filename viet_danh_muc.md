@@ -42,7 +42,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 
 ### Bước 2: Outline
 
-Đúng 7 mục:
+Đúng 8 mục:
 1. **Từ khóa:** từ khóa chính (không tự đổi, `viet_blog/nghien_cuu.md`, Nhóm từ khóa), từ khóa phụ giữ/tách/bỏ, tối đa 4 cụm giữ.
 2. **Phân tích trang top:** ý bắt buộc, 1-2 góc khác biệt (ví dụ bảng chọn nhanh model theo chiều cao trần, so sánh các hãng trong danh mục theo cùng tiêu chí).
 3. **Khối trên:** 1 dòng nội dung chính cần nói. Kèm đề xuất SEO title 55-65 ký tự (đếm bằng công cụ, ghi số ký tự).
@@ -57,6 +57,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 5. **Dữ liệu cần dùng:** model, số liệu nào lấy từ `san_pham.md`.
 6. **Câu hỏi cho người dùng:** đánh số, không có thì ghi "Không có".
 7. **Link nội bộ:** 2-6 link: bài blog liên quan (Knowledge 2.4), danh mục cha/con hoặc công suất gần. Không link về chính danh mục này.
+8. **Ảnh** (người dùng chốt 15/12/2026, như bài blog `viet_blog/nghien_cuu.md` Bước 2 mục 10): ảnh trong nội dung cũ của danh mục (`python tools/tao_anh.py anh-bai-cu DM_<slug>.md`, đọc từ `nghien_cuu/DM_<slug>/danh_muc.json`) dùng ở heading nào hoặc bỏ kèm lý do; chỗ ảnh mới ở khối dưới kèm nguồn dự kiến, ưu tiên ảnh sản phẩm đang bán trong danh mục. Khối trên không đặt ảnh.
 
 ### Bước 3: Viết
 
@@ -67,7 +68,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 - Phần giải thích dài (cách tính số đèn, tiêu chuẩn độ rọi) tóm 1-2 câu rồi link sang bài blog, không chép lại bài blog.
 - Mỗi H2 khối dưới (trừ FAQ, kết) có câu kết chốt ý, dẫn sang H2 sau (file 1 mục 7.2).
 - **Kết khối dưới** (ngay trước FAQ; FAQ là H2 cuối, người dùng chốt 07/12/2026): tóm tắt, đánh giá các lựa chọn trong danh mục theo trường hợp, có từ khóa chính, rồi CTA: hotline, Zalo, email (Knowledge mục 1), link trang Liên hệ, kèm chính sách cho dự án, đại lý.
-- **Ảnh** (28/10/2026): khối dưới theo file 1 mục 7.2 và Knowledge 9.5, H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh, trừ FAQ và kết. Ảnh hợp danh mục: ảnh sản phẩm đang bán trong danh mục (lấy từ trang sản phẩm), sơ đồ chọn công suất, ảnh lắp đặt minh họa. Đặt `[ẢNH: ... | alt: ... | tên file: ....jpg]`, ảnh làm như bài blog (agent `tao-anh`). Khối trên không đặt ảnh (đẩy lưới sản phẩm xuống).
+- **Ảnh** (28/10/2026): khối dưới theo file 1 mục 7.2 và Knowledge 9.5, H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh, trừ FAQ và kết. Đặt chỗ ảnh đúng theo mục 8 Ảnh của outline đã duyệt (ảnh cũ đã chọn, chỗ ảnh mới, nguồn), ghi phần C mục Ảnh như Knowledge 9.5. Ảnh hợp danh mục: ảnh sản phẩm đang bán trong danh mục (lấy từ trang sản phẩm), sơ đồ chọn công suất, ảnh lắp đặt minh họa. Đặt `[ẢNH: ... | alt: ... | tên file: ....jpg]`, ảnh làm như bài blog (agent `tao-anh`). Khối trên không đặt ảnh (đẩy lưới sản phẩm xuống).
 
 ### Bước 4: Tự kiểm tra và chấm
 
@@ -102,6 +103,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 - Nội dung cũ: ý giữ, ý bỏ và lý do
 - Nguồn số liệu, ngày đọc
 - [CẦN BỔ SUNG] còn lại (chỉ thông tin nội bộ HLB)
+- Ảnh: mỗi chỗ ảnh một dòng `<tên file> = <nguồn>` (Knowledge 9.5)
 ```
 
 Ba dòng Danh mục, Term ID, Link danh mục chép từ `nghien_cuu/DM_<slug>/danh_muc.json`. Không có Slug, Excerpt, Tag, Category như bài blog: slug danh mục giữ nguyên.

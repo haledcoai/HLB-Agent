@@ -34,7 +34,8 @@ bai = os.path.splitext(os.path.basename(a.article))[0]
 cho = tao_anh.doc_cho_anh(a.article)
 thu_tu = {c["ten"]: (i + 1, c["heading"]) for i, c in enumerate(cho)}
 m = {x["ten"]: x for x in tao_anh.doc_manifest(a.article)["anh"]}
-ds = [m[c["ten"]] for c in cho if c["ten"] in m and m[c["ten"]].get("trang_thai") == "cho_duyet"]
+# Ảnh "duyet" sẵn (ảnh bài cũ người dùng chọn ở outline, chốt 15/12/2026) cũng lên bảng để bảng đếm đủ ảnh
+ds = [m[c["ten"]] for c in cho if c["ten"] in m and m[c["ten"]].get("trang_thai") in ("cho_duyet", "duyet")]
 if a.tai_san and not a.tren_bang:
     sys.exit("Thiếu --tren-bang: ArtifactData list collection anh với out_dir trước, để không ghi đè ảnh đã có trên bảng")
 if a.tren_bang:
@@ -48,7 +49,7 @@ if a.tren_bang:
               % (len(bo), ", ".join(bo)), file=sys.stderr)
     ds = [x for x in ds if x["ten"] not in bo]
 if not ds:
-    sys.exit("Bài không có ảnh chờ duyệt cần đưa lên bảng")
+    sys.exit("Bài không có ảnh cần đưa lên bảng")
 
 
 def url_san(x):
@@ -87,7 +88,7 @@ for x in ds:
     so, muc = thu_tu[x["ten"]]
     doc = {"bai": bai, "tieu_de_bai": tieu_de, "ten": x["ten"], "thu_tu": so, "muc": muc, "alt": x["alt"],
            "chu_thich": x.get("chu_thich", ""), "nguon": x["nguon"], "url": url, "asset_id": asset, "rong": rong, "cao": cao, "vong": 1,
-           "trang_thai": "cho_duyet", "ghi_chu": "",
+           "trang_thai": x.get("trang_thai", "cho_duyet"), "ghi_chu": "",
            "ghi_chu_agent": ("Chú thích: %s. " % x["chu_thich"].rstrip(".") if x.get("chu_thich") else "")
            + ("Dùng lại ảnh đã duyệt %s. " % x["dung_lai_tu"] if x.get("dung_lai_tu") else "")
            + x.get("ghi_chu", ""), "cap_nhat": luc}

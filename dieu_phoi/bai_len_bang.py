@@ -16,6 +16,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "tools"))
 import duong_dan  # noqa: E402
+import tao_anh  # noqa: E402
 
 GOC = pathlib.Path(duong_dan.ROOT)
 
@@ -69,6 +70,16 @@ if pd.get("sha256") != sha:
     sys.exit("%s đã sửa sau lần chấm cuối (%s): chấm lại trước khi đưa lên bảng" % (p.name, pd.get("thoi_gian")))
 vong = pd.get("vong")
 
+# Bảng chỗ ảnh ở bước duyệt bài (người dùng chốt 15/12/2026): mỗi chỗ [ẢNH] kèm nguồn dự kiến ở phần C,
+# người dùng tích bỏ chỗ ảnh trước khi Agent làm ảnh. Ảnh bài cũ kèm link xem (bảng không hiện được ảnh ngoài).
+nguon = tao_anh.nguon_du_kien(str(p))
+cho_anh = []
+for c in tao_anh.doc_cho_anh(str(p)):
+    n = nguon.get(c["ten"], {})
+    cho_anh.append({"ten": c["ten"], "muc": c["heading"], "mo_ta": c["mo_ta"], "nguon": n.get("nguon", ""),
+                    "media_id": n.get("media_id", ""), "link": tao_anh.link_media(n["media_id"]) if n.get("media_id") else "",
+                    "hang_khac": n.get("hang_khac", False), "kho": n.get("kho", False)})
+
 out = {
     "tieu_de": tieu_de,
     "loai": loai,
@@ -80,6 +91,7 @@ out = {
     "sha": sha,
     # So cho [ANH] trong bai: bang dung de biet bai danh muc co buoc lam anh hay duyet thang o Trang nhap
     "so_anh": sum(1 for l in body if l.strip().startswith("[ẢNH")),
+    "cho_anh": cho_anh,
     "diem": pd.get("diem_tinh"),
     "ket_luan": pd.get("ket_luan"),
     "cap_nhat": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).isoformat(timespec="seconds"),

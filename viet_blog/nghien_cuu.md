@@ -40,7 +40,7 @@ Báo xong thì dừng. Chưa lập outline ở bước này.
 
 ### Bước 2: Lập outline (sau khi người dùng duyệt Bước 1, dừng lại chờ duyệt)
 
-Không viết nội dung bài ở bước này. Trả về đúng 9 mục:
+Không viết nội dung bài ở bước này. Trả về đúng 10 mục:
 
 1. **Loại bài:** kiến thức, hướng dẫn chọn, so sánh, báo giá, review, toplist, kinh nghiệm, xử lý sự cố, tiêu chuẩn. Chọn theo intent, không theo thói quen.
 2. **Phân tích bài đang xếp hạng:**
@@ -58,5 +58,8 @@ Không viết nội dung bài ở bước này. Trả về đúng 9 mục:
    - **Link từ bài cũ về bài mới:** 3-5 bài đã có trên denlednhaxuongcaocap.com nên chèn link về bài mới. Ghi URL bài cũ, câu đặt link, anchor text.
 8. **CTA:** nội dung lời kêu gọi hành động ở kết bài (khách gửi gì, nhận gì). Mọi bài đều có (người dùng chốt 28/10/2026).
 9. **Chủ đề nên viết bài riêng:** các cụm bị tách ở Bước 1 và mục 3. Không có thì ghi "Không có".
+10. **Ảnh** (người dùng chốt 15/12/2026: chọn ảnh ở bước outline, không để tới lúc duyệt bài). Quy tắc chung ở Knowledge 9.5, mục "Kế hoạch ảnh trong outline". Hai phần:
+   - **Ảnh bài cũ** (chỉ khi viết lại bài có ID): chạy `python tools/tao_anh.py anh-bai-cu <ID bài cũ>`, tải từng ảnh về xem bằng Read (`tao_anh.py tai <src> anh/Bai_<slug>/_goc/<tên>.jpg`). Bảng: media ID, link xem ảnh (`https://denlednhaxuongcaocap.com/?attachment_id=<ID>`), ảnh cho thấy gì, **dùng ở heading nào của outline mới** hoặc **bỏ** kèm lý do (sai nội dung bài mới, số liệu cũ, trùng dạng ảnh khác). Bài mới thì ghi "Bài mới, không có ảnh cũ".
+   - **Chỗ ảnh mới:** mỗi dòng một chỗ: heading, ảnh cần cho thấy gì, nguồn dự kiến (ảnh sản phẩm trên website HLB kèm model, ảnh trang hãng kèm tên hãng, khung video, sơ đồ Python). Ảnh sản phẩm của hãng HLB không bán thì ghi rõ "hãng khác" để người dùng quyết dùng hay không. Chỗ chưa chắc có ảnh thật thì ghi "khó có ảnh thật" kèm lý do, không đặt chỗ ảnh mà biết trước chỉ vẽ được.
 
 Báo xong thì dừng chờ duyệt. Người dùng có thể sửa outline, trả lời câu hỏi ở mục 6, hoặc yêu cầu lập lại.

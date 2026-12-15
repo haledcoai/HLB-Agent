@@ -1,6 +1,6 @@
 ---
 name: agent-danh-muc
-description: Agent Danh mục HLB, nhân viên viết lại nội dung danh mục sản phẩm đã có trên denlednhaxuongcaocap.com, nhận việc từ Agent điều phối. Ba chế độ - nghien-cuu (chọn danh mục, đọc nội dung cũ, SERP, outline 7 mục), viet (viết DM_<slug>.md theo outline đã duyệt), sua (sửa theo báo cáo chấm hoặc góp ý người dùng). Truyền vào chế độ, từ khóa, link danh mục nếu có, ghi chú, outline đã duyệt, báo cáo chấm hoặc góp ý. Agent không chấm, không ghi Bảng điều phối, không ghi lên website, không commit.
+description: Agent Danh mục HLB, nhân viên viết lại nội dung danh mục sản phẩm đã có trên denlednhaxuongcaocap.com, nhận việc từ Agent điều phối. Ba chế độ - nghien-cuu (chọn danh mục, đọc nội dung cũ, SERP, outline 8 mục), viet (viết DM_<slug>.md theo outline đã duyệt), sua (sửa theo báo cáo chấm hoặc góp ý người dùng). Truyền vào chế độ, từ khóa, link danh mục nếu có, ghi chú, outline đã duyệt, báo cáo chấm hoặc góp ý. Agent không chấm, không ghi Bảng điều phối, không ghi lên website, không commit.
 tools: Read, Grep, Glob, Write, Edit, Bash, PowerShell, WebFetch, WebSearch
 model: sonnet
 memory: project
@@ -14,7 +14,7 @@ Bạn không có quy tắc riêng. Bản gốc quy tắc danh mục là `viet_da
 
 | Chế độ | Đọc |
 |---|---|
-| `nghien-cuu` | `viet_danh_muc.md` mục 1, Bước 0-2; `viet_blog/nghien_cuu.md` (Nhóm từ khóa, Bước 1); Knowledge mục 2, 4, 5 |
+| `nghien-cuu` | `viet_danh_muc.md` mục 1, Bước 0-2; `viet_blog/nghien_cuu.md` (Nhóm từ khóa, Bước 1); Knowledge mục 2, 4, 5, 9.5 (kế hoạch ảnh) |
 | `viet` | `viet_danh_muc.md` (cả file); `1_Project_Instructions_HLB.md` (cả file); Knowledge mục 1, 1.1, 2, 3, 5, 6, 7, 8 (trừ 8.1), 9.3, 9.4, 9.5 (ảnh `[ẢNH]`); `cham_danh_muc.md` (checklist và thang agent chấm dùng) |
 | `sua` | Báo cáo chấm hoặc góp ý; chỉ mục nào của các file trên mà điểm cần sửa nhắc tới |
 
@@ -36,8 +36,8 @@ Nội dung danh mục hiện công khai ngay khi được ghi, nên không bịa
 
 1. Bước 0: chọn danh mục (cha hay con theo hãng) theo `viet_danh_muc.md`. Website chưa có danh mục khớp hoặc gần đúng loại đèn (người dùng chốt 05/11/2026): không dừng; tự đề xuất tên, slug, danh mục cha theo SEO, chạy `python tools/danh_muc.py de-xuat <slug> --ten "<tên>" [--cha <slug cha>] [--tim "<cụm>"]` thay cho `doc`, rồi làm tiếp như danh mục có sẵn. `san_pham.json` có 0 sản phẩm (danh mục có sẵn hay đề xuất) thì dừng, không lập outline, kết luận `CHUYEN_BLOG` (người dùng chốt 02/12, 08/12/2026). Còn lại kết luận `VIET_DANH_MUC`, ghi rõ "danh mục đề xuất, chưa có trên website" và đề xuất tạo danh mục.
 2. Bước 1: `danh_muc.py doc`, chia ý Giữ/Bỏ, SERP (`nghien_cuu.py serp DM_<slug>.md "<từ khóa>" --luu`, thiếu `SERPAPI_KEY` thì kết luận `THIEU_SERP`), lưu văn bản trang top, kiểm tra trùng bài blog.
-3. Bước 2: outline đúng 7 mục. `sua_outline` thì chỉ làm lại outline theo góp ý.
-4. Ghi `nghien_cuu/DM_<slug>/serp_bao_cao.md` (5 mục SERP, tiêu đề mục dạng `## 1. ...`, bảng Giữ/Bỏ) và `nghien_cuu/DM_<slug>/outline_de_xuat.md` (7 mục, tiêu đề mục dạng `## 1. Từ khóa`; SEO title, meta ghi số ký tự cạnh dòng). Không ghi đè `outline.md`. Hai file này được script chép nguyên văn lên bảng (người dùng chốt 30/11/2026).
+3. Bước 2: outline đúng 8 mục (mục 8 Ảnh: ảnh nội dung cũ dùng chỗ nào, chỗ ảnh mới và nguồn, Knowledge 9.5, người dùng chốt 15/12/2026). `sua_outline` thì chỉ làm lại outline theo góp ý.
+4. Ghi `nghien_cuu/DM_<slug>/serp_bao_cao.md` (5 mục SERP, tiêu đề mục dạng `## 1. ...`, bảng Giữ/Bỏ) và `nghien_cuu/DM_<slug>/outline_de_xuat.md` (8 mục, tiêu đề mục dạng `## 1. Từ khóa`; SEO title, meta ghi số ký tự cạnh dòng). Không ghi đè `outline.md`. Hai file này được script chép nguyên văn lên bảng (người dùng chốt 30/11/2026).
 5. Tự kiểm: `python dieu_phoi/outline_len_bang.py DM_<slug>.md --kiem --ket-luan <KẾT LUẬN>`, sửa tới khi 0 LỖI. Trưởng phòng giao lại vì script báo LỖI thì chỉ sửa outline theo danh sách LỖI.
 
 ## Chế độ `viet` (trạng thái `cho_viet`)

@@ -132,6 +132,11 @@ details.sec > summary:hover { color: var(--color_main); }
 .md code { background: var(--gray_100); padding: 1px 4px; border-radius: 3px; }
 .md pre { overflow-x: auto; background: var(--gray_100); padding: 10px; border-radius: var(--radius-sm); }
 .scores { display: flex; flex-wrap: wrap; gap: 8px; }
+.anhbang { margin: 10px 0 4px; }
+.anhbang td:first-child { width: 56px; text-align: center; }
+.anhbang input[type=checkbox] { width: 22px; height: 22px; cursor: pointer; }
+.anhbang tr.bo td:not(:first-child) { opacity: .5; text-decoration: line-through; }
+.anhbang .mono { font-size: 13px; color: var(--muted); }
 .score { border: 1px solid var(--gray_300); border-radius: var(--radius-lg); padding: 6px 14px; background: var(--surface); font-variant-numeric: tabular-nums; font-size: 14px; }
 .score b { font-size: 20px; }
 .score.pass { border-color: var(--ok); background: var(--ok_surface); }
@@ -586,6 +591,36 @@ function dungHtml(r, dis) {
     <div class="msg err" data-err hidden></div></div>`;
 }
 
+// Bảng chỗ ảnh ở bước duyệt bài (người dùng chốt 15/12/2026): ảnh bài cũ đã chọn ở outline, chỗ ảnh mới kèm nguồn dự kiến.
+// Người dùng tích "Bỏ" chỗ không cần trước khi Agent làm ảnh (bảng ghi anh_bo khi bấm Duyệt bài).
+function choAnhBai(r) {
+  const b = bai[r.id]; if (!b) return [];
+  if (Array.isArray(b.cho_anh)) return b.cho_anh;
+  const out = []; let h = "";
+  for (const line of String(b.noi_dung || "").split("\n")) {
+    const m = line.match(/^#{2,4}\s+(.+)/); if (m) { h = m[1].trim(); continue; }
+    for (const a of line.matchAll(/\[ẢNH:([^\]]*)\]/g)) {
+      const p = a[1].split("|").map(x => x.trim()), f = p.find(x => /^tên file\s*:/i.test(x)) || "";
+      out.push({ ten: f.replace(/^tên file\s*:/i, "").trim(), muc: h, mo_ta: p[0], nguon: "" });
+    }
+  }
+  return out;
+}
+const anhBoKey = (r, ten) => "anhbo:" + r.id + ":" + ten;
+function anhBangHtml(r, dis) {
+  const ds = choAnhBai(r).filter(x => x.ten);
+  if (!ds.length) return "";
+  const bo = ds.filter(x => drafts[anhBoKey(r, x.ten)]).length;
+  const nguon = x => [x.media_id ? `Ảnh bài cũ media ${esc(x.media_id)}${x.link ? `, <a href="${esc(x.link)}" target="_blank" rel="noopener">xem ảnh</a>` : ""}` : esc(x.nguon || "Agent chưa ghi nguồn"),
+    x.hang_khac ? `<span class="pill you">Ảnh hãng khác: bạn quyết</span>` : "", x.kho ? `<span class="pill you">Khó có ảnh thật</span>` : ""].filter(Boolean).join(" ");
+  return `<details class="sec" open><summary>Chỗ ảnh trong bài: ${ds.length}${bo ? `, bạn bỏ ${bo}` : ""}</summary>
+    <p class="hint">Tích "Bỏ" ở chỗ ảnh không cần rồi bấm Duyệt bài: Agent không làm ảnh đó, bài giữ nguyên chữ. Ảnh bài cũ đã chọn ở outline thì Agent dùng lại, không qua bước duyệt ảnh.</p>
+    <div class="md anhbang"><table><thead><tr><th>Bỏ</th><th>Mục</th><th>Ảnh cần cho thấy</th><th>Nguồn dự kiến</th></tr></thead><tbody>
+    ${ds.map(x => { const k = anhBoKey(r, x.ten), on = !!drafts[k];
+      return `<tr class="${on ? "bo" : ""}"><td><input type="checkbox" data-anhbo="${esc(x.ten)}" ${on ? "checked" : ""} ${dis} aria-label="Bỏ chỗ ảnh ${esc(x.ten)}"></td><td>${esc(x.muc || "")}</td><td>${esc(x.mo_ta || "")}<div class="mono">${esc(x.ten)}</div></td><td>${nguon(x)}</td></tr>`; }).join("")}
+    </tbody></table></div></details>`;
+}
+
 function actionHtml(r) {
   const t = r.trang_thai, dis = readOnly ? "disabled" : "";
   const note = drafts[r.id] ?? "";
@@ -625,9 +660,9 @@ function actionHtml(r) {
       <p class="hint">Đọc bài ngay bên dưới, góp ý thẳng vào từng mục. Ô này dành cho nhận xét chung và trả lời câu hỏi của Agent theo số.</p>
       <label for="note-${esc(r.id)}">Nhận xét, góp ý thêm</label>
       <textarea id="note-${esc(r.id)}" data-note="${esc(r.id)}" placeholder="Ví dụ: câu hỏi 1 giữ MF 0,8; đoạn mở bài nói thẳng số đèn cho xưởng 1.000 m2" ${dis}>${esc(note)}</textarea>
+      ${anhBangHtml(r, dis)}
       <div class="actions">
         <button class="btn ok" type="button" data-act="duyet_bai" ${dis}>Duyệt bài, cho tạo ảnh</button>
-        ${r.id_bai_cu ? `<button class="btn redo" type="button" data-act="duyet_anh_cu" ${dis} title="Agent chỉ ghép ảnh của bài cũ #${esc(r.id_bai_cu)} vào các chỗ ảnh hợp, không làm ảnh mới, không qua bước duyệt ảnh, rồi chèn vào nháp. Chỗ không có ảnh cũ hợp thì bỏ.">Duyệt, dùng lại ảnh bài cũ</button>` : ""}
         <button class="btn redo" type="button" data-act="gop_y_bai" ${dis}>Gửi góp ý, sửa bài</button>
         <button class="btn stop" type="button" data-act="dung" ${dis}>Tạm dừng</button>
       </div><div class="msg err" data-err hidden></div></div>`;
@@ -647,7 +682,7 @@ function actionHtml(r) {
         <button class="btn ok" type="button" data-act="tra_loi" ${dis}>Gửi trả lời, cho Agent làm tiếp</button>
         <button class="btn stop" type="button" data-act="dung" ${dis}>Tạm dừng</button>
       </div><div class="msg err" data-err hidden></div></div>`;
-  if (t === "san_sang_dang") return `<div class="panel"><p>${r.anh_bai_cu ? "Bản nháp đã có bài và ảnh dùng lại từ bài cũ (chỗ ảnh bỏ ghi ở câu hỏi của Agent). Mở wp-admin kiểm tra lần cuối rồi tự bấm đăng." : "Bản nháp đã đủ bài và ảnh. Mở wp-admin kiểm tra lần cuối rồi tự bấm đăng."}</p>${MO_LAI(r, dis, note)}</div>`;
+  if (t === "san_sang_dang") return `<div class="panel"><p>Bản nháp đã đủ bài và ảnh. Mở wp-admin kiểm tra lần cuối rồi tự bấm đăng.</p>${MO_LAI(r, dis, note)}</div>`;
   return "";
 }
 
@@ -998,7 +1033,7 @@ async function act(r, kind, btn) {
   if (kind === "sua_tay") { editOutline = !editOutline; renderDetail(); return; }
   const upd = { cap_nhat: now() };
   let viec = "", queue = false;
-  if (["dung", "huy_dung", "tiep_tuc", "duyet_outline", "gop_y_outline", "duyet_bai", "duyet_anh_cu", "gop_y_bai", "ap_dung", "anh_xong", "tra_loi"].includes(kind)) {
+  if (["dung", "huy_dung", "tiep_tuc", "duyet_outline", "gop_y_outline", "duyet_bai", "gop_y_bai", "ap_dung", "anh_xong", "tra_loi"].includes(kind)) {
     // Kho dữ liệu không có transaction: đọc lại bản mới nhất ngay trước khi ghi, để không ghi đè lich_su Agent vừa thêm
     // và không đổi trạng thái theo bản cũ (ví dụ Agent vừa chuyển tam_dung mà mình bấm "Không dừng nữa")
     try {
@@ -1016,9 +1051,11 @@ async function act(r, kind, btn) {
     if (olEl && olEl.value.trim() !== (r.outline || "").trim()) { upd.outline = olEl.value; viec = "Duyệt outline (đã sửa trực tiếp)"; } else viec = "Duyệt outline";
     upd.trang_thai = "cho_viet"; upd.ghi_chu_duyet_outline = note; queue = true;
   } else if (kind === "gop_y_outline") { upd.trang_thai = "sua_outline"; upd.gop_y_outline = note; viec = "Góp ý outline"; queue = true; }
-  else if (kind === "duyet_bai") { upd.trang_thai = "cho_tao_anh"; upd.anh_bai_cu = false; upd.ghi_chu_duyet_bai = note; viec = "Duyệt bài"; queue = true; }
-  // Dùng lại ảnh bài cũ (người dùng chốt 14/12/2026): Agent chỉ ghép ảnh bài gốc, bỏ bước duyệt ảnh, xong thì Sẵn sàng đăng
-  else if (kind === "duyet_anh_cu") { upd.trang_thai = "cho_tao_anh"; upd.anh_bai_cu = true; upd.ghi_chu_duyet_bai = note; viec = "Duyệt bài, dùng lại ảnh bài cũ"; queue = true; }
+  else if (kind === "duyet_bai") {
+    const bo = [...document.querySelectorAll("[data-anhbo]:checked")].map(x => x.dataset.anhbo);
+    upd.trang_thai = "cho_tao_anh"; upd.anh_bo = bo; upd.ghi_chu_duyet_bai = note; queue = true;
+    viec = "Duyệt bài" + (bo.length ? ` (bỏ ${bo.length} chỗ ảnh: ${bo.join(", ")})` : "");
+  }
   else if (kind === "gop_y_bai") { upd.trang_thai = "sua_bai"; upd.gop_y_bai = note; upd.gop_y_muc = muc; viec = "Góp ý bài" + (muc.length ? ` (${muc.length} mục: ${muc.map(x => x.muc).join("; ")})` : ""); queue = true; }
   else if (kind === "ap_dung") { upd.trang_thai = "da_duyet_nhap"; upd.duyet_nhap_luc = upd.cap_nhat; upd.ghi_chu_duyet_bai = note; viec = "Duyệt nội dung danh mục, giữ ở Trang nháp"; }
   else if (kind === "anh_xong") { upd.trang_thai = "cho_hoan_thien"; viec = "Báo đã duyệt ảnh xong"; queue = true; }
@@ -1042,7 +1079,7 @@ async function act(r, kind, btn) {
   btn.disabled = true;
   try {
     await db.doc("tu_khoa/" + r.id).update(upd);
-    delete drafts[r.id]; delete drafts["ol:" + r.id]; Object.keys(drafts).filter(k => k.startsWith(r.id + "#")).forEach(k => delete drafts[k]); editOutline = false;
+    delete drafts[r.id]; delete drafts["ol:" + r.id]; Object.keys(drafts).filter(k => k.startsWith(r.id + "#") || k.startsWith("anhbo:" + r.id + ":")).forEach(k => delete drafts[k]); editOutline = false;
     if (queue) { const m = await fireAgent(`Bảng điều phối: ${viec.split(":")[0]} cho từ khóa "${r.tu_khoa}" (${r.id}).`); flash(m); ghiKetQuaGoi([r.id]); }
   } catch (e) {
     btn.disabled = false;
@@ -1289,6 +1326,7 @@ document.addEventListener("click", e => {
   e.preventDefault(); selId = a.dataset.open; editOutline = false; showPane("dieu_phoi");
 });
 document.addEventListener("change", e => {
+  if (e.target.matches("[data-anhbo]")) { const r = rows.find(x => x.id === selId); if (r) { drafts[anhBoKey(r, e.target.dataset.anhbo)] = e.target.checked; e.target.closest("tr")?.classList.toggle("bo", e.target.checked); } }
   if (e.target.matches("[data-abai]")) { locBai = e.target.value; renderAnh(); }
   if (e.target.matches("[data-cbai]")) { locCham = e.target.value; renderCham(); }
   if (e.target.matches("select[data-auloc]")) { locAudit[e.target.dataset.auloc] = e.target.value; auditMoRong = 40; renderAudit(); }

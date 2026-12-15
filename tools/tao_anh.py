@@ -5,7 +5,7 @@ Cach dung:
   python tools/tao_anh.py liet-ke <file_bai.md>                  # cac cho [ANH], ngu canh, trang thai
   python tools/tao_anh.py phan-loai <file_bai.md>                # goi y nguon cho tung cho [ANH], doi chieu CSV san pham
   python tools/tao_anh.py san-pham <slug>                        # anh that cua san pham tren website
-  python tools/tao_anh.py anh-bai-cu <file_bai.md | ID bai>      # anh dang co trong bai cu tren website (bai viet lai)
+  python tools/tao_anh.py anh-bai-cu <file_bai.md | DM_<slug>.md | ID bai>  # anh trong bai cu, noi dung cu danh muc (chon o outline)
   python tools/tao_anh.py tai <url> <file_ra>                    # tai mot anh ve may
   python tools/tao_anh.py chuan-hoa <file_vao> <file_ra.jpg> [--cat] [--vung x,y,rong,cao]
                                                                  # --vung: cat vung (px tren anh goc) truoc khi doi ve 820 px
@@ -233,6 +233,30 @@ def cho_can_anh(article):
     return [c for c in doc_cho_anh(article) if c["ten"] not in bo]
 
 
+def link_media(media_id):
+    """Link xem anh tren website (trang dinh kem): bang dieu phoi khong hien duoc anh ngoai nen dua link."""
+    return "%s/?attachment_id=%s" % (SITE, media_id)
+
+
+NGUON_DU_KIEN = re.compile(r"`?([a-z0-9][a-z0-9-]*\.jpg)`?\s*=\s*([^;\n]+)")
+
+
+def nguon_du_kien(article):
+    """Nguon anh nguoi viet ghi o phan C (Knowledge 9.5, chot 15/12/2026): `<ten file>.jpg = <nguon>`, moi cho mot dong
+    (nhieu cho tren mot dong thi cach bang dau cham phay). Tra {ten: {"nguon", "media_id", "hang_khac", "kho"}}."""
+    with open(article, encoding="utf-8") as f:
+        text = f.read()
+    i = text.find("\n# C.")
+    out = {}
+    for m in NGUON_DU_KIEN.finditer(text[i:] if i >= 0 else ""):
+        ten, nguon = m.group(1), m.group(2).strip().rstrip(".")
+        media = re.search(r"ảnh bài cũ media (\d+)", nguon, re.I)
+        out.setdefault(ten, {"nguon": nguon, "media_id": media.group(1) if media else "",
+                             "hang_khac": bool(re.search(r"hãng khác", nguon, re.I)),
+                             "kho": bool(re.search(r"khó có ảnh thật", nguon, re.I))})
+    return out
+
+
 def liet_ke(args):
     m = {a["ten"]: a for a in doc_manifest(args.article)["anh"]}
     bo = da_loai_bo(args.article)
@@ -284,9 +308,20 @@ def san_pham(args):
 
 
 def anh_bai_cu(args):
-    """Anh dang co trong bai cu tren website, kem heading gan nhat, de dung lai cho bai viet lai (nguon website)."""
+    """Anh dang co trong bai cu tren website (hoac noi dung cu cua danh muc), kem heading gan nhat, de chon o buoc
+    outline (nguoi dung chot 15/12/2026) va dung lai khi tao anh (nguon website)."""
     import html as h
-    if args.bai.isdigit():
+    ten = os.path.basename(args.bai)
+    if ten.startswith("DM_"):
+        # Danh muc: noi dung cu doc tu nghien_cuu/DM_<slug>/danh_muc.json (danh_muc.py doc)
+        f = os.path.join(ROOT, "nghien_cuu", os.path.splitext(ten)[0], "danh_muc.json")
+        if not os.path.isfile(f):
+            sys.exit("Chưa có %s: chạy python tools/danh_muc.py doc <slug> trước" % os.path.relpath(f, ROOT))
+        with open(f, encoding="utf-8") as fh:
+            dm = json.load(fh)
+        data = [{"id": dm.get("id"), "link": dm.get("link", ""), "featured_media": None,
+                 "content": {"rendered": (dm.get("khoi_tren_html") or "") + (dm.get("khoi_duoi_html") or "")}}]
+    elif args.bai.isdigit():
         data = [json.loads(get("%s/wp-json/wp/v2/posts/%s?_fields=id,link,content,featured_media" % (SITE, args.bai)))]
     else:
         slug = slug_bai(args.bai) if args.bai.endswith(".md") else args.bai
@@ -308,13 +343,14 @@ def anh_bai_cu(args):
         thuoc_tinh = dict(re.findall(r'(\w+)="([^"]*)"', tag))
         mid = re.search(r"wp-image-(\d+)", tag)
         n += 1
-        print("%d. media %s, %sx%s: %s\n   alt: %s\n   thuộc mục: %s" % (
+        print("%d. media %s, %sx%s: %s\n   xem ảnh: %s\n   alt: %s\n   thuộc mục: %s" % (
             n, mid.group(1) if mid else "?", thuoc_tinh.get("width", "?"), thuoc_tinh.get("height", "?"),
-            thuoc_tinh.get("src", ""), h.unescape(thuoc_tinh.get("alt", "")), heading))
+            thuoc_tinh.get("src", ""), link_media(mid.group(1)) if mid else thuoc_tinh.get("src", ""),
+            h.unescape(thuoc_tinh.get("alt", "")), heading))
     if not n:
         print("Bài cũ không có ảnh trong nội dung.")
-    print("\nDùng lại: ghi ... --nguon website --url-website <src> --media-id <media>. Chỉ chọn ảnh khớp ngữ cảnh đoạn văn mới; "
-          "ảnh có logo, chữ, công trình của bên khác thì không dùng.")
+    print("\nChọn ở outline (mục Ảnh): ảnh nào dùng ở heading nào, ảnh nào bỏ. Khi tạo ảnh: ghi ... --nguon website "
+          "--url-website <src> --media-id <media>. Chỉ chọn ảnh khớp ngữ cảnh đoạn văn mới.")
 
 
 def tai(args):
@@ -454,7 +490,7 @@ def duyet(args):
     m = doc_manifest(args.article)
     a = next((x for x in m["anh"] if x["ten"] == args.ten), None)
     if not a and args.trang_thai == "loai_bo" and any(c["ten"] == args.ten for c in doc_cho_anh(args.article)):
-        # Bỏ chỗ ảnh chưa từng ghi (chế độ chỉ ảnh bài cũ, 14/12/2026): tạo mục tối giản
+        # Bỏ chỗ ảnh chưa từng ghi (người dùng bỏ khi duyệt bài, 15/12/2026): tạo mục tối giản
         a = {"ten": args.ten, "nguon": "website", "dai_dien": False}
         m["anh"].append(a)
     if not a:
