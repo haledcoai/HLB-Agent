@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-15T14:24; lý do: Góp ý bài ngày 15/12/2026 (2 mục) và quy tắc G10 tiêu đề không viết như báo cáo: đổi H1 và 2 H2. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-15T14:27; lý do: Vòng 1 chấm 15/12/2026 (G5): thống nhất 1.370 mm ở H3 Duhal. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 **Bước 2: Outline** (làm lại 14/12/2026: bài TOPLIST các mẫu đang lên Google, nhà sản xuất kiểm ở website hãng; viết lại bài cũ ID 4077, đăng bằng `--update 4077`; chưa có quyết định giữ viết blog từ người dùng ngoài việc giao trong chat, nên mặc định VIET_BLOG)
 
@@ -27,7 +27,7 @@
       - đèn tròn D260 x H140 mm, 5.200 lm, 165-265 VAC, bảo hành 2 năm, khoảng giá lẻ đề xuất; HLB phân phối thương hiệu này, đặt ở mục 2 và nói đúng vai trò, không link
     - H3: 3. Potech OHBF8230-40: Ex d IIC T6, IP66
       - highbay 40W, 4.800 lm, chip Cree hoặc Nichia, 2,8 kg, nhiệt độ môi trường -30 đến +50 độ C; hợp trần cao hơn; từ khóa phụ "đèn highbay chống cháy nổ 40w"; không nêu giá vì trang niêm yết placeholder
-    - H3: 4. Duhal DCN0402: 2 tuýp T8, 1370 mm
+    - H3: 4. Duhal DCN0402: 2 tuýp T8, 1.370 mm
       - 4.000 lm, CRI 83, chỉ dùng trong nhà; không có nhãn Ex hay IP trong thông số
     - H3: 5. MPE LE-120T: 1,2 m, 4.000 lm
       - SMD 2835, 1200 x 90 x 75 mm, bảo hành 2 năm, giá lẻ đề xuất 2,8 triệu đồng, môi trường trong nhà; không có nhãn Ex hay IP
