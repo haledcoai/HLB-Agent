@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-15T09:08; lý do: tách ghi chú trong ngoặc của H3 xuống dòng riêng, chữ heading không đổi (15/12/2026). Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-15T14:24; lý do: Góp ý bài ngày 15/12/2026 (2 mục) và quy tắc G10 tiêu đề không viết như báo cáo: đổi H1 và 2 H2. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 **Bước 2: Outline** (làm lại 14/12/2026: bài TOPLIST các mẫu đang lên Google, nhà sản xuất kiểm ở website hãng; viết lại bài cũ ID 4077, đăng bằng `--update 4077`; chưa có quyết định giữ viết blog từ người dùng ngoài việc giao trong chat, nên mặc định VIET_BLOG)
 
@@ -15,12 +15,12 @@
 - Bỏ: "bóng đèn 40w tốn bao nhiêu điện", "giá bóng đèn tròn 40w" (lệch sang đèn dân dụng). Ý "40W tiêu thụ bao nhiêu điện" có thể thành câu FAQ nếu thân bài chưa trả lời.
 
 **4. Outline**
-- H1: Top 5 đèn chống cháy nổ 40W đang lên Google và cách chọn (56 ký tự)
+- H1: Top 5 đèn chống cháy nổ 40W: so sánh thông số, giá và cách chọn
   - SEO title đề xuất: Top 5 đèn chống cháy nổ 40W: so sánh thông số và cách chọn (58 ký tự)
   - Mở bài: câu đầu có "đèn chống cháy nổ 40w"; trả lời nhanh: 40W hợp khu nhỏ (phòng sơn, kho hóa chất, trạm bơm, phòng ắc quy), hai dạng (bộ tuýp 1,2 m, đèn tròn); tên "chống nổ" chưa đủ, phải có nhãn Ex. Không tả cách lập danh sách.
   - H2: Bảng so sánh nhanh 5 đèn chống cháy nổ 40W
     - Bảng tối đa 5 cột: model, dạng đèn, quang thông, cấp bảo vệ, nhãn Ex. Ô thiếu để "-". Giá lẻ đề xuất (Rạng Đông, MPE, HALEDCO) viết trong đoạn H3 theo triệu đồng, không thêm cột.
-  - H2: Top 5 đèn chống cháy nổ 40W đang lên Google
+  - H2: Chi tiết 5 mẫu đèn chống cháy nổ 40W
     - H3: 1. Rạng Đông CN01 1200/40W.PLUS: IP54, 4.000 lm
       - bộ tuýp 1,2 m dài 1320 mm, CRI 82, bảo hành 3 năm, giá lẻ đề xuất 2,5 triệu đồng; từ khóa phụ "bộ đèn chống nổ 1.2m 40w"; lưu ý không có nhãn Ex trong thông số hãng
     - H3: 2. HALEDCO HLEP1-40w: Ex de IIC T6 Gb, IP66
@@ -32,7 +32,7 @@
     - H3: 5. MPE LE-120T: 1,2 m, 4.000 lm
       - SMD 2835, 1200 x 90 x 75 mm, bảo hành 2 năm, giá lẻ đề xuất 2,8 triệu đồng, môi trường trong nhà; không có nhãn Ex hay IP
     - Mỗi H3 2-3 câu: điểm khác biệt, hợp khu nào vì sao, lưu ý khi chọn; thông số dồn bảng, không chuỗi thông số mở đoạn.
-  - H2: Mẫu đèn chống cháy nổ 40W khác đã gặp nhưng chưa đưa vào danh sách
+  - H2: Các mẫu đèn chống cháy nổ 40W khác trên thị trường
     - Một đoạn ngắn nêu loại: bộ 2 x 20W Exd II BT của đại lý, đèn tròn BAT95G-40, đèn bulb E27 có dải công suất; khi nhận báo giá loại này cần xin hồ sơ hãng và chứng nhận. Không nêu tên cửa hàng cụ thể.
   - H2: Chọn đèn chống cháy nổ 40W theo khu lắp và nhu cầu
     - H3: Chọn dạng đèn theo khu lắp

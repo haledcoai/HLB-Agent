@@ -12,7 +12,7 @@
 
 # B. Nội dung bài viết
 
-# Top 5 đèn chống cháy nổ 40W đang lên Google và cách chọn
+# Top 5 đèn chống cháy nổ 40W: so sánh thông số, giá và cách chọn
 
 Đèn chống cháy nổ 40W hợp khu lắp nhỏ có khí, hơi hoặc bụi dễ cháy, như phòng pha sơn. Có hai dạng: bộ tuýp 1,2 m và đèn tròn. Tên gọi "chống nổ" chưa đủ, đèn cần có nhãn Ex. Bài so sánh 5 mẫu đèn led chống cháy nổ 40W theo quang thông, IP, nhãn Ex và giá.
 
@@ -32,9 +32,17 @@ Về giá, các mẫu có niêm yết giá lẻ đề xuất nằm trong khoản
 
 [ẢNH: Bộ đèn tuýp dài và đèn tròn đặt cạnh nhau | alt: Bộ đèn tuýp dài và đèn tròn chống cháy nổ 40W đặt cạnh nhau | tên file: bo-den-tuyp-dai-va-den-tron-dat-canh-nhau.jpg]
 
-## Top 5 đèn chống cháy nổ 40W đang lên Google
+## Chi tiết 5 mẫu đèn chống cháy nổ 40W
 
 Năm mẫu đèn LED chống cháy nổ 40W dưới đây thuộc hai dạng: bộ tuýp dài và đèn tròn hoặc highbay.
+
+| Model | Kích thước | Điện áp vào | Chip, hoàn màu | Bảo hành, giá lẻ đề xuất |
+|---|---|---|---|---|
+| Rạng Đông CN01 1200/40W.PLUS | Dài 1.320 mm | - | - | 3 năm, khoảng 2,5 triệu đồng |
+| HALEDCO HLEP1-40w | D260 x H140 mm | 165-265 VAC | Ra trên 70 | 2 năm, 1,3-2,3 triệu đồng |
+| Potech OHBF8230-40 | Ø180 x 211 mm, 2,8 kg | 100-305 V | Cree hoặc Nichia | - |
+| Duhal DCN0402 | 1.370 x 230 x 135 mm | - | CRI 83 | - |
+| MPE LE-120T | 1.200 x 90 x 75 mm | - | SMD 2835 | 2 năm, khoảng 2,8 triệu đồng |
 
 ### 1. Rạng Đông CN01 1200/40W.PLUS: IP54, 4.000 lm
 
@@ -76,9 +84,15 @@ MPE bảo hành 2 năm, giá bán lẻ đề xuất khoảng 2,8 triệu đồng
 
 Năm mẫu cho thấy rõ khác biệt giữa mẫu có nhãn Ex và mẫu chỉ mang tên chống nổ, nhưng ngoài năm mẫu này còn nhiều loại khác hay xuất hiện trong báo giá.
 
-## Mẫu đèn chống cháy nổ 40W khác đã gặp nhưng chưa đưa vào danh sách
+## Các mẫu đèn chống cháy nổ 40W khác trên thị trường
 
 Một số loại 40W khác thường do đại lý chào, không kèm tên hãng sản xuất: bộ 2 x 20W ghi Exd II BT, đèn tròn BAT95G-40, đèn bulb E27 có dải công suất. Nếu nhận báo giá loại này, hãy xin hồ sơ hãng và chứng nhận, rồi so từng mục theo phần chọn đèn bên dưới.
+
+| Dạng đèn | Ký hiệu hay gặp trong báo giá |
+|---|---|
+| Bộ tuýp 2 x 20W | Exd II BT |
+| Đèn tròn | BAT95G-40 |
+| Đèn bulb E27 | Có dải công suất |
 
 [ẢNH: Bộ đèn hai bóng tuýp có lồng bảo vệ nhìn trực diện | alt: Bộ đèn chống nổ hai bóng tuýp 40W nhìn trực diện | tên file: bo-den-hai-bong-tuyp-nhin-truc-dien.jpg]
 
@@ -214,7 +228,7 @@ Không. IP54 chịu nước bắn tóe, không chịu tia nước. Ngoài trời
 
 | Ý chính | Cụm nhận diện | Heading giữ ý |
 |---|---|---|
-| Tên "chống nổ" không đảm bảo có nhãn Ex | không có nhãn Ex; mang tên chống nổ | Top 5 đèn chống cháy nổ 40W đang lên Google |
+| Tên "chống nổ" không đảm bảo có nhãn Ex | không có nhãn Ex; mang tên chống nổ | Chi tiết 5 mẫu đèn chống cháy nổ 40W |
 | Ý nghĩa các ký hiệu Ex, cấp T, Zone | vỏ chịu nổ; cấp nhiệt độ bề mặt; nhóm khí khắt khe | Chọn đèn chống cháy nổ 40W theo khu lắp và nhu cầu |
 | IP không thay cho chống nổ | không thay được nhãn Ex; IP66 chỉ cho biết | Chọn đèn chống cháy nổ 40W theo khu lắp và nhu cầu |
 | Hồ sơ chứng nhận cần xin | chứng nhận chống nổ; chứng nhận xuất xứ | Chọn đèn chống cháy nổ 40W theo khu lắp và nhu cầu |
