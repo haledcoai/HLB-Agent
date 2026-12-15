@@ -10,8 +10,10 @@ Cách dùng:
   Thêm --thu vào goi hoặc chay: thay Claude bằng lệnh chờ 20 giây, để thử khóa và việc tách tiến trình.
 
 Khóa `.chay_ngam/khoa.json` chống mở hai lượt cùng lúc. Nhật ký mỗi lượt ở `.chay_ngam/nhat_ky/`.
-Phiên chạy ngầm không có người bấm Allow: chỉ các công cụ trong CONG_CU được dùng, công cụ khác bị từ chối
-và ghi trong nhật ký. Hook trong .claude/settings.json vẫn chạy như phiên thường.
+Phiên chạy ngầm không có người bấm Allow: chạy ở chế độ quyền auto như phiên trong ứng dụng (người dùng chốt
+15/12/2026, vì chế độ acceptEdits từ chối việc ghi Bảng điều phối); công cụ trong CONG_CU được duyệt sẵn,
+việc khác do bộ kiểm tra của chế độ auto quyết định, việc bị từ chối ghi trong nhật ký. Lượt chạy đặt sẵn
+PYTHONIOENCODING=utf-8 nên agent gọi python không cần tiền tố biến môi trường. Hook trong .claude/settings.json vẫn chạy như phiên thường.
 """
 import datetime
 import json
@@ -124,10 +126,10 @@ def chay(args):
         with open(file_nk, "w", encoding="utf-8") as f:
             f.write("Bắt đầu %s\n" % luc)
             f.flush()
-            lenh = [sys.executable, "-c", "import time; time.sleep(20); print('thu xong')"] if "--thu" in args else [tim_claude(), "-p", LENH, "--permission-mode", "acceptEdits",
+            lenh = [sys.executable, "-c", "import time; time.sleep(20); print('thu xong')"] if "--thu" in args else [tim_claude(), "-p", LENH, "--permission-mode", "auto",
                     "--allowedTools", ",".join(CONG_CU), "--output-format", "stream-json", "--verbose"]
             try:
-                r = subprocess.run(lenh, cwd=str(ROOT), stdin=subprocess.DEVNULL, stdout=f, stderr=subprocess.STDOUT,
+                r = subprocess.run(lenh, cwd=str(ROOT), env={**os.environ, "PYTHONIOENCODING": "utf-8"}, stdin=subprocess.DEVNULL, stdout=f, stderr=subprocess.STDOUT,
                                    timeout=HAN_GIO * 3600, creationflags=0x08000000 if os.name == "nt" else 0)
                 ma = r.returncode
             except subprocess.TimeoutExpired:
