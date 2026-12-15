@@ -22,24 +22,24 @@ Trả lời nhanh: khu có khí hoặc hơi cháy cần mẫu có nhãn Ex, tứ
 
 ## Bảng so sánh nhanh 4 đèn chống cháy nổ 80W
 
-Cấp bảo vệ IP cho biết đèn kín bụi và chịu nước tới mức nào, còn nhãn Ex cho biết đèn được chứng nhận dùng ở loại khu nguy hiểm nào. Bảng đặt 4 mẫu đèn chống nổ 80W cạnh nhau theo cùng tiêu chí.
+Bảng đặt 4 mẫu đèn chống nổ 80W cạnh nhau theo cùng tiêu chí.
 
 | Model | Quang thông | Cấp bảo vệ | Nhãn Ex | Kích thước |
 |---|---|---|---|---|
 | HALEDCO HLEP1-80w | 10.400 lm | IP66 | Ex de II CT6 Gb | D290 x H130 mm |
 | HALEDCO HLEP2-80 | 10.400 lm | IP66 | Ex de II CT6 Gb | Ø270 x H170 mm |
 | Potech OHBF8231-80 | 9.600 lm | IP66 | Ex d IIC T6 | Ø230 x 314 mm |
-| Paragon BZD130-80 | - | IP66 | Ex db IIC T5 Gb; Ex tb IIIC T95°C Db | 260 x 250 mm |
+| Paragon BZD130-80 | - | IP66 | Ex db IIC T5/T6 Gb; Ex tb IIIC T95°C Db | 260 x 250 mm |
 
-Cả bốn mẫu cùng IP66, khác nhau ở nhãn Ex, quang thông và kích thước. Phần sau đi vào từng mẫu.
+Phần sau đi vào từng mẫu, kèm giá và điều kiện dùng.
 
 ## Chi tiết 4 mẫu đèn chống cháy nổ 80W
 
 ### 1. HALEDCO HLEP1-80w: Ex de II CT6 Gb, IP66
 
-Mẫu này dùng chip COB gom sáng xuống vùng bên dưới, Ra 85 cao hơn HLEP2, nên hợp điểm cần chiếu tập trung như trạm bơm, khu bồn, kho hóa chất. Điện áp vào 165-265 VAC hợp lưới ổn định; nơi điện áp dao động mạnh thì xem mẫu có dải rộng hơn.
+Mẫu này dùng chip COB gom sáng xuống vùng bên dưới, nên hợp điểm cần chiếu tập trung như trạm bơm, khu bồn, kho hóa chất. Ra 85 cao hơn HLEP2, màu vật thể ít bị lệch hơn. Điện áp vào 165-265 VAC hợp lưới ổn định; nơi điện áp dao động mạnh thì xem mẫu có dải rộng hơn.
 
-HALEDCO là một trong các thương hiệu HLB phân phối, bảo hành 2 năm. Giá bán lẻ đề xuất của HALEDCO khoảng 2,5-4,5 triệu đồng tùy linh kiện, là giá tham khảo tháng 12/2026 và đổi theo số lượng, thời điểm.
+HALEDCO là một trong các thương hiệu HLB phân phối, bảo hành 2 năm. Giá bán lẻ đề xuất của HALEDCO khoảng 2,5-4,5 triệu đồng tùy linh kiện, là giá tham khảo kiểm tra ngày 15/12/2026 và đổi theo số lượng, thời điểm.
 
 [ẢNH: Đèn tròn chống cháy nổ HALEDCO HLEP1-80w | alt: Đèn LED chống cháy nổ 80W HALEDCO HLEP1-80w dạng tròn | tên file: haledco-hlep1-80w-den-tron-anh-san-pham.jpg]
 
@@ -55,9 +55,9 @@ Giá bán lẻ đề xuất khoảng 2,3-4,1 triệu đồng, cùng điều ki�
 
 ### 3. Potech OHBF8231-80: Ex d IIC T6, IP66, WF2
 
-Đây là đèn highbay chống cháy nổ 80W có góc chiếu 140 độ, treo từ trần cao vẫn phủ được vùng rộng bên dưới, dùng chip Nichia hoặc Cree. Dải điện áp 100-305 V cho phép dùng ở nơi lưới điện dao động mạnh, còn WF2 là cấp chống ăn mòn, cần cho khu có hơi hóa chất bám lên vỏ đèn.
+Đây là đèn highbay chống cháy nổ 80W có góc chiếu 140 độ, treo từ trần cao vẫn phủ được vùng rộng bên dưới. Mẫu này dùng chip Nichia hoặc Cree theo thông tin công bố của hãng. Dải điện áp 100-305 V cho phép dùng ở nơi lưới điện dao động mạnh, còn WF2 là cấp chống ăn mòn, cần cho khu có hơi hóa chất bám lên vỏ đèn.
 
-Thân đúc nhôm nặng 6,4 kg, vì vậy mẫu này đáng cân nhắc ở nhà máy hóa chất, trạm bơm trần cao hơn là phòng nhỏ lắp thấp.
+Thân đúc nhôm nặng 6,4 kg, nên chọn giá treo và kết cấu mái theo tải này, nhất là khi lắp ở trần cao.
 
 [ẢNH: Đèn highbay chống cháy nổ Potech OHBF8231-80 | alt: Đèn highbay chống cháy nổ 80W Potech OHBF8231-80 | tên file: potech-ohbf8231-80-highbay-anh-san-pham.jpg]
 
@@ -65,7 +65,7 @@ Thân đúc nhôm nặng 6,4 kg, vì vậy mẫu này đáng cân nhắc ở nh�
 
 Trong bốn mẫu, chỉ Paragon có nhãn cho cả khí (Ex db) lẫn bụi cháy (Ex tb). Mẫu này hợp kho bột, xưởng có bụi cháy hoặc khu vừa có hơi dung môi vừa có bụi. Hốc đèn tách hẳn khỏi hốc điện và hốc đấu dây, vỏ nhôm đúc sơn tĩnh điện. Ánh sáng 5500K, CRI trên 75.
 
-Thương hiệu EEW, do Paragon phân phối tại Việt Nam.
+Thương hiệu EEW, do Paragon phân phối tại Việt Nam. Nhãn Ex và các thông số trên theo thông tin công bố của hãng, nên đối chiếu hồ sơ chứng nhận khi đặt hàng.
 
 [ẢNH: Đèn highbay chống nổ Paragon BZD130-80 | alt: Đèn highbay chống nổ 80W Paragon BZD130-80 | tên file: paragon-bzd130-80-hibay-anh-san-pham.jpg]
 
@@ -110,7 +110,7 @@ Khi đặt hàng, bạn xin đủ ba loại giấy tờ theo đúng model nhận
 
 Giả định: kho hóa chất 10 x 15 m, diện tích 150 m², trần cao 6 m, độ rọi trung bình cần đạt 100 lux. Mức độ rọi thật tra theo TCVN 7114-1:2008 cho đúng loại việc trong kho. Hệ số sử dụng UF = 0,8. Hệ số duy trì MF = 0,6, vì hơi hóa chất và bụi bám lên mặt đèn làm quang thông giảm nhanh, thuộc nhóm bụi nhiều.
 
-Dùng công thức N = (E x S) / (Φ x UF x MF), với đèn 10.400 lm (ước tính):
+Dùng công thức N = (E x S) / (Φ x UF x MF), với đèn 10.400 lm (theo công bố của hãng), kết quả ước tính là:
 
 1. Tử số: 100 x 150 = 15.000.
 2. Mẫu số: 10.400 x 0,8 x 0,6 = 4.992.
@@ -133,17 +133,16 @@ Kho 150 m² cần 7 bộ ở độ rọi 200 lux, hoặc trần cao hơn 8 m, th
 - **Mua theo tên gọi "chống nổ":** báo giá ghi "chống nổ" chưa có nghĩa là đèn có nhãn Ex. Khi nhận hàng, đối chiếu nhãn in trên thân đèn với hồ sơ đi kèm; không có nhãn thì không lắp ở khu có khí hoặc hơi.
 - **Đấu nối sai khoang:** dây điện phải đi vào đúng đầu cáp chống nổ và khoang đấu nối, siết kín, không luồn qua lỗ khác.
 - **Tự mở khoang nguồn:** ngắt điện từ cầu dao trước, chỉ mở khi khu đã được xác nhận không có khí hơi, và giao thợ điện có chuyên môn về thiết bị chống nổ.
-- **Giá treo không đủ tải:** đèn chống nổ nặng hơn đèn nhà xưởng thường, như Potech OHBF8231-80 nặng 6,4 kg. Kiểm tra khả năng chịu tải của giá treo và kết cấu mái trước khi đặt hàng, đồng thời làm việc trên cao đúng quy định an toàn.
+- **Giá treo không đủ tải:** đèn chống nổ nặng hơn đèn nhà xưởng thường. Kiểm tra khả năng chịu tải của giá treo và kết cấu mái trước khi đặt hàng, đồng thời làm việc trên cao đúng quy định an toàn.
 
-Bốn lỗi đều bỏ qua cấu hình đã được chứng nhận của đèn, nên hồ sơ và hướng dẫn lắp của hãng là thứ cần đối chiếu trước khi thi công. Phần cuối tóm lại cách chọn theo từng trường hợp.
-
+Bốn lỗi đều bỏ qua cấu hình đã được chứng nhận của đèn, nên hồ sơ và hướng dẫn lắp của hãng là thứ cần đối chiếu trước khi thi công.
 ## Chọn đèn chống cháy nổ 80W theo từng trường hợp
 
 Chọn đèn LED chống cháy nổ 80W theo nhãn Ex của khu trước, rồi mới tới điện áp, kích thước và giá.
 
 - **Chọn Paragon BZD130-80** khi khu có bụi cháy như kho bột, bụi nhôm, vì chỉ mẫu này có nhãn cho bụi.
 - **Chọn Potech OHBF8231-80** khi trần cao, điện lưới dao động mạnh (100-305 V) hoặc khu có hơi hóa chất cần cấp WF2.
-- **Chọn HALEDCO HLEP1-80w** khi cần chiếu tập trung với Ra 85, **HLEP2-80** khi lưới điện sụt áp sâu (85-265 VAC); cả hai có giá bán lẻ đề xuất để tham khảo.
+- **Chọn HALEDCO HLEP1-80w** khi cần chiếu gom xuống vùng bên dưới với Ra 85, **HLEP2-80** khi lưới điện sụt áp sâu (85-265 VAC).
 - **Cân nhắc công suất lớn hơn** khi số bộ tính ra quá nhiều cho một khu, hoặc trần quá cao.
 - **Không cần đèn Ex** khi khu không có khí, hơi, bụi cháy; lúc đó [đèn LED nhà xưởng 80W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/) là phương án gọn hơn.
 
@@ -196,7 +195,7 @@ Không đặt ảnh ở H2 Bảng so sánh, H2 Các mẫu khác, H3 Lỗi hay g�
 **7. Chênh lệch giữa các nguồn:**
 - HALEDCO HLEP1-80w, HLEP2-80: trang ghi nhãn "Ex de II CT6 Gb" (khoảng trắng đặt lệch, có thể là IIC T6); bài giữ đúng chữ trang và đúng heading outline. Đề nghị người duyệt xác nhận với HALEDCO; nếu là "IIC T6" thì sửa heading outline, bảng và lưu lại outline.
 - HLEP1: bảng thông số ghi "Hợp kim nhôm", phần mô tả ghi "hợp kim thép": bài không nêu vật liệu vỏ HLEP1. Chứng nhận "ISO, IEC" của HALEDCO và của hãng bỏ qua (không nêu mã).
-- Paragon: hai dòng nhãn Ex khác nhau (T5 và T6) và hai dải điện áp trong cùng trang; bài ghi "T5/T6" ở heading, "T5" trong bảng, điện áp không nêu.
+- Paragon: hai dòng nhãn Ex khác nhau (T5 và T6) và hai dải điện áp trong cùng trang; bài ghi "T5/T6" ở heading và bảng, điện áp không nêu.
 - Giá HALEDCO là dải của cả trang model (tùy cấu hình linh kiện).
 - Bài cũ 3935 ghi Philips, Rạng Đông 80W "Exd IIC T6" kèm giá 1,5-1,75 triệu đồng: không đối chiếu được trang hãng ở lượt này nên bỏ.
 
