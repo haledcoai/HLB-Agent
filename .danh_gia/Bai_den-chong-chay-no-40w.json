@@ -1,13 +1,13 @@
 {
   "file": "Bai_den-chong-chay-no-40w.md",
-  "sha256": "031e0242e2be8f2e1281efcde30699c49c0fb383c55cec4b75ce0b80a8993f59",
-  "diem": 98,
-  "diem_cho_nguoi_dung": 0,
-  "diem_tinh": 98,
-  "loi_bat_buoc": 0,
+  "sha256": "80020b3f68b0491cf45f52a9059e0cda7c4e1b59abdb9ba61f4209cb889906a8",
+  "diem": 92,
+  "diem_cho_nguoi_dung": 1,
+  "diem_tinh": 93,
+  "loi_bat_buoc": 1,
   "nguong": 95,
-  "ket_luan": "DAT",
-  "vong": 2,
-  "che_do": "kiem-lai",
-  "thoi_gian": "2026-12-15T09:17:42+07:00"
+  "ket_luan": "CAN_SUA",
+  "vong": 1,
+  "che_do": "du",
+  "thoi_gian": "2026-12-15T14:25:56+07:00"
 }
