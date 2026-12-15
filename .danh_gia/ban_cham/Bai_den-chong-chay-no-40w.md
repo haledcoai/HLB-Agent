@@ -3,210 +3,220 @@
 | Trường | Nội dung |
 |---|---|
 | Focus keyword | đèn chống cháy nổ 40w |
-| SEO title | Đèn chống cháy nổ 40W: chọn loại nào, dùng cho khu vực nào |
-| Meta description | Đèn chống cháy nổ 40W: so sánh đèn tuýp 1,2 m và đèn tròn, khu nên lắp, cách đọc ký hiệu Ex, tính số bộ cho phòng 6 x 8 m. Xem hướng dẫn, nhận tư vấn. |
+| SEO title | Top 5 đèn chống cháy nổ 40W: so sánh thông số và cách chọn |
+| Meta description | Đèn chống cháy nổ 40W: so sánh 5 mẫu Rạng Đông, HALEDCO, Potech, Duhal, MPE về quang thông, IP, nhãn Ex và giá. Xem bảng so sánh và cách chọn theo khu lắp. |
 | Slug | den-chong-chay-no-40w |
 | Category | Tư vấn |
-| Tag | đèn chống cháy nổ, đèn tuýp chống cháy nổ, ký hiệu Ex, chiếu sáng kho hóa chất, đèn chống nổ 40W |
-| Excerpt | Hướng dẫn chọn đèn chống cháy nổ 40W theo dạng đèn, khu lắp, ký hiệu Ex và cách ước tính số bộ cho phòng nhỏ. |
+| Tag | đèn chống cháy nổ, đèn chống nổ 40W, đèn tuýp chống cháy nổ, nhãn Ex, chiếu sáng kho hóa chất |
+| Excerpt | So sánh 5 mẫu đèn chống cháy nổ 40W theo quang thông, cấp bảo vệ, nhãn Ex và giá, kèm cách chọn dạng đèn và tính số bộ cho phòng nhỏ. |
 
 # B. Nội dung bài viết
 
-# Đèn chống cháy nổ 40W: chọn loại nào, dùng cho khu vực nào
+# Top 5 đèn chống cháy nổ 40W đang lên Google và cách chọn
 
-Đèn chống cháy nổ 40W hợp phòng nhỏ, hành lang, trạm bơm, kho hóa chất trần thấp có khí, hơi hoặc bụi cháy. Có hai dạng: đèn thẳng 1,2 m cho dải dài, đèn tròn hoặc vuông nhỏ cho chiếu sáng điểm. Bài này giúp bạn chọn dạng đèn, đọc ký hiệu Ex và ước tính số bộ cho phòng nhỏ.
+Đèn chống cháy nổ 40W hợp khu lắp nhỏ có khí, hơi hoặc bụi dễ cháy như phòng pha sơn, kho hóa chất, trạm bơm. Có hai dạng: bộ tuýp 1,2 m và đèn tròn. Tên gọi "chống nổ" chưa đủ: đèn phải có nhãn Ex, ký hiệu thiết bị được chứng nhận dùng ở khu nguy hiểm. Bài so sánh 5 mẫu đèn led chống cháy nổ 40W theo quang thông, IP, nhãn Ex, giá và cách chọn.
 
-Trước khi mua, bạn cần kiểm tra bốn điểm:
+## Bảng so sánh nhanh 5 đèn chống cháy nổ 40W
 
-- **Ký hiệu Ex** khớp loại khí hoặc bụi và vùng nguy hiểm.
-- **Cấp nhiệt độ T** (nhiệt độ bề mặt tối đa) hợp với chất trong khu.
-- **Cấp IP và vật liệu vỏ** hợp môi trường.
-- **Giấy chứng nhận chống nổ** đúng model nhận về.
+Cấp bảo vệ IP cho biết đèn kín bụi và kín nước tới mức nào, còn nhãn Ex cho biết đèn được chứng nhận dùng ở loại khu nguy hiểm nào.
 
-## Đèn chống cháy nổ 40W thường có những dạng nào
+| Model | Dạng đèn | Quang thông | Cấp bảo vệ | Nhãn Ex |
+|---|---|---|---|---|
+| Rạng Đông CN01 1200/40W.PLUS | Bộ tuýp 1.320 mm | 4.000 lm | IP54 | - |
+| HALEDCO HLEP1-40w | Đèn tròn D260 x H140 mm | 5.200 lm | IP66 | Ex de IIC T6 Gb |
+| Potech OHBF8230-40 | Highbay Ø180 x 211 mm | 4.800 lm | IP66 | Ex d IIC T6 |
+| Duhal DCN0402 | 2 tuýp T8, 1.370 mm | 4.000 lm | - | - |
+| MPE LE-120T | Bộ tuýp 1.200 mm | 4.000 lm | - | - |
 
-Khái niệm chung đã có bài riêng về [đèn chống cháy nổ là gì](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-la-gi/), nên ở đây chúng tôi chỉ nói về mức 40W. Theo các trang bán hàng trong kết quả tìm kiếm, mức công suất này chủ yếu có hai dạng, khác nhau ở cách phân bố ánh sáng và chỗ lắp.
+Về đèn chống cháy nổ 40W giá, các mẫu có niêm yết giá lẻ đề xuất nằm trong khoảng 1,3-2,8 triệu đồng. Đây là giá tham khảo tháng 12/2026, thay đổi theo số lượng và thời điểm. Từng mẫu được phân tích ở phần dưới.
 
-### Đèn thẳng 1,2 m kiểu tuýp: chiếu sáng dải dài, hợp hành lang, dãy kệ, phòng kỹ thuật
+## Top 5 đèn chống cháy nổ 40W đang lên Google
 
-Đây là dạng nhiều người tìm với cụm "bộ đèn chống nổ 40W 1m2" hay "đèn tuýp chống cháy nổ 40W". Bộ đèn dài khoảng 1,2 m, treo hoặc bắt sát trần, ánh sáng trải theo chiều dài. Dạng này hợp hành lang, dãy kệ hóa chất và phòng kỹ thuật, nơi cần ánh sáng trải đều theo một hướng.
+Năm mẫu đèn LED chống cháy nổ 40W dưới đây thuộc hai dạng: bộ tuýp dài và đèn tròn hoặc highbay.
 
-Cần phân biệt với đèn tuýp LED thường lắp vào máng chống nổ. Với đèn chống nổ, cả vỏ, đầu nối dây và nguồn đã được thiết kế thành một bộ, nên bạn không thay ruột đèn như tuýp thông thường. Các dòng tuýp công suất khác được so ở bài [đèn tuýp LED chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-tuyp-led-chong-chay-no/).
+### 1. Rạng Đông CN01 1200/40W.PLUS: IP54, 4.000 lm
 
-[ẢNH: Bộ đèn chống cháy nổ 40W dài 1,2 m lắp dọc hành lang kho hóa chất (ảnh minh họa) | alt: Bộ đèn chống cháy nổ 40W dài 1,2 m lắp dọc hành lang kho hóa chất | tên file: bo-den-chong-no-40w-1m2-lap-hanh-lang-kho-hoa-chat.jpg]
+Thân bộ đèn dài 1.320 mm, hơn tuýp 1,2 m khoảng 12 cm, nên cần đo giá treo trước khi đặt hàng. Thị trường gọi đây là bộ đèn chống nổ 1.2m 40W, nhưng mẫu không có nhãn Ex. Với khu có khí hoặc hơi cháy, bạn cần xin hãng hồ sơ chứng nhận trước khi lắp.
 
-### Đèn tròn hoặc vuông nhỏ treo trần, gắn tường: chiếu sáng điểm, hợp phòng nhỏ, khu bồn bể
+Rạng Đông bảo hành 3 năm, giá bán lẻ đề xuất khoảng 2,5 triệu đồng.
 
-Dạng này gọn hơn, chiếu sáng một vùng quanh đèn. Bạn có thể treo trần hoặc bắt tường ở khu bồn bể, phòng ắc quy, buồng bơm. Nhờ gọn, đèn tròn dễ bố trí ở chỗ có ống và van chắn ánh sáng, nơi bộ đèn dài khó lắp.
+[ẢNH: Bộ đèn chống nổ Rạng Đông CN01 1200/40W.PLUS dạng tuýp dài | alt: Bộ đèn chống nổ 1.2m 40W Rạng Đông CN01 1200/40W.PLUS | tên file: rang-dong-cn01-1200-40w-plus-bo-tuyp-dai.jpg]
 
-Giới hạn là ánh sáng tập trung quanh một điểm. Hành lang dài mà dùng đèn tròn thì phải đặt dày để không có đoạn tối, lúc đó dạng thẳng 1,2 m thường gọn hơn. Hai dạng đã rõ, còn câu hỏi tiếp theo là khu nào trong nhà máy thực sự cần đến 40W.
+### 2. HALEDCO HLEP1-40w: Ex de IIC T6 Gb, IP66
 
-[ẢNH: Đèn chống cháy nổ 40W dạng tròn treo trần phòng bơm nhỏ (ảnh minh họa) | alt: Đèn chống cháy nổ 40W dạng tròn treo trần phòng bơm nhỏ | tên file: den-tron-chong-no-40w-treo-tran-phong-bom-nho.jpg]
+Mẫu này vừa có nhãn Ex vừa cho 5.200 lm, mức cao nhất trong bảng, từ một đèn tròn nhỏ gọn, nên cùng một phòng cần ít bộ hơn các mẫu 4.000 lm. Điện áp vào 165-265 VAC khá rộng, hợp khu lưới điện kém ổn định. Chỉ số hoàn màu Ra trên 70 đủ cho trạm bơm, kho chứa; khu cần phân biệt màu nên hỏi thêm phương án Ra cao hơn.
 
-## Đèn chống cháy nổ 40W dùng cho khu nào trong nhà máy
+HALEDCO là một trong các thương hiệu HLB phân phối. Hãng bảo hành 2 năm, giá bán lẻ đề xuất khoảng 1,3-2,3 triệu đồng.
 
-Khu lắp đèn chống nổ do phân loại vùng nguy hiểm quyết định, không do công suất. Vùng nguy hiểm là cách chia khu theo mức thường xuyên xuất hiện khí, hơi hoặc bụi cháy. Việc phân loại này thuộc về đơn vị thiết kế hoặc cán bộ an toàn của nhà máy, HLB không phân loại thay bạn.
+[ẢNH: Đèn tròn chống cháy nổ HALEDCO HLEP1-40w nhìn nghiêng | alt: Đèn led chống cháy nổ 40W HALEDCO HLEP1-40w dạng tròn | tên file: haledco-hlep1-40w-den-tron-nhin-nghieng.jpg]
 
-### Khu phù hợp: phòng sơn nhỏ, kho hóa chất nhỏ, phòng ắc quy, trạm bơm, hành lang có hơi dung môi
+### 3. Potech OHBF8230-40: Ex d IIC T6, IP66
 
-Với các khu nhỏ dưới vài chục mét vuông, trần thấp, 40W thường là mức vừa đủ về độ sáng (kinh nghiệm phổ biến, cần tính lại theo mặt bằng). Các khu hay gặp gồm:
+Đây là đèn highbay chống cháy nổ 40W nặng 2,8 kg, góc chiếu 140 độ, nên treo từ trần cao hơn và vẫn phủ được vùng rộng bên dưới. Chip Cree hoặc Nichia, dải nhiệt độ môi trường từ -30 đến +50 độ C phù hợp khu có biên độ nhiệt lớn. Điện áp vào 100-305 V cho phép dùng ở nơi điện áp dao động mạnh.
 
-- **Phòng sơn, pha sơn nhỏ:** diện tích vài chục mét vuông, hơi dung môi bay lên khi mở thùng.
-- **Kho hóa chất nhỏ:** trần thấp, có kệ, cần ánh sáng đủ đọc nhãn.
-- **Phòng ắc quy:** có khí hydro thoát ra khi sạc.
-- **Trạm bơm:** nơi có hơi dầu hoặc dung môi.
-- **Hành lang khu sản xuất có hơi dung môi:** cần ánh sáng dải dài, hợp dạng thẳng 1,2 m.
+Mẫu này nặng hơn đèn tròn HALEDCO, nên kiểm tra khả năng chịu tải của giá treo.
 
-Khu không có khí, hơi hay bụi cháy thì không cần đèn chống nổ, và bạn nên xem [đèn LED nhà xưởng 50W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/) cho các khu đó. Biết khu nào hợp, bạn cũng cần biết khi nào mức 40W bắt đầu thiếu sáng.
+[ẢNH: Đèn highbay chống cháy nổ Potech OHBF8230-40 nhìn từ phía trước | alt: Đèn highbay chống cháy nổ 40W Potech OHBF8230-40 | tên file: potech-ohbf8230-40-highbay-nhin-truoc.jpg]
 
-[ẢNH: Phòng pha sơn nhỏ lắp đèn chống cháy nổ 40W trên trần thấp (ảnh minh họa) | alt: Phòng pha sơn nhỏ lắp đèn chống cháy nổ 40W trên trần thấp | tên file: phong-pha-son-nho-lap-den-chong-no-40w-tran-thap.jpg]
+### 4. Duhal DCN0402: 2 tuýp T8, 1370 mm
 
-### Khi nào 40W không đủ: trần cao, diện tích lớn, cần chuyển sang highbay chống cháy nổ 50W trở lên
+Duhal DCN0402 dùng hai bóng tuýp T8 dài 1,2 m trong thân rộng 230 mm, cho 4.000 lm. Chỉ số hoàn màu CRI 83, nhỉnh hơn mức Ra trên 70 của đèn tròn HALEDCO. Mẫu này chỉ dùng trong nhà, không có nhãn Ex hay cấp IP. Hợp với hành lang, phòng kỹ thuật khô cần bộ đèn chống nổ 1.2m 40W dạng tuýp đôi, và khi đã xác nhận được hồ sơ chứng nhận.
 
-Đèn 40W treo cao thì ánh sáng loãng khi xuống tới sàn, độ rọi tụt rõ. Theo kinh nghiệm phổ biến, trần khoảng 2,5-4 m hợp 40W; từ 5 m trở lên hoặc kho rộng thì cân nhắc công suất lớn hơn, đây không phải quy định. Cùng một kho, dùng nhiều đèn 40W sẽ tăng số điểm đấu nối và số mối nối trong khu nguy hiểm.
+[ẢNH: Bộ đèn chống nổ Duhal DCN0402 dạng hai tuýp | alt: Bộ đèn chống nổ 1.2m 40W Duhal DCN0402 hai tuýp T8 | tên file: duhal-dcn0402-bo-den-hai-tuyp-t8.jpg]
 
-Với trần cao, bạn xem bài [đèn LED highbay chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-chong-chay-no/) để chọn từ 50W trở lên. Vậy một phòng nhỏ cần mấy bộ 40W, ví dụ ngay sau đây trả lời.
+### 5. MPE LE-120T: 1,2 m, 4.000 lm
 
-[ẢNH: So sánh vùng sáng đèn 40W treo cao 3 m và 6 m trên sàn kho (ảnh minh họa) | alt: So sánh vùng sáng đèn chống cháy nổ 40W treo cao 3 m và 6 m trên sàn kho | tên file: so-sanh-vung-sang-den-chong-no-40w-treo-3m-va-6m.jpg]
+Thân chỉ rộng 90 mm, cao 75 mm, là mẫu gọn nhất trong năm mẫu, nên lắp được ở dãy kệ hoặc hành lang hẹp. Driver tích hợp, hệ số công suất PF trên 0,9, môi trường dùng là trong nhà. Cũng như Rạng Đông và Duhal, mẫu này không có nhãn Ex. Bộ đèn chống nổ 1.2m 40W này chỉ nên dùng ở khu đã xác nhận không thuộc vùng nguy hiểm.
 
-### Ví dụ tính số đèn cho phòng 6 x 8 m
+MPE bảo hành 2 năm, giá bán lẻ đề xuất khoảng 2,8 triệu đồng.
 
-Đây là ước tính để bạn hình dung, không thay cho tính bằng phần mềm. Giả định:
+[ẢNH: Bộ đèn chống nổ MPE LE-120T dạng tuýp thân gọn | alt: Bộ đèn chống nổ 1.2m 40W MPE LE-120T thân gọn | tên file: mpe-le-120t-bo-den-tuyp-than-gon.jpg]
 
-- Phòng pha sơn 6 x 8 m, diện tích 48 m², trần cao khoảng 3 m.
-- Độ rọi trung bình giả định 100 lux (lux là đơn vị đo mức sáng trên mặt sàn; mức thực tế bạn tra theo tiêu chuẩn của khu).
-- Quang thông (tổng ánh sáng đèn phát ra, đơn vị lm) một đèn 40W: ước tính 4.000 lm, tương ứng hiệu suất phát quang 100 lm/W (lượng ánh sáng phát ra trên mỗi W điện). Chúng tôi chọn mức thận trọng, vì một số model 40W trên trang hãng công bố khoảng 120 lm/W; model thật có quang thông khác thì thay vào công thức.
-- Hệ số sử dụng UF = 0,8 (phần ánh sáng thực sự tới mặt sàn).
-- Hệ số duy trì MF = 0,6 (độ sáng còn lại khi đèn và kính bám bụi dần). Chọn 0,6 vì phòng sơn thuộc nhóm bụi nhiều (hơi sơn, dung môi bám lên kính) theo bảng MF của HLB.
+Năm mẫu cho thấy rõ khác biệt giữa mẫu có nhãn Ex và mẫu chỉ mang tên chống nổ, nhưng ngoài năm mẫu này còn nhiều loại khác hay xuất hiện trong báo giá.
 
-Cách tính theo công thức N = (E x S) / (Φ x UF x MF):
+## Mẫu đèn chống cháy nổ 40W khác đã gặp nhưng chưa đưa vào danh sách
+
+Một số loại 40W khác thường do đại lý chào, không kèm tên hãng sản xuất: bộ 2 x 20W ghi Exd II BT, đèn tròn BAT95G-40, đèn bulb E27 có dải công suất. Chúng tôi không đưa vào bảng vì không đối chiếu được thông số với hãng. Nếu nhận báo giá loại này, bạn so từng mục theo phần chọn đèn bên dưới.
+
+Phần tiếp theo hướng dẫn chọn dạng đèn, đọc nhãn và tính số bộ.
+
+## Chọn đèn chống cháy nổ 40W theo khu lắp và nhu cầu
+
+### Chọn dạng đèn theo khu lắp
+
+Bộ tuýp 1,2 m trải ánh sáng theo chiều dài, hợp hành lang, dãy kệ và phòng kỹ thuật. Đèn tròn hoặc highbay chiếu tập trung xuống vùng bên dưới, hợp trần cao hơn, trạm bơm và khu bồn. Dòng tuýp công suất khác được so ở bài [đèn tuýp LED chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-tuyp-led-chong-chay-no/).
+
+[ẢNH: Bộ đèn dạng tuýp dài có lồng bảo vệ, hai đầu có hộp nối | alt: Bộ đèn tuýp dài có lồng bảo vệ dùng cho hành lang và dãy kệ, dạng bộ đèn chống nổ 40W | tên file: bo-den-tuyp-dai-long-bao-ve-hai-dau-hop-noi.jpg]
+
+[ẢNH: Đèn tròn thân vàng có tay treo và đầu cáp ở thân | alt: Đèn tròn thân vàng có tay treo, dạng đèn chống nổ 40W cho trần cao | tên file: den-tron-than-vang-tay-treo-dau-cap.jpg]
+
+Hãng chip LED cũng ảnh hưởng tới giá và độ bền. Cree, Nichia, Osram, Bridgelux là các hãng chip có tên tuổi, thường đắt hơn chip phổ thông như Epistar nhưng giữ quang thông ổn định hơn khi chạy liên tục trong thân kín.
+
+### Đọc nhãn Ex, IP và hồ sơ chứng nhận
+
+Lấy nhãn Ex d IIC T6 làm ví dụ.
+
+- **Ex:** thiết bị dùng được trong khí quyển nổ.
+- **d, e:** "d" là vỏ chịu nổ, "e" là tăng cường an toàn, còn "de" là kết hợp cả hai kiểu.
+- **IIC:** nhóm khí khắt khe nhất, gồm cả hydro và acetylene.
+- **T6:** cấp nhiệt độ bề mặt thấp nhất trong thang T1-T6, nghĩa là thân đèn nóng ít nhất.
+- **Gb:** cho phép dùng ở Zone 1 và Zone 2, tức khu có thể xuất hiện khí cháy khi vận hành bình thường hoặc hiếm khi.
+
+Chi tiết khái niệm ở bài [đèn chống cháy nổ là gì](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-la-gi/), nội dung các bộ tiêu chuẩn ở bài [tiêu chuẩn đèn chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/tieu-chuan-den-chong-chay-no/).
+
+Cấp IP không thay được nhãn Ex. IP66 chỉ cho biết đèn kín bụi và chịu tia nước mạnh, không cho biết đèn có chịu được nổ bên trong hay không làm cháy khí bên ngoài.
+
+[ẢNH: Nhãn thông số có ký hiệu Ex trên thân đèn chống nổ | alt: Nhãn có ký hiệu Ex trên thân đèn chống nổ 40W | tên file: nhan-thong-so-ky-hieu-ex-tren-than-den.jpg]
+
+Khi đặt hàng, bạn xin đủ ba loại giấy tờ theo đúng model nhận về: chứng nhận chống nổ, CO (chứng nhận xuất xứ) và CQ (chứng nhận chất lượng của lô hàng).
+
+### Ví dụ tính số bộ cho phòng 6 x 8 m
+
+Giả định: phòng pha sơn 6 x 8 m, diện tích 48 m², độ rọi trung bình cần đạt 100 lux. Mức độ rọi thật tra theo TCVN 7114-1:2008 cho đúng loại việc trong phòng. Hệ số sử dụng UF = 0,8. Hệ số duy trì MF = 0,6, vì hơi sơn và dung môi bám lên kính làm quang thông giảm nhanh, thuộc nhóm bụi nhiều.
+
+Dùng công thức N = (E x S) / (Φ x UF x MF), với đèn 4.000 lm:
 
 1. Tử số: 100 x 48 = 4.800.
 2. Mẫu số: 4.000 x 0,8 x 0,6 = 1.920.
-3. N = 4.800 / 1.920 = 2,5, làm tròn lên thành **3 đèn**.
-4. Tổng công suất 3 x 40W = 120W, tương đương 2,5 W/m².
+3. N = 4.800 / 1.920 = 2,5, làm tròn lên thành **3 bộ**, tổng công suất 120W.
 
-Tăng độ rọi giả định thì số đèn tăng theo:
+Với đèn 5.200 lm, mẫu số là 2.496, N = 1,92, làm tròn lên thành **2 bộ**. Độ rọi cao hơn thì số bộ tăng theo:
 
-| Độ rọi giả định | Số đèn 40W | Tổng công suất |
+| Độ rọi giả định | Đèn 4.000 lm | Đèn 5.200 lm |
 |---|---|---|
-| 100 lux | 3 | 120W |
-| 150 lux | 4 | 160W |
-| 200 lux | 5 | 200W |
+| 100 lux | 3 bộ | 2 bộ |
+| 150 lux | 4 bộ | 3 bộ |
+| 200 lux | 5 bộ | 4 bộ |
 
-Ba đèn thẳng 1,2 m đặt song song dọc phòng cho ánh sáng trải đều hơn ba đèn tròn rải rác. Số đèn trên chỉ để ước lượng ban đầu. Số lượng và vị trí chính xác cần mô phỏng bằng phần mềm như DIALux theo mặt bằng thực tế, có máy, kệ và vùng nguy hiểm.
+[ẢNH: Sơ đồ bố trí 3 bộ đèn tuýp song song trong phòng 6 x 8 m | alt: Sơ đồ bố trí 3 bộ đèn chống nổ 40W trong phòng 6 x 8 m | tên file: so-do-3-bo-tuyp-song-song-phong-6x8m.jpg]
 
-[ẢNH: Sơ đồ bố trí 3 đèn 40W dạng thẳng song song trong phòng 6 x 8 m (ảnh minh họa) | alt: Sơ đồ bố trí 3 đèn chống cháy nổ 40W dạng thẳng song song trong phòng 6 x 8 m | tên file: so-do-bo-tri-3-den-chong-no-40w-phong-6x8m.jpg]
+Cần 5 bộ trở lên cho một phòng 48 m², hoặc trần cao hơn, thì nên xem đèn công suất lớn hơn, như nhóm [đèn LED highbay chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-chong-chay-no/). Kết quả chỉ để ước tính; số lượng và vị trí chính xác cần mô phỏng bằng DIALux theo mặt bằng thực tế, có máy, kệ và ranh giới vùng nguy hiểm.
 
-Tính được số bộ rồi, bạn cần biết cách đọc nhãn để chọn đúng loại đèn.
+### Lỗi hay gặp khi mua và lắp
 
-## Cách chọn đèn chống cháy nổ 40W đúng chuẩn
+- **Mua theo tên gọi:** báo giá ghi "đèn chống nổ" chưa đủ làm căn cứ; khi nhận hàng, đối chiếu nhãn Ex in trên thân đèn với hồ sơ đi kèm.
+- **Thay bóng tùy tiện:** bộ tuýp chỉ thay đúng loại bóng hãng quy định, vì chụp chống nổ được chứng nhận cùng cấu hình ban đầu.
+- **Đấu nối sai khoang:** dây điện phải đi vào đúng đầu cáp chống nổ và khoang đấu nối, siết kín, không luồn qua lỗ khác.
+- **Tự mở khoang nguồn:** ngắt điện từ cầu dao trước, chỉ mở khi khu đã được xác nhận không có khí hơi, và giao thợ điện có chuyên môn về thiết bị chống nổ.
 
-### Đọc ký hiệu Ex trên nhãn: kiểu bảo vệ, nhóm khí, cấp nhiệt độ, vùng sử dụng
+[ẢNH: Đầu cáp đồng trên thân đèn chống nổ nhìn gần | alt: Đầu cáp đồng trên thân đèn chống nổ 40W nhìn gần | tên file: dau-cap-dong-tren-than-den-chong-no.jpg]
 
-Ký hiệu Ex trên nhãn nói đèn được phép dùng ở đâu. Theo bộ tiêu chuẩn IEC 60079 về khí quyển nổ, một nhãn thường có dạng Ex d IIB T4 hoặc Ex e IIC T6. Cách đọc từng phần:
-
-- **Ex:** thiết bị dùng được trong khí quyển nổ.
-- **d hoặc e:** kiểu bảo vệ. "d" là vỏ chịu nổ (IEC 60079-1), "e" là tăng cường an toàn (IEC 60079-7). Có model kết hợp cả hai.
-- **IIA, IIB, IIC:** nhóm khí, mức nguy hiểm tăng dần. Đèn IIC dùng được cho cả IIA và IIB, ngược lại thì không.
-- **T1 đến T6:** cấp nhiệt độ bề mặt tối đa, phải thấp hơn nhiệt độ tự cháy của chất trong khu. T4 là 135°C, T6 là 85°C.
-- **Vùng sử dụng:** đèn phải hợp cấp vùng nguy hiểm mà thiết kế khu quy định. Với khí, hơi cháy, vùng chia theo Zone 0, 1, 2 (IEC 60079-10-1). Bụi cháy dùng nhãn riêng, có dạng Ex t.
-
-Bạn nên hỏi bộ phận an toàn nhiệt độ tự cháy và nhóm khí của hóa chất, rồi đối chiếu nhãn. Phần tiêu chuẩn chi tiết nằm ở bài [tiêu chuẩn đèn chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/tieu-chuan-den-chong-chay-no/).
-
-[ẢNH: Nhãn đèn chống cháy nổ 40W có ký hiệu Ex được chú thích từng phần (ảnh minh họa) | alt: Nhãn đèn chống cháy nổ 40W có ký hiệu Ex được chú thích từng phần | tên file: nhan-den-chong-no-40w-ky-hieu-ex-chu-thich-tung-phan.jpg]
-
-### Chỉ số IP và vật liệu vỏ theo môi trường
-
-Cấp bảo vệ IP gồm hai chữ số: số đầu chống bụi, số sau chống nước. IP66 là kín bụi và chịu tia nước mạnh. Đèn ở khu rửa sàn, ẩm hoặc nhiều bụi nên có IP66 trở lên.
-
-Vỏ đèn thường là hợp kim nhôm, thép hoặc inox, và vật liệu cần hợp môi trường. Phòng ắc quy hay kho có hơi axit nên hỏi lớp sơn hoặc vật liệu chịu ăn mòn của model. Kính hoặc nắp che phải đúng như chứng nhận của model, nên hỏi hãng loại kính, độ dày và tình trạng gioăng. Gioăng giữa kính và thân đèn phải còn nguyên để bụi và hơi ẩm không lọt vào.
-
-[ẢNH: Chi tiết vỏ, kính và gioăng của bộ đèn chống cháy nổ 40W (ảnh minh họa) | alt: Chi tiết vỏ, kính và gioăng của bộ đèn chống cháy nổ 40W | tên file: chi-tiet-vo-kinh-gioang-bo-den-chong-no-40w.jpg]
-
-### Quang thông, nhiệt độ màu và góc chiếu cho khu làm việc
-
-Quang thông (lm) cho biết đèn sáng bao nhiêu, nên bạn so quang thông công bố của từng model, không so công suất. Hai đèn cùng 40W có thể chênh nhau đáng kể.
-
-Nhiệt độ màu 4000-6500K hay dùng ở kho vì đọc nhãn và chữ rõ. Khu pha sơn cần nhìn đúng màu nên hỏi thêm chỉ số hoàn màu (Ra, thang tới 100) của model. Về góc chiếu, treo thấp dùng góc rộng để phủ đều, treo cao dùng góc hẹp. Đây là kinh nghiệm phổ biến, không phải tiêu chuẩn.
-
-[ẢNH: Hai góc chiếu của đèn chống cháy nổ 40W trong phòng trần thấp (ảnh minh họa) | alt: Hai góc chiếu của đèn chống cháy nổ 40W trong phòng trần thấp | tên file: hai-goc-chieu-den-chong-no-40w-phong-tran-thap.jpg]
-
-### Giấy tờ cần có: chứng nhận chống nổ, CO, CQ, kiểm định
-
-Ký hiệu Ex in trên nhãn chưa đủ, mức chống nổ phải có giấy chứng nhận đi kèm. Bạn nên yêu cầu:
-
-- **Chứng nhận chống nổ** của đúng model, ghi khớp ký hiệu Ex trên nhãn.
-- **CO** (chứng nhận xuất xứ) và **CQ** (chứng nhận chất lượng) của lô hàng.
-- **Kết quả kiểm định hoặc thử nghiệm** nếu dự án hoặc cơ quan an toàn yêu cầu.
-
-Giấy tờ phải khớp mã model và số seri của đèn nhận về. Đèn thiếu giấy thì không đưa vào khu nguy hiểm, kể cả khi giá thấp. Có đủ giấy tờ rồi, phần dưới nêu các lỗi hay làm mất mức chống nổ khi mua và lắp.
-
-[ẢNH: Bộ giấy chứng nhận chống nổ, CO, CQ đi kèm lô đèn 40W (ảnh minh họa) | alt: Bộ giấy chứng nhận chống nổ, CO, CQ đi kèm lô đèn chống cháy nổ 40W | tên file: bo-giay-to-chung-nhan-chong-no-co-cq-lo-den-40w.jpg]
-
-## Lỗi hay gặp khi mua và lắp đèn chống cháy nổ 40W
-
-Các lỗi dưới đây thường làm bộ đèn mất mức chống nổ dù công suất đúng:
-
-- **Chọn đèn kín nước tưởng là chống nổ.** IP chỉ nói về bụi và nước, không thay cho chứng nhận chống nổ.
-- **Sai cấp nhiệt độ.** Chọn đèn T4 cho khu có chất tự cháy dưới 135°C.
-- **Đấu nối hở ngoài hộp.** Mối nối dây phải nằm trong hộp đấu nối đúng loại, kín, không để trần.
-- **Dùng ốc và ống luồn dây không đạt chuẩn.** Đầu vào dây phải là loại chống nổ phù hợp, lắp kín, không để hở gioăng.
-- **Mở đèn khi còn điện trong khu nguy hiểm.** Bạn phải ngắt nguồn, treo biển cảnh báo và chờ theo hướng dẫn của hãng trước khi mở nắp.
-
-Lưu ý an toàn: việc đấu nối và bảo trì nên do thợ điện có kinh nghiệm khu nguy hiểm làm. Khi lắp trên cao, bạn cần giàn giáo hoặc xe nâng người và dây an toàn, không đứng trên thang dựa tạm. Phần cuối tổng hợp cách chọn dạng đèn theo từng trường hợp.
-
-[ẢNH: Đầu cáp vào bộ đèn chống cháy nổ 40W nhìn gần (ảnh minh họa) | alt: Đầu cáp vào bộ đèn chống cháy nổ 40W nhìn gần | tên file: dau-cap-chong-no-lap-dung-lap-sai-den-40w.jpg]
+Biết các lỗi này rồi, bạn có thể ghép tất cả thành lựa chọn theo từng khu.
 
 ## Chọn đèn chống cháy nổ 40W theo từng trường hợp
 
-Đèn chống cháy nổ 40W hợp nhất với phòng nhỏ trần thấp và hành lang ngắn. Phòng pha sơn, phòng ắc quy, buồng bơm hợp đèn tròn hoặc vuông nhỏ treo trần hay gắn tường. Hành lang dài, dãy kệ hóa chất hợp bộ đèn thẳng 1,2 m vì ánh sáng trải đều theo chiều dài.
+Tóm lại, hãy chọn theo nhãn Ex trước rồi mới tới dạng đèn và giá. Đèn chống cháy nổ 40W chỉ phục vụ được khu nhỏ, phần lớn nhu cầu đều xoay quanh việc nhãn Ex đã đủ hay chưa.
 
-Trần từ khoảng 5 m hoặc kho rộng thì chuyển sang công suất lớn hơn. Dù chọn dạng nào, bạn đối chiếu đủ bốn điểm đã nêu ở phần cách chọn trước khi đặt hàng.
+- **Chọn mẫu có nhãn Ex (HALEDCO HLEP1-40w, Potech OHBF8230-40)** khi khu lắp thuộc Zone 1 hoặc Zone 2, hoặc khi hồ sơ dự án yêu cầu thiết bị chống nổ.
+- **Chọn bộ tuýp 1,2 m (Rạng Đông, Duhal, MPE)** khi khu là hành lang, phòng ắc quy, dãy kệ cần ánh sáng trải dài, và đã có xác nhận hồ sơ chứng nhận cho từng model hoặc khu không thuộc vùng nguy hiểm.
+- **Chọn dạng tròn, highbay** khi trần cao hơn, cần chiếu điểm vùng bơm, bồn; chọn mẫu 5.200 lm khi muốn ít bộ hơn.
+- **Cân nhắc công suất lớn hơn** khi phòng rộng hoặc cần trên 5 bộ cho một khu.
+- **Không cần đèn Ex** khi khu không có khí, hơi, bụi cháy; lúc đó đèn LED nhà xưởng thường như [đèn LED nhà xưởng 50W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/) là phương án gọn hơn.
 
-Bạn gửi cho HLB loại khu vực, kích thước phòng và chiều cao lắp qua Zalo 0967569588, chúng tôi sẽ gợi ý dạng đèn, số lượng và cách bố trí.
+Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp, chúng tôi gợi ý dạng đèn, số lượng và cách bố trí. Liên hệ HLB qua hotline 0967569588 để được tư vấn đèn chống cháy nổ 40W phù hợp khu của bạn.
 
 ## Câu hỏi thường gặp (FAQ)
 
-### Đèn chống cháy nổ 40W thay được đèn huỳnh quang chống nổ 2 x 36W không?
+### Đèn chống cháy nổ 40W thay được huỳnh quang chống nổ 2 x 36W không?
 
-Có, nhưng không quy đổi chỉ bằng công suất. Bạn so quang thông công bố của bộ LED với bộ huỳnh quang cũ, rồi tính lại số bộ theo độ rọi cần đạt. Bộ mới phải có ký hiệu Ex và cấp T hợp khu, đồng thời đúng kiểu lắp của vị trí cũ. Mỗi model có hiệu suất phát quang và góc chiếu khác nhau.
+Có, khi thay nguyên bộ đèn LED có nhãn Ex phù hợp vùng nguy hiểm của khu. Đừng so 40W với 72W, hãy so quang thông: lấy quang thông bộ huỳnh quang đang dùng, đối chiếu với mẫu 40W, rồi tính lại số bộ theo công thức ở phần ví dụ. Bộ cũ đã xuống cấp thường sáng kém hơn thông số ban đầu.
 
-### Đèn 40W chống cháy nổ tiêu thụ bao nhiêu điện mỗi tháng?
+### Đèn chống cháy nổ 40W chạy 10 giờ mỗi ngày tốn bao nhiêu điện một tháng?
 
-Một đèn 40W bật 12 giờ mỗi ngày, 30 ngày dùng 0,04 kW x 12 x 30 = 14,4 kWh. Với đơn giá giả định 2.000 đồng/kWh, tiền điện khoảng 28.800 đồng mỗi đèn (ước tính, chỉ để tham khảo). Đơn giá thực tế theo hợp đồng điện của xưởng, bạn thay số của mình vào công thức này.
+Khoảng 12 kWh một bộ: 40W x 10 giờ x 30 ngày = 12.000 Wh. Giả định giá điện 2.000 đồng/kWh, tiền điện khoảng 24.000 đồng mỗi bộ mỗi tháng. Bạn thay giá điện theo hợp đồng của xưởng; công suất thực của từng model có thể chênh nhẹ so với 40W ghi trên nhãn.
 
-### Phòng ắc quy cần chọn đèn chống cháy nổ 40W nhóm khí nào?
+### Đèn chống cháy nổ 40W IP54 lắp ngoài trời hoặc nơi rửa bằng vòi được không?
 
-Hydro thuộc nhóm IIC, nên nhãn đèn cho phòng ắc quy cần có IIC, không dừng ở IIA hoặc IIB. Nhóm khí và vùng nguy hiểm vẫn do đơn vị thiết kế của nhà máy xác nhận trước khi bạn đặt hàng.
+Không. IP54 chịu nước bắn tóe, không chịu tia nước. Ngoài trời hoặc khu rửa bằng vòi cần IP65-IP66. Trong năm mẫu ở bảng, HALEDCO HLEP1-40w và Potech OHBF8230-40 đạt IP66, còn Rạng Đông CN01 1200/40W.PLUS chỉ IP54.
 
 # C. Ghi chú cho người duyệt
 
-**1. Placeholder còn lại ở phần B:** không có. Quang thông 4.000 lm trong ví dụ là giá trị ước tính (100 lm/W), ghi rõ trong bài. Cách đọc ký hiệu Ex, nhóm khí, cấp T viết từ kiến thức chung của ngành (IEC 60079), nên người có chuyên môn chống nổ đọc lại một lượt. Phần IEC nêu trong bài (60079-1 cho "d", 60079-7 cho "e", 60079-10-1 cho phân vùng Zone 0/1/2) lấy từ tieu_chuan_da_kiem.csv (kiểm 07/12/2026); bài viết không kèm năm, không nêu mã TCVN.
+**2. Nguồn đã dùng** (truy cập 14-15/12/2026; mọi thông số, giá viết trong bài lấy từ các trang này, bài không đặt link ngoài):
+- Rạng Đông CN01 1200/40W.PLUS: https://www.rangdong.com.vn/bo-den-led-chong-no-pr1928.html (40W, 4.000 lm, IP54, 1.320 mm, bảo hành 3 năm, giá bán lẻ đề xuất 2.461.000 đồng).
+- HALEDCO HLEP1-40w: https://haledco.com/den-led/den-led-chong-chay-no/hlep1-40w.html (5.200 lm, IP66, Ex de, Zone 1 và 2, D260 x H140, 165-265 VAC, Ra trên 70, bảo hành 2 năm, giá lẻ đề xuất 1.283.288-2.333.250 đồng). Chỉ là nguồn tra cứu, bài không nhắc tên website.
+- Potech OHBF8230-40: https://potech.com.vn/san-pham/den-led-chong-chay-no-40w/ (4.800 lm, Ex d IIC T6, IP66, Ø180 x 211 mm, 2,8 kg, chip Cree hoặc Nichia, -30 đến +50 độ C, 100-305 V, góc chiếu 140). Trang niêm yết giá 100 đồng (placeholder) nên bài không nêu giá.
+- Duhal DCN0402: https://duhal.com.vn/den-led-chong-no-40w-dcn0402 (2 tuýp T8 1,2 m, 1370 x 230 x 135 mm, 4.000 lm, CRI 83, chỉ dùng trong nhà). Giá 6.390.000 đồng trên trang không khớp mặt bằng nên bỏ.
+- MPE LE-120T: https://www.mpe.com.vn/bo-led-chong-no-met-hai-40w-anh-sang-trang-le-120t/ (4.000 lm, 1200 x 90 x 75, SMD 2835, PF trên 0,9, trong nhà, bảo hành 2 năm, giá bán lẻ đề xuất 2.798.600 đồng).
+- Độ rọi: TCVN 7114-1:2008 (có trong `tieu_chuan_da_kiem.csv`); bài chỉ dẫn tên văn bản, không nêu giá trị lux. Công thức tính số đèn và MF 0,6 theo Knowledge 8.2. Nghĩa các ký hiệu Ex (d, e, IIC, T6, Gb) và nhóm khí là kiến thức chung, không nêu mã IEC.
+- Cách chọn 5 mẫu (không đưa vào bài): lấy từ trang kết quả Google cho "đèn chống cháy nổ 40w" (SerpApi), loại cửa hàng không đứng tên hãng, giữ mẫu mà website hãng mở được; thứ tự là thứ tự trong bảng, không phải xếp hạng. Chi tiết ở `nghien_cuu/Bai_den-chong-chay-no-40w/serp_bao_cao.md`.
 
-**2. Nguồn đã dùng**
-- Hai dạng đèn 40W (thẳng 1,2 m, tròn hoặc vuông nhỏ): rút ý từ kết quả SERP "đèn chống cháy nổ 40w" (báo cáo `nghien_cuu/Bai_den-chong-chay-no-40w/serp_bao_cao.md`, SerpApi 28/10/2026). Không chép câu, bảng, giá của trang nào.
-- Ví dụ tính: công thức Knowledge 8.2, UF = 0,8, MF = 0,6 (phòng sơn thuộc nhóm bụi nhiều), tính lại bằng Python (4.800 / 1.920 = 2,5 thành 3 đèn; 150 lux thành 4 đèn; 200 lux thành 5 đèn). Tiền điện: 0,04 x 12 x 30 = 14,4 kWh, 14,4 x 2.000 = 28.800 đồng (đơn giá giả định).
-- Đối chiếu ước tính 4.000 lm (08/12/2026): trang hãng 2M-EXL8230-40 và 2M-EXI8189-40 (2mtechnology.net) ghi 40W, 120 lm/W, IP66, Ex d IIC T6, không ghi tổng lumen. Không mở được trang hãng Việt Nam nào của model 40W (Rạng Đông, Paragon, Duhal, Hasoco, Hoàng Phát: tìm không ra trang thông số). Vì vậy bài giữ 4.000 lm (100 lm/W, mức thận trọng), chỉ nêu mức 120 lm/W chung, không nêu tên hãng hay model.
-- Không có model đèn chống cháy nổ nào trong CSV sản phẩm ngày 25/11/2026 (`loc_san_pham.py "chống nổ"` và "40W" đều 0 dòng), nên bài không nêu giá, không nêu model.
-- Bài không nêu mã tiêu chuẩn độ rọi cụ thể; độ rọi trong ví dụ là giả định.
-- Link nội bộ đã mở kiểm ngày 01/12/2026 (HTTP 200): /tu-van/den-chong-chay-no-la-gi/, /tu-van/den-tuyp-led-chong-chay-no/, /tu-van/den-led-highbay-chong-chay-no/, /tu-van/tieu-chuan-den-chong-chay-no/, /den-led-nha-xuong-50w/. Link ngoài: không có.
-
-**3. Link chưa xác minh:** không có.
-
-**4. Đề xuất link từ bài cũ về bài mới** (đặt khi bài đăng)
-- /tu-van/den-tuyp-led-chong-chay-no/: mục ứng dụng, anchor "đèn chống cháy nổ 40W".
-- /tu-van/den-chong-chay-no-gia-re/: mục 2.2 tuýp giá rẻ, anchor "chọn đèn chống cháy nổ 40W".
+**4. Đề xuất link từ bài cũ về bài mới:**
+- /tu-van/den-chong-chay-no-20w/ và /tu-van/den-chong-chay-no-50w/ (hoặc URL 4082): đoạn so sánh công suất lân cận, anchor "đèn chống cháy nổ 40W".
+- /tu-van/den-tuyp-led-chong-chay-no/: mục ứng dụng, anchor "top đèn chống cháy nổ 40W".
 - /tu-van/den-chong-chay-no-la-gi/: phần cách chọn, anchor "đèn chống cháy nổ 40W dùng cho khu nào".
 
-**5. Ảnh cần chuẩn bị:** 10 ảnh `[ẢNH]` trong phần B, đều là ảnh minh họa, thay bằng ảnh thật khi có. Ảnh sơ đồ bố trí đã đổi từ 2 đèn sang 3 đèn, cần làm lại. FAQ và kết bài không có ảnh.
+**5. Ảnh:**
+- Dùng lại ảnh bài cũ 4077: `bo-den-tuyp-dai-long-bao-ve-hai-dau-hop-noi.jpg` = ảnh bài cũ media 4079; `den-tron-than-vang-tay-treo-dau-cap.jpg` = ảnh bài cũ media 4080 (đã xem, ảnh sản phẩm trên nền trắng, có watermark của website). Media 4078 (đèn tròn vàng) không dùng vì trùng dạng với 4080.
+- Ảnh mới cần tạo: 5 ảnh sản phẩm ở các H3 (lấy từ website hãng nếu được phép, không ghi tên hãng ngoài tên model), ảnh nhãn Ex, ảnh đầu cáp, sơ đồ bố trí 3 bộ trong phòng 6 x 8 m.
 
-**6. Schema đề xuất:** Article, FAQPage.
+**6. Schema:** Article, FAQPage.
 
-**7. Chênh lệch trên website:** website đã có bài ID 4077, slug `den-chong-chay-no-40w`, tiêu đề "Top 3 đèn chống cháy nổ 40w tốt nhất - Báo giá 2023", đang publish, cập nhật 08/12/2023, nội dung ~920 từ (nêu quang thông 5.200 lm, IP66, giá). Slug và từ khóa của bài mới trùng hoàn toàn bài này.
+**7. Chênh lệch giữa các nguồn:**
+- HALEDCO HLEP1-40w: trang ghi "Ex de II CT6 Gb", bài viết thành Ex de IIC T6 Gb (lỗi dấu cách); nhiệt độ màu 2700-3500K và 5500-6700K, Ra trên 70.
+- Rạng Đông: CRI ghi 82 ở phần giới thiệu, 80 ở bảng kỹ thuật nên bỏ chỉ số này; rangdongstore.vn và shoprangdong.vn ghi quang thông nguồn sáng 4.800-5.200 lm, bài dùng 4.000 lm trên trang hãng.
+- Giá HALEDCO là dải 1.283.288-2.333.250 đồng của cả trang model (tùy cấu hình), bài viết "khoảng 1,3-2,3 triệu đồng".
+- Mô tả chung "tên chống nổ nhưng không có nhãn Ex" áp cho Rạng Đông, Duhal, MPE là theo thông số trên trang hãng; nếu hãng có hồ sơ Ex riêng thì cần người dùng cập nhật.
 
-**8. Điểm cần người dùng quyết định**
-1. Bài 4077 (đang publish, đúng từ khóa 40W, dạng top 3 kèm báo giá, tiêu đề dùng "tốt nhất" và đã cũ từ 2023): viết lại 4077 theo góc mới này, hay đăng bài mới với slug khác (ví dụ `chon-den-chong-chay-no-40w`)? Đăng nguyên slug `den-chong-chay-no-40w` sẽ trùng slug 4077. Chưa tự đổi slug hay heading; slug trong phần A là slug theo từ khóa chính.
-2. HLB có nhận báo giá đèn chống cháy nổ không (câu 2 outline, chưa trả lời): CTA đang chỉ mời tư vấn chọn loại, không nêu báo giá.
-3. Model 40W cụ thể muốn nêu (câu 3 outline, chưa trả lời): bài không nêu model. Có model thì thay ước tính 4.000 lm bằng quang thông công bố và tính lại ví dụ.
-4. Các mức "kinh nghiệm phổ biến" trong bài (trần từ khoảng 5 m trở lên nên tăng công suất, 40W hợp trần khoảng 2,5-4 m) không phải số công bố, đã ghi rõ trong bài.
+**8. Điểm cần người dùng quyết định:**
+1. HLB có bán hoặc nhận cung cấp HALEDCO HLEP1-40w (và model chống nổ khác) không? Bài đang là toplist tổng hợp thị trường, chỉ có câu "HALEDCO là một trong các thương hiệu HLB phân phối" và CTA mời tư vấn. Nếu có bán thì thêm báo giá HLB và cập nhật CTA.
+2. FAQ cuối: thay câu "nhóm khí cho phòng ắc quy" của outline bằng câu về IP54, vì thân bài đã nói nhóm khí (IIC) ở H3 đọc nhãn Ex; theo ghi chú của chính outline.
+
+**9. Ý của bài gốc (ID 4077, "Top 3 đèn chống cháy nổ 40w tốt nhất - Báo giá 2023") đã bỏ:**
+- Chữ "tốt nhất" và cách xếp Top 3 (vi phạm quy tắc không xếp hạng), mốc "Báo giá 2023" (lỗi thời).
+- Giá niêm yết cũ và các thông số không còn đối chiếu được với trang hãng.
+- Ý giữ: ảnh hưởng của hãng chip Cree, Nichia, Osram, Bridgelux so với Epistar tới giá và độ bền (H3 Chọn dạng đèn).
+
+**10. Bảng ý**
+
+| Ý chính | Cụm nhận diện | Heading giữ ý |
+|---|---|---|
+| Tên "chống nổ" không đảm bảo có nhãn Ex | không có nhãn Ex; mang tên chống nổ | Top 5 đèn chống cháy nổ 40W đang lên Google |
+| Ý nghĩa các ký hiệu Ex, cấp T, Zone | vỏ chịu nổ; cấp nhiệt độ bề mặt; nhóm khí khắt khe | Chọn đèn chống cháy nổ 40W theo khu lắp và nhu cầu |
+| IP không thay cho chống nổ | không thay được nhãn Ex; IP66 chỉ cho biết | Chọn đèn chống cháy nổ 40W theo khu lắp và nhu cầu |
+| Hồ sơ chứng nhận cần xin | chứng nhận chống nổ; chứng nhận xuất xứ | Chọn đèn chống cháy nổ 40W theo khu lắp và nhu cầu |
+| Chip Cree, Nichia so với Epistar | chip phổ thông; Epistar | Chọn đèn chống cháy nổ 40W theo khu lắp và nhu cầu |
+| Ví dụ tính số bộ, MF 0,6 | hơi sơn và dung môi; làm tròn lên | Chọn đèn chống cháy nổ 40W theo khu lắp và nhu cầu |
+| Mô phỏng bằng DIALux | mô phỏng bằng DIALux | Chọn đèn chống cháy nổ 40W theo khu lắp và nhu cầu |
+| An toàn khi mở khoang nguồn | xác nhận không có khí hơi; thợ điện có chuyên môn | Chọn đèn chống cháy nổ 40W theo khu lắp và nhu cầu |
+| IP54 chịu nước bắn tóe, ngoài trời cần IP65-IP66 | chịu nước bắn tóe | Câu hỏi thường gặp (FAQ) |
+| Tính điện 40W x 10 giờ | 12.000 Wh; 24.000 đồng | Câu hỏi thường gặp (FAQ) |
