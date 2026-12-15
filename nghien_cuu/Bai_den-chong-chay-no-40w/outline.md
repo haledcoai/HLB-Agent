@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-15T09:01; lý do: người dùng duyệt outline lần 1 trên bảng 15/12/2026. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-15T09:08; lý do: tách ghi chú trong ngoặc của H3 xuống dòng riêng, chữ heading không đổi (15/12/2026). Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 **Bước 2: Outline** (làm lại 14/12/2026: bài TOPLIST các mẫu đang lên Google, nhà sản xuất kiểm ở website hãng; viết lại bài cũ ID 4077, đăng bằng `--update 4077`; chưa có quyết định giữ viết blog từ người dùng ngoài việc giao trong chat, nên mặc định VIET_BLOG)
 
@@ -21,25 +21,36 @@
   - H2: Bảng so sánh nhanh 5 đèn chống cháy nổ 40W
     - Bảng tối đa 5 cột: model, dạng đèn, quang thông, cấp bảo vệ, nhãn Ex. Ô thiếu để "-". Giá lẻ đề xuất (Rạng Đông, MPE, HALEDCO) viết trong đoạn H3 theo triệu đồng, không thêm cột.
   - H2: Top 5 đèn chống cháy nổ 40W đang lên Google
-    - H3: 1. Rạng Đông CN01 1200/40W.PLUS: IP54, 4.000 lm (bộ tuýp 1,2 m dài 1320 mm, CRI 82, bảo hành 3 năm, giá lẻ đề xuất 2,5 triệu đồng; từ khóa phụ "bộ đèn chống nổ 1.2m 40w"; lưu ý không có nhãn Ex trong thông số hãng)
-    - H3: 2. HALEDCO HLEP1-40w: Ex de IIC T6 Gb, IP66 (đèn tròn D260 x H140 mm, 5.200 lm, 165-265 VAC, bảo hành 2 năm, khoảng giá lẻ đề xuất; HLB phân phối thương hiệu này, đặt ở mục 2 và nói đúng vai trò, không link)
-    - H3: 3. Potech OHBF8230-40: Ex d IIC T6, IP66 (highbay 40W, 4.800 lm, chip Cree hoặc Nichia, 2,8 kg, nhiệt độ môi trường -30 đến +50 độ C; hợp trần cao hơn; từ khóa phụ "đèn highbay chống cháy nổ 40w"; không nêu giá vì trang niêm yết placeholder)
-    - H3: 4. Duhal DCN0402: 2 tuýp T8, 1370 mm (4.000 lm, CRI 83, chỉ dùng trong nhà; không có nhãn Ex hay IP trong thông số)
-    - H3: 5. MPE LE-120T: 1,2 m, 4.000 lm (SMD 2835, 1200 x 90 x 75 mm, bảo hành 2 năm, giá lẻ đề xuất 2,8 triệu đồng, môi trường trong nhà; không có nhãn Ex hay IP)
+    - H3: 1. Rạng Đông CN01 1200/40W.PLUS: IP54, 4.000 lm
+      - bộ tuýp 1,2 m dài 1320 mm, CRI 82, bảo hành 3 năm, giá lẻ đề xuất 2,5 triệu đồng; từ khóa phụ "bộ đèn chống nổ 1.2m 40w"; lưu ý không có nhãn Ex trong thông số hãng
+    - H3: 2. HALEDCO HLEP1-40w: Ex de IIC T6 Gb, IP66
+      - đèn tròn D260 x H140 mm, 5.200 lm, 165-265 VAC, bảo hành 2 năm, khoảng giá lẻ đề xuất; HLB phân phối thương hiệu này, đặt ở mục 2 và nói đúng vai trò, không link
+    - H3: 3. Potech OHBF8230-40: Ex d IIC T6, IP66
+      - highbay 40W, 4.800 lm, chip Cree hoặc Nichia, 2,8 kg, nhiệt độ môi trường -30 đến +50 độ C; hợp trần cao hơn; từ khóa phụ "đèn highbay chống cháy nổ 40w"; không nêu giá vì trang niêm yết placeholder
+    - H3: 4. Duhal DCN0402: 2 tuýp T8, 1370 mm
+      - 4.000 lm, CRI 83, chỉ dùng trong nhà; không có nhãn Ex hay IP trong thông số
+    - H3: 5. MPE LE-120T: 1,2 m, 4.000 lm
+      - SMD 2835, 1200 x 90 x 75 mm, bảo hành 2 năm, giá lẻ đề xuất 2,8 triệu đồng, môi trường trong nhà; không có nhãn Ex hay IP
     - Mỗi H3 2-3 câu: điểm khác biệt, hợp khu nào vì sao, lưu ý khi chọn; thông số dồn bảng, không chuỗi thông số mở đoạn.
   - H2: Mẫu đèn chống cháy nổ 40W khác đã gặp nhưng chưa đưa vào danh sách
     - Một đoạn ngắn nêu loại: bộ 2 x 20W Exd II BT của đại lý, đèn tròn BAT95G-40, đèn bulb E27 có dải công suất; khi nhận báo giá loại này cần xin hồ sơ hãng và chứng nhận. Không nêu tên cửa hàng cụ thể.
   - H2: Chọn đèn chống cháy nổ 40W theo khu lắp và nhu cầu
-    - H3: Chọn dạng đèn theo khu lắp (bộ tuýp 1,2 m cho hành lang, dãy kệ, phòng kỹ thuật; đèn tròn cho trần cao, chiếu điểm; ảnh hưởng chip Cree, Nichia, Osram, Bridgelux so với Epistar tới giá và độ bền: ý Giữ của bài 4077)
-    - H3: Đọc nhãn Ex, IP và hồ sơ chứng nhận (Ex d, Ex de, nhóm IIC, cấp T6, Zone 1 và 2; IP không thay cho chống nổ; giấy tờ cần xin: chứng nhận chống nổ, CO, CQ)
-    - H3: Ví dụ tính số bộ cho phòng 6 x 8 m (ước tính, tính bằng Python; mức độ rọi đúng TCVN 7114-1:2008; MF theo môi trường; khi nào 40W không đủ, lên đèn công suất lớn hơn)
-    - H3: Lỗi hay gặp khi mua và lắp (chỉ lỗi chưa nói ở heading khác: mua theo tên "chống nổ", bóng thay được trong chụp chống nổ, đấu nối sai khoang, tự mở khoang nguồn)
+    - H3: Chọn dạng đèn theo khu lắp
+      - bộ tuýp 1,2 m cho hành lang, dãy kệ, phòng kỹ thuật; đèn tròn cho trần cao, chiếu điểm; ảnh hưởng chip Cree, Nichia, Osram, Bridgelux so với Epistar tới giá và độ bền: ý Giữ của bài 4077
+    - H3: Đọc nhãn Ex, IP và hồ sơ chứng nhận
+      - Ex d, Ex de, nhóm IIC, cấp T6, Zone 1 và 2; IP không thay cho chống nổ; giấy tờ cần xin: chứng nhận chống nổ, CO, CQ
+    - H3: Ví dụ tính số bộ cho phòng 6 x 8 m
+      - ước tính, tính bằng Python; mức độ rọi đúng TCVN 7114-1:2008; MF theo môi trường; khi nào 40W không đủ, lên đèn công suất lớn hơn
+    - H3: Lỗi hay gặp khi mua và lắp
+      - chỉ lỗi chưa nói ở heading khác: mua theo tên "chống nổ", bóng thay được trong chụp chống nổ, đấu nối sai khoang, tự mở khoang nguồn
   - H2: Chọn đèn chống cháy nổ 40W theo từng trường hợp
     - Kết bài "chọn A khi..., chọn B khi...": hành lang, phòng ắc quy; trần cao chọn dạng tròn; cần nhãn Ex chọn mẫu có nhãn; có thể cần công suất lớn hơn; CTA.
   - H2: Câu hỏi thường gặp (FAQ)
     - H3: Đèn chống cháy nổ 40W thay được huỳnh quang chống nổ 2 x 36W không?
-    - H3: Đèn chống cháy nổ 40W chạy 10 giờ mỗi ngày tốn bao nhiêu điện một tháng? (tính: 40W x 10 giờ x 30 ngày)
-    - H3: Phòng ắc quy cần chọn đèn chống cháy nổ 40W nhóm khí nào? (chỉ giữ nếu thân bài chưa nói nhóm khí; nếu trùng thì thay bằng câu về IP)
+    - H3: Đèn chống cháy nổ 40W chạy 10 giờ mỗi ngày tốn bao nhiêu điện một tháng?
+      - tính: 40W x 10 giờ x 30 ngày
+    - H3: Phòng ắc quy cần chọn đèn chống cháy nổ 40W nhóm khí nào?
+      - chỉ giữ nếu thân bài chưa nói nhóm khí; nếu trùng thì thay bằng câu về IP
 
 **5. Dữ liệu cần dùng và nguồn** (đã mở 14/12/2026, URL ghi ở phần C của bài, không đưa link vào bài):
 - Rạng Đông CN01 1200/40W.PLUS: rangdong.com.vn/bo-den-led-chong-no-pr1928.html (40W, 220V/50Hz, 4.000 lm, 100 lm/W, IP54, 1320 mm, CRI 82, 6500K, bảo hành 3 năm, giá lẻ đề xuất 2.461.000 đ); rangdongstore.vn và shoprangdong.vn ghi quang thông nguồn sáng 4.800-5.200 lm: ưu tiên trang hãng.
