@@ -19,4 +19,4 @@ Cùng nút, cùng trạng thái với blog đến `cho_duyet_bai`, khác ở bư
 
 **Không ghi lên danh mục (người dùng chốt 26/11/2026).** Nội dung danh mục sau khi duyệt chỉ nằm ở Trang nháp. Trên bảng, bài danh mục không có ảnh thì ở `cho_duyet_bai` hiện nút "Duyệt, giữ ở Trang nháp" thay cho "Duyệt bài". Bấm thì bảng đặt `da_duyet_nhap` (ghi `duyet_nhap_luc`), không giao việc cho Agent. `danh_muc.py ap-dung --post` đã tắt; người dùng tự chép từ Trang nháp vào danh mục trong wp-admin. `danh_muc.py khoi-phuc` chỉ chạy khi người dùng yêu cầu trong chat.
 
-Chạy song song: việc danh mục tính chung suất 3 từ khóa mỗi đợt với blog (`DIEU_PHOI.md` mục 4 bước 5).
+Chạy song song: việc danh mục tính chung suất 5 từ khóa mỗi đợt với blog (`DIEU_PHOI.md` mục 4 bước 5).
