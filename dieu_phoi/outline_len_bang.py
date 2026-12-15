@@ -180,6 +180,11 @@ if kiem_outline and outline:
             so_dm = sum(1 for u in urls if not u.startswith("/tu-van/"))
             if not 1 <= so_dm <= 3:
                 canh_bao.append("Mục 7 có %d link về trang danh mục (không thuộc /tu-van/), Knowledge 9.3 yêu cầu 1-3" % so_dm)
+    # Tiêu đề viết như báo cáo gửi người duyệt (người dùng chốt 15/12/2026)
+    if 4 in muc:
+        for l in muc[4].splitlines():
+            if re.search(r"\b(H[1-4]|SEO title)\b", l) and re.search(r"lên Google|đã gặp nhưng|chưa đưa vào danh sách|các mẫu đã kiểm", l, re.I):
+                loi.append("Tiêu đề viết như báo cáo (\"đang lên Google\", \"chưa đưa vào danh sách\"...), viết cho người tìm mua: " + l.strip()[:120])
     if re.search(r"https?://(?:www\.)?haledco\.com", outline):
         loi.append("Outline có link haledco.com")
 

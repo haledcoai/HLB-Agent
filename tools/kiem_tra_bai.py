@@ -214,6 +214,10 @@ def strip_markup(text):
 
 # ---------- Cac nhom kiem tra ----------
 
+# Tieu de viet nhu bao cao gui nguoi duyet (nguoi dung chot 15/12/2026, file 1 muc 7.1)
+TIEU_DE_BAO_CAO = re.compile(r"lên Google|đã gặp nhưng|chưa đưa vào danh sách|các mẫu đã kiểm", re.I)
+
+
 def check_text(rep, lines):
     """Dau gach, emoji, tu cam, thuat ngu, so dien thoai. Ap dung cho phan A va B."""
     for no, line in lines:
@@ -234,6 +238,9 @@ def check_text(rep, lines):
         m = BAO_NGUON.search(norm(strip_markup(IMAGE.sub("", line))))
         if m:
             rep.error(no, "Văn báo nguồn \"%s\": viết thẳng thông số, nguồn để phần C (file 1 mục 7.1): %s" % (m.group(0), short(line)))
+        if (line.lstrip().startswith("#") or "SEO title" in line) and TIEU_DE_BAO_CAO.search(line):
+            rep.error(no, "Tiêu đề viết như báo cáo gửi người duyệt \"%s\": viết cho người tìm mua (file 1 mục 7.1): %s"
+                      % (TIEU_DE_BAO_CAO.search(line).group(0), short(line)))
         for pat, why in GIONG_LOI.items():
             m = re.search(pat, text)
             if m:

@@ -13,19 +13,19 @@
 - Bỏ: "đèn pha 100w ngoài trời giá", "bóng đèn led tròn 100w giá", "giá đèn tuýp led 1m2 100w" (lệch sang đèn dân dụng).
 
 **4. Outline**
-- H1: Top 5 đèn LED chống cháy nổ 100W đang lên Google và cách chọn (61 ký tự)
+- H1: Đèn LED chống cháy nổ 100W: so sánh 5 mẫu, nhãn Ex và cách chọn (63 ký tự)
   - SEO title đề xuất: Top 5 đèn LED chống cháy nổ 100W: so sánh thông số, cách chọn (61 ký tự)
   - Mở bài: câu đầu có "đèn led chống cháy nổ 100w"; trả lời nhanh: 100W hợp trần 5-6 m ở xưởng sơn, kho hóa chất, khu xăng dầu; hai dạng (tròn, pha); tên "chống nổ" chưa đủ, phải có nhãn Ex đúng khu. Không tả cách lập danh sách.
   - H2: Bảng so sánh nhanh 5 đèn LED chống cháy nổ 100W
     - Bảng tối đa 5 cột: model, dạng đèn, quang thông, cấp bảo vệ, nhãn Ex. Ô thiếu để "-". Giá viết trong đoạn H3 theo triệu đồng, không thêm cột.
-  - H2: Top 5 đèn LED chống cháy nổ 100W đang lên Google
+  - H2: Chi tiết 5 mẫu đèn LED chống cháy nổ 100W
     - H3: 1. HALEDCO HLEP1-100w: Ex de II CT6 Gb, IP66 (đèn tròn D290 x H130 mm, 13.000 lm, 165-265 VAC, chip COB, bảo hành 2 năm, giá lẻ đề xuất từ 2,6 đến 4,8 triệu đồng; HLB phân phối thương hiệu này, đặt ở mục 1 và nói đúng vai trò, không link)
     - H3: 2. Potech OHBF8267-100: Ex demb IIC T6 Gb, IP66 (highbay 12.000 lm, 5,2 kg, góc 90 độ, WF2, -30 đến +50 độ C; từ khóa phụ "đèn highbay chống cháy nổ 100w"; không nêu giá vì trang niêm yết placeholder)
     - H3: 3. Paragon BZD129-100: Ex nA e mc IIC T6 Gc, IP66 (đèn pha, CRI 75, 100-240 V; từ khóa phụ "đèn pha chống cháy nổ 100w"; nhãn Gc hợp Zone 2, không thay cho Gb; giá 14,4 triệu đồng gồm VAT trên trang hãng, ghi ngày)
     - H3: 4. Athaco HBCN100W-SMD: Exd II BT4, IP54 (đèn tròn D230 x H200 mm, hơn 130 lm/W, lắp cao dưới 5 m, bảo hành 24 tháng, giá 1,2 triệu đồng chưa VAT; giá thấp, IP54 thấp hơn: nhắc xin hồ sơ chứng nhận)
     - H3: 5. Duhal DCN1002: 13.000 lm, IP65 (Ø250 x H270 mm, CRI 83, 150-250 V, chỉ dùng trong nhà, không nhãn Ex trong thông số; hợp khu không có khí, bụi cháy)
     - Mỗi H3 2-3 câu: điểm khác biệt, hợp khu nào vì sao, lưu ý khi chọn; thông số dồn bảng, không chuỗi thông số mở đoạn.
-  - H2: Mẫu đèn chống cháy nổ 100W khác đã gặp nhưng chưa đưa vào danh sách
+  - H2: Các mẫu đèn chống cháy nổ 100W khác trên thị trường
     - Một đoạn ngắn nêu loại: Renso REH-N100 (nhãn chỉ ghi "EX"), MPE LEPR-100 (13 đến 16 triệu ở đại lý, trang hãng không còn), Daxinco (ghi "không phát sinh tia lửa"), đèn bulb E40, đèn đường; khi nhận báo giá loại này cần xin hồ sơ hãng và chứng nhận. Không nêu tên cửa hàng cụ thể.
   - H2: Chọn đèn chống cháy nổ 100W theo khu lắp và nhu cầu
     - H3: Chọn dạng đèn theo khu lắp (đèn tròn cho trần 4-6 m, đèn pha cho chiếu hướng, cột, bồn; ảnh hưởng chip Cree, Nichia, COB, SMD tới giá: ý Giữ của bài 3874)
@@ -81,7 +81,7 @@
 | 3878 | https://denlednhaxuongcaocap.com/?attachment_id=3878 | Đèn tròn vỏ vàng nhìn mặt dưới, 3 chip COB | Bỏ: trùng dạng đèn tròn vỏ vàng với 3877, ảnh 3877 thấy rõ ty treo hơn (dự phòng: dùng 3878 nếu muốn minh họa chip COB ở H3 "Chọn dạng đèn theo khu lắp") |
 | 3877 | https://denlednhaxuongcaocap.com/?attachment_id=3877 | Đèn tròn vỏ vàng, ty treo chữ U, mặt kính mờ | Dùng: H3 "Chọn dạng đèn theo khu lắp" (đèn tròn treo trần 4-6 m) |
 | 3879 | https://denlednhaxuongcaocap.com/?attachment_id=3879 | Đèn tròn chống nổ vỏ xám, viền cam, hộp đấu nối phía trên | Dùng: H3 "Đọc nhãn Ex, IP và hồ sơ chứng nhận" (thấy hộp đấu nối, khoang nguồn); ảnh nền đen, cần xử lý nền khi dùng |
-| 6232 | https://denlednhaxuongcaocap.com/?attachment_id=6232 | Đèn bulb chống nổ có lồng bảo vệ, vỏ xanh nhạt | Dùng: H2 "Mẫu đèn chống cháy nổ 100W khác đã gặp nhưng chưa đưa vào danh sách" (loại bulb E40) |
+| 6232 | https://denlednhaxuongcaocap.com/?attachment_id=6232 | Đèn bulb chống nổ có lồng bảo vệ, vỏ xanh nhạt | Dùng: H2 "Các mẫu đèn chống cháy nổ 100W khác trên thị trường" (loại bulb E40) |
 | 6231 | https://denlednhaxuongcaocap.com/?attachment_id=6231 | Đèn đường LED chống nổ vỏ vàng, 2 module | Bỏ: bài không có H3 về đèn đường; chỉ nhắc 1 loại ở H2 "Mẫu khác", đã có ảnh bulb, tránh dư |
 | 6233 | https://denlednhaxuongcaocap.com/?attachment_id=6233 | Đèn pha LED chống nổ vỏ vàng, mặt phẳng nhiều LED SMD, ty xoay | Dùng: H3 "Chọn dạng đèn theo khu lắp" (đèn pha chiếu hướng) |
 
@@ -94,7 +94,7 @@ Tổng: dùng 5 ảnh (3875, 3877, 3879, 6232, 6233), bỏ 3 ảnh (3876, 3878, 
 - H3 "3. Paragon BZD129-100": đèn pha phòng nổ nhìn toàn thân. Nguồn: ảnh trang hãng Paragon (hãng khác).
 - H3 "4. Athaco HBCN100W-SMD": đèn tròn Exd nhìn toàn thân. Nguồn: ảnh trang hãng Athaco (hãng khác).
 - H3 "5. Duhal DCN1002": đèn tròn công nghiệp, dùng trong nhà. Nguồn: ảnh trang hãng Duhal (hãng khác).
-- H2 "Mẫu đèn chống cháy nổ 100W khác đã gặp nhưng chưa đưa vào danh sách": đèn bulb E40 có lồng bảo vệ. Nguồn: ảnh cũ 6232 (website HLB).
+- H2 "Các mẫu đèn chống cháy nổ 100W khác trên thị trường": đèn bulb E40 có lồng bảo vệ. Nguồn: ảnh cũ 6232 (website HLB).
 - H3 "Chọn dạng đèn theo khu lắp": cặp đèn tròn treo trần (ảnh cũ 3877) và đèn pha chiếu hướng (ảnh cũ 6233). Nguồn: ảnh cũ website HLB.
 - H3 "Đọc nhãn Ex, IP và hồ sơ chứng nhận": cận cảnh nhãn thông số Ex trên thân đèn hoặc hộp đấu nối. Nguồn: ảnh cũ 3879 (thấy hộp đấu nối) hoặc ảnh nhãn Ex trên trang hãng (hãng khác).
 - H3 "Ví dụ tính số đèn 100W cho xưởng sơn": khó có ảnh thật. Cảnh xưởng sơn lắp đèn chống nổ không có ảnh thật nguồn rõ ràng; sơ đồ bố trí chỉ vẽ được nên không đặt chỗ ảnh.

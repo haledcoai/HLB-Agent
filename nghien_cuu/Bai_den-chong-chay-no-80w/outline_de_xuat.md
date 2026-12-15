@@ -13,18 +13,18 @@
 - Bỏ: "đèn led nhà xưởng 80w", "đèn pha chống cháy nổ 80w" lẻ (lệch intent).
 
 **4. Outline**
-- H1: Top 4 đèn LED chống cháy nổ 80W đang lên Google và cách chọn (60 ký tự)
+- H1: Đèn LED chống cháy nổ 80W: so sánh 4 mẫu, nhãn Ex và cách chọn (62 ký tự)
   - SEO title đề xuất: Top 4 đèn LED chống cháy nổ 80W: so sánh thông số, cách chọn (60 ký tự)
   - Mở bài: câu đầu có "đèn led chống cháy nổ 80w"; trả lời nhanh: 80W (khoảng 10.000 lm) hợp kho, xưởng sơn, trạm bơm có trần 4-8 m; điểm cần đọc trước là nhãn Ex và cấp bảo vệ; bài so sánh 4 model. Không tả cách lập danh sách.
   - H2: Bảng so sánh nhanh 4 đèn chống cháy nổ 80W
     - Bảng tối đa 5 cột: model, quang thông, cấp bảo vệ, nhãn Ex, kích thước. Ô thiếu để "-". Giá lẻ đề xuất (HALEDCO) viết trong đoạn H3 theo triệu đồng, không thêm cột.
-  - H2: Top 4 đèn chống cháy nổ 80W đang lên Google
+  - H2: Chi tiết 4 mẫu đèn chống cháy nổ 80W
     - H3: 1. HALEDCO HLEP1-80w: Ex de II CT6 Gb, IP66 (10.400 lm, D290 x H130 mm, 165-265 VAC, Ra 85, bảo hành 2 năm, khoảng giá lẻ đề xuất 2,5-4,5 triệu đồng; HLB phân phối thương hiệu này, đặt ở mục 1 và nói đúng vai trò, không link)
     - H3: 2. HALEDCO HLEP2-80: Ex de II CT6 Gb, IP66 (10.400 lm, Dia 270 x H 170 mm, 85-265 VAC, Ra > 70, khác HLEP1 ở dải điện áp rộng hơn và Ra thấp hơn, khoảng giá lẻ đề xuất 2,3-4,1 triệu đồng)
     - H3: 3. Potech OHBF8231-80: Ex d IIC T6, IP66, WF2 (highbay 9.600 lm, Ø230 x 314 mm, 6,4 kg, 100-305 V, nhiệt độ môi trường -30 đến +50 độ C; hợp trần cao, điện lưới dao động; không nêu giá vì trang niêm yết placeholder)
     - H3: 4. Paragon BZD130-80: Ex db IIC T5/T6 Gb và Ex tb IIIC T95°C Db, IP66 (260 x 250 mm, CRI > 75, 5500K; có nhãn cho cả khí và bụi nên hợp kho bột, xưởng bụi cháy; trang hãng không ghi quang thông, giá: không nêu)
     - Mỗi H3 2-3 câu: điểm khác biệt, hợp khu nào vì sao, lưu ý khi chọn; thông số dồn bảng, không chuỗi thông số mở đoạn.
-  - H2: Mẫu đèn chống cháy nổ 80W khác đã gặp nhưng chưa đưa vào danh sách
+  - H2: Các mẫu đèn chống cháy nổ 80W khác trên thị trường
     - Một đoạn ngắn nêu loại: mẫu của Hasoco (HSEP), MPE LEPL-80, TKD EXP 80W và mẫu bán qua đại lý chưa kiểm được trang nhà sản xuất; khi nhận báo giá loại này cần xin hồ sơ hãng và chứng nhận. Không nêu tên cửa hàng cụ thể.
   - H2: Chọn đèn chống cháy nổ 80W theo khu lắp và nhu cầu
     - H3: Chọn dạng đèn và linh kiện theo khu lắp (highbay tròn cho trần cao, đèn dạng thẳng cho hành lang; chip Cree, Nichia, Osram, Bridgelux so với Epistar, nguồn Meanwell hoặc Done ảnh hưởng giá và độ bền: ý Giữ của bài 3935)
@@ -85,7 +85,7 @@
   - H3 2. HALEDCO HLEP2-80: ảnh sản phẩm HLEP2-80; nguồn dự kiến: ảnh trang hãng HALEDCO (HLB phân phối).
   - H3 3. Potech OHBF8231-80: ảnh đèn highbay Potech; nguồn dự kiến: ảnh trang hãng Potech, hãng khác (HLB không bán).
   - H3 4. Paragon BZD130-80: ảnh đèn Paragon; nguồn dự kiến: ảnh trang hãng Paragon, hãng khác (HLB không bán).
-  - H2 Mẫu đèn chống cháy nổ 80W khác đã gặp nhưng chưa đưa vào danh sách: không đặt ảnh (khó có ảnh thật: đoạn ngắn nêu loại, không gắn một sản phẩm cụ thể, ảnh cửa hàng không dùng được).
+  - H2 Các mẫu đèn chống cháy nổ 80W khác trên thị trường: không đặt ảnh (khó có ảnh thật: đoạn ngắn nêu loại, không gắn một sản phẩm cụ thể, ảnh cửa hàng không dùng được).
   - H3 Chọn dạng đèn và linh kiện theo khu lắp: ảnh cũ 3937 và 3938 (xem bảng trên).
   - H3 Đọc nhãn Ex, IP và hồ sơ chứng nhận: ảnh cận nhãn thông số trên thân đèn (khó có ảnh thật: cần nhãn đọc rõ mã Ex và IP; có thể lấy từ ảnh trang hãng HALEDCO nếu hiện nhãn, nếu không thì bỏ chỗ này).
   - H3 Ví dụ tính số bộ cho kho 10 x 15 m, trần 6 m: sơ đồ Python mặt bằng 10 x 15 m với vị trí các bộ đèn, ghi số bộ và khoảng cách (sơ đồ có số trong bài).
