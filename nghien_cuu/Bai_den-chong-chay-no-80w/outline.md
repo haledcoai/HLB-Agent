@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-15T14:22. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-15T14:28; lý do: Tách ghi chú trong ngoặc của H3 xuống dòng riêng (chữ heading không đổi); FAQ 3 thay bằng câu nhiệt độ môi trường theo ghi chú outline (15/12/2026). Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 **Bước 2: Outline** (15/12/2026: bài TOPLIST các mẫu đang lên Google, nhà sản xuất kiểm ở website hãng; viết lại bài cũ ID 3935, đăng bằng `--update 3935`; mặc định VIET_BLOG theo giao việc trong chat)
 
@@ -21,24 +21,35 @@
   - H2: Bảng so sánh nhanh 4 đèn chống cháy nổ 80W
     - Bảng tối đa 5 cột: model, quang thông, cấp bảo vệ, nhãn Ex, kích thước. Ô thiếu để "-". Giá lẻ đề xuất (HALEDCO) viết trong đoạn H3 theo triệu đồng, không thêm cột.
   - H2: Chi tiết 4 mẫu đèn chống cháy nổ 80W
-    - H3: 1. HALEDCO HLEP1-80w: Ex de II CT6 Gb, IP66 (10.400 lm, D290 x H130 mm, 165-265 VAC, Ra 85, bảo hành 2 năm, khoảng giá lẻ đề xuất 2,5-4,5 triệu đồng; HLB phân phối thương hiệu này, đặt ở mục 1 và nói đúng vai trò, không link)
-    - H3: 2. HALEDCO HLEP2-80: Ex de II CT6 Gb, IP66 (10.400 lm, Dia 270 x H 170 mm, 85-265 VAC, Ra > 70, khác HLEP1 ở dải điện áp rộng hơn và Ra thấp hơn, khoảng giá lẻ đề xuất 2,3-4,1 triệu đồng)
-    - H3: 3. Potech OHBF8231-80: Ex d IIC T6, IP66, WF2 (highbay 9.600 lm, Ø230 x 314 mm, 6,4 kg, 100-305 V, nhiệt độ môi trường -30 đến +50 độ C; hợp trần cao, điện lưới dao động; không nêu giá vì trang niêm yết placeholder)
-    - H3: 4. Paragon BZD130-80: Ex db IIC T5/T6 Gb và Ex tb IIIC T95°C Db, IP66 (260 x 250 mm, CRI > 75, 5500K; có nhãn cho cả khí và bụi nên hợp kho bột, xưởng bụi cháy; trang hãng không ghi quang thông, giá: không nêu)
+    - H3: 1. HALEDCO HLEP1-80w: Ex de II CT6 Gb, IP66
+      - 10.400 lm, D290 x H130 mm, 165-265 VAC, Ra 85, bảo hành 2 năm, khoảng giá lẻ đề xuất 2,5-4,5 triệu đồng; HLB phân phối thương hiệu này, đặt ở mục 1 và nói đúng vai trò, không link
+    - H3: 2. HALEDCO HLEP2-80: Ex de II CT6 Gb, IP66
+      - 10.400 lm, Dia 270 x H 170 mm, 85-265 VAC, Ra > 70, khác HLEP1 ở dải điện áp rộng hơn và Ra thấp hơn, khoảng giá lẻ đề xuất 2,3-4,1 triệu đồng
+    - H3: 3. Potech OHBF8231-80: Ex d IIC T6, IP66, WF2
+      - highbay 9.600 lm, Ø230 x 314 mm, 6,4 kg, 100-305 V, nhiệt độ môi trường -30 đến +50 độ C; hợp trần cao, điện lưới dao động; không nêu giá vì trang niêm yết placeholder
+    - H3: 4. Paragon BZD130-80: Ex db IIC T5/T6 Gb và Ex tb IIIC T95°C Db, IP66
+      - 260 x 250 mm, CRI > 75, 5500K; có nhãn cho cả khí và bụi nên hợp kho bột, xưởng bụi cháy; trang hãng không ghi quang thông, giá: không nêu
     - Mỗi H3 2-3 câu: điểm khác biệt, hợp khu nào vì sao, lưu ý khi chọn; thông số dồn bảng, không chuỗi thông số mở đoạn.
   - H2: Các mẫu đèn chống cháy nổ 80W khác trên thị trường
     - Một đoạn ngắn nêu loại: mẫu của Hasoco (HSEP), MPE LEPL-80, TKD EXP 80W và mẫu bán qua đại lý chưa kiểm được trang nhà sản xuất; khi nhận báo giá loại này cần xin hồ sơ hãng và chứng nhận. Không nêu tên cửa hàng cụ thể.
   - H2: Chọn đèn chống cháy nổ 80W theo khu lắp và nhu cầu
-    - H3: Chọn dạng đèn và linh kiện theo khu lắp (highbay tròn cho trần cao, đèn dạng thẳng cho hành lang; chip Cree, Nichia, Osram, Bridgelux so với Epistar, nguồn Meanwell hoặc Done ảnh hưởng giá và độ bền: ý Giữ của bài 3935)
-    - H3: Đọc nhãn Ex, IP và hồ sơ chứng nhận (Ex d, Ex de, Ex db, Ex tb cho bụi, nhóm IIC, cấp T6; Zone 1 và 2; IP không thay cho chống nổ; giấy tờ cần xin: chứng nhận chống nổ, CO, CQ)
-    - H3: Ví dụ tính số bộ cho kho 10 x 15 m, trần 6 m (ước tính, tính bằng Python; độ rọi theo TCVN 7114-1:2008; MF theo môi trường; khi nào 80W không đủ, lên đèn công suất lớn hơn)
-    - H3: Lỗi hay gặp khi mua và lắp (chỉ lỗi chưa nói ở heading khác: mua theo tên "chống nổ", đấu nối sai khoang, tự mở khoang nguồn, trọng lượng lớn cần giá treo đủ chịu tải và thợ có kinh nghiệm: ý Giữ của bài 3935)
+    - H3: Chọn dạng đèn và linh kiện theo khu lắp
+      - highbay tròn cho trần cao, đèn dạng thẳng cho hành lang; chip Cree, Nichia, Osram, Bridgelux so với Epistar, nguồn Meanwell hoặc Done ảnh hưởng giá và độ bền: ý Giữ của bài 3935
+    - H3: Đọc nhãn Ex, IP và hồ sơ chứng nhận
+      - Ex d, Ex de, Ex db, Ex tb cho bụi, nhóm IIC, cấp T6; Zone 1 và 2; IP không thay cho chống nổ; giấy tờ cần xin: chứng nhận chống nổ, CO, CQ
+    - H3: Ví dụ tính số bộ cho kho 10 x 15 m, trần 6 m
+      - ước tính, tính bằng Python; độ rọi theo TCVN 7114-1:2008; MF theo môi trường; khi nào 80W không đủ, lên đèn công suất lớn hơn
+    - H3: Lỗi hay gặp khi mua và lắp
+      - chỉ lỗi chưa nói ở heading khác: mua theo tên "chống nổ", đấu nối sai khoang, tự mở khoang nguồn, trọng lượng lớn cần giá treo đủ chịu tải và thợ có kinh nghiệm: ý Giữ của bài 3935
   - H2: Chọn đèn chống cháy nổ 80W theo từng trường hợp
     - Kết bài "chọn A khi..., chọn B khi...": trần cao và điện áp dao động chọn dải 100-305 V; cần nhãn bụi chọn mẫu có Ex tb; ưu tiên mẫu có giá lẻ tham khảo thì chọn HALEDCO; cần công suất lớn hơn; CTA.
   - H2: Câu hỏi thường gặp (FAQ)
     - H3: Đèn chống cháy nổ 80W thay được đèn chống nổ cao áp 150W không?
-    - H3: Đèn chống cháy nổ 80W chạy 10 giờ mỗi ngày tốn bao nhiêu điện một tháng? (tính: 80W x 10 giờ x 30 ngày)
-    - H3: Kho bột mì, bụi nhôm cần ghi nhãn gì ngoài Ex d? (chỉ giữ nếu thân bài chưa nói nhãn bụi; nếu trùng thì thay bằng câu về nhiệt độ môi trường)
+    - H3: Đèn chống cháy nổ 80W chạy 10 giờ mỗi ngày tốn bao nhiêu điện một tháng?
+      - tính: 80W x 10 giờ x 30 ngày
+    - H3: Đèn chống cháy nổ 80W lắp ở nơi nhiệt độ môi trường trên 50 độ C được không?
+      - thay câu nhãn bụi vì thân bài đã nói Ex tb, theo ghi chú outline
+      - chỉ giữ nếu thân bài chưa nói nhãn bụi; nếu trùng thì thay bằng câu về nhiệt độ môi trường
 
 **5. Dữ liệu cần dùng và nguồn** (đã mở 15/12/2026, URL ghi ở phần C của bài, không đưa link vào bài):
 - HALEDCO HLEP1-80w: haledco.com/den-led/den-led-chong-chay-no/hlep1-80w.html (10.400 lm, IP66, Ex de II CT6 Gb, D290 x H130, 165-265 VAC, Ra 85, bảo hành 2 năm, giá lẻ đề xuất 2.455.860-4.465.200 đ). Không link sang trang này.
