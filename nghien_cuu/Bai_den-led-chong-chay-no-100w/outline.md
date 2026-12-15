@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-15T14:22. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-15T14:31; lý do: Tách ghi chú trong ngoặc của H3 xuống dòng riêng (chữ heading không đổi); FAQ 2 thay bằng câu bảo hành theo ghi chú outline (15/12/2026). Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 **Bước 2: Outline** (15/12/2026: bài TOPLIST các mẫu đang lên Google, nhà sản xuất kiểm ở website hãng; viết lại bài cũ ID 3874, đăng bằng `--update 3874`; chưa có quyết định giữ viết blog từ người dùng ngoài việc giao trong chat, nên mặc định VIET_BLOG)
 
@@ -21,25 +21,37 @@
   - H2: Bảng so sánh nhanh 5 đèn LED chống cháy nổ 100W
     - Bảng tối đa 5 cột: model, dạng đèn, quang thông, cấp bảo vệ, nhãn Ex. Ô thiếu để "-". Giá viết trong đoạn H3 theo triệu đồng, không thêm cột.
   - H2: Chi tiết 5 mẫu đèn LED chống cháy nổ 100W
-    - H3: 1. HALEDCO HLEP1-100w: Ex de II CT6 Gb, IP66 (đèn tròn D290 x H130 mm, 13.000 lm, 165-265 VAC, chip COB, bảo hành 2 năm, giá lẻ đề xuất từ 2,6 đến 4,8 triệu đồng; HLB phân phối thương hiệu này, đặt ở mục 1 và nói đúng vai trò, không link)
-    - H3: 2. Potech OHBF8267-100: Ex demb IIC T6 Gb, IP66 (highbay 12.000 lm, 5,2 kg, góc 90 độ, WF2, -30 đến +50 độ C; từ khóa phụ "đèn highbay chống cháy nổ 100w"; không nêu giá vì trang niêm yết placeholder)
-    - H3: 3. Paragon BZD129-100: Ex nA e mc IIC T6 Gc, IP66 (đèn pha, CRI 75, 100-240 V; từ khóa phụ "đèn pha chống cháy nổ 100w"; nhãn Gc hợp Zone 2, không thay cho Gb; giá 14,4 triệu đồng gồm VAT trên trang hãng, ghi ngày)
-    - H3: 4. Athaco HBCN100W-SMD: Exd II BT4, IP54 (đèn tròn D230 x H200 mm, hơn 130 lm/W, lắp cao dưới 5 m, bảo hành 24 tháng, giá 1,2 triệu đồng chưa VAT; giá thấp, IP54 thấp hơn: nhắc xin hồ sơ chứng nhận)
-    - H3: 5. Duhal DCN1002: 13.000 lm, IP65 (Ø250 x H270 mm, CRI 83, 150-250 V, chỉ dùng trong nhà, không nhãn Ex trong thông số; hợp khu không có khí, bụi cháy)
+    - H3: 1. HALEDCO HLEP1-100w: Ex de II CT6 Gb, IP66
+      - đèn tròn D290 x H130 mm, 13.000 lm, 165-265 VAC, chip COB, bảo hành 2 năm, giá lẻ đề xuất từ 2,6 đến 4,8 triệu đồng; HLB phân phối thương hiệu này, đặt ở mục 1 và nói đúng vai trò, không link
+    - H3: 2. Potech OHBF8267-100: Ex demb IIC T6 Gb, IP66
+      - highbay 12.000 lm, 5,2 kg, góc 90 độ, WF2, -30 đến +50 độ C; từ khóa phụ "đèn highbay chống cháy nổ 100w"; không nêu giá vì trang niêm yết placeholder
+    - H3: 3. Paragon BZD129-100: Ex nA e mc IIC T6 Gc, IP66
+      - đèn pha, CRI 75, 100-240 V; từ khóa phụ "đèn pha chống cháy nổ 100w"; nhãn Gc hợp Zone 2, không thay cho Gb; giá 14,4 triệu đồng gồm VAT trên trang hãng, ghi ngày
+    - H3: 4. Athaco HBCN100W-SMD: Exd II BT4, IP54
+      - đèn tròn D230 x H200 mm, hơn 130 lm/W, lắp cao dưới 5 m, bảo hành 24 tháng, giá 1,2 triệu đồng chưa VAT; giá thấp, IP54 thấp hơn: nhắc xin hồ sơ chứng nhận
+    - H3: 5. Duhal DCN1002: 13.000 lm, IP65
+      - Ø250 x H270 mm, CRI 83, 150-250 V, chỉ dùng trong nhà, không nhãn Ex trong thông số; hợp khu không có khí, bụi cháy
     - Mỗi H3 2-3 câu: điểm khác biệt, hợp khu nào vì sao, lưu ý khi chọn; thông số dồn bảng, không chuỗi thông số mở đoạn.
   - H2: Các mẫu đèn chống cháy nổ 100W khác trên thị trường
     - Một đoạn ngắn nêu loại: Renso REH-N100 (nhãn chỉ ghi "EX"), MPE LEPR-100 (13 đến 16 triệu ở đại lý, trang hãng không còn), Daxinco (ghi "không phát sinh tia lửa"), đèn bulb E40, đèn đường; khi nhận báo giá loại này cần xin hồ sơ hãng và chứng nhận. Không nêu tên cửa hàng cụ thể.
   - H2: Chọn đèn chống cháy nổ 100W theo khu lắp và nhu cầu
-    - H3: Chọn dạng đèn theo khu lắp (đèn tròn cho trần 4-6 m, đèn pha cho chiếu hướng, cột, bồn; ảnh hưởng chip Cree, Nichia, COB, SMD tới giá: ý Giữ của bài 3874)
-    - H3: Đọc nhãn Ex, IP và hồ sơ chứng nhận (Ex d, de, demb, nA; Gb với Gc; nhóm IIC; cấp T6; Zone 1 và 2; IP không thay cho chống nổ; giấy tờ cần xin: chứng nhận chống nổ, CO, CQ; dẫn bài 3821 cho cấu tạo highbay)
-    - H3: Ví dụ tính số đèn 100W cho xưởng sơn (ước tính, tính bằng Python; mức độ rọi đúng TCVN 7114-1:2008; MF theo môi trường; khi nào chọn công suất khác)
-    - H3: Lỗi hay gặp khi mua và lắp (chỉ lỗi chưa nói ở heading khác: mua theo tên "chống nổ", lắp cao hơn khuyến nghị hãng, đấu nối sai khoang, tự mở khoang nguồn)
+    - H3: Chọn dạng đèn theo khu lắp
+      - đèn tròn cho trần 4-6 m, đèn pha cho chiếu hướng, cột, bồn; ảnh hưởng chip Cree, Nichia, COB, SMD tới giá: ý Giữ của bài 3874
+    - H3: Đọc nhãn Ex, IP và hồ sơ chứng nhận
+      - Ex d, de, demb, nA; Gb với Gc; nhóm IIC; cấp T6; Zone 1 và 2; IP không thay cho chống nổ; giấy tờ cần xin: chứng nhận chống nổ, CO, CQ; dẫn bài 3821 cho cấu tạo highbay
+    - H3: Ví dụ tính số đèn 100W cho xưởng sơn
+      - ước tính, tính bằng Python; mức độ rọi đúng TCVN 7114-1:2008; MF theo môi trường; khi nào chọn công suất khác
+    - H3: Lỗi hay gặp khi mua và lắp
+      - chỉ lỗi chưa nói ở heading khác: mua theo tên "chống nổ", lắp cao hơn khuyến nghị hãng, đấu nối sai khoang, tự mở khoang nguồn
   - H2: Chọn đèn chống cháy nổ 100W theo từng trường hợp
     - Kết bài "chọn A khi..., chọn B khi...": Zone 1 chọn nhãn Gb; Zone 2 có thể Gc; cần chiếu hướng chọn đèn pha; không có khí cháy thì không cần mẫu chống nổ; CTA.
   - H2: Câu hỏi thường gặp (FAQ)
-    - H3: Đèn chống cháy nổ 100W chạy 10 giờ mỗi ngày tốn bao nhiêu điện một tháng? (tính: 100W x 10 giờ x 30 ngày)
-    - H3: Đèn chống cháy nổ 100W thay được đèn metal halide hoặc sodium chống nổ công suất nào? (chỉ giữ nếu có nguồn hãng; không thì thay bằng câu về bảo hành)
-    - H3: Đèn chống cháy nổ 100W có lắp ngoài trời được không? (chỉ giữ nếu thân bài chưa nói IP và nơi lắp; nếu trùng thì bỏ)
+    - H3: Đèn chống cháy nổ 100W chạy 10 giờ mỗi ngày tốn bao nhiêu điện một tháng?
+      - tính: 100W x 10 giờ x 30 ngày
+    - H3: Đèn chống cháy nổ 100W bảo hành bao lâu?
+      - thay câu metal halide, sodium vì không có nguồn hãng, theo ghi chú outline
+    - H3: Đèn chống cháy nổ 100W có lắp ngoài trời được không?
+      - chỉ giữ nếu thân bài chưa nói IP và nơi lắp; nếu trùng thì bỏ
 
 **5. Dữ liệu cần dùng và nguồn** (đã mở 15/12/2026, URL ghi ở phần C của bài, không đưa link vào bài):
 - HALEDCO HLEP1-100w: haledco.com/den-led/den-led-chong-chay-no/hlep1-100w.html (13.000 lm, IP66, Ex de II CT6 Gb, D290 x H130, 165-265 VAC, PF >0,95, góc 120 độ, bảo hành 2 năm, giá lẻ đề xuất 2.626.965-4.776.300 đ; viết nhãn Ex đúng như trang). Không link sang trang này.

@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-15T14:22. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-15T14:31; lý do: Tách ghi chú trong ngoặc của H3 xuống dòng riêng (chữ heading không đổi); bỏ FAQ bảo hành vì thân bài đã nêu, theo ghi chú outline (15/12/2026). Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 **Bước 2: Outline** (15/12/2026; viết lại bài cũ ID 3865, đăng bằng `--update 3865`, giữ URL; mặc định VIET_BLOG theo giao việc)
 
@@ -22,25 +22,35 @@
     - Bảng tối đa 5 cột: nhóm, ai làm nhãn Ex, Zone dùng được, hồ sơ cần xin, ví dụ model. Ô thiếu để "-".
   - H2: Philips ATEX chính hãng của Signify
     - H3: Pacific LED gen5 WT492C: dạng máng dài (48,5 W, 8.000 lm, 165 lm/W, IP66, IK08, Zone 2 và 22, -25 đến +45 độ C, 1.810 mm, bảo hành 5 năm, DALI); hợp phòng pin, kho bột, hành lang; 2-3 câu điểm khác biệt, lưu ý UV và ánh nắng.
-    - H3: Pacific LED gen4 và GentleSpace ATEX 2/22 (gen4 dải 2.300-8.000 lm, L70B50 70.000 h; GentleSpace dạng highbay 13-34 klm thay HPI 250 và 400 W; ghi rõ số liệu lấy từ brochure ATEX của Philips, kiểm lại bản gen4 khi viết)
-    - H3: Giới hạn: Philips ATEX chỉ Zone 2 và 22 (Zone 1 không có; chuyển sang nhóm Ex d hoặc Ex e hãng khác; nhắc tiêu chuẩn ở link nội bộ, không giải thích lại)
+    - H3: Pacific LED gen4 và GentleSpace ATEX 2/22
+      - gen4 dải 2.300-8.000 lm, L70B50 70.000 h; GentleSpace dạng highbay 13-34 klm thay HPI 250 và 400 W; ghi rõ số liệu lấy từ brochure ATEX của Philips, kiểm lại bản gen4 khi viết
+    - H3: Giới hạn: Philips ATEX chỉ Zone 2 và 22
+      - Zone 1 không có; chuyển sang nhóm Ex d hoặc Ex e hãng khác; nhắc tiêu chuẩn ở link nội bộ, không giải thích lại
   - H2: Bộ đèn chống nổ hãng khác dùng bóng, chip Philips
-    - H3: Bộ tuýp 1,2 m dùng bóng LED Philips (ví dụ HTExd120 với bóng 20W, nhóm IIA, IIB; nhãn Ex thuộc vỏ bộ đèn, bóng Philips chỉ là nguồn sáng; không nêu giá cửa hàng)
-    - H3: Đèn pha, highbay ghi "chip Philips" (ví dụ Zalaa 250W Exd IIC T6, IP66; chip không làm đèn thành hàng Philips; hỏi hồ sơ chứng nhận của đèn, không chỉ của chip; liên quan ý "chip Philips" ở bài nội bộ 2015)
-    - H3: Hàng ghi "OEM Philips" (nêu cách nhận biết: không có model Signify, thông số thiếu, không có tem; cách xử lý khi nhận báo giá)
+    - H3: Bộ tuýp 1,2 m dùng bóng LED Philips
+      - ví dụ HTExd120 với bóng 20W, nhóm IIA, IIB; nhãn Ex thuộc vỏ bộ đèn, bóng Philips chỉ là nguồn sáng; không nêu giá cửa hàng
+    - H3: Đèn pha, highbay ghi "chip Philips"
+      - ví dụ Zalaa 250W Exd IIC T6, IP66; chip không làm đèn thành hàng Philips; hỏi hồ sơ chứng nhận của đèn, không chỉ của chip; liên quan ý "chip Philips" ở bài nội bộ 2015
+    - H3: Hàng ghi "OEM Philips"
+      - nêu cách nhận biết: không có model Signify, thông số thiếu, không có tem; cách xử lý khi nhận báo giá
   - H2: Chọn đèn chống cháy nổ Philips theo khu lắp
-    - H3: Khu Zone 2 và 22 (kho bột, phòng pin, hành lang, trạm bơm ít rò rỉ): Philips ATEX; ví dụ tính số bộ WT492C cho kho 10 x 6 m (ước tính, Python, TCVN 7114-1:2008, MF theo Knowledge 8.2, ghi lý do)
+    - H3: Khu Zone 2 và 22
+      - kho bột, phòng pin, hành lang, trạm bơm ít rò rỉ): Philips ATEX; ví dụ tính số bộ WT492C cho kho 10 x 6 m (ước tính, Python, TCVN 7114-1:2008, MF theo Knowledge 8.2, ghi lý do
     - H3: Khu Zone 1 (phòng sơn, bồn chứa, trạm nạp): chọn đèn Ex d hoặc Ex e của hãng có hồ sơ cho Zone 1; bộ đèn "dùng bóng Philips" chỉ chọn khi hồ sơ ghi đúng Zone
-    - H3: Trần cao và chiếu điểm (GentleSpace ATEX thay đèn cao áp 250-400 W; dạng pha hãng khác khi Zone 1)
+    - H3: Trần cao và chiếu điểm
+      - GentleSpace ATEX thay đèn cao áp 250-400 W; dạng pha hãng khác khi Zone 1
   - H2: Cách kiểm đèn Philips chống nổ trước khi mua
-    - H3: Kiểm mã đặt hàng và hồ sơ (mã đặt hàng 12 chữ số tra trên trang Signify, tem, chứng nhận ATEX hoặc IECEx, CO, CQ; IP không thay cho chống nổ)
-    - H3: Lỗi hay gặp khi mua (chỉ lỗi chưa nói ở heading khác: tin bảng "chip Philips, IECEx" không model, bóng LED thay được vào chụp chống nổ, lắp Philips ATEX ngoài nắng, bỏ qua T cấp nhiệt)
+    - H3: Kiểm mã đặt hàng và hồ sơ
+      - mã đặt hàng 12 chữ số tra trên trang Signify, tem, chứng nhận ATEX hoặc IECEx, CO, CQ; IP không thay cho chống nổ
+    - H3: Lỗi hay gặp khi mua
+      - chỉ lỗi chưa nói ở heading khác: tin bảng "chip Philips, IECEx" không model, bóng LED thay được vào chụp chống nổ, lắp Philips ATEX ngoài nắng, bỏ qua T cấp nhiệt
   - H2: Chọn đèn chống cháy nổ Philips theo từng trường hợp
     - Kết bài "chọn A khi..., chọn B khi...", HLB nói đúng vai trò (phân phối đèn nhà xưởng Philips thường, tư vấn chọn), CTA.
   - H2: Câu hỏi thường gặp (FAQ)
-    - H3: Đèn chống cháy nổ Philips giá bao nhiêu? (giá Philips ATEX không công khai tại Việt Nam, xin báo giá dự án; tách bài báo giá)
-    - H3: Đèn LED nhà xưởng Philips thường lắp được ở nhà máy hóa chất không? (Không: thiếu nhãn Ex; chỉ dùng ở khu không có khí, hơi, bụi cháy nổ)
-    - H3: Bảo hành đèn Philips ATEX bao lâu? (5 năm theo trang Signify bản WT492C; điều kiện theo chính sách Signify Việt Nam; bỏ nếu thân bài đã nêu)
+    - H3: Đèn chống cháy nổ Philips giá bao nhiêu?
+      - giá Philips ATEX không công khai tại Việt Nam, xin báo giá dự án; tách bài báo giá
+    - H3: Đèn LED nhà xưởng Philips thường lắp được ở nhà máy hóa chất không?
+      - Không: thiếu nhãn Ex; chỉ dùng ở khu không có khí, hơi, bụi cháy nổ
 
 **5. Dữ liệu cần dùng và nguồn** (đã mở 15/12/2026, URL ghi ở phần C, không link trong bài):
 - Signify trang sản phẩm Pacific LED Gen5 910925868707 (signify.com/global/prof/indoor-luminaires/waterproof-and-cleanroom/waterproof-luminaires/philips-pacific-led-gen5/910925868707_EU/product): thông số WT492C 80S ở mục 4.

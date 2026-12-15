@@ -14,7 +14,7 @@
 
 # Top 5 đèn chống cháy nổ 40W: so sánh thông số, giá và cách chọn
 
-Đèn chống cháy nổ 40W hợp khu lắp nhỏ có khí, hơi hoặc bụi dễ cháy, như phòng pha sơn. Có hai dạng: bộ tuýp 1,2 m và đèn tròn. Tên gọi "chống nổ" chưa đủ, đèn cần có nhãn Ex. Bài so sánh 5 mẫu đèn led chống cháy nổ 40W theo quang thông, IP, nhãn Ex và giá.
+Đèn chống cháy nổ 40W hợp khu lắp nhỏ có khí, hơi hoặc bụi dễ cháy, như phòng pha sơn. Có hai dạng: bộ tuýp 1,2 m và đèn tròn. Tên gọi "chống nổ" chưa đủ, đèn cần có nhãn Ex. Bài so sánh 5 mẫu đèn LED chống cháy nổ 40W theo quang thông, IP, nhãn Ex và giá.
 
 ## Bảng so sánh nhanh 5 đèn chống cháy nổ 40W
 
@@ -28,7 +28,7 @@ Cấp bảo vệ IP cho biết đèn kín bụi và kín nước tới mức nà
 | Duhal DCN0402 | 2 tuýp T8, 1.370 mm | 4.000 lm | - | - |
 | MPE LE-120T | Bộ tuýp 1.200 mm | 4.000 lm | - | - |
 
-Về giá, các mẫu có niêm yết giá lẻ đề xuất nằm trong khoảng 1,3-2,8 triệu đồng. Đây là giá tham khảo tháng 12/2026, thay đổi theo số lượng và thời điểm. Chênh lệch lớn nhất nằm ở nhãn Ex: chỉ hai trong năm mẫu có nhãn.
+Về giá, các mẫu có niêm yết giá lẻ đề xuất nằm trong khoảng 1,3-2,8 triệu đồng. Đây là giá tham khảo tháng 12/2026, thay đổi theo số lượng và thời điểm. Chênh lệch lớn nhất nằm ở nhãn Ex: chỉ hai trong năm mẫu có nhãn. Bảng chỉ cho thấy khác biệt chung; thông số từng mẫu nằm ở phần chi tiết bên dưới.
 
 [ẢNH: Bộ đèn tuýp dài và đèn tròn đặt cạnh nhau | alt: Bộ đèn tuýp dài và đèn tròn chống cháy nổ 40W đặt cạnh nhau | tên file: bo-den-tuyp-dai-va-den-tron-dat-canh-nhau.jpg]
 
@@ -36,21 +36,21 @@ Về giá, các mẫu có niêm yết giá lẻ đề xuất nằm trong khoản
 
 Năm mẫu đèn LED chống cháy nổ 40W dưới đây thuộc hai dạng: bộ tuýp dài và đèn tròn hoặc highbay.
 
-| Model | Kích thước | Điện áp vào | Chip, hoàn màu | Bảo hành, giá lẻ đề xuất |
-|---|---|---|---|---|
-| Rạng Đông CN01 1200/40W.PLUS | Dài 1.320 mm | - | - | 3 năm, khoảng 2,5 triệu đồng |
-| HALEDCO HLEP1-40w | D260 x H140 mm | 165-265 VAC | Ra trên 70 | 2 năm, 1,3-2,3 triệu đồng |
-| Potech OHBF8230-40 | Ø180 x 211 mm, 2,8 kg | 100-305 V | Cree hoặc Nichia | - |
-| Duhal DCN0402 | 1.370 x 230 x 135 mm | - | CRI 83 | - |
-| MPE LE-120T | 1.200 x 90 x 75 mm | - | SMD 2835 | 2 năm, khoảng 2,8 triệu đồng |
+| Model | Kích thước |
+|---|---|
+| Rạng Đông CN01 1200/40W.PLUS | Dài 1.320 mm |
+| HALEDCO HLEP1-40w | D260 x H140 mm |
+| Potech OHBF8230-40 | Ø180 x 211 mm |
+| Duhal DCN0402 | 1.370 x 230 x 135 mm |
+| MPE LE-120T | 1.200 x 90 x 75 mm |
 
 ### 1. Rạng Đông CN01 1200/40W.PLUS: IP54, 4.000 lm
 
-Thân bộ đèn dài 1.320 mm, hơn tuýp 1,2 m khoảng 12 cm, nên cần đo giá treo trước khi đặt hàng. Thị trường gọi đây là bộ đèn chống nổ 1.2m 40W, nhưng hãng không ghi nhãn Ex. Với khu có khí hoặc hơi cháy, bạn cần xin hãng hồ sơ chứng nhận trước khi lắp.
+Thân bộ đèn dài 1.320 mm, hơn tuýp 1,2 m khoảng 12 cm, nên cần đo giá treo trước khi đặt hàng. Thị trường gọi đây là bộ đèn chống nổ "1,2m 40W", nhưng mẫu này không có nhãn Ex. Với khu có khí hoặc hơi cháy, bạn cần xin hãng hồ sơ chứng nhận trước khi lắp.
 
 Rạng Đông bảo hành 3 năm, giá bán lẻ đề xuất khoảng 2,5 triệu đồng.
 
-[ẢNH: Bộ đèn chống nổ Rạng Đông CN01 1200/40W.PLUS dạng tuýp dài | alt: Bộ đèn chống nổ 1.2m 40W Rạng Đông CN01 1200/40W.PLUS | tên file: rang-dong-cn01-1200-40w-plus-bo-tuyp-dai.jpg]
+[ẢNH: Bộ đèn chống nổ Rạng Đông CN01 1200/40W.PLUS dạng tuýp dài | alt: Bộ đèn chống nổ 1,2m 40W Rạng Đông CN01 1200/40W.PLUS | tên file: rang-dong-cn01-1200-40w-plus-bo-tuyp-dai.jpg]
 
 ### 2. HALEDCO HLEP1-40w: Ex de IIC T6 Gb, IP66
 
@@ -68,31 +68,30 @@ Mẫu này nặng hơn đèn tròn HALEDCO, hãy kiểm tra khả năng chịu t
 
 [ẢNH: Đèn highbay chống cháy nổ Potech OHBF8230-40 nhìn từ phía trước | alt: Đèn highbay chống cháy nổ 40W Potech OHBF8230-40 | tên file: potech-ohbf8230-40-highbay-nhin-truoc.jpg]
 
-### 4. Duhal DCN0402: 2 tuýp T8, 1370 mm
+### 4. Duhal DCN0402: 2 tuýp T8, 1.370 mm
 
-Duhal DCN0402 dùng hai bóng tuýp T8 dài 1,2 m trong thân rộng 230 mm, cho 4.000 lm. Chỉ số hoàn màu CRI 83, nhỉnh hơn mức Ra trên 70 của đèn tròn HALEDCO. Mẫu này chỉ dùng trong nhà, hãng không ghi nhãn Ex hay cấp IP, nên không dùng ở khu cần nhãn Ex. Hợp với hành lang, phòng kỹ thuật khô cần bộ đèn chống nổ 1.2m 40W dạng tuýp đôi.
+Duhal DCN0402 dùng hai bóng tuýp T8 dài 1,2 m trong thân rộng 230 mm, cho 4.000 lm. Chỉ số hoàn màu CRI 83, nhỉnh hơn mức Ra trên 70 của đèn tròn HALEDCO. Mẫu này chỉ dùng trong nhà và không có nhãn Ex, nên chỉ dùng ở khu đã xác nhận không thuộc vùng nguy hiểm. Hợp với hành lang, phòng kỹ thuật khô cần bộ đèn chống nổ "1,2m 40W" dạng tuýp đôi.
 
-[ẢNH: Bộ đèn chống nổ Duhal DCN0402 dạng hai tuýp | alt: Bộ đèn chống nổ 1.2m 40W Duhal DCN0402 hai tuýp T8 | tên file: duhal-dcn0402-bo-den-hai-tuyp-t8.jpg]
+[ẢNH: Bộ đèn chống nổ Duhal DCN0402 dạng hai tuýp | alt: Bộ đèn chống nổ 1,2m 40W Duhal DCN0402 hai tuýp T8 | tên file: duhal-dcn0402-bo-den-hai-tuyp-t8.jpg]
 
 ### 5. MPE LE-120T: 1,2 m, 4.000 lm
 
-Thân chỉ rộng 90 mm, cao 75 mm, là mẫu gọn nhất trong năm mẫu, lắp được ở dãy kệ hoặc hành lang hẹp. Driver tích hợp, hệ số công suất PF trên 0,9, môi trường dùng là trong nhà. Hãng không ghi nhãn Ex hay cấp IP, vì vậy bộ đèn chống nổ 1.2m 40W này chỉ dùng ở khu đã xác nhận không thuộc vùng nguy hiểm.
+Thân chỉ rộng 90 mm, cao 75 mm, là mẫu gọn nhất trong năm mẫu, lắp được ở dãy kệ hoặc hành lang hẹp. Driver tích hợp, hệ số công suất PF trên 0,9, môi trường dùng là trong nhà. Mẫu này lắp ở khu không có vùng nguy hiểm.
 
 MPE bảo hành 2 năm, giá bán lẻ đề xuất khoảng 2,8 triệu đồng.
 
-[ẢNH: Bộ đèn chống nổ MPE LE-120T dạng tuýp thân gọn | alt: Bộ đèn chống nổ 1.2m 40W MPE LE-120T thân gọn | tên file: mpe-le-120t-bo-den-tuyp-than-gon.jpg]
+[ẢNH: Bộ đèn chống nổ MPE LE-120T dạng tuýp thân gọn | alt: Bộ đèn chống nổ 1,2m 40W MPE LE-120T thân gọn | tên file: mpe-le-120t-bo-den-tuyp-than-gon.jpg]
 
-Năm mẫu cho thấy rõ khác biệt giữa mẫu có nhãn Ex và mẫu chỉ mang tên chống nổ, nhưng ngoài năm mẫu này còn nhiều loại khác hay xuất hiện trong báo giá.
+Ngoài năm mẫu trên còn một số loại khác hay xuất hiện trong báo giá.
 
 ## Các mẫu đèn chống cháy nổ 40W khác trên thị trường
 
-Một số loại 40W khác thường do đại lý chào, không kèm tên hãng sản xuất: bộ 2 x 20W ghi Exd II BT, đèn tròn BAT95G-40, đèn bulb E27 có dải công suất. Nếu nhận báo giá loại này, hãy xin hồ sơ hãng và chứng nhận, rồi so từng mục theo phần chọn đèn bên dưới.
+Một số loại 40W khác thường do đại lý chào, không kèm tên hãng sản xuất: bộ 2 x 20W ghi Exd II BT và đèn tròn BAT95G-40. Nếu nhận báo giá loại này, hãy xin hồ sơ hãng và chứng nhận, rồi so từng mục theo phần chọn đèn bên dưới.
 
 | Dạng đèn | Ký hiệu hay gặp trong báo giá |
 |---|---|
 | Bộ tuýp 2 x 20W | Exd II BT |
 | Đèn tròn | BAT95G-40 |
-| Đèn bulb E27 | Có dải công suất |
 
 [ẢNH: Bộ đèn hai bóng tuýp có lồng bảo vệ nhìn trực diện | alt: Bộ đèn chống nổ hai bóng tuýp 40W nhìn trực diện | tên file: bo-den-hai-bong-tuyp-nhin-truc-dien.jpg]
 
@@ -159,7 +158,7 @@ Cần 5 bộ trở lên cho một phòng 48 m², hoặc trần cao hơn, thì n�
 
 [ẢNH: Đầu cáp đồng trên thân đèn chống nổ nhìn gần | alt: Đầu cáp đồng trên thân đèn chống nổ 40W nhìn gần | tên file: dau-cap-dong-tren-than-den-chong-no.jpg]
 
-Cả bốn lỗi đều bỏ qua cấu hình đã được chứng nhận của đèn, nên hồ sơ và hướng dẫn lắp của hãng là thứ cần đối chiếu trước khi thi công.
+Sau khi tránh các lỗi trên, bước tiếp theo là chọn mẫu theo từng trường hợp cụ thể.
 
 ## Chọn đèn chống cháy nổ 40W theo từng trường hợp
 
@@ -195,6 +194,7 @@ Không. IP54 chịu nước bắn tóe, không chịu tia nước. Ngoài trời
 - Potech OHBF8230-40: https://potech.com.vn/san-pham/den-led-chong-chay-no-40w/ (4.800 lm, Ex d IIC T6, IP66, Ø180 x 211 mm, 2,8 kg, chip Cree hoặc Nichia, -30 đến +50 độ C, 100-305 V, góc chiếu 140). Trang niêm yết giá 100 đồng (placeholder) nên bài không nêu giá.
 - Duhal DCN0402: https://duhal.com.vn/den-led-chong-no-40w-dcn0402 (2 tuýp T8 1,2 m, 1370 x 230 x 135 mm, 4.000 lm, CRI 83, chỉ dùng trong nhà). Giá 6.390.000 đồng trên trang không khớp mặt bằng nên bỏ.
 - MPE LE-120T: https://www.mpe.com.vn/bo-led-chong-no-met-hai-40w-anh-sang-trang-le-120t/ (4.000 lm, 1200 x 90 x 75, SMD 2835, PF trên 0,9, trong nhà, bảo hành 2 năm, giá bán lẻ đề xuất 2.798.600 đồng).
+- Nguồn các ký hiệu ở phần "Các mẫu đèn chống cháy nổ 40W khác": bộ 2 x 20W Exd II BT (Newstar BPY 2x20W, trang đại lý Led Sài Gòn, IP54) và đèn tròn BAT95G-40 (trang đại lý, không ghi hãng sản xuất, Ex demb IIC T6 Gb, 5.200 lm, IP66), tra 14/12/2026, ghi ở `nghien_cuu/Bai_den-chong-chay-no-40w/serp_bao_cao.md`; hai loại này không đưa vào danh sách vì không có nguồn nhà sản xuất. Dòng đèn bulb E27 đã bỏ vì không có model 40W xác định.
 - Độ rọi: TCVN 7114-1:2008 (có trong `tieu_chuan_da_kiem.csv`); bài chỉ dẫn tên văn bản, không nêu giá trị lux. Công thức tính số đèn và MF 0,6 theo Knowledge 8.2. Nghĩa các ký hiệu Ex (d, e, IIC, T6, Gb) và nhóm khí là kiến thức chung, không nêu mã IEC.
 - Cách chọn 5 mẫu (không đưa vào bài): lấy từ trang kết quả Google cho "đèn chống cháy nổ 40w" (SerpApi), loại cửa hàng không đứng tên hãng, giữ mẫu mà website hãng mở được; thứ tự là thứ tự trong bảng, không phải xếp hạng. Chi tiết ở `nghien_cuu/Bai_den-chong-chay-no-40w/serp_bao_cao.md`.
 
