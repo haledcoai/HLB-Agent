@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-15T14:31; lý do: Tách ghi chú trong ngoặc của H3 xuống dòng riêng (chữ heading không đổi); bỏ FAQ bảo hành vì thân bài đã nêu, theo ghi chú outline (15/12/2026). Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-15T14:31; lý do: Tách nốt ghi chú sau dấu hai chấm, ngoặc của 2 H3 (WT492C, Khu Zone 1) xuống dòng riêng, chữ heading không đổi (15/12/2026). Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 **Bước 2: Outline** (15/12/2026; viết lại bài cũ ID 3865, đăng bằng `--update 3865`, giữ URL; mặc định VIET_BLOG theo giao việc)
 
@@ -21,7 +21,8 @@
   - H2: Bảng so sánh nhanh ba nhóm đèn chống cháy nổ Philips
     - Bảng tối đa 5 cột: nhóm, ai làm nhãn Ex, Zone dùng được, hồ sơ cần xin, ví dụ model. Ô thiếu để "-".
   - H2: Philips ATEX chính hãng của Signify
-    - H3: Pacific LED gen5 WT492C: dạng máng dài (48,5 W, 8.000 lm, 165 lm/W, IP66, IK08, Zone 2 và 22, -25 đến +45 độ C, 1.810 mm, bảo hành 5 năm, DALI); hợp phòng pin, kho bột, hành lang; 2-3 câu điểm khác biệt, lưu ý UV và ánh nắng.
+    - H3: Pacific LED gen5 WT492C
+      - dạng máng dài (48,5 W, 8.000 lm, 165 lm/W, IP66, IK08, Zone 2 và 22, -25 đến +45 độ C, 1.810 mm, bảo hành 5 năm, DALI); hợp phòng pin, kho bột, hành lang; 2-3 câu điểm khác biệt, lưu ý UV và ánh nắng.
     - H3: Pacific LED gen4 và GentleSpace ATEX 2/22
       - gen4 dải 2.300-8.000 lm, L70B50 70.000 h; GentleSpace dạng highbay 13-34 klm thay HPI 250 và 400 W; ghi rõ số liệu lấy từ brochure ATEX của Philips, kiểm lại bản gen4 khi viết
     - H3: Giới hạn: Philips ATEX chỉ Zone 2 và 22
@@ -36,7 +37,8 @@
   - H2: Chọn đèn chống cháy nổ Philips theo khu lắp
     - H3: Khu Zone 2 và 22
       - kho bột, phòng pin, hành lang, trạm bơm ít rò rỉ): Philips ATEX; ví dụ tính số bộ WT492C cho kho 10 x 6 m (ước tính, Python, TCVN 7114-1:2008, MF theo Knowledge 8.2, ghi lý do
-    - H3: Khu Zone 1 (phòng sơn, bồn chứa, trạm nạp): chọn đèn Ex d hoặc Ex e của hãng có hồ sơ cho Zone 1; bộ đèn "dùng bóng Philips" chỉ chọn khi hồ sơ ghi đúng Zone
+    - H3: Khu Zone 1
+      - (phòng sơn, bồn chứa, trạm nạp): chọn đèn Ex d hoặc Ex e của hãng có hồ sơ cho Zone 1; bộ đèn "dùng bóng Philips" chỉ chọn khi hồ sơ ghi đúng Zone
     - H3: Trần cao và chiếu điểm
       - GentleSpace ATEX thay đèn cao áp 250-400 W; dạng pha hãng khác khi Zone 1
   - H2: Cách kiểm đèn Philips chống nổ trước khi mua
