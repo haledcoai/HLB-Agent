@@ -1,0 +1,5 @@
+URL: https://kingled.vn/tat-tan-tat-ve-chip-led-cree
+Lưu: 2026-12-16
+
+Tóm tắt do WebFetch trả (không phải nguyên văn; trang kingled.vn không cho trích nguyên văn).
+Cree là thương hiệu chip LED của Mỹ, lập năm 1987, nay thuộc Wolfspeed; chip nền silic cacbua (SiC). Đặc điểm chung: tỏa ít nhiệt, tiết kiệm điện, tuổi thọ khoảng 50.000 giờ, CRI khoảng 80-90. Dòng phổ biến: XHP70 (công suất cao, kích thước lớn), XML (ngoại thất, dưới 10W), XML2 (hiệu suất cao hơn XML khoảng 20%, nhà xưởng và đèn đường, kích thước nhỏ khó gia công), XHP50 (nhà xưởng, đường phố, ba tông màu), XHP35 (rất nhỏ, giảm chi phí tản nhiệt), XP-L high intensity (ngoài trời, giá hợp lý). Ưu điểm: hiệu suất cao, tiết kiệm điện, tuổi thọ dài, hoàn màu tốt. Nhược điểm: giá cao hơn mặt bằng, model nhỏ khó lắp. Dùng chip Cree trong một số đèn LED gắn tường ngoài trời của Kingled.
