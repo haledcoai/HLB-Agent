@@ -1,9 +1,8 @@
-<!-- Lưu 2026-12-08T08:44; lý do: Người dùng chốt 07/12/2026: FAQ là H2 cuối bài; bỏ câu FAQ trùng thân bài (08/12). Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-16T11:19; lý do: Người dùng đồng ý 16/12/2026 sửa hết lỗi theo quy tắc mới: bỏ H2 lập danh sách, bỏ cụm lên Google ở heading. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
-# Top 10 đèn chống cháy nổ 0.6m đang lên Google và cách chọn
-## Cách chúng tôi lập danh sách đèn chống cháy nổ 0.6m
+# Top 10 đèn chống cháy nổ 0.6m (6 tấc) và cách chọn đúng khu lắp
 ## Bảng so sánh nhanh 10 đèn chống cháy nổ 0.6m
-## Top 10 đèn chống cháy nổ 0.6m đang lên Google
+## Top 10 đèn chống cháy nổ 0.6m: thông số từng mẫu
 ### 1. HALEDCO HLEP TL3-9W: 1.170 lm, IP66
 ### 2. Ban Mai BM-CN60: Exd II BT, IP65
 ### 3. Hasoco tuýp LED chống cháy nổ 0.6m: bóng đôi, IP66
@@ -14,7 +13,7 @@
 ### 8. Lotus LTMCN0,6: 9W, IP65, 660 mm
 ### 9. LEDMART LM-MCN-600: 9W, 600 mm
 ### 10. Sunky NA-MCN-1x0.6: IP54, bảo hành 2 năm
-## Mẫu đèn chống cháy nổ 0.6m khác đã gặp nhưng chưa đưa vào danh sách
+## Mẫu đèn chống cháy nổ 0.6m khác cần lưu ý khi tìm mua
 ## Chọn đèn chống cháy nổ 0.6m theo khu lắp và nhu cầu
 ### Chọn loại đơn hay đôi theo khu lắp
 ### Đọc nhãn Ex, IP và hồ sơ chứng nhận

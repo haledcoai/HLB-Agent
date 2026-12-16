@@ -4368,5 +4368,915 @@
   "bai": "den-chong-chay-no-40w",
   "vong": 2,
   "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "bang-gop-dong-thieu-du-lieu",
+  "muc": "bat_buoc",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T4: bang chi tiet cot Dien ap vao thieu 3/5, cot Chip-hoan mau khac tieu chi, cot Bao hanh-gia thieu 2/5",
+  "ma": "L088",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "o-thieu-chua-ghi-khong-cong-bo",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G10: cau kieu hang khong ghi nhan Ex hay cap IP o dong 49, 73, 79 nhu ban tong hop nguon",
+  "ma": "L088",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2: y mau ten chong no nhung khong co nhan Ex lap o dong 31, 49, 73, 79, 85, 169",
+  "ma": "L088",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "dinh-dang-so-khong-nhat-quan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G5: 1.2m dong 49, 73, 79; heading 1370 mm so voi 1.370 trong bang; led/LED dong 17",
+  "ma": "L088",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S12: H2 Bang so sanh nhanh va H2 Chon den theo khu lap khong co cau chot noi sang H2 sau",
+  "ma": "L088",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "phan-c-thieu-chi-tiet",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S10: muc Cac mau khac (Exd II BT, BAT95G-40, E27) khong co nguon o phan C, o Co dai cong suat la cau lap cho",
+  "ma": "L088",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "heading-faq-lech-outline",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S1: H3 FAQ thu 3 IP54 lech outline, cho nguoi dung chot doi outline",
+  "ma": "L088",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S12: dong 98 va 161 la cau dan rong, khong co thong tin chot y",
+  "ma": "L089",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "bang-lap-thong-tin-bang-tren",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S6: bang Model-Kich thuoc dong 39-45 lap kich thuoc da co o bang nhanh",
+  "ma": "L089",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "muc-toplist-khong-dong-deu",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T9: H3 Rang Dong thieu y hop khu nao (IP54 hop bui vua)",
+  "ma": "L089",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 2,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "cau-rong-lap-cho",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G10: dong 31 cau Bang chi cho thay khac biet chung chi tro bang, khong thong tin",
+  "ma": "L089",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "heading-faq-lech-outline",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S1: H3 FAQ thu 3 IP54 lech outline, cho nguoi dung chot",
+  "ma": "L089",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1 HLEP2 chip SMD phan bo quanh mat den khong co trong trang hang",
+  "ma": "L090",
+  "bai": "den-chong-chay-no-80w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "thong-so-trang-hang-mau-thuan",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1 Paragon heading T5/T6 nhung bang chi ghi T5",
+  "ma": "L090",
+  "bai": "den-chong-chay-no-80w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D2 gan uoc tinh cho quang thong cong bo; gia thang 12/2026 thieu ngay",
+  "ma": "L090",
+  "bai": "den-chong-chay-no-80w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "hang-khac-thieu-theo-cong-bo",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T6 Potech, Paragon thieu cum theo thong tin cong bo cua hang",
+  "ma": "L090",
+  "bai": "den-chong-chay-no-80w",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 dinh nghia IP, Ex va ca bon mau cung IP66 lap 3-4 cho",
+  "ma": "L090",
+  "bai": "den-chong-chay-no-80w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-rong-lap-cho",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G1 suy luan khong noi: Potech nang, Ra 85, cau co gia de tham khao",
+  "ma": "L090",
+  "bai": "den-chong-chay-no-80w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S12 cau Phan cuoi tom lai cach chon la cau dan rong",
+  "ma": "L090",
+  "bai": "den-chong-chay-no-80w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "h2-thieu-tu-khoa",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S3 khong H2 nao chua nguyen cum den led chong chay no 80w",
+  "ma": "L090",
+  "bai": "den-chong-chay-no-80w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "gia-ngay-tham-khao-cu",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D3 dong 31 ghi gia tham khao thang 12/2026, chua ghi ngay cu the",
+  "ma": "L091",
+  "bai": "den-led-chong-chay-no-100w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G1 dong 31 Ex chenh nhieu hon lm/IP; dong 63 gia thap nhat bang chua co can cu",
+  "ma": "L091",
+  "bai": "den-led-chong-chay-no-100w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 Gb/Zone o dong 37,111,157; IP66 tia nuoc o 115,176; dinh nghia Ex o 21,107",
+  "ma": "L091",
+  "bai": "den-led-chong-chay-no-100w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G5/G9 cau dau sapo dong 17 khoang 32 tu; FAQ 3 mo bang Co, khi thay vi Co.",
+  "ma": "L091",
+  "bai": "den-led-chong-chay-no-100w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "mo-ta-anh-ghi-dieu-khong-thay",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S7 alt Duhal ghi dung trong nha, khong nhin thay duoc tren anh",
+  "ma": "L091",
+  "bai": "den-led-chong-chay-no-100w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9 dòng 17 Phần lớn hàng trên thị trường, dòng 191 chưa có bảng giá công khai: không nguồn",
+  "ma": "L093",
+  "bai": "den-chong-chay-no-philips",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 Zone 1 cần hãng khác lặp 6 chỗ; IP66 giải thích 2 lần (dòng 45, 163)",
+  "ma": "L093",
+  "bai": "den-chong-chay-no-philips",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "liet-ke-sai-dinh-dang",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G8 dòng 161 liệt kê 4 hồ sơ bằng Thứ nhất, Thứ hai, nên dùng gạch đầu dòng",
+  "ma": "L093",
+  "bai": "den-chong-chay-no-philips",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cta-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T7 CTA dòng 185 dài 4 câu, chuẩn 1-2 câu, lặp câu giới thiệu HLB",
+  "ma": "L093",
+  "bai": "den-chong-chay-no-philips",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S12 dòng 111, 153, 174 câu kết chỉ dẫn sang mục sau, thiếu thông tin chốt ý",
+  "ma": "L093",
+  "bai": "den-chong-chay-no-philips",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "mo-ta-anh-ghi-dieu-khong-thay",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S7 alt dòng 145 ghi Zone 1, dòng 165 ghi Philips ATEX: ảnh không chứng minh được",
+  "ma": "L093",
+  "bai": "den-chong-chay-no-philips",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "thieu-dong-trong-heading",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Thieu dong trong truoc H2 Chon den theo tung truong hop (dong 138-139)",
+  "ma": "L094",
+  "bai": "den-chong-chay-no-80w",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "h2-thieu-tu-khoa",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S3 khong H2 nao chua nguyen cum den led chong chay no 80w",
+  "ma": "L094",
+  "bai": "den-chong-chay-no-80w",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 dòng 109 lặp ý dòng 107: thiếu model, nhãn Ex, IP, tem thì loại",
+  "ma": "L095",
+  "bai": "den-chong-chay-no-philips",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S12 dòng 35 câu kết chỉ dẫn sang mục sau",
+  "ma": "L095",
+  "bai": "den-chong-chay-no-philips",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G: CTA dong 173 lap tu tu van va phu hop o hai cau lien nhau",
+  "ma": "L096",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S12: dong 98 va 161 cau dan rong (giu tu lan truoc, phan khong doi)",
+  "ma": "L096",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "bang-lap-thong-tin-bang-tren",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S6: bang Model-Kich thuoc lap kich thuoc bang nhanh (giu tu lan truoc)",
+  "ma": "L096",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "muc-toplist-khong-dong-deu",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T9: H3 Rang Dong thieu y hop khu nao (giu tu lan truoc)",
+  "ma": "L096",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "cau-rong-lap-cho",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G10: dong 31 cau rong ve bang (giu tu lan truoc)",
+  "ma": "L096",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "heading-faq-lech-outline",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S1: H3 FAQ thu 3 IP54 lech outline, cho nguoi dung chot",
+  "ma": "L096",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "gia-ngay-tham-khao-cu",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D3 dong 31 gia tham khao thang 12/2026 chua ghi ngay, giu tu lan truoc",
+  "ma": "L097",
+  "bai": "den-led-chong-chay-no-100w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G1 dong 31 va 63 khang dinh chua co can cu, giu tu lan truoc",
+  "ma": "L097",
+  "bai": "den-led-chong-chay-no-100w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 Gb/Zone, IP66, dinh nghia Ex lap nhieu cho, giu tu lan truoc",
+  "ma": "L097",
+  "bai": "den-led-chong-chay-no-100w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G5/G9 cau dau sapo dong 17 dai, FAQ 3 mo bang Co, giu tu lan truoc",
+  "ma": "L097",
+  "bai": "den-led-chong-chay-no-100w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "mo-ta-anh-ghi-dieu-khong-thay",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S7 alt anh Duhal ghi dung trong nha, giu tu lan truoc",
+  "ma": "L097",
+  "bai": "den-led-chong-chay-no-100w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "CTA dong 151 lap lien he HLB, tu van, phu hop hai lan trong mot doan",
+  "ma": "L098",
+  "bai": "den-chong-chay-no-80w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "thieu-dong-trong-heading",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Van thieu dong trong truoc H2 Chon den theo tung truong hop (dong 138-139)",
+  "ma": "L098",
+  "bai": "den-chong-chay-no-80w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "h2-thieu-tu-khoa",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S3 khong H2 nao chua nguyen cum den led chong chay no 80w",
+  "ma": "L098",
+  "bai": "den-chong-chay-no-80w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G5 dong 247 (37 tu) va 301 (35 tu) con dai, chua sua tu lan truoc",
+  "ma": "L099",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G10 y IP65 kem IP66, lm thap nhat lap o 129,187,247,301, chua sua tu lan truoc",
+  "ma": "L099",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1: dong 84 Hasoco la mau duy nhat neu PF Ra dien ap nhiet do mau, HLEP cung co du 4 so",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "o-thieu-chua-ghi-khong-cong-bo",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D11: dong 154 cau chua co chi so nao, dong 100 khong kem so, cau kieu khong cong bo",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "bao-hanh-mau-thuan-vai-tro-hlb",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D6: dong 51 bao hanh chua phai moc cua HLB trai voi HALEDCO 2 nam HLB ban",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "so-lieu-nhom-b-chua-mo-lai",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1: Lizuvi Athaco Thanh Dat Lotus Sunky lay tu bang kiem 02/12, chua mo lai",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "tu-de-cao-mau-hlb-trong-toplist",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T4 T6: dong 43, 60 HLEP ro nhat trong muoi mau, khong neu gioi han cua HLEP",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "muc-toplist-khong-dong-deu",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T9: muc 4-10 thieu hop khu nao va luu y, muc 5 7 9 10 chi co mot gach dau dong",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "muc-ip-chua-theo-moi-truong",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T8: dong 263 IP54 chi hop trong nha kho, trai IEC 60529 va bang IP theo moi truong",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "cta-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T7: dong 249 CTA 3 cau, can 1-2 cau",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "ghi-chu-noi-bo-trong-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G10: cot va nhan Nguon thong so, chua ro nha san xuat, ly do chon mau o sapo 17, 28, 43, 51, 134, 152",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "doan-model-liet-ke-kho",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G10 7.1: doan model mo bang chuoi thong so, dong tu bao nguon lap o 57-142",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2: giay chung nhan dung model lap o dong 24, 73, 190, 194, 241, 243, 245, 247",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G5: dong 94 (38 tu) va 205 (42 tu) can ngat",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "faq-mo-bang-co-khong",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G9: FAQ 3 cau hoi co khong mo bang Chi khi hang xac nhan",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S12: H2 Bang so sanh ket o dong 43 khong dan sang H2 sau",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "phan-c-con-ghi-chu-cu",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S10: phan C muc 1, 5, 8.0, 8.1, 8.5 con noi dung cu ve nhan xac minh, II CT6, 17 anh",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "heading-ghi-hai-gia-tri",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S1: H3 6 Athaco IP54 va IP66, nguoi dung quyet doi heading",
+  "ma": "L100",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "ket-bai-mau-thuan-than-bai",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9 Ket bai dong 187,191 xep Paragon va Thien Loc la bulb thay nguon sang, trai muc 4 va 6",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9 Dong 51 hoi dung moi, dong 122 khong thay ruot: trang Rang Dong khong neu",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "sapo-thieu-loi-ich",
+  "muc": "nen_sua",
+  "tieu_chi": "intent",
+  "mo_ta": "I2 Sapo dong 17 cau cuoi la so thu tu khong xep hang, thieu cau bai giup gi",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "tra-loi-nhanh-thieu-dieu-kien",
+  "muc": "nen_sua",
+  "tieu_chi": "intent",
+  "mo_ta": "I3 Dong 19 dien tich phu thieu UF 0,8 va dieu kien den 2.000-2.600 lm, chua co cach chon",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "so-sanh-hang-khac-voi-hlb",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T6 Dong 76, 189 so Hasoco ngang HALEDCO (hang HLB ban)",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "muc-toplist-khong-dong-deu",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T9 Muc 1 thieu bullet Thong so, muc 3 thieu Gioi han, muc 5 thieu Uu; dong 40 noi cung cau truc",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "cta-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T7 CTA dong 195 ba cau, gop con 2 cau",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "toplist-thieu-gia-tham-khao",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T9 Toplist khong co gia tham khao; gia HALEDCO cho CSV nguoi dung bo sung",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "ghi-chu-noi-bo-trong-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G10 Con cau quy trinh, bao nguon dong 17,25,27,40,48,57,63,73,77,150,209 va theo danh sach ung dung",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 Doi chieu giay chung nhan lap dong 51,63,67,78,89,110,189; lap trong muc 61/65,84/87,105/108/110,145/169",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G5 Dong 67 cau 48 tu",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G9 FAQ dong 201 mo Co, nhung; tu lam yeu kha rong dong 17, kha dai dong 105",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S12 H2 Bang so sanh, H2 Top 6, H2 Chon theo khu vuc khong co cau ket chot y",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "faq-lap-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S8 FAQ 3 dong 209 chi 30 tu, lap dien ap dong 44,59,75",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "ket-bai-thieu-tu-khoa-chinh",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S3 Than ket bai dong 187-195 khong co cum den chong chay no 20W",
+  "ma": "L101",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D4 Dong 36 noi 3 model du quang thong va Ex, bang chi co 2 (HALEDCO, Hasoco)",
+  "ma": "L102",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 2,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "cta-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T7 CTA dong 196 van 3 cau, gop 2 cau dau bang dau phay",
+  "ma": "L102",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 2,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 Paragon dong 83-84 Uu va Gioi han cung noi bong thay duoc",
+  "ma": "L102",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "toplist-thieu-gia-tham-khao",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T9 Toplist khong co gia tham khao; gia HALEDCO cho CSV nguoi dung bo sung",
+  "ma": "L102",
+  "bai": "den-chong-chay-no-20w",
+  "vong": 2,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "ghi-chu-noi-bo-trong-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G10: dong 34, 49, 62, 98, 145 con cau bao nguon va ly do chon mau",
+  "ma": "L103",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-rong-lap-cho",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G1: dong 107 cau hien nhien ve lm/W; dong 238 phong duoi khoang 12 m2 lech vi du",
+  "ma": "L103",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1: dong 181 xep HLEP vao nhom ky hieu ngan, dong 34 co Ex de II CT6 Gb",
+  "ma": "L103",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 2,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "so-lieu-nhom-b-chua-mo-lai",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1: Lizuvi Athaco Thanh Dat Lotus Sunky chua mo lai duoc, nguoi dung kiem hoac bo",
+  "ma": "L103",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 2,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "heading-ghi-hai-gia-tri",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S1: H3 6 Athaco IP54 va IP66, nguoi dung quyet doi heading",
+  "ma": "L103",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
  }
 ]

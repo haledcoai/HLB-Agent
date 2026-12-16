@@ -1,0 +1,1 @@
+- [Lỗi hay gặp ở toplist](loi_hay_gap_toplist.md) — G10 còn sót, lặp vế nhãn Ex, kết bài xếp sai loại đèn; nguồn hãng WebFetch được

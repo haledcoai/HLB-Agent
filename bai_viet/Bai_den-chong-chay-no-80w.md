@@ -39,7 +39,7 @@ Phần sau đi vào từng mẫu, kèm giá và điều kiện dùng.
 
 Mẫu này dùng chip COB gom sáng xuống vùng bên dưới, nên hợp điểm cần chiếu tập trung như trạm bơm, khu bồn, kho hóa chất. Ra 85 cao hơn HLEP2, màu vật thể ít bị lệch hơn. Điện áp vào 165-265 VAC hợp lưới ổn định; nơi điện áp dao động mạnh thì xem mẫu có dải rộng hơn.
 
-HALEDCO là một trong các thương hiệu HLB phân phối, bảo hành 2 năm. Giá bán lẻ đề xuất của HALEDCO khoảng 2,5-4,5 triệu đồng tùy linh kiện, là giá tham khảo kiểm tra ngày 15/12/2026 và đổi theo số lượng, thời điểm.
+HLB phân phối và có bán mẫu này, bảo hành 2 năm. Giá bán lẻ đề xuất của HALEDCO khoảng 2,5-4,5 triệu đồng tùy linh kiện, là giá tham khảo kiểm tra ngày 15/12/2026 và đổi theo số lượng, thời điểm.
 
 [ẢNH: Đèn tròn chống cháy nổ HALEDCO HLEP1-80w | alt: Đèn LED chống cháy nổ 80W HALEDCO HLEP1-80w dạng tròn | tên file: haledco-hlep1-80w-den-tron-anh-san-pham.jpg]
 
@@ -49,7 +49,7 @@ So với HLEP1, mẫu này khác ở ba điểm. Dải điện áp 85-265 VAC ch
 
 Kho chứa, trạm bơm không cần phân biệt màu thì Ra này đủ dùng; khu kiểm tra màu sản phẩm nên chọn mẫu có Ra cao hơn.
 
-Giá bán lẻ đề xuất khoảng 2,3-4,1 triệu đồng, cùng điều kiện với HLEP1.
+HLB cũng có bán mẫu này. Giá bán lẻ đề xuất khoảng 2,3-4,1 triệu đồng, cùng điều kiện với HLEP1.
 
 [ẢNH: Đèn tròn chống cháy nổ HALEDCO HLEP2-80 | alt: Đèn chống nổ 80W HALEDCO HLEP2-80 dạng tròn | tên file: haledco-hlep2-80-den-tron-anh-san-pham.jpg]
 
@@ -146,7 +146,9 @@ Chọn đèn LED chống cháy nổ 80W theo nhãn Ex của khu trước, rồi 
 - **Cân nhắc công suất lớn hơn** khi số bộ tính ra quá nhiều cho một khu, hoặc trần quá cao.
 - **Không cần đèn Ex** khi khu không có khí, hơi, bụi cháy; lúc đó [đèn LED nhà xưởng 80W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/) là phương án gọn hơn.
 
-Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp, chúng tôi gợi ý dạng đèn, số lượng và cách bố trí. Liên hệ HLB qua hotline 0967569588 để được tư vấn đèn chống cháy nổ 80W phù hợp khu của bạn.
+Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp, chúng tôi gợi ý dạng đèn, số lượng và cách bố trí.
+
+Nếu chọn mẫu HALEDCO HLEP1-80w hoặc HLEP2-80, bạn liên hệ HLB để được báo giá theo số lượng; với các hãng khác, HLB tư vấn cách chọn loại đèn phù hợp. Liên hệ HLB qua hotline 0967569588 (có Zalo cùng số) để được tư vấn đèn chống cháy nổ 80W phù hợp khu của bạn.
 
 ## Câu hỏi thường gặp (FAQ)
 
@@ -200,8 +202,8 @@ Không đặt ảnh ở H2 Bảng so sánh, H2 Các mẫu khác, H3 Lỗi hay g�
 - Bài cũ 3935 ghi Philips, Rạng Đông 80W "Exd IIC T6" kèm giá 1,5-1,75 triệu đồng: không đối chiếu được trang hãng ở lượt này nên bỏ.
 
 **8. Điểm cần người dùng quyết định (câu hỏi mục 6 outline chưa có trả lời, đã làm theo phương án mặc định):**
-1. HLB có bán HALEDCO HLEP1-80w, HLEP2-80 không? Bài đang là toplist tổng hợp thị trường, chỉ có câu "HALEDCO là một trong các thương hiệu HLB phân phối" và CTA mời tư vấn. Nếu có bán thì thêm báo giá HLB và cập nhật CTA.
-2. CSV chưa có đèn chống cháy nổ: bài chỉ dùng giá lẻ đề xuất trên trang hãng.
+1. Người dùng xác nhận 16/12/2026: HLB có bán model HALEDCO (HLEP1-80w, HLEP2-80). Bài đã ghi vai trò này và CTA mời báo giá model HALEDCO.
+2. CSV chưa có đèn chống cháy nổ: bài chỉ dùng giá lẻ đề xuất trên trang hãng; bổ sung CSV giá HLB: người dùng để sau.
 3. Bài giữ "Top 4" (Hasoco HSEP và MPE LEPL-80 chưa kiểm được nhà sản xuất, đưa vào đoạn "mẫu khác"). Nếu muốn Hasoco HSEP làm mẫu thứ 5 thì sửa outline và bài.
 4. FAQ thứ 3: outline ghi "Kho bột mì, bụi nhôm cần ghi nhãn gì ngoài Ex d?", nhưng thân bài đã giải thích nhãn bụi (Ex tb) ở H3 Đọc nhãn Ex, nên theo ghi chú của chính outline đã thay bằng câu về nhiệt độ môi trường (lệch heading FAQ chỉ là cảnh báo). Cần lưu lại outline nếu đồng ý.
 

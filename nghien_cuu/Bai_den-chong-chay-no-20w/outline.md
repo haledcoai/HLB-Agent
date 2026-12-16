@@ -1,9 +1,8 @@
-<!-- Lưu 2026-12-08T08:43; lý do: Người dùng chốt 07/12/2026: FAQ là H2 cuối bài; đổi câu FAQ trùng thân bài (08/12). Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-16T11:19; lý do: Người dùng đồng ý 16/12/2026 sửa hết lỗi theo quy tắc mới: bỏ H2 lập danh sách, bỏ cụm lên Google ở heading. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
-# Top 6 đèn chống cháy nổ 20W trên Google và cách chọn đúng loại
-## Cách chúng tôi lập danh sách đèn chống cháy nổ 20W
+# Top 6 đèn chống cháy nổ 20W và cách chọn đúng loại cho xưởng
 ## Bảng so sánh nhanh 6 đèn chống cháy nổ 20W
-## Top 6 đèn chống cháy nổ 20W đang lên Google
+## Top 6 đèn chống cháy nổ 20W đáng cân nhắc
 ### 1. Rạng Đông CN01 1200/20W.PLUS: đèn thẳng 1,2 m
 ### 2. HALEDCO HLEP1-20w: đèn tròn treo trần
 ### 3. Hasoco đèn LED chống cháy nổ nhà xưởng 20W

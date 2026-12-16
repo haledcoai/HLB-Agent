@@ -56,7 +56,7 @@ Rạng Đông bảo hành 3 năm, giá bán lẻ đề xuất khoảng 2,5 tri�
 
 Mẫu này vừa có nhãn Ex vừa cho 5.200 lm, mức cao nhất trong bảng, từ một đèn tròn nhỏ gọn. Cùng một phòng, số bộ cần ít hơn so với các mẫu 4.000 lm. Điện áp vào 165-265 VAC khá rộng, hợp khu lưới điện kém ổn định. Chỉ số hoàn màu Ra trên 70 đủ cho trạm bơm, kho chứa; khu cần phân biệt màu thì hỏi thêm phương án Ra cao hơn.
 
-HALEDCO là một trong các thương hiệu HLB phân phối. Hãng bảo hành 2 năm, giá bán lẻ đề xuất khoảng 1,3-2,3 triệu đồng.
+HLB phân phối và có bán model này; giá HLB báo theo số lượng và cấu hình khi bạn liên hệ. Hãng bảo hành 2 năm, giá bán lẻ đề xuất của hãng khoảng 1,3-2,3 triệu đồng.
 
 [ẢNH: Đèn tròn chống cháy nổ HALEDCO HLEP1-40w nhìn nghiêng | alt: Đèn led chống cháy nổ 40W HALEDCO HLEP1-40w dạng tròn | tên file: haledco-hlep1-40w-den-tron-nhin-nghieng.jpg]
 
@@ -170,7 +170,7 @@ Sau khi tránh các lỗi trên, bước tiếp theo là chọn mẫu theo từn
 - **Cân nhắc công suất lớn hơn** khi phòng rộng hoặc cần trên 5 bộ cho một khu.
 - **Không cần đèn Ex** khi khu không có khí, hơi, bụi cháy; lúc đó đèn LED nhà xưởng thường như [đèn LED nhà xưởng 50W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/) là phương án gọn hơn.
 
-Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp, chúng tôi gợi ý dạng đèn, số lượng và cách bố trí. Liên hệ HLB qua hotline 0967569588 để được tư vấn đèn chống cháy nổ 40W phù hợp khu của bạn.
+Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp, chúng tôi gợi ý dạng đèn, số lượng và cách bố trí. Nếu bạn chọn HALEDCO HLEP1-40w, HLB báo giá theo số lượng; với các mẫu hãng khác, chúng tôi tư vấn chọn loại phù hợp. Liên hệ HLB qua hotline 0967569588 (có Zalo cùng số) để được tư vấn đèn chống cháy nổ 40W phù hợp khu của bạn.
 
 ## Câu hỏi thường gặp (FAQ)
 
@@ -216,7 +216,7 @@ Không. IP54 chịu nước bắn tóe, không chịu tia nước. Ngoài trời
 - Mô tả chung "tên chống nổ nhưng không có nhãn Ex" áp cho Rạng Đông, Duhal, MPE là theo thông số trên trang hãng; nếu hãng có hồ sơ Ex riêng thì cần người dùng cập nhật.
 
 **8. Điểm cần người dùng quyết định:**
-1. HLB có bán hoặc nhận cung cấp HALEDCO HLEP1-40w (và model chống nổ khác) không? Bài đang là toplist tổng hợp thị trường, chỉ có câu "HALEDCO là một trong các thương hiệu HLB phân phối" và CTA mời tư vấn. Nếu có bán thì thêm báo giá HLB và cập nhật CTA.
+1. Người dùng xác nhận 16/12/2026: HLB có bán model HALEDCO (bài đã sửa mục HLEP1-40w và CTA). Bổ sung CSV giá HLB cho đèn chống cháy nổ: người dùng để sau; giá trong bài vẫn là giá lẻ đề xuất của hãng.
 2. FAQ cuối: thay câu "nhóm khí cho phòng ắc quy" của outline bằng câu về IP54, vì thân bài đã nói nhóm khí (IIC) ở H3 đọc nhãn Ex; theo ghi chú của chính outline.
 
 **9. Ý của bài gốc (ID 4077, "Top 3 đèn chống cháy nổ 40w tốt nhất - Báo giá 2023") đã bỏ:**

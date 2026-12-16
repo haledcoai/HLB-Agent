@@ -47,7 +47,7 @@ Hiểu nhãn rồi, bảng tiếp theo đặt các model cạnh nhau theo công 
 
 ## Bảng so sánh nhanh model đèn highbay chống cháy nổ theo công suất
 
-Quang thông (lm) là tổng ánh sáng đèn phát ra, hai đèn cùng số W có thể cho lm khác nhau. Điện áp, góc chiếu, kích thước và chi tiết từng model nằm ở các mức công suất bên dưới.
+HLB phân phối các model HALEDCO HLEP1 và HLEP2 trong bảng; các hãng còn lại được đặt cạnh để bạn đối chiếu khi chọn. Quang thông (lm) là tổng ánh sáng đèn phát ra, hai đèn cùng số W có thể cho lm khác nhau. Điện áp, góc chiếu, kích thước và chi tiết từng model nằm ở các mức công suất bên dưới.
 
 | Công suất | Model | Quang thông (lm) | IP | Ký hiệu Ex |
 |---|---|---|---|---|
@@ -405,7 +405,7 @@ Tóm lại, đèn LED highbay chống cháy nổ nên chọn theo ba thứ theo 
 - **Nhà máy trần trên 10 m:** chọn mức 200W-250W, tính số bộ bằng lm như ví dụ ở trên.
 - **Ngân sách chặt, khu khô và bụi vừa:** chọn dòng IP54 hoặc IP65 ghi chiều cao lắp rõ. Khu rửa nước thì chọn IP66, khu bụi nhiều từ IP65 trở lên.
 
-Bạn gửi HLB loại khu vực (khí, hơi dung môi hay bụi), kích thước khu cần chiếu sáng và chiều cao lắp. Chúng tôi gợi ý mức công suất, số đèn và cách bố trí theo bảng trong bài. Liên hệ qua [trang Liên hệ](https://denlednhaxuongcaocap.com/lien-he/) hoặc hotline, Zalo 0967569588.
+Bạn gửi HLB loại khu vực (khí, hơi dung môi hay bụi), kích thước khu cần chiếu sáng và chiều cao lắp. Chúng tôi gợi ý mức công suất, số đèn và cách bố trí theo bảng trong bài. Nếu bạn chọn model HALEDCO HLEP1 hoặc HLEP2, HLB báo giá theo số lượng và tiến độ của dự án; với các hãng khác, HLB chỉ tư vấn cách chọn loại. Liên hệ qua [trang Liên hệ](https://denlednhaxuongcaocap.com/lien-he/) hoặc hotline, Zalo 0967569588.
 
 ## Câu hỏi thường gặp (FAQ)
 
@@ -426,7 +426,7 @@ Khoảng 46,8 kWh nếu bật 12 giờ mỗi ngày, 26 ngày mỗi tháng (giả
 **1. Placeholder `[CẦN BỔ SUNG]`, `[CẦN KIỂM TRA]`:** không có.
 
 **2. Nguồn đã dùng** (mở trong phiên ngày 09/12/2026, không đặt link trong bài; số liệu lấy đúng từng trang)
-- Cách chọn mẫu (chuyển từ phần B theo chốt 11/12/2026): chỉ lấy model highbay tròn treo trần có trang sản phẩm của hãng hoặc nhà bán mở được ngày 09/12/2026; mỗi số lấy đúng trang của model đó, không gán số model này cho model khác; ô trang không ghi thì để "-" trong bảng. Giá đọc ngày 09/12/2026 (bài ghi "tháng 12/2026"). HLB không đăng bán đèn chống nổ nên không so với sản phẩm HLB; thứ tự các mục không phải xếp hạng.
+- Cách chọn mẫu (chuyển từ phần B theo chốt 11/12/2026): chỉ lấy model highbay tròn treo trần có trang sản phẩm của hãng hoặc nhà bán mở được ngày 09/12/2026; mỗi số lấy đúng trang của model đó, không gán số model này cho model khác; ô trang không ghi thì để "-" trong bảng. Giá đọc ngày 09/12/2026 (bài ghi "tháng 12/2026"). Người dùng xác nhận 16/12/2026: HLB có bán model HALEDCO (thay mặc định CTA lúc duyệt outline 09/12); website HLB chưa có trang đèn chống nổ nên bài không link sản phẩm HLB; thứ tự các mục không phải xếp hạng.
 - HALEDCO HLEP1-50W, -100W, -150W, -200W: `.../den-led/den-led-chong-chay-no/hlep1-<công suất>w.html`; HLEP2-50, -100, -150, -200: `.../hlep2-<công suất>.html` (domain hãng HALEDCO, không ghi trong bài). Lấy: quang thông, IP66, góc 120, Ra >70, điện áp, kích thước, bảo hành 2 năm, giá bản lẻ đề xuất.
 - Potech: potech.com.vn/san-pham/den-led-highbay-chong-chay-no-50w (OHBF8231-50), -100w (OHBF8267-100), -150w-ohbf8267, -200w (OHBF8119-200), -240w (OHBF8119-240); giá ghi "100 đồng" là placeholder của trang nên không nêu giá.
 - Benwei (vn.benweilighting.com, trang "led-explosion-proof-high-bay-light"): EX-100W 13.000 lm, EX-150W 19.500 lm, IP66, IK10, Ra >70, 325 x 315 mm, bảo hành 5 năm, ATEX, Zone 1, 2, 21, 22; không có giá.
@@ -462,7 +462,7 @@ Phép tính kiểm bằng Python: 200 x 240 / (0,8 x 0,7) = 85.714 lm; /13.000 =
 - `nghien_cuu/Bai_den-led-highbay-chong-chay-no/outline.md`: tôi chuyển phần ghi chú sau dấu hai chấm và cụm "(kèm công trình phù hợp)" ở các H3 thành dòng "Ghi chú nội dung", để heading outline khớp heading bài (trước đó script coi cả ghi chú là chữ heading). Trưởng phòng chạy lại `luu-outline --ly-do` nếu cần lưu bản này.
 
 **8. Điểm cần người dùng quyết định**
-1. Có giữ nhắc các model Athaco, PolyLed giá thấp (IP54, IP65) trong bài không, vì HLB không phân phối các model này (bài ghi rõ nguồn và ngày).
+1. Có giữ nhắc các model Athaco, PolyLed giá thấp (IP54, IP65) trong bài không, vì HLB không bán các model này (bài ghi rõ nguồn và ngày); bài đã nói HLB phân phối HLEP1, HLEP2 và các hãng còn lại để đối chiếu.
 2. Tiêu đề mới bỏ "bán chạy" theo mặc định đã chọn; giữ URL 3821.
 
 **9. Ý bài gốc #3821 đã bỏ và lý do**

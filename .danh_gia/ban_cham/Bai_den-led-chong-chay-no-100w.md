@@ -38,7 +38,7 @@ Mẫu có quang thông cao nhất bảng (cùng mức với Duhal), từ một �
 
 Điện áp vào 165-265 VAC chịu được lưới điện dao động. Chỉ số hoàn màu Ra (còn gọi CRI, khả năng hiển thị đúng màu vật thể) trên 70 đủ cho kho chứa, trạm bơm.
 
-HALEDCO là một trong các thương hiệu HLB phân phối. Giá bán lẻ đề xuất của HALEDCO khoảng 2,6-4,8 triệu đồng.
+HLB phân phối model này; giá bán lẻ đề xuất của HALEDCO khoảng 2,6-4,8 triệu đồng, báo giá theo số lượng liên hệ HLB.
 
 [ẢNH: Đèn tròn chống cháy nổ HALEDCO HLEP1-100w | alt: Đèn led chống cháy nổ 100W HALEDCO HLEP1-100w dạng tròn | tên file: haledco-hlep1-100w-den-tron-chong-no.jpg]
 
@@ -159,7 +159,7 @@ Tóm lại, chọn đèn led chống cháy nổ 100W theo nhãn Ex khớp khu l�
 - **Chọn Athaco HBCN100W-SMD** khi ngân sách hạn chế, trần dưới 5 m, và chứng nhận đúng phiên bản đã được xác nhận.
 - **Không cần đèn Ex (Duhal DCN1002 hoặc đèn thường)** khi khu không có khí, hơi, bụi cháy; lúc đó danh mục [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/) là phương án gọn hơn.
 
-Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp, chúng tôi gợi ý dạng đèn, số lượng và cách bố trí. Liên hệ HLB qua hotline 0967569588 để được tư vấn đèn chống cháy nổ 100W phù hợp khu của bạn.
+Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp, chúng tôi gợi ý dạng đèn, số lượng và cách bố trí. Liên hệ HLB qua hotline 0967569588 (có Zalo cùng số) để được tư vấn chọn đèn chống cháy nổ 100W phù hợp khu của bạn, và báo giá khi bạn chọn model HALEDCO HLEP1-100w.
 
 ## Câu hỏi thường gặp (FAQ)
 
@@ -214,8 +214,8 @@ Có, khi chọn mẫu IP66 và nhãn Ex đúng khu lắp: HALEDCO HLEP1-100w, Po
 - Duhal: trang xếp mẫu vào nhóm "đèn chống nổ" nhưng không nhãn Ex, và ghi "chỉ sử dụng trong nhà".
 
 **8. Điểm cần người dùng quyết định:**
-1. HLB có bán hoặc nhận cung cấp HALEDCO HLEP1-100w (và model chống nổ khác) không? Bài đang là toplist tổng hợp thị trường, chỉ có câu "HALEDCO là một trong các thương hiệu HLB phân phối" và CTA mời tư vấn (chưa nhắc báo giá). Nếu có bán thì thêm báo giá HLB và cập nhật CTA. CSV HLB không có dòng đèn chống cháy nổ.
-2. Chưa có giá, mã, nhãn Ex của HLEP1-100w trong CSV; bài chỉ dùng giá lẻ đề xuất trên trang hãng.
+1. Người dùng xác nhận 16/12/2026: HLB có bán model HALEDCO. Bài đã sửa mục HLEP1-100w và CTA theo đó (mời tư vấn, báo giá HLEP1-100w; model hãng khác chỉ tư vấn chọn loại). Website HLB chưa có trang đèn chống cháy nổ nên không đặt link sản phẩm.
+2. Chưa có giá, mã, nhãn Ex của HLEP1-100w trong CSV HLB: người dùng để sau. Bài chỉ dùng giá lẻ đề xuất trên trang hãng.
 3. Giữ cả HALEDCO HLEP1-100w và Potech OHBF8267-100 (trùng với bài 3821 ở mức tên model); đã giữ theo mặc định của outline.
 4. FAQ H3 thứ hai: outline là "thay được đèn metal halide hoặc sodium chống nổ công suất nào?" kèm ghi chú "chỉ giữ nếu có nguồn hãng; không thì thay bằng câu về bảo hành". Không có nguồn hãng nên đã thay bằng "Đèn chống cháy nổ 100W bảo hành bao lâu?". Cần lưu lại outline nếu muốn khớp.
 5. `outline.md` có dòng H3 kèm ghi chú trong ngoặc (ví dụ "1. HALEDCO HLEP1-100w: Ex de II CT6 Gb, IP66 (đèn tròn D290 ...)"), làm `kiem_tra_bai.py` có thể báo lệch heading dù heading bài đúng; nên lưu lại outline với ghi chú ở dòng riêng.
