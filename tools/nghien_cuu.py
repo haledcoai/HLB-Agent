@@ -172,10 +172,33 @@ def trich_van_ban(page):
     return "\n".join(l for l in lines if len(l) > 1)
 
 
+TOI_DA_KY_TU = 30000  # bai top dai nhat tung luu khoang 30 KB; qua thi cat, tranh agent doc phai file khong lo
+
+
+def chu_tu_pdf(data):
+    """Trich chu trong PDF (datasheet). PDF scan khong co chu thi bao loi de agent dung WebFetch."""
+    import io
+    from pypdf import PdfReader
+    text = "\n".join((pg.extract_text() or "") for pg in PdfReader(io.BytesIO(data)).pages)
+    lines = [re.sub(r"[ \t\xa0]+", " ", l).strip() for l in text.splitlines()]
+    text = "\n".join(l for l in lines if len(l) > 1)
+    if not text:
+        raise ValueError("PDF không có lớp chữ (ảnh scan)")
+    return text
+
+
 def tai(url):
+    """Tra ve van ban da trich: HTML thi lay phan than bai, PDF thi lay chu, file nhi phan khac thi bao loi."""
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (HLB-nghien-cuu)"})
     with urllib.request.urlopen(req, timeout=20) as r:
-        return r.read().decode(r.headers.get_content_charset() or "utf-8", "replace")
+        data = r.read()
+        loai = (r.headers.get_content_type() or "").lower()
+        charset = r.headers.get_content_charset() or "utf-8"
+    if data[:5] == b"%PDF-" or loai == "application/pdf":
+        return chu_tu_pdf(data)
+    if not (loai.startswith("text/") or "html" in loai or "xml" in loai) and b"\x00" in data[:2048]:
+        raise ValueError("file nhị phân (%s), không phải trang web" % loai)
+    return trich_van_ban(data.decode(charset, "replace"))
 
 
 def luu_serp(args):
@@ -193,11 +216,14 @@ def luu_serp(args):
                 with open(args.tu_file, encoding="utf-8") as f:
                     text = f.read()
             else:
-                text = trich_van_ban(tai(url))
+                text = tai(url)
         except (OSError, ValueError) as e:
             loi += 1
             print("- Không tải được %s (%s). Lấy văn bản bằng WebFetch rồi chạy lại với --tu-file" % (url, e))
             continue
+        if len(text) > TOI_DA_KY_TU:
+            print("- %s: dài %d ký tự, cắt còn %d" % (url, len(text), TOI_DA_KY_TU))
+            text = text[:TOI_DA_KY_TU].rsplit("\n", 1)[0] + "\n\n[Đã cắt bớt: bản gốc dài %d ký tự]" % len(text)
         so_tu = len(chuan(text).split())
         if so_tu < 150:
             print("- %s: chỉ có %d từ, có thể trang chặn hoặc lấy sai phần thân bài" % (url, so_tu))
