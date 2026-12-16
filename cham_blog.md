@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Phiên bản | 08/12/2026, thang chấm v3 (đổi tên từ `checklist_cham_bai.md`; thêm T8, T9, MF 0,8 cho xưởng bụi là NS) |
-| Ai dùng | Agent chấm `danh-gia-noi-dung` mỗi lần chấm; Agent Blog `agent-blog` tự rà trước khi nộp bài |
+| Ai dùng | Agent chấm `danh-gia-noi-dung-blog` mỗi lần chấm; Agent Blog `agent-blog` tự rà trước khi nộp bài |
 | Dùng cùng | `cham_chung.md` (quy tắc rút gọn), `tools/kiem_tra_bai.py` (lỗi máy bắt được) |
 | Tổng điểm | 100, ĐẠT từ 95: intent 15, dữ liệu 25, EEAT 15, thương hiệu 15, giọng văn 15, cấu trúc và SEO 15 |
 

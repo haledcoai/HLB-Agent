@@ -12,7 +12,7 @@ Mỗi lượt chạy là một phiên mới (từ 28/10/2026). Đọc `dieu_phoi
 |---|---|---|
 | `agent-blog` | Chế độ `nghien-cuu` (SERP + outline 10 mục), `viet`, `sua` | `moi`, `sua_outline`, `cho_viet`, `sua_bai`, vòng sửa sau chấm |
 | `agent-danh-muc` | Chế độ `nghien-cuu` (Bước 0-2), `viet`, `sua` | Như trên, với từ khóa danh mục |
-| `danh-gia-noi-dung`, `danh-gia-danh-muc` | Chấm, ghi phiếu | Sau mỗi lần viết hoặc sửa |
+| `danh-gia-noi-dung-blog`, `danh-gia-danh-muc` | Chấm, ghi phiếu | Sau mỗi lần viết hoặc sửa |
 | `tao-anh` | Ảnh | `cho_tao_anh`, ảnh `lam_lai`, yêu cầu ảnh `moi` |
 
 Cách giao: mỗi việc một lần gọi, truyền đủ dữ liệu từ dòng `tu_khoa` (từ khóa chính, phụ, `id_bai_cu`, `ghi_chu`, góp ý, outline đã duyệt, đường dẫn báo cáo chấm, số vòng). **Không đọc lại việc của Agent con (người dùng chốt 30/11/2026):** trưởng phòng chỉ đọc dòng `KẾT LUẬN` trong báo cáo Agent con và kết quả script (`kiem_tra_bai.py`, `outline_len_bang.py`, `bai_len_bang.py`, `phieu_duyet.py`); báo cáo chấm thì truyền đường dẫn cho Agent con chế độ `sua`, không đọc; chỉ mở file khi script báo LỖI hoặc Agent con trả `CHUA_XONG`. Rồi ghi bảng, commit file Agent con báo đã tạo. Vòng duyệt CLAUDE.md giữ nguyên, bước 3 "Tự sửa" giao `agent-blog`/`agent-danh-muc` chế độ `sua`; mục "Bác bỏ" trong báo cáo thì trưởng phòng ghi `phieu_duyet.py bac-bo`. Sub agent không gọi được sub agent khác, nên mọi lần gọi chấm, tạo ảnh đều do trưởng phòng. Không gọi được sub agent theo tên: `CLAUDE.md` mục Agent điều phối.

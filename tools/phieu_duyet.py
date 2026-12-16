@@ -1,4 +1,4 @@
-"""Phieu duyet bai viet: agent danh-gia-noi-dung (bai blog) hoac danh-gia-danh-muc (DM_*.md) ghi phieu, hook kiem tra phieu truoc khi dang ban nhap.
+"""Phieu duyet bai viet: agent danh-gia-noi-dung-blog (bai blog) hoac danh-gia-danh-muc (DM_*.md) ghi phieu, hook kiem tra phieu truoc khi dang ban nhap.
 
 Cach dung:
   python tools/phieu_duyet.py ghi <file_bai.md> --diem 93 --diem-cho 2 --loi-bat-buoc 0 --vong 1 \
@@ -22,7 +22,7 @@ Sua bai sau khi cham thi ma khong khop, phieu het hieu luc, phai cham lai.
 mot ban bai o .danh_gia/ban_cham/ de vong sau dung "khac" xem phan da sua (che do kiem lai).
 Bai DAT khi: khong con loi bat buoc va (diem + diem tru vi cho nguoi dung quyet) >= NGUONG.
 Hook chan "wp_draft.py ... --post" khi chua co phieu DAT khop noi dung hoac script kiem tra con LOI.
-Hook chan "phieu_duyet.py ghi" khi lenh khong do sub agent danh gia (danh-gia-noi-dung, danh-gia-danh-muc) chay (xem chi_agent_danh_gia_ghi).
+Hook chan "phieu_duyet.py ghi" khi lenh khong do sub agent danh gia (danh-gia-noi-dung-blog, danh-gia-danh-muc) chay (xem chi_agent_danh_gia_ghi).
 Khi dang co luot cham chay (ke ca chay nen), Stop hook khong nhac cham lai.
 
 Nhat ky: moi lan "ghi" va "bac-bo" them mot dong vao .danh_gia/nhat_ky.jsonl (khong ghi de),
@@ -50,7 +50,7 @@ NGUONG = 95
 THANG_CHAM = "v3"  # v1: nguong 80 (21/10/2026), v2: nguong 95, diem cho nguoi dung, v3: cham_blog.md, cham khat khe (27/10/2026)
 MAX_CHO_TRONG = 5  # qua so cho [CAN BO SUNG] nay thi khong tu dang nhap, cho nguoi dung bo sung du lieu
 MAX_NHAC = 3  # so lan Stop hook chan toi da cho mot file, tranh vong lap khi khong cham duoc
-AGENT_DANH_GIA = "danh-gia-noi-dung"  # cham bai blog Bai_*.md
+AGENT_DANH_GIA = "danh-gia-noi-dung-blog"  # cham bai blog Bai_*.md
 AGENT_DANH_GIA_DM = "danh-gia-danh-muc"  # cham noi dung danh muc DM_*.md
 AGENTS_DANH_GIA = (AGENT_DANH_GIA, AGENT_DANH_GIA_DM)
 AGENT_DU_PHONG = "general-purpose"  # dung khi phien khong nap duoc .claude/agents (CLAUDE.md)
@@ -65,7 +65,7 @@ BAN_CHAM = os.path.join(PHIEU_DIR, "ban_cham")  # ban bai luc ghi phieu, de "kha
 HAN_DA_KIEM = 2 * 3600  # giay; kiem tra co hoc phai chay tren dung noi dung nay trong khoang nay
 CHE_DO = ("du", "kiem-lai")
 
-# Tieu chi cua thang cham trong .claude/agents/danh-gia-noi-dung.md: ma -> (ten, diem toi da)
+# Tieu chi cua thang cham trong .claude/agents/danh-gia-noi-dung-blog.md: ma -> (ten, diem toi da)
 TIEU_CHI = {
     "intent": ("Đáp ứng search intent", 15),
     "du_lieu": ("Chính xác dữ liệu và nguồn", 25),
@@ -347,7 +347,7 @@ def nhan(_args):
 
 
 def agent_cham(article):
-    """Agent danh gia dung cho file: DM_*.md -> danh-gia-danh-muc, con lai -> danh-gia-noi-dung."""
+    """Agent danh gia dung cho file: DM_*.md -> danh-gia-danh-muc, con lai -> danh-gia-noi-dung-blog."""
     return AGENT_DANH_GIA_DM if la_dm(article) else AGENT_DANH_GIA
 
 
@@ -483,7 +483,7 @@ def chan_sua_phieu(_args):
 
 
 def chi_agent_danh_gia_ghi(data):
-    """Chi sub agent danh gia (danh-gia-noi-dung, danh-gia-danh-muc) duoc ghi phieu.
+    """Chi sub agent danh gia (danh-gia-noi-dung-blog, danh-gia-danh-muc) duoc ghi phieu.
 
     Ban Claude Code moi gui agent_type trong du lieu hook khi lenh chay trong sub agent: dung no.
     Ban cu khong gui truong nay: cho ghi khi dang co luot cham chay (danh dau boi bat-dau-cham).
@@ -621,7 +621,7 @@ def stop(_args):
         print(json.dumps({
             "decision": "block",
             "reason": "Bài vừa sửa chưa được chấm lại (chưa có phiếu duyệt khớp nội dung): %s. "
-                      "Chạy vòng duyệt trong CLAUDE.md: gọi agent đánh giá (danh-gia-noi-dung cho Bai_*.md, danh-gia-danh-muc cho DM_*.md, agent ghi phiếu), "
+                      "Chạy vòng duyệt trong CLAUDE.md: gọi agent đánh giá (danh-gia-noi-dung-blog cho Bai_*.md, danh-gia-danh-muc cho DM_*.md, agent ghi phiếu), "
                       "chưa đạt 95 thì tự sửa và chấm lại, tối đa 2 vòng, rồi mới kết thúc lượt. "
                       "Nếu người dùng chỉ hỏi chuyện khác, vẫn chấm lại bài vừa sửa trước." % ", ".join(chua),
         }, ensure_ascii=False))

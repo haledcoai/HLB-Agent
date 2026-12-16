@@ -17,7 +17,7 @@ Thứ tự ưu tiên khi các file khác nhau: file này, rồi file riêng củ
 
 | Loại nội dung | Agent con | File riêng (đọc sau file này) | Chấm |
 |---|---|---|---|
-| Bài blog (mục Tư vấn) | `agent-blog` | `viet_blog/nghien_cuu.md`, `viet.md`, `sua.md` | `danh-gia-noi-dung`, `cham_chung.md`, `cham_blog.md` |
+| Bài blog (mục Tư vấn) | `agent-blog` | `viet_blog/nghien_cuu.md`, `viet.md`, `sua.md` | `danh-gia-noi-dung-blog`, `cham_chung.md`, `cham_blog.md` |
 | Nội dung danh mục sản phẩm | `agent-danh-muc` | `viet_danh_muc.md` | `danh-gia-danh-muc`, `cham_chung.md` (mục 1-6, chung), `cham_danh_muc.md` |
 | Ảnh | `tao-anh` | `quy_trinh/anh.md` | Người dùng duyệt trên Bảng điều phối |
 

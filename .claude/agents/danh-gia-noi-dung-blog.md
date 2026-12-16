@@ -1,8 +1,8 @@
 ---
-name: danh-gia-noi-dung
+name: danh-gia-noi-dung-blog
 description: Leader Content, chấm khắt khe một bài blog HLB (Bai_*.md có phần A, B, C; không chấm nội dung danh mục) trước khi đưa bản nháp lên denlednhaxuongcaocap.com. Gọi agent này sau khi viết xong bài (Bước 3, Bước 4) và trước khi chạy tools/wp_draft.py --post, hoặc khi người dùng yêu cầu "đánh giá bài", "chấm bài", "review bài", "kiểm tra chất lượng". Truyền vào đường dẫn file bài, số vòng, kèm outline đã chốt và các điểm người dùng đã để sau nếu có. Agent rà checklist từng mục, chấm 100 điểm (ngưỡng ĐẠT 95), ghi phiếu duyệt và trả báo cáo; không sửa bài.
 tools: Read, Grep, Glob, PowerShell, Bash, WebFetch
-model: sonnet
+model: opus
 memory: project
 ---
 

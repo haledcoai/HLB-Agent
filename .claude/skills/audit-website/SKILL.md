@@ -1,6 +1,6 @@
 ---
 name: audit-website
-description: Audit website denlednhaxuongcaocap.com (nội dung và từ khóa bằng EmbeddingGemma 2, SEO on-page, kỹ thuật) cho bài blog, danh mục, sản phẩm, rồi đưa kết quả lên tab Audit của Bảng điều phối. Dùng khi người dùng gõ /audit-website (có thể kèm blog, danh-muc, san-pham hoặc một link), hoặc nói "audit website", "kiểm tra SEO toàn site", "quét lỗi website". Không dùng để chấm một bài nháp Bai_*.md hay DM_*.md (việc đó của danh-gia-noi-dung, danh-gia-danh-muc).
+description: Audit website denlednhaxuongcaocap.com (nội dung và từ khóa bằng EmbeddingGemma 2, SEO on-page, kỹ thuật) cho bài blog, danh mục, sản phẩm, rồi đưa kết quả lên tab Audit của Bảng điều phối. Dùng khi người dùng gõ /audit-website (có thể kèm blog, danh-muc, san-pham hoặc một link), hoặc nói "audit website", "kiểm tra SEO toàn site", "quét lỗi website". Không dùng để chấm một bài nháp Bai_*.md hay DM_*.md (việc đó của danh-gia-noi-dung-blog, danh-gia-danh-muc).
 ---
 
 # Audit website HLB

@@ -10,7 +10,7 @@ Lịch sử chấm hiện ở tab **Lịch sử chấm điểm** của **Bảng 
 1. `python tools/phieu_duyet.py xuat` rồi `python dieu_phoi/cham_len_bang.py > <file tạm>.json`.
 2. `ArtifactData` `set` collection `cham_bai`, doc_id `tong_hop`, `file_path` là file tạm, kèm `if_version` (đọc `get` trước để lấy version).
 
-`tieu_chi.json` chỉ đổi khi thang chấm đổi. Khi đổi tiêu chí, điểm tối đa hoặc ngưỡng trong `.claude/agents/danh-gia-noi-dung.md`, sửa luôn `TIEU_CHI`, `NGUONG` và tăng `THANG_CHAM` trong `tools/phieu_duyet.py`, để trang không so lẫn điểm của hai thang.
+`tieu_chi.json` chỉ đổi khi thang chấm đổi. Khi đổi tiêu chí, điểm tối đa hoặc ngưỡng trong `.claude/agents/danh-gia-noi-dung-blog.md`, sửa luôn `TIEU_CHI`, `NGUONG` và tăng `THANG_CHAM` trong `tools/phieu_duyet.py`, để trang không so lẫn điểm của hai thang.
 
 ## Đồng bộ Bảng điều phối sau khi sửa bài (bắt buộc, 26/10/2026)
 
@@ -18,7 +18,7 @@ Phiên nào sửa một `Bai_*.md` đã có dòng trên Bảng điều phối, k
 
 ## Hook
 
-**Hook nhắc (Stop):** mỗi file `Bai_*.md` bị sửa bằng Edit/Write được ghi nhận. Khi kết thúc lượt mà file đó chưa có phiếu duyệt khớp nội dung (chưa được chấm lại sau lần sửa cuối), hook không cho dừng và yêu cầu chạy vòng duyệt. Hook nhắc tối đa 3 lần cho một file, sau đó cho dừng kèm cảnh báo. Khi agent đánh giá (`danh-gia-noi-dung` hoặc `danh-gia-danh-muc`) đang chấm (kể cả chạy nền), hook không nhắc; dấu "đang chấm" xóa khi agent ghi phiếu hoặc kết thúc, quá 30 phút thì tự hết hạn. Gặp nhắc này thì chấm lại bài, không kết thúc lượt bằng cách khác.
+**Hook nhắc (Stop):** mỗi file `Bai_*.md` bị sửa bằng Edit/Write được ghi nhận. Khi kết thúc lượt mà file đó chưa có phiếu duyệt khớp nội dung (chưa được chấm lại sau lần sửa cuối), hook không cho dừng và yêu cầu chạy vòng duyệt. Hook nhắc tối đa 3 lần cho một file, sau đó cho dừng kèm cảnh báo. Khi agent đánh giá (`danh-gia-noi-dung-blog` hoặc `danh-gia-danh-muc`) đang chấm (kể cả chạy nền), hook không nhắc; dấu "đang chấm" xóa khi agent ghi phiếu hoặc kết thúc, quá 30 phút thì tự hết hạn. Gặp nhắc này thì chấm lại bài, không kết thúc lượt bằng cách khác.
 
 **Hook không chạy ở phiên cloud:** phiên thread trong project và phiên chạy theo lịch trên cloud không nạp `.claude/settings.json` của repo, nên các hook nhắc và chặn ở đây không chạy. Quy tắc vẫn giữ nguyên: sửa `Bai_*.md` xong thì tự chạy vòng duyệt, không chờ hook nhắc. Các chặn quan trọng đã nằm trong script: `wp_draft.py --post` tự kiểm phiếu, `bai_len_bang.py` dừng khi phiếu không khớp. Hook chỉ chắc chạy khi người dùng mở Claude Code trên máy trong folder dự án. Muốn thử lại sau khi nền tảng đổi thì chạy `python tools/kiem_hook.py xem` ở đầu một lượt cloud (hook SessionStart ghi dấu `.danh_gia/_hook_da_chay.json`).
 
