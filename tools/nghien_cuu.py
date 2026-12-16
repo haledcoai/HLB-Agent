@@ -187,13 +187,23 @@ def chu_tu_pdf(data):
     return text
 
 
-def tai(url):
-    """Tra ve van ban da trich: HTML thi lay phan than bai, PDF thi lay chu, file nhi phan khac thi bao loi."""
+def tai_tho(url):
+    """Tai URL, tra ve (bytes, content-type, charset). Khong xu ly gi them."""
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (HLB-nghien-cuu)"})
     with urllib.request.urlopen(req, timeout=20) as r:
         data = r.read()
-        loai = (r.headers.get_content_type() or "").lower()
-        charset = r.headers.get_content_charset() or "utf-8"
+        return data, (r.headers.get_content_type() or "").lower(), r.headers.get_content_charset() or "utf-8"
+
+
+def tai_json(url):
+    """Tai API tra JSON (SerpApi). Khong qua trich_van_ban: ham do go the va noi dong, lam hong JSON."""
+    data, _, charset = tai_tho(url)
+    return json.loads(data.decode(charset, "replace"))
+
+
+def tai(url):
+    """Tra ve van ban da trich: HTML thi lay phan than bai, PDF thi lay chu, file nhi phan khac thi bao loi."""
+    data, loai, charset = tai_tho(url)
     if data[:5] == b"%PDF-" or loai == "application/pdf":
         return chu_tu_pdf(data)
     if not (loai.startswith("text/") or "html" in loai or "xml" in loai) and b"\x00" in data[:2048]:
@@ -256,9 +266,11 @@ def serp(args):
     q = urllib.parse.urlencode({"engine": "google", "q": args.tu_khoa, "google_domain": "google.com.vn", "gl": "vn",
                                 "hl": "vi", "num": 10, "api_key": key})
     try:
-        data = json.loads(tai("https://serpapi.com/search.json?" + q))
-    except (OSError, ValueError) as e:
-        sys.exit("Không gọi được SerpApi (%s). Kiểm tra serpapi.com trong Allowed domains" % e)
+        data = tai_json("https://serpapi.com/search.json?" + q)
+    except json.JSONDecodeError as e:
+        sys.exit("SerpApi trả dữ liệu không phải JSON (%s). Kiểm tra SERPAPI_KEY và hạn mức tại serpapi.com" % e)
+    except OSError as e:
+        sys.exit("Không gọi được SerpApi (%s). Kiểm tra mạng, hoặc serpapi.com trong Allowed domains" % e)
     if data.get("error"):
         sys.exit("SerpApi báo lỗi: %s" % data["error"])
     folder = os.path.join(thu_muc_bai(args.bai), "serp")
