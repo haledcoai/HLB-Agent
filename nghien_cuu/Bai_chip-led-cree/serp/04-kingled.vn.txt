@@ -1,5 +1,9 @@
 URL: https://kingled.vn/tat-tan-tat-ve-chip-led-cree
 Lưu: 2026-12-16
 
-Tóm tắt do WebFetch trả (không phải nguyên văn; trang kingled.vn không cho trích nguyên văn).
-Cree là thương hiệu chip LED của Mỹ, lập năm 1987, nay thuộc Wolfspeed; chip nền silic cacbua (SiC). Đặc điểm chung: tỏa ít nhiệt, tiết kiệm điện, tuổi thọ khoảng 50.000 giờ, CRI khoảng 80-90. Dòng phổ biến: XHP70 (công suất cao, kích thước lớn), XML (ngoại thất, dưới 10W), XML2 (hiệu suất cao hơn XML khoảng 20%, nhà xưởng và đèn đường, kích thước nhỏ khó gia công), XHP50 (nhà xưởng, đường phố, ba tông màu), XHP35 (rất nhỏ, giảm chi phí tản nhiệt), XP-L high intensity (ngoài trời, giá hợp lý). Ưu điểm: hiệu suất cao, tiết kiệm điện, tuổi thọ dài, hoàn màu tốt. Nhược điểm: giá cao hơn mặt bằng, model nhỏ khó lắp. Dùng chip Cree trong một số đèn LED gắn tường ngoài trời của Kingled.
+(Bản tóm tắt do WebFetch trả, không phải nguyên văn; 16/12/2026.)
+TẤT TẦN TẬT VỀ CHIP LED CREE (kingled.vn)
+Cấu trúc: 1 giới thiệu và nguồn gốc (Cree, nay là Wolfspeed, thành lập 1987 tại Mỹ, nền SiC); 2 đặc điểm kỹ thuật chung (phát nhiệt thấp, tiết kiệm điện, tuổi thọ cao); 3 ứng dụng (đèn đường, đèn pha, đèn nhà xưởng, nông nghiệp, y học); 4 các dòng chip phổ biến: XHP70, XML, XML2, XHP50, XHP35, XP-L high intensity; 5 ưu và nhược điểm; 6 ứng dụng trong đèn Kingled; 7 liên hệ.
+Bảng thông số bài nêu: XHP70 7x7 mm 181 lm/W 125 độ CRI 90; XML 5x5 158 lm/W; XML2 5x5 170 lm/W; XHP50 5x5 149 lm/W 120 độ; XHP35 3,45x3,45 161 lm/W; XP-L HI 3,45x3,45 136 lm/W.
+Ưu điểm nêu: công nghệ hiện đại, tiết kiệm điện, tuổi thọ tới 50.000 giờ, hoàn màu tốt. Nhược điểm: giá cao, một số model nhỏ khó gia công.
+Không có phần phân biệt chip Cree thật giả.
