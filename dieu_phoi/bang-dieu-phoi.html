@@ -293,9 +293,10 @@ select { width: auto; min-width: 220px; max-width: 100%; }
       </div>
     </div>
     <div class="run">
-      <div class="row"><label for="noiChay" style="font-size:13px">Nơi chạy Agent</label> <select id="noiChay" title="Máy: ứng dụng Bảng điều phối trên máy tự gọi Agent chạy ngầm (hoặc gõ chạy lượt điều phối trong Claude Code). Cloud: bảng gọi lượt chạy trên cloud ngay."><option value="may">Máy của bạn</option><option value="cloud">Cloud</option></select> <button class="btn stop" type="button" id="pauseAll">Tạm dừng toàn bộ</button></div>
+      <div class="row"><label for="noiChay" style="font-size:13px">Nơi chạy Agent</label> <select id="noiChay" title="Máy: ứng dụng Bảng điều phối trên máy tự gọi Agent chạy ngầm (hoặc gõ chạy lượt điều phối trong Claude Code). Cloud: bảng gọi lượt chạy trên cloud ngay."><option value="may">Máy của bạn</option><option value="cloud">Cloud</option></select> <label for="mayHan" style="font-size:13px" title="Máy mất liên lạc quá thời gian này thì bảng tự chuyển việc của máy sang cloud">Máy tắt quá</label> <select id="mayHan"><option value="15">15 phút</option><option value="30">30 phút</option><option value="60">60 phút</option></select> <button class="btn stop" type="button" id="pauseAll">Tạm dừng toàn bộ</button></div>
       <small id="runInfo">Agent chạy khi bạn giao việc trên bảng.</small>
       <div class="may" id="mayBox" hidden></div>
+      <div class="may" id="mayCanh" hidden></div>
     </div>
   </div>
 </header>
@@ -982,18 +983,19 @@ function render() {
   if (aid) { const el = document.getElementById(aid); if (el) { el.focus(); try { el.setSelectionRange(pos, pos); } catch (e) {} } }
   const last = (cfg.lan_chay_cuoi ? `Agent chạy lần cuối ${fmt(cfg.lan_chay_cuoi)}.` : "Agent chạy khi bạn giao việc trên bảng.") + (cfg.moi_truong ? " " + cfg.moi_truong : "");
   $("#runInfo").textContent = last;
-  renderMay();
+  renderMay(); renderCanh();
   const tat = !!cfg.tam_dung_tat_ca;
   { const nc = $("#noiChay"); if (nc && document.activeElement !== nc) nc.value = noiChay(); if (nc) nc.disabled = readOnly; }
+  { const mh = $("#mayHan"); if (mh && document.activeElement !== mh) mh.value = String(mayHanPhut()); if (mh) mh.disabled = readOnly; }
   $("#pauseBar").hidden = !tat; $("#pauseAll").hidden = tat; $("#pauseAll").disabled = readOnly; $("#resumeAll").disabled = readOnly;
 }
 
 let fireOk = false, fireLoi = "", fireChuaRo = false, fireChiTiet = null, fireMay = false;
 const ngu = ms => new Promise(res => setTimeout(res, ms));
-async function fireAgent(reason) {
+async function fireAgent(reason, epCloud = false) {
   fireOk = false; fireLoi = ""; fireChuaRo = false; fireChiTiet = null; fireMay = false;
   if (cfg.tam_dung_tat_ca) return "Agent đang tạm dừng toàn bộ. Việc này sẽ được nhận khi bạn cho Agent chạy lại.";
-  if (noiChay() === "may") { fireMay = true; henMay(); return mayTuChay() ? "Đã lưu. Bảng gọi Agent trên máy trong vài giây." : `Đã lưu. Mở ứng dụng Bảng điều phối trên máy để bảng tự gọi Agent, hoặc gõ "chạy lượt điều phối" trong Claude Code.`; }
+  if (noiChay() === "may" && !epCloud) { fireMay = true; henMay(); return mayTuChay() ? "Đã lưu. Bảng gọi Agent trên máy trong vài giây." : `Đã lưu. Mở ứng dụng Bảng điều phối trên máy để bảng tự gọi Agent, hoặc gõ "chạy lượt điều phối" trong Claude Code.`; }
   if (!mcp) { try { mcp = await claude.use("mcp"); } catch (e) { mcp = null; } }
   if (!cfg.trigger_id || !mcp) { fireLoi = !cfg.trigger_id ? "Bảng chưa có lịch điều phối (trigger_id)." : "Bảng chưa có quyền gọi Agent."; return fireLoi + " Việc đã lưu trên bảng."; }
   // Gọi hỏng thì tự thử lại một lần sau 3 giây (người dùng chốt 30/11/2026: đưa từ khóa vào là Agent làm luôn).
@@ -1187,6 +1189,7 @@ async function mayKiem() {
   mayDangKiem = true;
   try {
     const tt = await mayLenh("trang-thai"); mayKhoa = tt.dang_chay; mayCuoi = tt.luot_cuoi; mayLoi = "";
+    ghiMaySong();
     const cho = noiChay() === "may" && !cfg.tam_dung_tat_ca && !readOnly ? viecChoMay() : [];
     mayKet = "";
     if (cho.length && !mayKhoa && Date.now() - mayGoiLuc > 3 * 60e3) {
@@ -1246,6 +1249,62 @@ async function khoiDongMay(d) {
   renderMay();
   if (desktop.childProcess) { setInterval(mayKiem, 60e3); mayKiem(); }
 }
+
+// Máy còn sống (người dùng chốt 16/12/2026): ứng dụng bảng trên máy (chạy được chay_ngam.py) ghi cau_hinh/chung.may_song_luc mỗi phút.
+// Bất kỳ trang bảng nào đang mở (kể cả trên điện thoại) thấy dấu cũ quá may_han_phut (mặc định 30) thì tự chuyển việc của máy sang cloud:
+// bài máy đang làm dở (khóa đặt trước dấu còn sống cuối, tức do máy đặt, không phải lượt cloud) được gỡ khóa (khoa_luc null, chuyen_cloud_luc) để lượt cloud làm tiếp, việc chờ máy nhận được gọi cloud.
+// Quá nửa thời gian thì báo trước, có nút "Chờ máy" (ghi may_hoan_luc) để hoãn thêm một khoảng. Chưa từng có dấu thì không làm gì.
+let maySongGhi = 0, dangChuyenCloud = false;
+const mayHanPhut = () => [15, 30, 60].includes(+cfg.may_han_phut) ? +cfg.may_han_phut : 30;
+const mayHanChot = () => Math.max(ms(cfg.may_song_luc), ms(cfg.may_hoan_luc)) + mayHanPhut() * 60e3;
+async function ghiMaySong() {
+  if (!db || readOnly || Date.now() - maySongGhi < 55e3) return;
+  maySongGhi = Date.now();
+  try { await db.doc("cau_hinh/chung").update({ may_song_luc: now() }); } catch (e) {}
+}
+const daChuyen = r => !!r.chuyen_cloud_luc && ms(r.chuyen_cloud_luc) >= Math.max(ms(r.khoa_luc), ms(goiLuc(r)));
+const viecCuaMay = () => noiChay() !== "may" || cfg.tam_dung_tat_ca || !cfg.may_song_luc ? []
+  : rows.filter(r => !daChuyen(r) && ((st(r).run && r.khoa_luc && ms(r.khoa_luc) <= ms(cfg.may_song_luc) + 90e3) || viecChoMay().includes(r)));
+function renderCanh() {
+  const el = $("#mayCanh"); if (!el) return;
+  const viec = viecCuaMay(), con = mayHanChot() - Date.now(), mat = Date.now() - ms(cfg.may_song_luc);
+  let h = "";
+  if (viec.length && mat > 3 * 60e3 && con < mayHanPhut() * 30e3)
+    h = `<span style="color:var(--danger)">Máy mất liên lạc ${Math.round(mat / 60e3)} phút. ${con > 0 ? `Lúc ${hm(new Date(mayHanChot()).toISOString())} bảng sẽ chuyển ${viec.length} việc sang cloud.` : "Đang chuyển việc sang cloud."}</span>`
+      + (con > 0 && !readOnly ? ` <button class="btn ghost" type="button" id="choMay">Chờ máy</button>` : "");
+  el.hidden = !h; el.innerHTML = h;
+}
+async function kiemMayTat() {
+  renderCanh();
+  if (!db || readOnly || dangChuyenCloud || Date.now() < mayHanChot()) return;
+  const viec = viecCuaMay(); if (!viec.length) return;
+  dangChuyenCloud = true;
+  try {
+    const t = now(), mat = hm(cfg.may_song_luc), ids = [];
+    for (const r of viec) {
+      try {
+        const d = await db.doc("tu_khoa/" + r.id).get(), moi = (d.data && d.data()) || r;
+        if (daChuyen(moi)) continue;  // trang bảng khác vừa chuyển
+        const lich = Array.isArray(moi.lich_su) ? moi.lich_su : [];
+        const sua = { chuyen_cloud_luc: t, goi_agent_luc: t, cap_nhat: t, goi_agent_kq: null, goi_agent_loi: null,
+          lich_su: [...lich, { luc: t, ai: "ban", viec: `Máy mất liên lạc từ ${mat}, bảng tự chuyển sang cloud làm tiếp` }] };
+        if (st(moi).run) { sua.khoa_luc = null; sua.tien_do = `Máy mất liên lạc từ ${mat}, chuyển cloud làm tiếp từ: ${moi.tien_do || "bước đang dở"}`; }
+        await db.doc("tu_khoa/" + r.id).update(sua); ids.push(r.id);
+      } catch (e) {}
+    }
+    if (ids.length) { flash(await fireAgent(`Bảng điều phối: máy mất liên lạc, chuyển ${ids.length} việc sang cloud.`, true)); ghiKetQuaGoi(ids); }
+  } finally { dangChuyenCloud = false; }
+}
+document.addEventListener("change", async e => {
+  if (!e.target || e.target.id !== "mayHan" || !db || readOnly) return;
+  try { await db.doc("cau_hinh/chung").update({ may_han_phut: +e.target.value }); flash(`Máy mất liên lạc quá ${e.target.value} phút thì bảng chuyển việc sang cloud.`); } catch (err) {}
+});
+document.addEventListener("click", async e => {
+  if (!e.target || e.target.id !== "choMay" || !db) return;
+  e.target.disabled = true;
+  try { await db.doc("cau_hinh/chung").update({ may_hoan_luc: now() }); flash(`Hoãn chuyển cloud thêm ${mayHanPhut()} phút.`); } catch (err) {}
+});
+setInterval(kiemMayTat, 60e3);
 
 async function datDungTatCa(bat, btn) {
   if (!db) return;
