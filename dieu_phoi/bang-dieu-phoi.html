@@ -174,6 +174,12 @@ a.btn.main:hover { color: var(--color_body); }
 .pausebar[hidden] { display: none; }
 .may { font-size: 13px; color: var(--muted); text-align: right; max-width: 46ch; }
 .may .btn { margin-left: 6px; }
+.may .tt { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--ink, inherit); }
+.may .tt::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--c, #9aa0a6); flex: none; }
+.may .tt.ok { --c: #1e8e3e; } .may .tt.cho { --c: #f29900; } .may .tt.loi { --c: #d93025; }
+.may .goi { display: block; margin-top: 4px; }
+.runmore { font-size: 13px; color: var(--muted); text-align: right; max-width: 42ch; }
+.runmore summary { cursor: pointer; } .runmore div { text-align: left; margin-top: 4px; }
 .run .row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
 @media (max-width: 640px) { .run .row { justify-content: flex-start; } }
 .btn.danger { background: var(--danger); color: #fff; }
@@ -294,10 +300,11 @@ select { width: auto; min-width: 220px; max-width: 100%; }
     </div>
     <div class="run">
       <div class="row"><label for="noiChay" style="font-size:13px">Nơi chạy Agent</label> <select id="noiChay" title="Máy: ứng dụng Bảng điều phối trên máy tự gọi Agent chạy ngầm (hoặc gõ chạy lượt điều phối trong Claude Code). Cloud: bảng gọi lượt chạy trên cloud ngay."><option value="may">Máy của bạn</option><option value="cloud">Cloud</option></select> <button class="btn stop" type="button" id="pauseAll">Tạm dừng toàn bộ</button></div>
-      <small id="mayNote" style="display:block">Để Máy: nếu máy tắt hoặc mất mạng quá 30 phút, bảng tự chuyển việc đang dở sang Cloud.</small>
-      <small id="runInfo">Agent chạy khi bạn giao việc trên bảng.</small>
       <div class="may" id="mayBox" hidden></div>
       <div class="may" id="mayCanh" hidden></div>
+      <small id="mayNote">Máy tắt quá 30 phút thì tự chuyển sang Cloud.</small>
+      <small id="runInfo">Agent chạy khi bạn giao việc trên bảng.</small>
+      <details id="runMore" class="runmore" hidden><summary>Kết quả lượt cuối</summary><div id="runKq"></div></details>
     </div>
   </div>
 </header>
@@ -982,8 +989,8 @@ function render() {
   { const n = auditDem(), el = $("#cntAudit"); el.hidden = !n; el.textContent = n; el.title = "Lỗi mức cao chưa xử lý"; }
   if (pane !== "anh") { const n = anh.filter(a => (a.trang_thai || "cho_duyet") === "cho_duyet").length, el = $("#cntAnh"); el.hidden = !n; el.textContent = n; }
   if (aid) { const el = document.getElementById(aid); if (el) { el.focus(); try { el.setSelectionRange(pos, pos); } catch (e) {} } }
-  const last = (cfg.lan_chay_cuoi ? `Agent chạy lần cuối ${fmt(cfg.lan_chay_cuoi)}.` : "Agent chạy khi bạn giao việc trên bảng.") + (cfg.moi_truong ? " " + cfg.moi_truong : "");
-  $("#runInfo").textContent = last;
+  $("#runInfo").textContent = cfg.lan_chay_cuoi ? `Lượt chạy cuối: ${fmt(cfg.lan_chay_cuoi)}` : "Chưa có lượt chạy.";
+  { const m = $("#runMore"); m.hidden = !cfg.moi_truong; $("#runKq").textContent = cfg.moi_truong || ""; }
   renderMay(); renderCanh();
   const tat = !!cfg.tam_dung_tat_ca;
   { const nc = $("#noiChay"); if (nc && document.activeElement !== nc) nc.value = noiChay(); if (nc) nc.disabled = readOnly; }
@@ -1209,18 +1216,20 @@ async function mayKiem() {
 }
 function renderMay() {
   const el = $("#mayBox"); if (!el) return;
+  const tt = (c, t) => `<span class="tt ${c}">${t}</span>`;
   let h = "";
-  if (desktop && desktop.childProcess) {
+  if (noiChay() === "cloud") h = tt("ok", "Đang chạy trên Cloud");
+  else if (desktop && desktop.childProcess) {
     if (mayQuyen === "granted") {
-      h = mayKhoa ? `Máy đang chạy lượt điều phối từ ${hm(mayKhoa.luc)}.` : "Máy sẵn sàng: bảng tự gọi Agent khi có việc.";
-      if (mayCuoi && mayCuoi.ket_thuc && !mayKhoa) h += ` Lượt cuối xong ${ngayGio(mayCuoi.ket_thuc)}${mayCuoi.ma !== 0 ? ` (mã ${esc(mayCuoi.ma)})` : ""}.`;
-      if (mayKet) h += " " + esc(mayKet);
-      if (mayLoi) h += ` <span style="color:var(--danger)">${esc(mayLoi)}</span>`;
-      h += ` <button class="btn ghost" type="button" data-may="nhat_ky">Mở nhật ký</button>`;
-    } else if (mayQuyen === "denied") h = `Bảng chưa được phép chạy Agent trên máy. <button class="btn ghost" type="button" data-may="quyen_sua">Mở quyền</button>`;
-    else h = `Cho bảng gọi Agent chạy ngầm trên máy khi có việc. <button class="btn ok" type="button" data-may="quyen">Cho phép</button>`;
-  } else if (noiChay() === "may" && mayCai === "available") h = `Cài bảng thành ứng dụng để bảng tự gọi Agent trên máy. <button class="btn ghost" type="button" data-may="cai">Cài thành ứng dụng</button>`;
-  else if (noiChay() === "may" && mayCai === "installed" && desktop && desktop.install && desktop.install.open) h = `Bảng tự gọi Agent khi mở bằng ứng dụng. <button class="btn ghost" type="button" data-may="mo">Mở ứng dụng</button>`;
+      h = tt("ok", mayKhoa ? `Máy đang chạy (từ ${hm(mayKhoa.luc)})` : "Máy sẵn sàng, tự chạy khi có việc");
+      if (mayKet) h += `<span class="goi">${esc(mayKet)}</span>`;
+      if (mayLoi) h += `<span class="goi" style="color:var(--danger)">${esc(mayLoi)}</span>`;
+      h += `<span class="goi"><button class="btn ghost" type="button" data-may="nhat_ky">Mở nhật ký</button></span>`;
+    } else if (mayQuyen === "denied") h = tt("loi", "Máy bị từ chối quyền chạy Agent") + `<span class="goi"><button class="btn ghost" type="button" data-may="quyen_sua">Mở cài đặt quyền</button></span>`;
+    else h = tt("cho", "Máy chưa được phép chạy Agent") + `<span class="goi">Cần bấm lại mỗi khi bảng được cập nhật. <button class="btn ok" type="button" data-may="quyen">Cho phép</button></span>`;
+  } else if (mayCai === "available") h = tt("cho", "Chưa cài ứng dụng trên máy") + `<span class="goi"><button class="btn ghost" type="button" data-may="cai">Cài thành ứng dụng</button></span>`;
+  else if (mayCai === "installed" && desktop && desktop.install && desktop.install.open) h = tt("cho", "Mở ứng dụng trên máy để Agent tự chạy") + `<span class="goi"><button class="btn ghost" type="button" data-may="mo">Mở ứng dụng</button></span>`;
+  else h = tt("cho", "Agent chạy trên máy khi ứng dụng bảng đang mở");
   el.hidden = !h; el.innerHTML = h;
 }
 document.addEventListener("click", async e => {
