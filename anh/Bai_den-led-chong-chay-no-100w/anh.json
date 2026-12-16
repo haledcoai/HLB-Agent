@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn tròn chống cháy nổ HALEDCO HLEP1-100w",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8758,
       "dai_dien": true,
       "ghi_chu": "Ảnh từ trang hãng HALEDCO, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang HALEDCO (haledco.com, trang HLEP1-100w), ảnh 600x600 nên đặt trên khung trắng 820 px, không phóng to.",
       "prompt": "",
@@ -20,7 +20,11 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói HLEP1-100w là đèn tròn chống nổ 100W; ảnh cho thấy đèn tròn vỏ vàng, ty treo, vây tản nhiệt, logo HALEDCO trên thân",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/haledco-hlep1-100w-den-tron-chong-no.jpg",
+      "sha_da_tai": "6103b39bd03e825437dd8b346b4d333ad79652ebc22de1ac3f8adb82e1e28573",
+      "chu_thich_da_ghi": "Đèn tròn HALEDCO HLEP1-100w nhìn nghiêng, vỏ vàng có vây tản nhiệt, ty treo và dây cấp điện"
     },
     {
       "ten": "potech-ohbf8267-100-highbay-chong-no.jpg",
@@ -32,7 +36,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn highbay chống cháy nổ Potech OHBF8267-100",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8759,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Potech, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang Potech (potech.com.vn), đúng model OHBF8267-100, ảnh 1024 px cắt còn 820 px.",
       "prompt": "",
@@ -41,7 +45,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói Potech OHBF8267-100, hộp đấu nối riêng với khoang nguồn; ảnh thấy mặt lưng, hộp đấu nối và cổ cáp",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/potech-ohbf8267-100-highbay-chong-no.jpg",
+      "sha_da_tai": "0fbee27f0024f439d3f64ec63ebbaf3f48901b3ecd76bf45fc50461e1a0d6947",
+      "chu_thich_da_ghi": "Mặt lưng đèn Potech OHBF8267-100: ty treo chữ U, vây tản nhiệt tròn, hộp đấu nối và tem thông số"
     },
     {
       "ten": "paragon-bzd129-100-den-pha-phong-no.jpg",
@@ -53,7 +61,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn pha phòng nổ Paragon BZD129-100",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8760,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Paragon, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang Paragon (paragon.com.vn), đúng model BZD129-100, nhãn EEW là logo hãng in trên thân.",
       "prompt": "",
@@ -62,7 +70,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói Paragon BZD129-100 là đèn pha có nhãn Ex; ảnh thấy đèn pha mặt phẳng, ty xoay, ký hiệu Ex",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/paragon-bzd129-100-den-pha-phong-no.jpg",
+      "sha_da_tai": "cce1d851b10abec636412df7ec409813d70edd270b4a487df8f0ec4c1adf320a",
+      "chu_thich_da_ghi": "Đèn pha phòng nổ Paragon BZD129-100 vỏ xám, mặt kính phẳng nhiều LED, ty xoay và nhãn Ex"
     },
     {
       "ten": "athaco-hbcn100w-smd-den-tron-chong-no.jpg",
@@ -74,7 +86,7 @@
       "ghi_chu_duoi_anh": "Ảnh trang Athaco, cùng dòng đèn chống nổ 100W LED SMD, chưa xác nhận đúng mã HBCN100W-SMD.",
       "mo_ta": "Đèn tròn chống nổ Athaco HBCN100W-SMD",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8761,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Athaco, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang Athaco (athaco.vn, trang đèn chống nổ 100W LED SMD), cắt phần ảnh chính từ ảnh gốc 500 px, đặt trên khung trắng; chưa xác nhận ảnh đúng mã HBCN100W-SMD hay chỉ cùng dòng.",
       "prompt": "",
@@ -83,7 +95,11 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói Athaco HBCN100W-SMD là đèn tròn; ảnh thấy đèn tròn vỏ vàng, vây tản nhiệt",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/athaco-hbcn100w-smd-den-tron-chong-no.jpg",
+      "sha_da_tai": "ead082359ee1b987382b0247c0830bde5390bf342ca72ec2d129f7c627990c64",
+      "chu_thich_da_ghi": "Đèn tròn vỏ vàng Athaco 100W LED SMD, thân đúc có vây tản nhiệt xòe rộng và dây cấp điện"
     },
     {
       "ten": "duhal-dcn1002-den-cong-nghiep-trong-nha.jpg",
@@ -95,7 +111,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn công nghiệp Duhal DCN1002",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8762,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Duhal, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang Duhal (duhal.com.vn, trang DCN1002), ảnh chính của sản phẩm 501 px, đặt trên khung trắng.",
       "prompt": "",
@@ -104,7 +120,11 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói Duhal DCN1002 là đèn công nghiệp không nhãn Ex; ảnh thấy đèn tròn vỏ vàng, ty treo",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/duhal-dcn1002-den-cong-nghiep-trong-nha.jpg",
+      "sha_da_tai": "4775b59af5ebac1ad68f5794e78267050417cfb61a362c8bd961224cf8417778",
+      "chu_thich_da_ghi": "Đèn công nghiệp Duhal DCN1002 vỏ vàng, ty treo chữ U, mặt tròn nhiều chip LED"
     },
     {
       "ten": "den-bulb-chong-no-long-bao-ve-vo-xanh-nhat.jpg",
@@ -126,7 +146,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói các mẫu 100W khác; ảnh thấy đèn bulb có lồng bảo vệ vỏ xanh nhạt",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-tron-vo-vang-ty-treo-chu-u.jpg",
@@ -148,7 +169,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn chọn dạng đèn theo khu lắp; ảnh thấy đèn tròn vỏ vàng, ty treo chữ U",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-pha-chong-no-vo-vang-nhieu-led-smd.jpg",
@@ -170,7 +192,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn chọn dạng đèn theo khu lắp; ảnh thấy đèn pha vỏ vàng mặt phẳng nhiều LED",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-tron-chong-no-vo-xam-hop-dau-noi.jpg",
@@ -192,7 +215,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói đọc nhãn và hồ sơ; ảnh thấy hộp đấu nối trên thân đèn tròn vỏ xám viền cam",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     }
   ]
 }

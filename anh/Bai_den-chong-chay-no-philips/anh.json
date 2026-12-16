@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "Ảnh chính hãng từ trang Signify, đúng model WT492C",
       "mo_ta": "Máng đèn Philips Pacific LED gen5 WT492C nhìn tổng thể",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8770,
       "dai_dien": true,
       "ghi_chu": "Ảnh từ trang hãng Signify (Philips), đã cắt bỏ logo, chữ của bên trung gian. Ảnh sản phẩm trang Signify, mã 910925868707 (WT492C), ảnh gốc WT492C_ATEX 2_22_SPP",
       "prompt": "",
@@ -20,7 +20,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói Philips ATEX cho Zone 2, 22; ảnh là chính model WT492C trên trang Signify, nền trắng, không logo trung gian",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/philips-pacific-led-gen5-wt492c-mang-den-dai.jpg",
+      "sha_da_tai": "88d71f1e957745526e42ac214cfc50d80d3aca24aea104c343137b92251b14be",
+      "chu_thich_da_ghi": "Máng Pacific LED gen5 WT492C nhìn toàn thân: thân dài, hai móc treo và cáp nối ở đầu đèn"
     },
     {
       "ten": "philips-wt492c-dau-den-va-nap-mang.jpg",
@@ -32,7 +36,7 @@
       "ghi_chu_duoi_anh": "Ảnh cắt cận từ ảnh trang hãng, hơi mềm do phóng lớn",
       "mo_ta": "Máng WT492C ở góc nhìn khác, thấy đầu đèn và nắp",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8771,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Signify (Philips), đã cắt bỏ logo, chữ của bên trung gian. Cắt vùng từ ảnh sản phẩm WT492C trang Signify",
       "prompt": "",
@@ -41,7 +45,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn giải thích thông số IP66, IK08 của WT492C; ảnh cận cảnh nắp và đầu đèn cùng model, cắt từ ảnh trang Signify",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/philips-wt492c-dau-den-va-nap-mang.jpg",
+      "sha_da_tai": "ff2ca19effdbc4a4cdf4a41cf508b9e66cf8bb880451e7b0aaff7ca54d225001",
+      "chu_thich_da_ghi": "Cận cảnh nắp đầu máng WT492C: cáp đi vào nắp và đầu nối ở đầu cáp"
     },
     {
       "ten": "philips-gentlespace-atex-highbay-tran-cao.jpg",
@@ -53,7 +61,7 @@
       "ghi_chu_duoi_anh": "Ảnh chung dòng GentleSpace gen4 (brochure), chưa phải ảnh riêng bản ATEX 2/22",
       "mo_ta": "Đèn GentleSpace ATEX dạng highbay",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8772,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Signify (Philips), đã cắt bỏ logo, chữ của bên trung gian. Ảnh dòng GentleSpace gen4 lấy từ brochure Q3/2024 của Signify, không phải ảnh riêng mã ATEX BY482P/BY483P",
       "prompt": "",
@@ -62,7 +70,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói GentleSpace là highbay cho trần cao; ảnh cho thấy dòng GentleSpace gen4 nền trắng, không cho thấy riêng bản ATEX",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/philips-gentlespace-atex-highbay-tran-cao.jpg",
+      "sha_da_tai": "48a88309d35304d5db50068ae9cf75989ee8444bbca5c810d829e79029e995e4",
+      "chu_thich_da_ghi": "Đèn highbay GentleSpace gen4 treo bằng dây cáp, mặt đèn xếp nhiều chip LED cho trần cao"
     },
     {
       "ten": "so-do-zone-1-2-22-phan-philips-atex-phu.jpg",
@@ -74,7 +86,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ Zone 1, 2 và 22 với phần Philips ATEX phủ",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8773,
       "dai_dien": false,
       "ghi_chu": "Sơ đồ khái niệm vẽ Python, không có số liệu",
       "prompt": "",
@@ -83,7 +95,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói Philips ATEX chỉ Zone 2 và 22, Zone 1 cần hãng khác; sơ đồ tô màu đúng ba vùng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-zone-1-2-22-phan-philips-atex-phu.jpg",
+      "sha_da_tai": "7e2265d5a87efd96082dd723bff1a5ad21ea5d291ccf1799f3a701a5a18cb87e",
+      "chu_thich_da_ghi": "Zone 1 nằm trong cùng của vùng khí cháy, Zone 2 bao quanh, Zone 22 là vùng bụi cháy; chỉ Zone 2 và 22 có đèn ATEX 2/22"
     },
     {
       "ten": "so-do-mat-bang-kho-10x6m-4-bo-wt492c.jpg",
@@ -95,7 +111,7 @@
       "ghi_chu_duoi_anh": "Vị trí ước tính, cần DIALux",
       "mo_ta": "Sơ đồ mặt bằng kho 10 x 6 m với 4 bộ WT492C xếp thành 2 hàng",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8774,
       "dai_dien": false,
       "ghi_chu": "Số liệu theo bài: 4 bộ, 2 hàng, 1,8 m mỗi bộ",
       "prompt": "",
@@ -104,7 +120,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Ví dụ tính 4 bộ cho kho bột 10 x 6 m; sơ đồ đúng 4 bộ, 2 hàng, mỗi bộ 1,8 m",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-mat-bang-kho-10x6m-4-bo-wt492c.jpg",
+      "sha_da_tai": "1ae568f3d87aafd98eff358253691892d5d18ab0f9784d5197aadfcbad117d9c",
+      "chu_thich_da_ghi": "Mặt bằng kho 10 x 6 m: 4 bộ WT492C chia 2 hàng, mỗi hàng 2 bộ dài khoảng 1,8 m. Đây là ước tính, cần mô phỏng bằng DIALux"
     },
     {
       "ten": "bo-den-chong-no-tuyp-dai-long-bao-ve-hop-noi-hai-dau.jpg",
@@ -126,7 +146,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói bộ tuýp 1,2 m chống nổ dùng bóng LED; ảnh cho thấy bộ đèn tuýp dài có lồng và hộp nối, không cho thấy nhãn Ex hay logo",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-pha-chong-no-than-vang-tron-mot-nguon-sang.jpg",
@@ -148,7 +169,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói đèn pha ghi chip Philips của hãng khác; ảnh chỉ cho thấy hình dạng đèn pha thân vàng, không có logo hay tem",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-highbay-tron-than-vang-bon-nguon-sang.jpg",
@@ -170,7 +192,32 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói trần cao cần chùm sáng hẹp; ảnh cho thấy đèn tròn thân vàng bốn nguồn sáng, không cho thấy chùm sáng hay nhãn Ex",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
+    },
+    {
+      "ten": "so-do-ba-nhom-den-philips-theo-zone-1-2-22.jpg",
+      "nguon": "website",
+      "dai_dien": false,
+      "trang_thai": "loai_bo",
+      "ghi_chu_duyet": "Người dùng bỏ (trả lời 16/12/2026)",
+      "muc": "Bảng so sánh nhanh ba nhóm đèn chống cháy nổ Philips"
+    },
+    {
+      "ten": "den-chong-no-ex-d-lap-khu-bon-chua-zone-1.jpg",
+      "nguon": "website",
+      "dai_dien": false,
+      "trang_thai": "loai_bo",
+      "ghi_chu_duyet": "Người dùng bỏ (trả lời 16/12/2026)",
+      "muc": "Khu Zone 1"
+    },
+    {
+      "ten": "nhan-thong-so-ma-dat-hang-tren-than-den-philips-atex.jpg",
+      "nguon": "website",
+      "dai_dien": false,
+      "trang_thai": "loai_bo",
+      "ghi_chu_duyet": "Người dùng bỏ (trả lời 16/12/2026)",
+      "muc": "Kiểm mã đặt hàng và hồ sơ"
     }
   ]
 }

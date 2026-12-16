@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "Sơ đồ minh họa để ước tính, vị trí chính xác cần mô phỏng DIALux.",
       "mo_ta": "Sơ đồ mặt bằng kho 10 x 15 m với 4 bộ đèn xếp 2 hàng x 2 cột",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8764,
       "dai_dien": false,
       "ghi_chu": "Sơ đồ vẽ bằng Python từ số liệu bài, script anh/Bai_den-chong-chay-no-80w/ve_so_do.py",
       "prompt": "",
@@ -20,7 +20,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn ví dụ tính cần 4 bộ xếp 2 hàng x 2 cột cho kho 150 m²; sơ đồ thể hiện đúng 4 bộ, khoảng cách 7,5 m và 5 m",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-4-bo-den-2-hang-kho-10x15m.jpg",
+      "sha_da_tai": "2aa01e9902163cd9f22129979e8fff20f110175d62d54625b9c042f7ec43d4ea",
+      "chu_thich_da_ghi": "Mặt bằng kho 10 x 15 m với 4 bộ đèn xếp 2 hàng x 2 cột, khoảng cách 7,5 m giữa hai cột và 5 m giữa hai hàng"
     },
     {
       "ten": "haledco-hlep1-80w-den-tron-anh-san-pham.jpg",
@@ -32,7 +36,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn tròn chống cháy nổ HALEDCO HLEP1-80w",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8765,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng HALEDCO, đã cắt bỏ logo, chữ của bên trung gian. Ghép 2 ảnh trang hãng HALEDCO (kieu-dang HLEP1-80 và ảnh chụp nghiêng đèn 80W cùng trang), đúng model HLEP1-80w; ảnh gốc 600 px nên ghép 2 góc nhìn để đủ khung 820 px. Watermark HALEDCO là của hãng.",
       "prompt": "",
@@ -41,7 +45,11 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục HLEP1-80w cần ảnh sản phẩm đúng model: ảnh trang hãng cho thấy đèn tròn vỏ vàng, chip COB giữa mặt đèn",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/haledco-hlep1-80w-den-tron-anh-san-pham.jpg",
+      "sha_da_tai": "9f4b51e3046b4aed4d689a9a055bafbc88a17cfb10a1c59003684c2acd49f72b",
+      "chu_thich_da_ghi": "Hai góc nhìn đèn HALEDCO HLEP1-80w (đèn tròn vỏ vàng, chip COB ở giữa mặt đèn), trái là nhìn từ phía trước, phải là nhìn nghiêng thấy giá treo và dây cáp"
     },
     {
       "ten": "haledco-hlep2-80-den-tron-anh-san-pham.jpg",
@@ -53,7 +61,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn tròn chống cháy nổ HALEDCO HLEP2-80",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8766,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng HALEDCO, đã cắt bỏ logo, chữ của bên trung gian. Ghép 2 ảnh trang hãng HALEDCO của HLEP2-80 (kieu-dang và ảnh đầu trang); ảnh gốc 600 px nên ghép 2 góc nhìn để đủ khung 820 px.",
       "prompt": "",
@@ -62,7 +70,11 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục HLEP2-80 cần ảnh đúng model; ảnh trang hãng cho thấy đèn tròn vỏ vàng, mặt đèn nhiều chip SMD, tay đèn chỉnh hướng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/haledco-hlep2-80-den-tron-anh-san-pham.jpg",
+      "sha_da_tai": "ebb2396041160d5d7c8ad8cd6e4d3fa7bfe26d74d3f6e7f4b88fe3c36a9bc014",
+      "chu_thich_da_ghi": "Hai góc nhìn đèn HALEDCO HLEP2-80: thân tròn vỏ vàng, mặt đèn phủ chip SMD, giá treo bên cạnh"
     },
     {
       "ten": "potech-ohbf8231-80-highbay-anh-san-pham.jpg",
@@ -74,7 +86,7 @@
       "ghi_chu_duoi_anh": "Ảnh trang Potech là bản 60W cùng dòng OHBF8231, chưa có ảnh riêng bản 80W.",
       "mo_ta": "Đèn highbay chống cháy nổ Potech OHBF8231-80",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8767,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Potech, đã cắt bỏ logo, chữ của bên trung gian. Ghép 2 ảnh từ trang sản phẩm Potech; ảnh là bản OHBF8231 công suất 60W cùng dòng (trang ghi ảnh 60W), không phải riêng 80W. Ảnh gốc 788 px nên ghép 2 góc nhìn.",
       "prompt": "",
@@ -83,7 +95,11 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục Potech OHBF8231-80 nói thân nhôm đúc nặng; ảnh hãng cho thấy thân nhôm có cánh tản nhiệt, hộp đấu dây ở đỉnh",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/potech-ohbf8231-80-highbay-anh-san-pham.jpg",
+      "sha_da_tai": "d8484658d25d6e4c5690dad58d6643c744a227c1a87b69b72129e7bf17d32775",
+      "chu_thich_da_ghi": "Hai góc nhìn đèn highbay chống cháy nổ Potech dòng OHBF8231: trái nhìn từ dưới thấy chụp kính, phải nhìn từ trên thấy thân nhôm đúc và hộp đấu dây"
     },
     {
       "ten": "paragon-bzd130-80-hibay-anh-san-pham.jpg",
@@ -95,7 +111,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn highbay chống nổ Paragon BZD130-80",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8768,
       "dai_dien": false,
       "ghi_chu": "Ảnh trang sản phẩm Paragon BZD130-80, cắt từ ảnh 800x800 nền xám, không có logo bên trung gian.",
       "prompt": "",
@@ -104,7 +120,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục Paragon BZD130-80 nói hốc đèn, hốc điện tách riêng, vỏ nhôm đúc; ảnh hãng cho thấy các tầng thân tách riêng, cánh tản nhiệt",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/paragon-bzd130-80-hibay-anh-san-pham.jpg",
+      "sha_da_tai": "b510312458e257f4120f08436dfd6f545435222e742b9f5a92570d39ff5d0cbe",
+      "chu_thich_da_ghi": "Đèn highbay chống nổ Paragon BZD130-80 nhìn chính diện, thân nhôm đúc nhiều tầng cánh tản nhiệt, viền đỏ quanh mặt đèn"
     },
     {
       "ten": "den-highbay-vo-vang-gia-treo-chu-l-nhin-nghieng.jpg",
@@ -126,7 +146,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn mở bài nói đèn 80W cho kho hóa chất, xưởng sơn; ảnh thật đèn highbay vỏ vàng, giá treo chữ L, dây cáp",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-highbay-tron-vo-vang-quai-treo-chu-u.jpg",
@@ -148,7 +169,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói highbay tròn chiếu tập trung xuống, hợp trần cao; ảnh cho thấy đèn tròn, quai chữ U, mặt đèn mờ",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-dang-thang-long-bao-ve-hop-dau-day-hai-dau.jpg",
@@ -170,7 +192,16 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói đèn dạng thẳng trải ánh sáng theo chiều dài, hợp hành lang, dãy kệ; ảnh cho thấy đèn dạng thẳng có lồng, hộp đấu dây hai đầu",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
+    },
+    {
+      "ten": "nhan-thong-so-ky-hieu-ex-tren-than-den-80w.jpg",
+      "nguon": "website",
+      "dai_dien": false,
+      "trang_thai": "loai_bo",
+      "ghi_chu_duyet": "Người dùng bỏ (trả lời 16/12/2026)",
+      "muc": "Đọc nhãn Ex, IP và hồ sơ chứng nhận"
     }
   ]
 }
