@@ -62,6 +62,24 @@ def md_to_html(lines, headings=True, blocks=False):
     blocks=True: xuat khoi Gutenberg (doan, heading, danh sach, bang) de ban nhap bai blog mo ra trong trinh soan
     thao la cac khoi rieng, anh la khoi Image can giua (nguoi dung chot 08/12/2026). Danh muc giu HTML thuong."""
     out, para, items, list_tag, table = [], [], [], None, []
+    dem = {"h2": 0, "h3": 0, "faq": False}  # danh so H2, H3 bai blog (nguoi dung chot 16/12/2026)
+
+    def danh_so(level, text):
+        if not blocks or level > 3 or re.match(r"^\d+\.\d+", text) or (level == 2 and re.match(r"^\d+\. ", text)):
+            return text
+        if level == 3:
+            text = re.sub(r"^\d+\. ", "", text)  # H3 da co so thu tu rieng (vi du 1. Ten san pham): danh lai theo H2
+        if level == 2:
+            dem["faq"] = bool(re.match(r"(?i)^(câu hỏi thường gặp|faq)", text))
+            if dem["faq"]:
+                return text
+            dem["h2"] += 1
+            dem["h3"] = 0
+            return "%d. %s" % (dem["h2"], text)
+        if dem["faq"] or not dem["h2"]:
+            return text
+        dem["h3"] += 1
+        return "%d.%d. %s" % (dem["h2"], dem["h3"], text)
 
     def flush():
         nonlocal para, items, list_tag, table
@@ -100,6 +118,7 @@ def md_to_html(lines, headings=True, blocks=False):
         elif m:
             flush()
             level = len(m.group(1))
+            m = re.match(r"^(#{2,4}) (.+)$", "%s %s" % (m.group(1), danh_so(level, m.group(2))))
             if not headings:
                 out.append("<p><strong>%s</strong></p>" % inline(m.group(2)))
             elif blocks:
