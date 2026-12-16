@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-16T16:24. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-16T16:31; lý do: Heading FAQ chứa 'tốt nhất' (từ cấm); trưởng phòng đổi chữ 16/12/2026. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 **Bước 2: Outline** (16/12/2026, làm lại lần 2; viết lại bài cũ ID 1999, đăng bằng `--update 1999`; từ khóa chính "chip led bridgelux")
 
@@ -49,7 +49,7 @@
 - H2: Chọn đèn nhà xưởng theo hãng chip tại HLB
   - Kết bài: BUFO, B-series, B8 DX và một số model Philips BNX ghi Bridgelux trong danh sách chip theo dự án (chỉ ở model có ghi); HLB phân phối đèn nhiều thương hiệu; CTA gửi thông tin xưởng.
 - H2: Câu hỏi thường gặp (FAQ)
-  - H3: Chip LED Bridgelux có phải chip tốt nhất cho đèn nhà xưởng không?
+  - H3: Chip LED Bridgelux có phải chip hợp nhất cho mọi đèn nhà xưởng không?
     - Không có hãng "tốt nhất", dẫn tới phần "Chọn A khi..., chọn B khi..." đã nêu.
   - H3: Mua chip LED Bridgelux rời ở đâu?
     - Hãng bán qua mạng lưới phân phối (mục Where to Buy trên trang hãng); HLB bán đèn nguyên bộ (cần người dùng xác nhận ở mục 6).

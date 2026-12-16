@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-16T16:24. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-16T16:31; lý do: Heading FAQ bỏ 'tốt nhất' (từ cấm); bỏ H3 FAQ HLB lắp chip theo dự án vì người dùng chưa trả lời mục 6; trưởng phòng chốt 16/12/2026. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 **Bước 2: Outline** (16/12/2026, lần 2; viết lại bài cũ ID 1951, đăng bằng `--update 1951`; đổi góc từ "bài của người bán chip" sang "chip Epistar trong đèn nhà xưởng, cách đánh giá và kiểm khi mua đèn")
 
@@ -43,9 +43,8 @@
     - "Chọn đèn chip Epistar khi..., chọn chip hãng khác khi..."; CTA.
   - H2: Câu hỏi thường gặp (FAQ)
     - H3: 1 chip LED bao nhiêu W?
-    - H3: Chip LED nào tốt nhất hiện nay?
+    - H3: Chip LED nào tốt hiện nay?
     - H3: Chip LED 5050 và 5730 có gì khác nhau?
-    - H3: HLB có lắp chip Epistar theo yêu cầu dự án không?
     - (câu 2 trả lời ngắn, dẫn về bảng so sánh, không lặp bảng; câu 4 phụ thuộc câu hỏi 1 mục 6)
 
 **5. Dữ liệu cần dùng và nguồn** (thông số không quét được thì bỏ):

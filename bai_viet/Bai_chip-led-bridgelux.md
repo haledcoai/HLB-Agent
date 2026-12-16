@@ -169,7 +169,7 @@ Tóm lại, chip LED Bridgelux phát huy tác dụng khi đèn có thân tản n
 
 ## Câu hỏi thường gặp (FAQ)
 
-### Chip LED Bridgelux có phải chip tốt nhất cho đèn nhà xưởng không?
+### Chip LED Bridgelux có phải chip hợp nhất cho mọi đèn nhà xưởng không?
 
 Không. Không có hãng chip nào hợp mọi xưởng. Chip Bridgelux, Cree, Samsung hay Nichia đều có dòng dùng được cho đèn nhà xưởng; điều quyết định là dạng chip, nhiệt độ và bụi của xưởng, nhu cầu màu. Xem phần "Chọn chip Bridgelux hay hãng khác theo môi trường lắp" để chọn theo tình huống của bạn.
 
