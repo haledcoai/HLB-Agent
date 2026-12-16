@@ -57,7 +57,7 @@ def blk(name, inner, attrs=None):
     return "<!-- wp:%s%s -->\n%s\n<!-- /wp:%s -->" % (name, a, inner, name)
 
 
-def md_to_html(lines, headings=True, blocks=False):
+def md_to_html(lines, headings=True, blocks=False, danh_so_h=False):
     """headings=False: bien heading thanh doan in dam (khoi ghi chu cua Trang nhap danh muc).
     blocks=True: xuat khoi Gutenberg (doan, heading, danh sach, bang) de ban nhap bai blog mo ra trong trinh soan
     thao la cac khoi rieng, anh la khoi Image can giua (nguoi dung chot 08/12/2026). Danh muc giu HTML thuong."""
@@ -65,7 +65,7 @@ def md_to_html(lines, headings=True, blocks=False):
     dem = {"h2": 0, "h3": 0, "faq": False}  # danh so H2, H3 bai blog (nguoi dung chot 16/12/2026)
 
     def danh_so(level, text):
-        if not blocks or level > 3 or re.match(r"^\d+\.\d+", text) or (level == 2 and re.match(r"^\d+\. ", text)):
+        if not danh_so_h or level > 3 or re.match(r"^\d+\.\d+", text) or (level == 2 and re.match(r"^\d+\. ", text)):
             return text
         if level == 3:
             text = re.sub(r"^\d+\. ", "", text)  # H3 da co so thu tu rieng (vi du 1. Ten san pham): danh lai theo H2
@@ -430,8 +430,9 @@ def bo_sung_media_website(a, auth):
 def build(seo, title, body_lines, notes_lines, mode, original):
     """Noi dung ban nhap chi gom phan B (nguoi dung chot 08/12/2026: bo khoi ghi chu bien tap phia tren,
     chi giu noi dung bai dang). SEO title, meta, focus keyword da dien vao Rank Math; phan C o file bai va Bang dieu phoi.
-    Xuat khoi Gutenberg de anh la khoi Image can giua khi mo ban nhap."""
-    return md_to_html(body_lines, blocks=True)
+    Xuat HTML thuong (khong comment khoi <!-- wp:... -->, nguoi dung chot 16/12/2026: trinh soan thao la Classic nen
+    comment khoi hien thanh ma thua); anh chen sau bang [caption] can giua."""
+    return md_to_html(body_lines, danh_so_h=True)
 
 
 def fill_rank_math(post_id, seo, auth):
