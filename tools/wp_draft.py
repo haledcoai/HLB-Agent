@@ -304,7 +304,7 @@ def insert_images(content, images, src_of, preview=False, blocks=False):
     """Chen anh can giua kem chu thich ta anh ben duoi, khong gi khac: ghi chu cho nguoi dung (ghi_chu_duoi_anh,
     nghi van ve anh) khong vao ban nhap, wp_draft in o phan LUU Y truoc khi dang (nguoi dung chot 08/12/2026,
     thay quy tac 02/12/2026 in "Ghi chu: ..." duoi anh).
-    blocks=True (bai blog): khoi Image cua Gutenberg, align center, co id media, alt, chu thich.
+    blocks=True (khong con dung cho bai blog tu 16/12/2026: trinh soan thao cua website la Classic, khoi Image khong nhan align va chu thich): khoi Image cua Gutenberg, align center, co id media, alt, chu thich.
     blocks=False (danh muc): kieu [caption] cu (theme co CSS .aligncenter, .wp-caption); preview doi sang <figure>."""
     def repl(m):
         a = images[m.group(1)]
@@ -520,7 +520,7 @@ def main():
                 "figure.aligncenter{display:table}figcaption{font-size:14px;color:#555;margin-top:6px;text-align:center}"
                 "</style><h1>%s</h1>\n%s"
                 % (html.escape(draft_title), html.escape(draft_title),
-                   insert_images(content, images, local_src, blocks=True)))
+                   insert_images(content, images, local_src, preview=True)))
     print("Tieu de ban nhap:", draft_title)
     print("File xem truoc:", preview)
     if all_images:
@@ -567,7 +567,7 @@ def main():
         manifest["anh"] = [images.get(t, a) for t, a in all_images.items()]
         with open(manifest_path(args.article), "w", encoding="utf-8", newline="\n") as f:
             json.dump(manifest, f, ensure_ascii=False, indent=2)
-        content = insert_images(content, images, lambda a: a.get("url_da_tai") or a["url_website"], blocks=True)
+        content = insert_images(content, images, lambda a: a.get("url_da_tai") or a["url_website"])
 
     if args.draft_id:
         cur = call("GET", "/wp/v2/posts/%d?context=edit&_fields=id,status" % args.draft_id, auth=auth)
