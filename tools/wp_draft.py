@@ -384,7 +384,7 @@ def luu_y(body_lines, images, missing):
 def bo_sung_media_website(a, auth):
     """Anh lay tu thu vien Media co san cua website: dien truong con trong (alt, chu thich, mo ta) va doi tieu de
     dang ten file (khong co dau cach) thanh alt, de anh nao trong bai cung du ten, alt, chu thich, mo ta.
-    Khong ghi de truong da co vi media co the dang dung o bai khac."""
+    Alt, mo ta khong ghi de truong da co vi media co the dang dung o bai khac; chu thich thi ghi de."""
     mid = a.get("media_id")
     if not mid or a.get("bo_sung_media_da_ghi"):
         return
@@ -394,7 +394,9 @@ def bo_sung_media_website(a, auth):
         moi["title"] = hoa_dau(a["alt"])
     if not m["alt_text"].strip():
         moi["alt_text"] = hoa_dau(a["alt"])
-    if not m["caption"]["raw"].strip():
+    # Chu thich: luon ghi dung chu thich dang hien duoi anh trong bai (nguoi dung chot 16/12/2026), de truong "Chu thich"
+    # trong thu vien Media khop voi bai, khong de chu thich cu cua bai khac
+    if m["caption"]["raw"].strip() != image_caption(a):
         moi["caption"] = image_caption(a)
     if not re.sub(r"<[^>]+>", "", m["description"]["raw"]).strip():
         moi["description"] = media_description(a)
