@@ -293,7 +293,8 @@ select { width: auto; min-width: 220px; max-width: 100%; }
       </div>
     </div>
     <div class="run">
-      <div class="row"><label for="noiChay" style="font-size:13px">Nơi chạy Agent</label> <select id="noiChay" title="Máy: ứng dụng Bảng điều phối trên máy tự gọi Agent chạy ngầm (hoặc gõ chạy lượt điều phối trong Claude Code). Cloud: bảng gọi lượt chạy trên cloud ngay."><option value="may">Máy của bạn</option><option value="cloud">Cloud</option></select> <label for="mayHan" style="font-size:13px" title="Máy mất liên lạc quá thời gian này thì bảng tự chuyển việc của máy sang cloud">Máy tắt quá</label> <select id="mayHan"><option value="15">15 phút</option><option value="30">30 phút</option><option value="60">60 phút</option></select> <button class="btn stop" type="button" id="pauseAll">Tạm dừng toàn bộ</button></div>
+      <div class="row"><label for="noiChay" style="font-size:13px">Nơi chạy Agent</label> <select id="noiChay" title="Máy: ứng dụng Bảng điều phối trên máy tự gọi Agent chạy ngầm (hoặc gõ chạy lượt điều phối trong Claude Code). Cloud: bảng gọi lượt chạy trên cloud ngay."><option value="may">Máy của bạn</option><option value="cloud">Cloud</option></select> <button class="btn stop" type="button" id="pauseAll">Tạm dừng toàn bộ</button></div>
+      <small id="mayNote" style="display:block">Để Máy: nếu máy tắt hoặc mất mạng quá 30 phút, bảng tự chuyển việc đang dở sang Cloud.</small>
       <small id="runInfo">Agent chạy khi bạn giao việc trên bảng.</small>
       <div class="may" id="mayBox" hidden></div>
       <div class="may" id="mayCanh" hidden></div>
@@ -986,7 +987,7 @@ function render() {
   renderMay(); renderCanh();
   const tat = !!cfg.tam_dung_tat_ca;
   { const nc = $("#noiChay"); if (nc && document.activeElement !== nc) nc.value = noiChay(); if (nc) nc.disabled = readOnly; }
-  { const mh = $("#mayHan"); if (mh && document.activeElement !== mh) mh.value = String(mayHanPhut()); if (mh) mh.disabled = readOnly; }
+  { const mn = $("#mayNote"); if (mn) mn.hidden = noiChay() !== "may"; }
   $("#pauseBar").hidden = !tat; $("#pauseAll").hidden = tat; $("#pauseAll").disabled = readOnly; $("#resumeAll").disabled = readOnly;
 }
 
@@ -1251,11 +1252,11 @@ async function khoiDongMay(d) {
 }
 
 // Máy còn sống (người dùng chốt 16/12/2026): ứng dụng bảng trên máy (chạy được chay_ngam.py) ghi cau_hinh/chung.may_song_luc mỗi phút.
-// Bất kỳ trang bảng nào đang mở (kể cả trên điện thoại) thấy dấu cũ quá may_han_phut (mặc định 30) thì tự chuyển việc của máy sang cloud:
+// Bất kỳ trang bảng nào đang mở (kể cả trên điện thoại) thấy dấu cũ quá 30 phút thì tự chuyển việc của máy sang cloud:
 // bài máy đang làm dở (khóa đặt trước dấu còn sống cuối, tức do máy đặt, không phải lượt cloud) được gỡ khóa (khoa_luc null, chuyen_cloud_luc) để lượt cloud làm tiếp, việc chờ máy nhận được gọi cloud.
 // Quá nửa thời gian thì báo trước, có nút "Chờ máy" (ghi may_hoan_luc) để hoãn thêm một khoảng. Chưa từng có dấu thì không làm gì.
 let maySongGhi = 0, dangChuyenCloud = false;
-const mayHanPhut = () => [15, 30, 60].includes(+cfg.may_han_phut) ? +cfg.may_han_phut : 30;
+const mayHanPhut = () => 30;
 const mayHanChot = () => Math.max(ms(cfg.may_song_luc), ms(cfg.may_hoan_luc)) + mayHanPhut() * 60e3;
 async function ghiMaySong() {
   if (!db || readOnly || Date.now() - maySongGhi < 55e3) return;
@@ -1295,10 +1296,6 @@ async function kiemMayTat() {
     if (ids.length) { flash(await fireAgent(`Bảng điều phối: máy mất liên lạc, chuyển ${ids.length} việc sang cloud.`, true)); ghiKetQuaGoi(ids); }
   } finally { dangChuyenCloud = false; }
 }
-document.addEventListener("change", async e => {
-  if (!e.target || e.target.id !== "mayHan" || !db || readOnly) return;
-  try { await db.doc("cau_hinh/chung").update({ may_han_phut: +e.target.value }); flash(`Máy mất liên lạc quá ${e.target.value} phút thì bảng chuyển việc sang cloud.`); } catch (err) {}
-});
 document.addEventListener("click", async e => {
   if (!e.target || e.target.id !== "choMay" || !db) return;
   e.target.disabled = true;
