@@ -22,7 +22,7 @@ Ai sửa file 1, `viet_blog/` hoặc Knowledge thì sửa luôn file này nếu 
 - Liên hệ: hotline bán hàng, Zalo 0967569588 (dùng trong bài, CTA); kỹ thuật, bảo hành 02437 918 122 (phần bảo hành, sự cố); email denlednhaxuongcaocap@gmail.com. Số khác là lỗi.
 - Bảo hành dòng BUFO, B-series, B8 DX: 2 năm, linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành. Đèn HALEDCO: 2 năm. Các hãng khác thường 2 năm (viết chung được), Philips cụ thể theo từng model.
 - Mức lỗi bảo hành (26/10/2026): sai thời hạn là bắt buộc; thêm điều kiện không có trong nguồn là nên sửa.
-- Rạng Đông, Điện Quang: 24 tháng theo chính sách hãng. Philips: theo từng model trên signify.com, **không viết chung 24 tháng**.
+- Rạng Đông, Điện Quang: 24 tháng theo chính sách hãng. Philips: theo từng model, **không viết chung 24 tháng**. Nguồn Philips: nguồn uy tín và trang top SERP, không dựa riêng Signify; hàng OEM vẫn bán bình thường, không bắt lỗi vì "không có trong danh mục Signify" (16/12/2026).
 - Đổi trả theo nhu cầu (đổi công suất, model, linh kiện): trong vòng 15 ngày, khách chịu phí 10% giá trị hàng (người dùng xác nhận 04/11/2026). Áp dụng chung mọi thương hiệu (11/11/2026). Lỗi trong 15 ngày đầu, còn mới, còn tem: đổi mới. Hàng lỗi do nhà sản xuất: đổi trả hoàn toàn miễn phí, không tính 10%. HLB chịu chi phí tháo lắp, vận chuyển khi bảo hành. Xử lý bảo hành khoảng 10-15 ngày. Giao từ kho Hà Nội.
 - HLB có nhận lắp đặt (08/12/2026, thay quy tắc 11/11/2026). Khảo sát công trình thực tế trên toàn quốc; khách gửi file thiết kế để được tư vấn, báo giá.
 - Giao hàng toàn quốc, không nêu số ngày. Miễn phí khi đơn trên 5 triệu đồng trong bán kính 10 km tính từ văn phòng Xuân Đỉnh.

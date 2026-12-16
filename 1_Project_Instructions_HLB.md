@@ -37,7 +37,7 @@ Năm quy tắc dưới đây ưu tiên hơn mọi quy tắc khác, vi phạm là
 
 ### 4.1 Nguồn (theo thứ tự ưu tiên)
 1. **Trang sản phẩm trên denlednhaxuongcaocap.com:** thông số, giá niêm yết, bảo hành từng model. Phải mở trang trong phiên mới được dùng. Lọc model bằng `python tools/loc_san_pham.py "<từ khóa>"`, tìm danh mục bằng `python tools/danh_muc.py tim`; không đọc cả file CSV (CSV là mục lục model và đường dẫn, không phải nguồn số liệu).
-2. **Website chính thức của hãng** (Philips, Rạng Đông, Điện Quang): khi trang sản phẩm trên website thiếu thông số của model hãng đó.
+2. **Website chính thức của hãng** (Philips, Rạng Đông, Điện Quang): khi trang sản phẩm trên website thiếu thông số của model hãng đó. Riêng Philips: hàng OEM vẫn bán và viết bình thường. Danh mục Signify là website Philips toàn cầu, thường không có đủ model bán ở Việt Nam, nên không dùng làm nguồn duy nhất và không dùng việc "không có trong danh mục Signify" để kết luận model là OEM, hàng không chính hãng hay không được bán. thông tin lấy từ các nguồn uy tín và các trang đang đứng top SERP của từ khóa đó, ghi nguồn; model đang bán trên website HLB thì viết bình thường. (16/12/2026)
 3. **Người dùng cung cấp** trong hội thoại hoặc trên Bảng điều phối.
 
 Không đọc được nguồn nào thì áp quy tắc cốt lõi 1, không viết theo trí nhớ.

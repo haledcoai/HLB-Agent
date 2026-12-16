@@ -64,7 +64,7 @@ Thông tin HLB cần cho bài mà thiếu thì để `[CẦN BỔ SUNG: ...]` (t
 | HALEDCO | 2 năm | Người dùng xác nhận | |
 | Rạng Đông | 24 tháng | rangdong.com.vn (bài "7 lợi ích của đèn LED Highbay"), trang chính sách rangdong.vn | Hàng công trình áp dụng điều khoản của hợp đồng |
 | Điện Quang | 24 tháng | https://dienquang.com/blogs/news/chinh-sach-bao-hanh | Tra hạn bằng mã QR trên tem |
-| Philips (Signify) | **Theo từng model** | https://www.signify.com/vi-vn/resources/warranties và trang model trên signify.com | Không viết một con số chung cho Philips; không dùng dòng "Bảo hành 24 tháng" trên trang sản phẩm của website cho hàng Philips. Dòng OEM có chính sách riêng |
+| Philips (Signify) | **Theo từng model** | https://www.signify.com/vi-vn/resources/warranties và trang model trên signify.com | Không viết một con số chung cho Philips; không dùng dòng "Bảo hành 24 tháng" trên trang sản phẩm của website cho hàng Philips. Dòng OEM có chính sách riêng, vẫn bán bình thường; Signify không có đủ model bán ở Việt Nam nên không coi đó là nguồn duy nhất (16/12/2026, file 1 mục 4.1) |
 
 Viết chung "các hãng thường bảo hành 2 năm" được; nêu model cụ thể thì ghi đúng thời hạn ở bảng.
 

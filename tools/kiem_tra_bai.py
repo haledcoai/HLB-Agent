@@ -269,7 +269,7 @@ def check_text(rep, lines):
                 if HANG_KHAC.search(text):  # bao hanh cua hang khac HLB (chot 11/12/2026): chi canh bao, kiem theo trang hang
                     rep.warn(no, msg + ", câu nói về hãng khác thì kiểm theo trang hãng")
                 elif "philips" in text:
-                    rep.warn(no, msg + ", Philips thì kiểm tra theo model trên signify.com")
+                    rep.warn(no, msg + ", Philips thì kiểm tra theo model, nguồn uy tín hoặc trang top SERP (không chỉ signify.com)")
                 else:
                     rep.error(no, msg)
         if "philips" in text and re.search(r"(bảo hành|bh).{0,20}24 tháng", text):
