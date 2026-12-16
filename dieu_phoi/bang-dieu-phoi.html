@@ -1242,9 +1242,10 @@ document.addEventListener("click", async e => {
     else if (v === "quyen") {
       b.disabled = true; b.textContent = "Đang hỏi quyền...";
       const r = await desktop.permissions.request(["full-access"]); mayQuyen = r["full-access"];
+      let chiTiet = ""; try { chiTiet = " Chi tiết: " + JSON.stringify(await desktop.permissions.state()); } catch (e2) { chiTiet = " Chi tiết: " + String((e2 && e2.message) || e2).slice(0, 150); }
       if (mayTuChay()) { flash("Đã cho phép. Máy sẵn sàng chạy Agent."); mayKiem(); }
-      else if (mayQuyen === "unavailable") mayLoiQuyen = "Ứng dụng chưa nhận ra bản bảng mới nên chưa hỏi quyền được. Đóng hẳn ứng dụng Bảng điều phối (kể cả biểu tượng dưới khay hệ thống), mở lại rồi bấm Cho phép.";
-      else if (mayQuyen === "prompt") mayLoiQuyen = "Chưa thấy hộp hỏi quyền. Xem cửa sổ Claude desktop có hộp hỏi đang chờ không; không có thì đóng ứng dụng, mở lại rồi bấm lại.";
+      else if (mayQuyen === "unavailable") mayLoiQuyen = "Ứng dụng chưa nhận ra bản bảng mới nên chưa hỏi quyền được. Đóng hẳn ứng dụng Bảng điều phối (kể cả biểu tượng dưới khay hệ thống), mở lại rồi bấm Cho phép." + chiTiet;
+      else if (mayQuyen === "prompt") mayLoiQuyen = "Chưa thấy hộp hỏi quyền. Xem cửa sổ Claude desktop có hộp hỏi đang chờ không; không có thì đóng ứng dụng, mở lại rồi bấm lại." + chiTiet;
     }
     else if (v === "quyen_sua") { await desktop.permissions.manage(); mayQuyen = await desktop.permissions.state("full-access"); if (mayTuChay()) mayKiem(); }
     else if (v === "nhat_ky") await desktop.shell.openPath((await mayThuMuc()) + "/.chay_ngam/" + (mayCuoi && mayCuoi.nhat_ky ? mayCuoi.nhat_ky.replace(/^\.chay_ngam\//, "") : "nhat_ky"));
@@ -1252,6 +1253,7 @@ document.addEventListener("click", async e => {
     const m = String((err && err.message) || err);
     if (v === "quyen") mayLoiQuyen = /^ENOTSUP/.test(m) ? "Cửa sổ ứng dụng đang ẩn nên không hỏi quyền được. Mở cửa sổ ứng dụng lên rồi bấm lại."
       : /^EPERM/.test(m) ? "Ứng dụng chưa nhận ra bản bảng mới. Đóng hẳn ứng dụng, mở lại rồi bấm Cho phép." : "Không hỏi quyền được: " + m.slice(0, 150);
+    if (v === "quyen" && /^(ENOTSUP|EPERM)/.test(m)) mayLoiQuyen += " Mã: " + m.slice(0, 150);
     else flash("Chưa làm được: " + m.slice(0, 200));
   }
   renderMay();
