@@ -1,6 +1,6 @@
 # Agent điều phối HLB
 
-Cập nhật: 01/12/2026. Quy trình cho phiên Claude chạy khi Bảng điều phối gọi Agent (người dùng thao tác trên bảng) hoặc khi người dùng giao việc trong chat Claude Code trên máy. **Bảng điều phối HLB**: https://claude.ai/artifact/57apPM1U3HKFqe2PVvFsXM
+Quy trình cho phiên Claude chạy khi Bảng điều phối gọi Agent (người dùng thao tác trên bảng) hoặc khi người dùng giao việc trong chat Claude Code trên máy. **Bảng điều phối HLB**: https://claude.ai/artifact/57apPM1U3HKFqe2PVvFsXM
 
 Mỗi lượt chạy là một phiên mới (từ 28/10/2026). Đọc `dieu_phoi/TRANG_THAI.md` ngay sau file này. Phiên trên máy: `CLAUDE.md` mục Chạy trên máy.
 
