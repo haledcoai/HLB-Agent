@@ -1170,7 +1170,7 @@ async function xoaTuKhoa(r, btn, showErr) {
 // khi có việc chờ máy nhận, để người dùng không phải gõ lệnh trong Claude Code. Script giữ khóa chống mở hai lượt.
 // Một lượt chạy xong mà đúng các việc đó vẫn chưa được nhận thì không gọi lại (tránh gọi lặp tốn token), chỉ báo.
 let desktop = null, mayQuyen = "", mayCai = "", mayKhoa = null, mayCuoi = null, mayLoi = "", mayDir = "", mayDangKiem = false, mayHen = null;
-let mayGoiKey = "", mayGoiLuc = 0, mayKet = "";
+let mayGoiKey = "", mayGoiLuc = 0, mayKet = "", mayLoiQuyen = "";
 try { mayGoiKey = localStorage.getItem("hlb_may_goi_key") || ""; } catch (e) {}
 const MAY_DIR_MAC_DINH = "~/OneDrive/Desktop/AI Agent denlednhaxuong";
 const mayTuChay = () => !!(desktop && desktop.childProcess && mayQuyen === "granted");
@@ -1226,7 +1226,8 @@ function renderMay() {
       if (mayLoi) h += `<span class="goi" style="color:var(--danger)">${esc(mayLoi)}</span>`;
       h += `<span class="goi"><button class="btn ghost" type="button" data-may="nhat_ky">Mở nhật ký</button></span>`;
     } else if (mayQuyen === "denied") h = tt("loi", "Máy bị từ chối quyền chạy Agent") + `<span class="goi"><button class="btn ghost" type="button" data-may="quyen_sua">Mở cài đặt quyền</button></span>`;
-    else h = tt("cho", "Máy chưa được phép chạy Agent") + `<span class="goi">Cần bấm lại mỗi khi bảng được cập nhật. <button class="btn ok" type="button" data-may="quyen">Cho phép</button></span>`;
+    else h = tt("cho", "Máy chưa được phép chạy Agent") + `<span class="goi">Cần bấm lại mỗi khi bảng được cập nhật. <button class="btn ok" type="button" data-may="quyen">Cho phép</button></span>`
+      + (mayLoiQuyen ? `<span class="goi" style="color:var(--danger)">${esc(mayLoiQuyen)}</span>` : "");
   } else if (mayCai === "available") h = tt("cho", "Chưa cài ứng dụng trên máy") + `<span class="goi"><button class="btn ghost" type="button" data-may="cai">Cài thành ứng dụng</button></span>`;
   else if (mayCai === "installed" && desktop && desktop.install && desktop.install.open) h = tt("cho", "Mở ứng dụng trên máy để Agent tự chạy") + `<span class="goi"><button class="btn ghost" type="button" data-may="mo">Mở ứng dụng</button></span>`;
   else h = tt("cho", "Agent chạy trên máy khi ứng dụng bảng đang mở");
@@ -1238,10 +1239,21 @@ document.addEventListener("click", async e => {
   try {
     if (v === "cai") { const r = await desktop.install.request(); if (r === "installed") flash("Đang cài. Mở ứng dụng Bảng điều phối HLB từ menu Start, rồi bấm Cho phép."); }
     else if (v === "mo") await desktop.install.open();
-    else if (v === "quyen") { const r = await desktop.permissions.request(["full-access"]); mayQuyen = r["full-access"]; if (mayTuChay()) mayKiem(); }
+    else if (v === "quyen") {
+      b.disabled = true; b.textContent = "Đang hỏi quyền...";
+      const r = await desktop.permissions.request(["full-access"]); mayQuyen = r["full-access"];
+      if (mayTuChay()) { flash("Đã cho phép. Máy sẵn sàng chạy Agent."); mayKiem(); }
+      else if (mayQuyen === "unavailable") mayLoiQuyen = "Ứng dụng chưa nhận ra bản bảng mới nên chưa hỏi quyền được. Đóng hẳn ứng dụng Bảng điều phối (kể cả biểu tượng dưới khay hệ thống), mở lại rồi bấm Cho phép.";
+      else if (mayQuyen === "prompt") mayLoiQuyen = "Chưa thấy hộp hỏi quyền. Xem cửa sổ Claude desktop có hộp hỏi đang chờ không; không có thì đóng ứng dụng, mở lại rồi bấm lại.";
+    }
     else if (v === "quyen_sua") { await desktop.permissions.manage(); mayQuyen = await desktop.permissions.state("full-access"); if (mayTuChay()) mayKiem(); }
     else if (v === "nhat_ky") await desktop.shell.openPath((await mayThuMuc()) + "/.chay_ngam/" + (mayCuoi && mayCuoi.nhat_ky ? mayCuoi.nhat_ky.replace(/^\.chay_ngam\//, "") : "nhat_ky"));
-  } catch (err) { flash("Chưa làm được: " + String((err && err.message) || err).slice(0, 200)); }
+  } catch (err) {
+    const m = String((err && err.message) || err);
+    if (v === "quyen") mayLoiQuyen = /^ENOTSUP/.test(m) ? "Cửa sổ ứng dụng đang ẩn nên không hỏi quyền được. Mở cửa sổ ứng dụng lên rồi bấm lại."
+      : /^EPERM/.test(m) ? "Ứng dụng chưa nhận ra bản bảng mới. Đóng hẳn ứng dụng, mở lại rồi bấm Cho phép." : "Không hỏi quyền được: " + m.slice(0, 150);
+    else flash("Chưa làm được: " + m.slice(0, 200));
+  }
   renderMay();
 });
 function veIconMay() {
