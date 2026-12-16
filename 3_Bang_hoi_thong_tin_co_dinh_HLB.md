@@ -1,6 +1,6 @@
 # BẢNG HỎI THÔNG TIN CỐ ĐỊNH CỦA HLB
 
-Phiên bản: 21/10/2026, cập nhật câu 2.4, 2.5 ngày 04/11/2026; ghi lại các câu đã trả lời ở nhóm 1, 2, 3 ngày 11/11/2026; cập nhật nhóm 2, 3 ngày 08/12/2026; chốt thông số chuẩn mục 4.1 ngày 12/12/2026 (nội dung gốc ở Knowledge mục 1, 1.1). Điền một lần, Agent đưa vào file Knowledge và dùng cho mọi bài sau
+Phiên bản: 21/10/2026, cập nhật câu 2.4, 2.5 ngày 04/11/2026; ghi lại các câu đã trả lời ở nhóm 1, 2, 3 ngày 11/11/2026; cập nhật nhóm 2, 3 ngày 08/12/2026; chốt thông số chuẩn mục 4.1 ngày 12/12/2026; chốt câu 6.1 ngày 16/12/2026 (nội dung gốc ở Knowledge mục 1, 1.1). Điền một lần, Agent đưa vào file Knowledge và dùng cho mọi bài sau
 
 **Cách điền:** ghi vào cột "Trả lời". Ô nào Agent đã điền sẵn từ website thì chỉ cần ghi "Đúng" hoặc sửa lại. Không biết hoặc không muốn công khai thì ghi "Không nêu", Agent sẽ tránh nội dung đó thay vì để placeholder. Phần nào chưa có thông tin có thể bỏ trống, điền sau cũng được.
 
@@ -89,7 +89,7 @@ Các thông tin dưới đây được chọn vì ít thay đổi và lặp lạ
 
 | # | Câu hỏi | Trả lời |
 |---|---|---|
-| 6.1 | HLB là đại lý, nhà phân phối chính thức của Philips, Rạng Đông, Điện Quang không? Có CO, CQ khi giao hàng không? | |
+| 6.1 | HLB là đại lý, nhà phân phối chính thức của Philips, Rạng Đông, Điện Quang không? Có CO, CQ khi giao hàng không? | 16/12/2026: không khẳng định "đại lý chính thức". Chỉ viết HLB là đơn vị cung cấp, phân phối đèn của các hãng này. Bỏ qua phần CO, CQ |
 | 6.2 | Website còn bán Điện Quang ở các mức ngoài 50W không? (danh mục Điện Quang 150W đang trống) | |
 | 6.3 | Trong bài toplist hoặc so sánh, các dòng BUFO, B-series đặt ở vị trí nào? | |
 
