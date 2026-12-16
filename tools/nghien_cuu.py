@@ -238,6 +238,8 @@ def luu_serp(args):
 KHONG_PHAI_BAI = re.compile(r"/(products?|san-pham|danh-muc[^/]*|product-category|categor(y|ies)|collections?|shop|cua-hang)(/|$)|"
                             r"-c\d+(\.html?)?/?$|shopee\.|lazada\.|tiki\.|youtube\.|facebook\.", re.I)
 # Duong dan kieu bai viet. Con lai la "chua ro": mo trang de xac nhan truoc khi ket luan dinh dang
+# File tai lieu (datasheet, catalog): khong phai bai, khong luu lam bai top; agent mo bang WebFetch khi can thong so
+TAI_LIEU = re.compile(r"\.(pdf|docx?|xlsx?|pptx?)([?#]|$)", re.I)
 LA_BAI = re.compile(r"/(tin-tuc|blog|tu-van|kien-thuc|bai-viet|news|huong-dan|cam-nang)/", re.I)
 
 
@@ -269,8 +271,9 @@ def serp(args):
     bai = []
     for r in kq["top"]:
         link = r["link"] or ""
-        r["loai"] = "danh mục/SP" if KHONG_PHAI_BAI.search(link) else "bài" if LA_BAI.search(link) else "chưa rõ"
-        if r["loai"] != "danh mục/SP":
+        r["loai"] = ("tài liệu" if TAI_LIEU.search(link) else "danh mục/SP" if KHONG_PHAI_BAI.search(link)
+                     else "bài" if LA_BAI.search(link) else "chưa rõ")
+        if r["loai"] in ("bài", "chưa rõ"):
             bai.append(link)
         print("%2s. [%s] %s\n    %s\n    %s" % (r["position"], r["loai"], r["title"], link, (r["snippet"] or "")[:200]))
     with open(os.path.join(folder, "_ket_qua_%s.json" % khong_dau(args.tu_khoa)), "w", encoding="utf-8") as f:
@@ -279,9 +282,10 @@ def serp(args):
         print("\nMọi người cũng hỏi (gợi ý FAQ):\n" + "\n".join("- " + x for x in kq["hoi"] if x))
     if kq["lien_quan"]:
         print("\nTìm kiếm liên quan (gợi ý từ khóa phụ):\n" + "\n".join("- " + x for x in kq["lien_quan"] if x))
-    dem = {k: sum(1 for r in kq["top"] if r["loai"] == k) for k in ("bài", "danh mục/SP", "chưa rõ")}
-    print("\nPhân loại theo đường dẫn, chỉ là gợi ý: %d bài, %d danh mục/sản phẩm, %d chưa rõ. Mở trang \"chưa rõ\" "
-          "để xác định trước khi kết luận định dạng nội dung (nghien_cuu.md Bước 1)." % (dem["bài"], dem["danh mục/SP"], dem["chưa rõ"]))
+    dem = {k: sum(1 for r in kq["top"] if r["loai"] == k) for k in ("bài", "danh mục/SP", "tài liệu", "chưa rõ")}
+    print("\nPhân loại theo đường dẫn, chỉ là gợi ý: %d bài, %d danh mục/sản phẩm, %d tài liệu (PDF, không lưu, mở bằng WebFetch khi cần thông số), "
+          "%d chưa rõ. Mở trang \"chưa rõ\" để xác định trước khi kết luận định dạng nội dung (nghien_cuu.md Bước 1)."
+          % (dem["bài"], dem["danh mục/SP"], dem["tài liệu"], dem["chưa rõ"]))
     if args.luu and bai:
         print("\nLưu văn bản bài top:")
         args.url, args.tu_file = bai, None
