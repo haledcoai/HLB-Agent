@@ -1,13 +1,13 @@
 {
   "file": "Bai_den-chong-chay-no-20w.md",
-  "sha256": "1c4f205e05c699ba66ef9022a1de50c3abb78855e4469f07578ac1f53f5f449e",
-  "diem": 95,
+  "sha256": "828b89a0c224069edaf39f80e272a125f3646dbe578fe1656b38b6070030915b",
+  "diem": 99,
   "diem_cho_nguoi_dung": 1,
-  "diem_tinh": 96,
-  "loi_bat_buoc": 1,
+  "diem_tinh": 100,
+  "loi_bat_buoc": 0,
   "nguong": 95,
-  "ket_luan": "CAN_SUA",
-  "vong": 2,
+  "ket_luan": "DAT",
+  "vong": 3,
   "che_do": "kiem-lai",
-  "thoi_gian": "2026-12-16T11:26:52+07:00"
+  "thoi_gian": "2026-12-16T11:44:11+07:00"
 }

@@ -33,7 +33,7 @@
 
 [ẢNH: Bảng so sánh sáu đèn chống cháy nổ 20W theo dạng đèn, quang thông, cấp bảo vệ, ký hiệu Ex | alt: Bảng so sánh sáu đèn chống cháy nổ 20W theo dạng đèn, quang thông, IP và ký hiệu Ex | tên file: bang-so-sanh-sau-den-chong-no-20w-theo-dang-quang-thong-ip.jpg]
 
-Bảng cho thấy chỉ 3 model có quang thông và ký hiệu Ex đầy đủ, phần dưới đi vào từng mẫu.
+Bảng cho thấy chỉ 2 model, HALEDCO và Hasoco, có đủ quang thông và ký hiệu Ex; phần dưới đi vào từng mẫu.
 
 ## Top 6 đèn chống cháy nổ 20W đáng cân nhắc
 
@@ -81,7 +81,7 @@ Mã sản phẩm là BAT95G-20 của Công ty Cổ phần HASOCO Việt Nam.
 
 - **Thông số:** điện áp 220V/50Hz, IP65, ký hiệu Ex "Exd II BT2", dùng cho Zone 1 và Zone 2. Bảo hành 2 năm theo nhà phân phối (chưa phải mốc của HLB).
 - **Ưu:** đui E27 phổ biến, bóng thay được khi hỏng mà không đổi cả bộ đèn.
-- **Giới hạn:** nguồn sáng bulb thay được. Đổi sang bóng khác công suất có thể làm vượt cấp nhiệt độ ghi trên nhãn, nên chỉ dùng loại bóng hãng cho phép.
+- **Giới hạn:** đổi sang bóng khác công suất có thể làm vượt cấp nhiệt độ ghi trên nhãn, nên chỉ dùng loại bóng hãng cho phép.
 - **Hợp khu nào:** xưởng thực phẩm, nhà máy lọc hóa dầu, nhà kho.
 
 [ẢNH: Đèn phòng nổ dùng bóng bulb 20W trong chụp có vòng đệm mối nối | alt: Đèn phòng nổ dùng bóng bulb 20W trong chụp có vòng đệm mối nối | tên file: den-phong-no-bong-bulb-20w-chup-vong-dem-moi-noi.jpg]
@@ -193,7 +193,7 @@ Chọn đèn chống cháy nổ 20W bắt đầu từ việc chốt vùng nguy h
 
 Phòng 4 x 6 m ở giả định 100 lux cần khoảng 3 đèn 2.000 lm hoặc 2 đèn 2.600 lm, con số tăng khi độ rọi hoặc bụi bám tăng. Trần cao hoặc cần 300 lux thì lên công suất lớn hơn.
 
-Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp qua Zalo 0967569588. HLB gợi ý dạng đèn, số lượng, cách bố trí và báo giá HALEDCO HLEP1-20w nếu bạn chọn dòng này. Với các hãng khác trong bài, chúng tôi tư vấn chọn loại đèn.
+Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp qua Zalo 0967569588, HLB gợi ý dạng đèn, số lượng, cách bố trí và báo giá HALEDCO HLEP1-20w nếu bạn chọn dòng này. Với các hãng khác trong bài, chúng tôi tư vấn chọn loại đèn.
 
 ## Câu hỏi thường gặp (FAQ)
 
@@ -210,6 +210,8 @@ Theo IEC 60529, IP54 chịu nước bắn tóe, IP65 chịu tia nước và IP66
 Lưới 220V của nhà xưởng nằm trong dải điện áp của cả ba model Rạng Đông, HALEDCO và Hasoco. Paragon dùng 220V/50Hz. Với tuyến cáp dài, bạn nên đo điện áp tại đèn cuối tuyến, vì sụt áp có thể kéo điện áp xuống dưới ngưỡng thấp nhất của hãng.
 
 # C. Ghi chú cho người duyệt
+
+**0c. Lượt sửa sau chấm vòng 2 (16/12/2026):** D4 (câu sau bảng: chỉ HALEDCO và Hasoco đủ quang thông và Ex), T7 (CTA còn 2 câu), G2 (Giới hạn Paragon bỏ câu lặp bóng thay được).
 
 **0a. Lượt sửa sau chấm vòng 1 (16/12/2026):** đã sửa theo báo cáo (D9, I2, I3, T6, T9, T7, G10, G2, G5, G9, S12, S8, S3); giá chưa thêm (mục 2b báo cáo chờ người dùng).
 
