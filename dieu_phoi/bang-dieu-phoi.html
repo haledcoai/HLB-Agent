@@ -1226,7 +1226,7 @@ function renderMay() {
       if (mayLoi) h += `<span class="goi" style="color:var(--danger)">${esc(mayLoi)}</span>`;
       h += `<span class="goi"><button class="btn ghost" type="button" data-may="nhat_ky">Mở nhật ký</button></span>`;
     } else if (mayQuyen === "denied") h = tt("loi", "Máy bị từ chối quyền chạy Agent") + `<span class="goi"><button class="btn ghost" type="button" data-may="quyen_sua">Mở cài đặt quyền</button></span>`;
-    else h = tt("cho", "Máy chưa được phép chạy Agent") + `<span class="goi">Cần bấm lại mỗi khi bảng được cập nhật. <button class="btn ok" type="button" data-may="quyen">Cho phép</button></span>`
+    else h = tt("cho", "Máy chưa được phép chạy Agent") + `<span class="goi">Cần bấm lại mỗi khi bảng được cập nhật. <button class="btn ok" type="button" data-may="quyen">Cho phép</button> <button class="btn ghost" type="button" data-may="quyen_sua">Mở cài đặt quyền</button></span>`
       + (mayLoiQuyen ? `<span class="goi" style="color:var(--danger)">${esc(mayLoiQuyen)}</span>` : "");
   } else if (mayCai === "available") h = tt("cho", "Chưa cài ứng dụng trên máy") + `<span class="goi"><button class="btn ghost" type="button" data-may="cai">Cài thành ứng dụng</button></span>`;
   else if (mayCai === "installed" && desktop && desktop.install && desktop.install.open) h = tt("cho", "Mở ứng dụng trên máy để Agent tự chạy") + `<span class="goi"><button class="btn ghost" type="button" data-may="mo">Mở ứng dụng</button></span>`;
@@ -1254,6 +1254,7 @@ document.addEventListener("click", async e => {
     if (v === "quyen") mayLoiQuyen = /^ENOTSUP/.test(m) ? "Cửa sổ ứng dụng đang ẩn nên không hỏi quyền được. Mở cửa sổ ứng dụng lên rồi bấm lại."
       : /^EPERM/.test(m) ? "Ứng dụng chưa nhận ra bản bảng mới. Đóng hẳn ứng dụng, mở lại rồi bấm Cho phép." : "Không hỏi quyền được: " + m.slice(0, 150);
     if (v === "quyen" && /^(ENOTSUP|EPERM)/.test(m)) mayLoiQuyen += " Mã: " + m.slice(0, 150);
+    else if (v === "quyen_sua") mayLoiQuyen = "Không mở được cài đặt quyền. Mã: " + m.slice(0, 150);
     else flash("Chưa làm được: " + m.slice(0, 200));
   }
   renderMay();
