@@ -860,7 +860,7 @@ function renderAnh() {
   };
   $("#pane-anh").innerHTML = `
     <div class="bar"><h2>Kiểm duyệt hình ảnh</h2><span class="side">Duyệt ảnh dùng được, ảnh chưa ưng thì ghi lý do rồi bấm Làm lại, ảnh thừa thì bấm Loại bỏ ảnh.</span></div>
-    <div class="filters">${tabs.map(([k, t]) => `<button type="button" class="chip" data-auloc="${k}" aria-pressed="${locAnh === k}">${t} ${c[k]}</button>`).join("")}
+    <div class="filters">${tabs.map(([k, t]) => `<button type="button" class="chip" data-aloc="${k}" aria-pressed="${locAnh === k}">${t} ${c[k]}</button>`).join("")}
       ${bais.length > 1 ? `<select aria-label="Lọc theo bài" data-abai><option value="">Tất cả bài</option>${bais.map(b => `<option value="${esc(b)}" ${b === locBai ? "selected" : ""}>${esc(b)}</option>`).join("")}</select>` : ""}</div>
     ${!bais.length ? `<div class="empty">Chưa có ảnh nào. Ảnh xuất hiện ở đây sau khi Agent tạo ảnh xong.</div>` : ""}
     ${bais.length && locAnh !== "tat_ca" && !anh.some(a => show.includes(a.bai) && (a.trang_thai || "cho_duyet") === locAnh) ? `<div class="empty">${locAnh === "cho_duyet" ? "Không còn ảnh nào chờ bạn duyệt." : locAnh === "lam_lai" ? "Không có ảnh nào đang chờ làm lại." : locAnh === "loai_bo" ? "Chưa loại bỏ ảnh nào." : "Chưa có ảnh nào được duyệt."}</div>` : ""}
