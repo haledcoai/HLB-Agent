@@ -14,7 +14,7 @@
 
 # Chip LED Samsung trong đèn nhà xưởng: dòng chip và cách chọn
 
-Chip LED Samsung có tốt không? Có, khi nguồn và tản nhiệt cũng đạt: chip LM301B cho 220 lm/W (lumen trên mỗi watt) ở 65 mA, 25 °C, còn cả bộ đèn 100W 13.000 lm chỉ đạt 130 lm/W. Samsung đã ngừng dòng LED chiếu sáng, nên lô đèn mới cần xác nhận lại mã chip. Bài nêu dòng chip và cách kiểm tra.
+Chip LED Samsung có tốt không? Có, khi nguồn và tản nhiệt cũng đạt: chip LM301B cho 220 lm/W (lumen trên mỗi watt) ở 65 mA, 25 °C, còn cả bộ đèn 100W 13.000 lm chỉ đạt 130 lm/W. Samsung đã ngừng dòng LED chiếu sáng, nên lô đèn mới cần xác nhận lại mã chip.
 
 ## Chip LED Samsung là gì và dùng trong đèn nhà xưởng ra sao
 
@@ -34,8 +34,8 @@ Bảng ghi số theo điều kiện đo của từng dòng (dòng điện, nhi�
 
 | Mã chip (gói) | Công suất, điều kiện đo | Quang thông | Hiệu suất | Hay dùng trong |
 |---|---|---|---|---|
-| LM281B+ (2835) | 0,5W, 150 mA, 25 °C, 5000K | 73 lm | 165 lm/W | Đèn nhiều chip trên một bo, highbay và lowbay |
-| LM301B (3030) | 0,2W, 65 mA, 25 °C, 5000K, CRI 80 | 38,8 lm | 220 lm/W | Highbay SMD nhiều chip chạy dòng thấp |
+| LM281B+ (2835) | loại 0,5W, 150 mA, 25 °C, 5000K | 73 lm | 165 lm/W | Đèn nhiều chip trên một bo, highbay và lowbay |
+| LM301B (3030) | loại 0,2W, 65 mA, 25 °C, 5000K, CRI 80 | 38,8 lm | 220 lm/W | Highbay SMD nhiều chip chạy dòng thấp |
 | LH351D (3535) | 3,0W, 1050 mA | 515 lm | 170 lm/W | Đèn pha, highbay có thấu kính riêng |
 | LC060D (COB dòng D) | 54,8W, 1080 mA, 3000K, CRI 80 | 8.813 lm | 161 lm/W | Đèn chiếu tập trung, trần cao |
 | LC080D (COB dòng D) | 82,1W, 1620 mA, 3000K, CRI 80 | 13.069 lm | 159 lm/W | Đèn chiếu tập trung, trần cao |
@@ -59,13 +59,13 @@ Hạn chế là số mối hàn nhiều, và LM281B+ đạt 165 lm/W ở 150 mA,
 
 Chip LED Samsung 3030 kích thước 3,0 x 3,0 mm, góc phát 120 độ, công suất mỗi chip chỉ 0,2W nhưng đạt 220 lm/W ở 65 mA. Bản LM301B EVO cùng điều kiện đo cho 40,2 lm, tức 230 lm/W. Số cao này đo ở dòng thấp, nên hãng đèn thường dùng bo nhiều chip chạy nhẹ tải thay vì ít chip chạy dòng cao.
 
-So với 2835, 3030 cần nhiều chip hơn cho cùng công suất đèn (0,2W so với 0,5W mỗi chip), đổi lại hiệu suất cao hơn. Đèn nhà xưởng chip Samsung 3030 hợp xưởng chạy nhiều giờ mỗi ngày, nơi mỗi lm/W tiết kiệm được cộng dồn thành tiền điện.
+So với 2835, 3030 cần nhiều chip hơn cho cùng công suất đèn (0,2W so với 0,5W mỗi chip), đổi lại hiệu suất cao hơn. Đèn nhà xưởng chip Samsung 3030 phù hợp khi cần hiệu suất cao ở công suất chip nhỏ.
 
 [ẢNH: Chip SMD 3030 chụp từ nhiều góc nhìn | alt: Chip LED Samsung 3030 nhìn từ nhiều góc | tên file: chip-smd-3030-nhieu-goc-nhin.jpg]
 
 ### Chip SMD 3535 và LH351D
 
-LH351D công suất 3,0W ở 1050 mA, cho 515 lm (170 lm/W), gói 3,5 x 3,5 x 2,33 mm. Mỗi chip đi kèm một thấu kính riêng, nên hãng đèn chỉnh được góc chiếu hẹp hơn và ánh sáng đi xa hơn, hợp đèn pha và highbay lắp cao cần chiếu xuống sâu.
+LH351D công suất 3,0W ở 1050 mA, cho 515 lm (170 lm/W), gói 3,5 x 3,5 x 2,33 mm. Hãng đèn thường gắn thấu kính riêng lên từng chip, nhờ vậy chỉnh được góc chiếu hẹp và ánh sáng đi xa hơn, hợp đèn pha và highbay lắp cao cần chiếu xuống sâu.
 
 Lưu ý là mỗi chip dồn nhiều nhiệt trên diện tích nhỏ, nên thân tản nhiệt phải đủ lớn. Nhiều chip công suất lớn cũng dễ gây chói nếu thấu kính không che tốt.
 
@@ -83,11 +83,11 @@ Một chip COB cho ánh sáng tập trung, hợp đèn chiếu tập trung ở t
 
 Có, ở ba điểm đo được. Hiệu suất nằm trong khoảng 123-220 lm/W tùy dòng và điều kiện đo như bảng trên.
 
-Các bản trong bảng có CRI 80, đủ cho xưởng cơ khí và kho thông thường. Xưởng in ấn, may mặc hay kiểm tra sản phẩm nên chọn đèn có Ra trên 80. Ngưỡng làm việc cũng rõ: LM301B chịu nhiệt độ mối nối (nhiệt độ ở lõi bán dẫn) tối đa 110 °C và dòng tối đa 200 mA.
+Các dòng ghi CRI trong bảng (LM301B, COB dòng C và D) đều là CRI 80, đủ cho xưởng cơ khí và kho thông thường. Xưởng in ấn, may mặc hay kiểm tra sản phẩm nên chọn đèn có Ra trên 80. Ngưỡng làm việc cũng rõ: LM301B chịu nhiệt độ mối nối (nhiệt độ ở lõi bán dẫn) tối đa 110 °C và dòng tối đa 200 mA.
 
 Giới hạn thì có hai. Chip tốt không bảo đảm bộ đèn tốt, vì độ sáng thật còn do nguồn và tản nhiệt quyết định. Đèn dùng chip của hãng lớn thường có giá bộ đèn cao hơn, nên bạn so giá theo cùng công suất và cùng quang thông.
 
-Samsung không phải lựa chọn bắt buộc. Bridgelux, Cree, Nichia, Epistar cũng có chip cho đèn nhà xưởng, và mỗi hãng công bố số theo điều kiện đo riêng. Bạn so số của hai hãng ở cùng dòng điện và nhiệt độ trước khi kết luận chip nào hợp công trình hơn.
+Samsung không phải lựa chọn bắt buộc. Bridgelux, Cree, Nichia, Epistar cũng có chip cho đèn nhà xưởng. Muốn so hai hãng, bạn lấy số ở cùng dòng điện và nhiệt độ rồi mới kết luận chip nào hợp công trình.
 
 Với Samsung còn một việc nữa: hãng đã thông báo ngừng dòng LED chiếu sáng, nên mục sau giải thích người mua cần biết gì.
 
@@ -132,7 +132,7 @@ Tài liệu cần có ba thứ:
 
 - **Mã chip cụ thể:** ví dụ LM301B hoặc LH351D, không chỉ chữ "chip Samsung".
 - **Hiệu suất của cả bộ đèn:** công suất, quang thông và lm/W, để đối chiếu với mức chip ở bảng trên.
-- **Bảo hành cả bộ đèn:** thời hạn và phạm vi ghi trên giấy tờ, thay cho lời hứa miệng.
+- **Bảo hành bằng giấy tờ:** thời hạn và phạm vi (driver, chip LED) ghi trên giấy bảo hành, thay cho lời hứa miệng.
 
 Nhãn in "Samsung LED inside" trên module không thay được ba thứ này. Ảnh dưới là module 50W gắn nhãn đó cùng thông số điện 30-38V, 1500 mA (tối đa). Nhãn chỉ là chữ in trên bo, không nêu mã chip và không chứng minh chip bên trong là hàng Samsung.
 
@@ -141,7 +141,7 @@ Nhãn in "Samsung LED inside" trên module không thay được ba thứ này. �
 ### Dấu hiệu nên hỏi lại nhà cung cấp
 
 - **Không có tài liệu của đúng lô đang giao:** chỉ có catalogue chung hoặc lời nói.
-- **Hiệu suất bộ đèn cao hơn mức chip:** ví dụ báo bộ đèn trên 165 lm/W trong khi chip LM281B+ chỉ 165 lm/W ở điều kiện đo.
+- **Hiệu suất bộ đèn cao hơn mức chip:** ví dụ giấy tờ ghi chip LM281B+ (165 lm/W) nhưng bộ đèn báo 180 lm/W.
 - **Giá thấp bất thường:** thấp hơn rõ rệt so với đèn cùng công suất và cùng quang thông.
 
 Gặp một trong ba dấu hiệu này, bạn yêu cầu nhà cung cấp bổ sung giấy tờ trước khi đặt số lượng lớn.
@@ -152,19 +152,19 @@ Chọn chip là bước sau cùng, sau khi đã chốt công suất, chiều cao
 
 ### Chọn chip Samsung khi nào
 
-Chọn chip Samsung khi xưởng chạy 2-3 ca, vì hiệu suất cao tiết kiệm điện suốt nhiều giờ. Chọn khi đèn lắp cao, mỗi lần thay đều phải dựng giàn giáo. Chọn khi cần màu ánh sáng đồng đều hoặc CRI cố định theo từng lô. Điều kiện đi kèm là tài liệu của lô nêu rõ mã chip như ở mục kiểm tra trên.
+Chip Samsung đáng cân nhắc khi xưởng chạy 2-3 ca, vì mỗi lm/W cao hơn của bộ đèn tiết kiệm điện suốt nhiều giờ. Đèn lắp cao, mỗi lần thay phải dựng giàn giáo, cũng là lý do chọn mã chip có tài liệu rõ. Điều kiện đi kèm là tài liệu của lô nêu đúng mã chip như ở mục kiểm tra trên. Căn cứ để chọn là mã chip và tài liệu bộ đèn, không phải tên hãng.
 
 HLB phân phối đèn nhiều hãng, chip mỗi model khác nhau. Rạng Đông BD HB01L, HB02L và HB03L 290 (100W) dùng chip Samsung; dòng BUFO và B-series như Highbay B5-100 cho chọn hãng chip theo yêu cầu dự án, trong đó có Samsung. Xưởng trần 6-10 m thường xem mức 100-150W, bạn tham khảo thêm [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/), rồi xác nhận lô đang giao còn dùng chip Samsung hay không trước khi đặt.
 
 ### Khi nào chip hãng khác vẫn đủ dùng
 
-Kho chạy ít giờ, trần thấp hoặc ngân sách hạn chế thì chip hãng khác vẫn đủ dùng. Đèn bật ít giờ thì tiền điện tiết kiệm được từ vài lm/W chênh lệch nhỏ hơn phần giá chênh khi mua.
+Chip hãng khác vẫn đủ dùng khi kho chạy ít giờ hoặc trần thấp, miễn mã chip và quang thông cả bộ ghi rõ trong tài liệu. Đèn bật ít giờ thì phần điện tiết kiệm được giữa hai bộ đèn cùng mức hiệu suất không đáng kể.
 
-Philips BNX-100 là một ví dụ: đèn 100W dùng chip COB Bridgelux hoặc Philips, quang thông 11.000 lm. Bạn so các model theo quang thông và lm/W của cả bộ đèn, rồi mới đến hãng chip.
+Philips BNX-100 là một ví dụ về chip hãng khác: đèn 100W dùng chip COB Bridgelux hoặc Philips, quang thông 11.000 lm. Bạn so các model theo quang thông và lm/W của cả bộ đèn, rồi mới đến hãng chip.
 
 ## Nhận tư vấn chọn đèn nhà xưởng theo chip và công trình
 
-Tóm lại, chip LED Samsung có số đo rõ ràng và hiệu suất cao, nhưng bạn nên chọn đèn theo quang thông cả bộ và mã chip trong tài liệu từng lô. Xưởng chạy 2-3 ca, đèn lắp cao nên ưu tiên chip có mã rõ như LM301B hoặc LH351D. Kho ít giờ, trần thấp có thể chọn chip hãng khác nếu quang thông và bảo hành đạt.
+Chip LED Samsung có số đo rõ ràng, nhưng bạn nên chọn đèn theo quang thông cả bộ và mã chip trong tài liệu từng lô. Xưởng chạy 2-3 ca, đèn lắp cao cần tài liệu ghi rõ mã chip. Kho ít giờ, trần thấp có thể chọn chip hãng khác nếu quang thông và bảo hành đạt.
 
 Bạn gửi công suất, chiều cao lắp, diện tích và môi trường xưởng (bụi, nóng, ẩm) qua hotline 0967569588 (có Zalo). HLB sẽ tư vấn đèn phù hợp và báo giá theo từng model, nêu rõ hãng và bảo hành.
 
@@ -180,7 +180,7 @@ Không, trừ khi bạn có kỹ sư thiết kế đèn. Tự lắp nghĩa là t
 
 ### Bảo hành đèn có tính riêng cho chip Samsung không?
 
-Không. Bảo hành tính cho cả bộ đèn, không tách riêng theo hãng chip. Tại HLB, phạm vi bảo hành gồm driver và chip LED, cần giấy tờ bảo hành, và hàng lỗi trong thời hạn được thay linh kiện hỏng. Thời hạn theo hãng đèn: dòng BUFO, B-series 2 năm, Rạng Đông 24 tháng, Philips theo từng model.
+Không. Bảo hành không tách riêng theo hãng chip. Tại HLB, phạm vi bảo hành gồm driver và chip LED, cần giấy tờ bảo hành, và hàng lỗi trong thời hạn được thay linh kiện hỏng. Thời hạn theo hãng đèn: dòng BUFO, B-series 2 năm, Rạng Đông 24 tháng, Philips theo từng model.
 
 ### Đèn đang dùng chip Samsung có phải thay sớm vì Samsung ngừng sản xuất không?
 
