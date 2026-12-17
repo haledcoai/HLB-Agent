@@ -1,13 +1,13 @@
 {
   "file": "Bai_chip-led-cree.md",
-  "sha256": "2a1cc2d23d5d10e2bb34cd68b5a5310fa1c18b9fcdcf18c7737535ea22bf5c31",
-  "diem": 84,
+  "sha256": "fa460e2dc8ad982af8de24588ce350b5073e7ccf71d01d32a3f4fa6230cfab03",
+  "diem": 96,
   "diem_cho_nguoi_dung": 1,
-  "diem_tinh": 85,
-  "loi_bat_buoc": 1,
+  "diem_tinh": 97,
+  "loi_bat_buoc": 0,
   "nguong": 95,
-  "ket_luan": "CAN_SUA",
-  "vong": 1,
-  "che_do": "du",
-  "thoi_gian": "2026-12-17T08:38:45+07:00"
+  "ket_luan": "DAT",
+  "vong": 2,
+  "che_do": "kiem-lai",
+  "thoi_gian": "2026-12-17T08:46:30+07:00"
 }
