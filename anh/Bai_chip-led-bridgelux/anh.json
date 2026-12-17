@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Logo Bridgelux, hãng chip LED của Mỹ",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9097,
       "dai_dien": true,
       "ghi_chu": "Ảnh từ trang hãng Bridgelux, đã cắt bỏ logo, chữ của bên trung gian. Logo lấy từ trang chủ bridgelux.com (bridgelux-logo.jpg). Thay ảnh bài cũ media 2004 vì ảnh đó có watermark DENLEDNHAXUONGCAOCAP đè lên chữ, xóa không sạch.",
       "prompt": "",
@@ -20,7 +20,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn giới thiệu Bridgelux là hãng Mỹ; ảnh là logo chữ bridgelux trên nền trắng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 17/12",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/logo-hang-chip-led-bridgelux-my.jpg",
+      "sha_da_tai": "9de594fdfffb641da4f3c7b23e8d6f5bac395608c2120dc2644c5c345e2dd88c",
+      "chu_thich_da_ghi": "Logo chính thức của Bridgelux, hãng chip LED có trụ sở tại Fremont, California"
     },
     {
       "ten": "top-chip-cob-vero-vero-se-cac-co.jpg",
@@ -32,7 +36,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Bốn chip COB Bridgelux Vero và Vero SE các cỡ đặt cạnh nhau",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9098,
       "dai_dien": false,
       "ghi_chu": "Ảnh bài cũ media 2008 (chip-vero-va-vero-se.jpg) đã xóa watermark DENLEDNHAXUONGCAOCAP bằng inpaint, phóng 600 lên 820 px. Người dùng đã chọn ở outline.",
       "prompt": "",
@@ -41,7 +45,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn ngay sau bảng so sánh nhắc Vero và Vero SE; ảnh cho thấy bốn chip COB tròn nhiều cỡ",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 17/12",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/top-chip-cob-vero-vero-se-cac-co.jpg",
+      "sha_da_tai": "6596bf232aae3e278ecab115d5aa9ab00c6751be48df4e119e7efb31c2444635",
+      "chu_thich_da_ghi": "Bốn chip COB đế tròn Vero và Vero SE các cỡ khác nhau, phần phát sáng màu vàng ấm"
     },
     {
       "ten": "chip-smd-2835-3030-logo-bridgelux.jpg",
@@ -53,7 +61,7 @@
       "ghi_chu_duoi_anh": "Ảnh chỉ có một viên 2835, không có 3030 và không thấy logo Bridgelux trên thân. Media 2001 bị gắn nhãn 3030 nhưng hình là chip vuông kiểu COB, logo bị cắt dở.",
       "mo_ta": "Hai viên chip SMD 2835 và 3030 có logo Bridgelux trên thân",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9099,
       "dai_dien": false,
       "ghi_chu": "Ảnh bài cũ media 2000 đã xóa watermark, phóng 600 lên 820 px. Không ghép media 2001.",
       "prompt": "",
@@ -62,7 +70,11 @@
       "kieu": "",
       "ly_do_doi_ten": "Tên gợi ý nói hai viên SMD 2835 và 3030 có logo trên thân; ảnh bài cũ media 2000 chỉ có một viên SMD 2835, không logo. Ảnh 2001 (ghi là 3030) thật ra là chip vuông kiểu COB và logo bị cắt dở, nên không ghép.",
       "khop_ngu_canh": "Đoạn về SMD 2835, 3030, 5050 cần ảnh viên SMD; ảnh cho thấy một viên SMD 2835",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 17/12",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/chip-led-smd-2835-bridgelux.jpg",
+      "sha_da_tai": "9dbae02755b699af93107f3e9a75e3e6779aa349c25aa224a37dfa06b24664de",
+      "chu_thich_da_ghi": "Một viên chip LED SMD cỡ 2835 đặt trên nền xám, minh họa dạng SMD nhỏ gọn"
     },
     {
       "ten": "chip-cob-vero-chu-bridgelux-tren-de.jpg",
@@ -74,7 +86,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Chip COB Bridgelux Vero có chữ BRIDGELUX in trên đế",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9100,
       "dai_dien": false,
       "ghi_chu": "Ảnh bài cũ media 2003 đã xóa watermark, đặt trên nền trắng 820x780.",
       "prompt": "",
@@ -83,7 +95,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn về COB gom công suất vào vùng phát sáng nhỏ; ảnh cho thấy một chip COB Vero",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 17/12",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/chip-cob-vero-chu-bridgelux-tren-de.jpg",
+      "sha_da_tai": "bb3848e027d05236586b8f468ae42ac2f151fb042e39746542dc9bde05c8c9e6",
+      "chu_thich_da_ghi": "Chip COB Vero đế tròn, vùng phát sáng lớn ở giữa, chữ BRIDGELUX in trên đế"
     },
     {
       "ten": "chip-cob-series-e-vuong-cac-co.jpg",
@@ -95,7 +111,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Các chip COB Series E hình vuông nhiều cỡ",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9101,
       "dai_dien": false,
       "ghi_chu": "Ảnh bài cũ media 2009 đã xóa watermark.",
       "prompt": "",
@@ -104,7 +120,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn về Series E cho downlight, spot; ảnh cho thấy năm chip COB đế vuông",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 17/12",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/chip-cob-series-e-vuong-cac-co.jpg",
+      "sha_da_tai": "21258eac4a282697fe2baf280f92a32857d60aa52c971dd1a606838e793f006a",
+      "chu_thich_da_ghi": "Năm chip COB Series E đế vuông các cỡ, nhóm dùng cho downlight và đèn trưng bày"
     },
     {
       "ten": "module-eb-series-thanh-vuong-bridgelux.jpg",
@@ -116,7 +136,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Module EB Bridgelux dạng thanh và vuông có chữ Bridgelux",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9102,
       "dai_dien": false,
       "ghi_chu": "Ảnh bài cũ media 2010 đã xóa watermark.",
       "prompt": "",
@@ -125,7 +145,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn EB Series là tấm module dài cho troffer, panel; ảnh cho thấy module thanh và vuông",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 17/12",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/module-eb-series-thanh-vuong-bridgelux.jpg",
+      "sha_da_tai": "d22e71566af5d64844a398ea30c774b3b67b2b5e5ef945a62e8a5b9a1b04b5b4",
+      "chu_thich_da_ghi": "Các module EB Series dạng thanh dài và tấm vuông, hàng chip LED xếp đều trên bo mạch"
     },
     {
       "ten": "so-do-lm-w-chip-va-bo-den-150w.jpg",
@@ -137,7 +161,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ lm/W giảm dần từ chip SMD 2835 201 lm/W xuống bộ đèn 130 lm/W rồi 78-104 lm/W sau bám bụi",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9103,
       "dai_dien": false,
       "ghi_chu": "Số theo bài: 19.500/150 = 130; MF 0,8/0,7/0,6. Script ve_so_do.py.",
       "prompt": "",
@@ -146,7 +170,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn lm/W chip khác bộ đèn; biểu đồ có 201, 130 và ba mức sau bụi khớp bảng MF",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 17/12",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-lm-w-chip-va-bo-den-150w.jpg",
+      "sha_da_tai": "ef7bc3ee51014ebe763ac8bbb06f1b150642052f4274e1ff19e4eefa66c79586",
+      "chu_thich_da_ghi": "Biểu đồ cột lm/W: chip SMD 2835 201, bộ đèn BUFO4-150 130 (130/201 = 0,65), rồi 104, 91, 78 khi tính hệ số duy trì 0,8, 0,7, 0,6"
     },
     {
       "ten": "bang-chon-loai-chip-theo-moi-truong-xuong.jpg",
@@ -158,7 +186,7 @@
       "ghi_chu_duoi_anh": "Nội dung trùng danh sách gạch đầu dòng ngay dưới ảnh; cân nhắc bỏ dòng [ẢNH] nếu muốn tránh lặp.",
       "mo_ta": "Bảng chọn nhanh loại chip theo xưởng nóng, xưởng bụi, trần cao và nhu cầu màu",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9104,
       "dai_dien": false,
       "ghi_chu": "Theo bốn gạch đầu dòng đầu của mục.",
       "prompt": "",
@@ -167,7 +195,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn chọn chip theo môi trường; bảng tóm tắt bốn tình huống khớp danh sách ngay dưới",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 17/12",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bang-chon-loai-chip-theo-moi-truong-xuong.jpg",
+      "sha_da_tai": "38b75d2fd0e07e3654bca5186676ddb2ebfa8cfb2cf049ea90561b45feed9d3b",
+      "chu_thich_da_ghi": "Bảng chọn nhanh loại chip theo bốn tình huống: xưởng nóng, trần cao, cần phân biệt màu, bụi và nước"
     },
     {
       "ten": "den-highbay-bufo4-150-chon-theo-hang-chip.jpg",
@@ -188,7 +220,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn chọn đèn theo hãng chip tại HLB nhắc BUFO4-150; ảnh sản phẩm đúng model",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 17/12",
+      "bo_sung_media_da_ghi": true
     }
   ]
 }
