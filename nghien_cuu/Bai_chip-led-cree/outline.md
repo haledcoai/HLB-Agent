@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-16T16:24. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-17T08:32; lý do: Bỏ H3 FAQ xưởng chạy ít giờ (outline ghi bỏ nếu không có ví dụ tính); trưởng phòng 17/12/2026. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 **Bước 2: Outline** (16/12/2026, làm lại lần 2; viết lại bài cũ ID 1785, đăng bằng `--update 1785`; từ khóa chính "chip led cree")
 
@@ -56,8 +56,6 @@
     - Lấy từ Knowledge mục 1.1, ghi điều kiện.
   - H3: Chip Cree có dùng được cho đèn IP65 ngoài trời không?
     - Chip không có cấp IP; IP thuộc thân đèn và gioăng.
-  - H3: Chip Cree có đáng chọn cho xưởng chạy ít giờ không?
-    - Chỉ đưa nếu có ví dụ tính theo giờ chạy và điện; không có thì bỏ câu này.
 
 **5. Dữ liệu cần dùng:**
 - Datasheet Cree LED (downloads.cree-led.com): XHP70.2 CLD-DS170 rev 8A, XHP50.2 CLD-DS150 rev 7B, XHP35.2 CLD-DS199 rev 14; đã đọc trực tiếp ngày 16/12/2026.
