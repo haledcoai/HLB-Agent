@@ -1,3 +1,4 @@
 - [Môi trường video](moi-truong-video.md) — yt-dlp cần cài, YouTube bị proxy chặn, thiếu matplotlib/Pillow lỗi
 - [Xóa watermark ảnh bài cũ](xoa-watermark-anh-bai-cu.md) — inpaint OpenCV, ghi nguon nguoi-dung để tải bản sạch
 - [Không chữ trong ảnh](khong-chu-trong-anh.md) — người dùng chốt 02/12/2026: ghi chú, nguồn, ngày, nhãn, logo không vào trong ảnh
+- [Không làm sơ đồ mốc thời gian](khong-lam-so-do-moc-thoi-gian.md) — người dùng loại bỏ timeline Samsung 17/12; chỉ vẽ sơ đồ khi có số hoặc quan hệ
