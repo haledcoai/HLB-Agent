@@ -22,21 +22,23 @@ Nếu chưa rõ khái niệm nền, bạn xem trước [chip LED là gì](https:
 
 Cree thành lập năm 1987 tại Durham, bang North Carolina, Mỹ, nên câu trả lời cho "chip LED Cree của nước nào" là Mỹ. Hãng nổi tiếng với chip trên nền silicon carbide (SiC). Mảng LED hiện mang tên Cree LED, hai dòng chính là XLamp (SMD và COB) và J Series (SMD nhiều cỡ, từ 2016 đến 7070).
 
-Biết hãng thuộc ai là biết hồ sơ chip hỏi ai, còn chip nào hợp đèn nhà xưởng là phần sau.
-
 ### Cree LED thuộc Penguin Solutions và thỏa thuận bán cho Transom Capital
 
 Cree LED nay là thương hiệu của Penguin Solutions, công ty trước đây mang tên Smart Global Holdings. Ngày 04/11/2026, Penguin Solutions thông báo thỏa thuận bán Cree LED cho Transom Capital Group, thanh toán toàn bộ bằng tiền mặt, dự kiến hoàn tất trong quý I/2027. Sau thương vụ, Cree LED hoạt động như một doanh nghiệp LED độc lập.
 
-Thông tin này đúng tại ngày 16/12/2026 và có thể đổi khi thương vụ hoàn tất. Với người mua đèn, việc cần làm là hỏi hồ sơ chip còn hiệu lực theo pháp nhân nào tại thời điểm đặt hàng.
+Thông tin này đúng tại ngày 16/12/2026 và có thể đổi khi thương vụ hoàn tất. Pháp nhân đứng tên hãng có thể đổi, còn hồ sơ bạn cần xin vẫn là mã đặt hàng và datasheet bản hiện hành. Hãy tải lại datasheet vào lúc đặt hàng thay vì dùng bản lưu từ trước.
+
+Biết hãng thuộc ai là biết hồ sơ chip hỏi ai, còn chip nào hợp đèn nhà xưởng là phần sau.
 
 ## Các dòng chip LED Cree dùng cho đèn nhà xưởng
 
-Theo cách ghép trong đèn, chip Cree cho nhà xưởng chia ba nhóm. SMD công suất cao XHP ghép ít mắt. SMD J Series và COB ghép nhiều mắt. SMD đơn công suất nhỏ XM, XP phải ghép rất nhiều mắt. Mỗi nhóm hợp một kiểu đèn nên được tách riêng dưới đây.
+Theo cách ghép trong đèn, chip Cree cho nhà xưởng chia ba nhóm. SMD công suất cao XHP ghép ít mắt. SMD J Series ghép nhiều mắt, còn COB là nhiều chip trên một đế. Chip SMD gốm đơn XM, XP công suất nhỏ phải ghép rất nhiều mắt. Mỗi nhóm hợp một kiểu đèn nên được tách riêng dưới đây.
 
 ### Chip XHP70.2, XHP50.2 và XHP35.2 công suất cao
 
-Hiệu suất phát quang (lm/W, tức mỗi watt điện cho bao nhiêu lumen) trong bảng tính từ nhóm flux cao nhất của mã đặt hàng 5000K, CRI tối thiểu 70, đo ở 85 độ C. Số lumen chia cho công suất điện ở điện áp thuận tối đa. Đó là 2.100 lm ở 12,4V, 1,05A với XHP70.2; 1.290 lm ở 12,4V, 0,7A với XHP50.2; 635 lm ở 12,2V, 0,35A với XHP35.2.
+Ba thuật ngữ cần nắm trước khi đọc bảng. Nhóm flux (bin quang thông) là mức quang thông hãng dùng để phân loại chip sau khi sản xuất; mã đặt hàng chỉ ghi mức tối thiểu của nhóm. Dòng bin là dòng điện hãng dùng để đo và phân nhóm. Nhiệt trở là mức tăng nhiệt độ từ mối nối tới điểm hàn trên mỗi watt nhiệt.
+
+Hiệu suất phát quang (lm/W, tức mỗi watt điện cho bao nhiêu lumen) trong bảng tính từ nhóm flux cao nhất của mã đặt hàng 5000K, CRI tối thiểu 70. Chip đo ở 85 độ C. Số lumen chia cho công suất điện ở điện áp thuận tối đa. Đó là 2.100 lm ở 12,4V, 1,05A với XHP70.2; 1.290 lm ở 12,4V, 0,7A với XHP50.2; 635 lm ở 12,2V, 0,35A với XHP35.2.
 
 | Chip | Kích thước, góc chiếu | Dòng tối đa 3V / 6V / 12V (mA) | Nhiệt trở (độ C/W) | Hiệu suất phát quang (lm/W) |
 |---|---|---|---|---|
@@ -48,13 +50,13 @@ Nhiệt độ mối nối tối đa của cả ba chip là 150 độ C.
 
 Chip LED Cree XHP70.2 là chip lớn nhất của nhóm: một mắt chạy 12V, 1,05A tiêu thụ khoảng 13W, nên đèn công suất lớn chỉ cần ít mắt và ít mối hàn. Đuôi .2 chỉ thế hệ mới. Chip cùng kích thước 7,0 x 7,0 mm với bản XHP70 cũ, cải thiện mật độ lumen và điện áp thuận. Vì vậy thông số XHP70 trong các bài đời cũ không áp cho XHP70.2.
 
-Chip Cree XHP50.2 và XHP35.2 nhỏ hơn, nhiệt trở 0,6 và 0,7 độ C/W, tức mỗi watt nhiệt làm mối nối nóng hơn từ 2 đến 2,3 lần so với XHP70.2. (Nhiệt trở là mức tăng nhiệt độ từ mối nối tới điểm hàn trên mỗi watt nhiệt.) Cùng công suất, chip nhỏ cần mạch nhôm dẫn nhiệt tốt hơn, bù lại đèn dùng nhiều chip nhỏ trải nhiệt trên diện tích rộng.
+Chip Cree XHP50.2 và XHP35.2 nhỏ hơn, nhiệt trở 0,6 và 0,7 độ C/W, tức mức tăng nhiệt độ của mối nối trên mỗi watt nhiệt cao gấp 2-2,3 lần XHP70.2. Cùng công suất, chip nhỏ cần mạch nhôm dẫn nhiệt tốt hơn, bù lại đèn dùng nhiều chip nhỏ trải nhiệt trên diện tích rộng.
 
-[ẢNH: Chip XHP70 gắn trên đế nhôm hình sao, trên đế in chữ CREE và XHP70 | alt: Chip LED Cree XHP70 gắn trên đế nhôm hình sao có in chữ CREE | tên file: chip-led-cree-xhp70-gan-tren-de-nhom-hinh-sao.jpg]
+[ẢNH: Chip XHP70 gắn trên đế hình sao, trên đế in chữ CREE và XHP70 | alt: Chip LED Cree XHP70 gắn trên đế hình sao có in chữ CREE | tên file: chip-led-cree-xhp70-gan-tren-de-hinh-sao.jpg]
 
 ### Chip J Series 5050, 7070 và COB CMA, CHA ghép nhiều mắt
 
-Hai cỡ SMD J Series thường gặp trong đèn công suất lớn là 7070 và 5050. Số bên dưới ở 4000K, CRI 70, tại dòng bin của từng chip; chạy càng gần công suất tối đa, hiệu suất càng thấp hơn.
+Hai cỡ SMD J Series thường gặp trong đèn công suất lớn là 7070 và 5050. Số bên dưới ở 4000K, CRI 70, tại dòng bin của từng chip (cột "Điện áp, dòng bin"); chạy càng gần công suất tối đa, hiệu suất càng thấp hơn.
 
 | Chip | Điện áp, dòng bin | Quang thông, hiệu suất | Công suất tối đa |
 |---|---|---|---|
@@ -74,7 +76,7 @@ Theo kinh nghiệm tư vấn, SMD ghép nhiều mắt trải nhiệt và phủ s
 
 XM-L2, XM-L3 và XP-G3 là chip SMD gốm đơn, công suất tối đa 10W, 17W và 6W (dòng tối đa 3A, 5A và 2A). Nhóm này hãng hướng tới chiếu sáng ngoài trời, kiến trúc, giao thông và thiết bị cầm tay.
 
-Với driver hiệu suất 90% và chạy hết công suất tối đa, một đèn 150W cần ít nhất 14 chip XM-L2, 8 chip XM-L3 hoặc 23 chip XP-G3. Thực tế chip chạy thấp hơn mức tối đa để giữ tuổi thọ nên số mắt còn nhiều hơn, kéo theo nhiều mối hàn và mạch lớn hơn.
+Giả định driver hiệu suất 90% và chip chạy ở công suất tối đa, một [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/) cần ít nhất 14 chip XM-L2, 8 chip XM-L3 hoặc 23 chip XP-G3. Chỉ XM-L2 và XP-G3 phải ghép nhiều mắt. Thực tế chip chạy thấp hơn mức tối đa để giữ tuổi thọ nên số mắt còn nhiều hơn, kéo theo nhiều mối hàn và mạch lớn hơn.
 
 [ẢNH: Chip XM-L2 trên đế, kèm ghi chú hai nhóm U2 và U3 | alt: Chip LED Cree XM-L2 trên đế có ghi hai nhóm U2 và U3 | tên file: chip-xm-l2-tren-de-ghi-nhom-u2-u3.jpg]
 
@@ -89,31 +91,31 @@ Cách tính: công suất chip ở dòng bin lấy từ điện áp nhân dòng.
 | 150W | 11 | 17 | 60 |
 | 200W | 14 | 22 | 80 |
 
-Đây là số mắt tối thiểu để so sánh giữa các dòng chip, không phải bản thiết kế. Thiết kế thật còn phải chia chuỗi nối tiếp, song song theo điện áp driver và dòng tối đa của chip, rồi mô phỏng bằng DIALux theo mặt bằng. Với [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/), số mắt chênh nhau từ 7 đến 40 tùy dòng chip.
+Đây là số mắt ở dòng bin, dùng để so sánh giữa các dòng chip, không phải bản thiết kế. Thiết kế thật còn phải chia chuỗi nối tiếp, song song theo điện áp driver và dòng tối đa của chip, rồi mô phỏng bằng DIALux theo mặt bằng. Với [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/), số mắt chênh nhau từ 7 đến 40 tùy dòng chip.
 
-Bảng cũng giúp đọc thông số đèn: BUFO4-50 có 50 mắt chip SMD cho 50W, tức khoảng 0,9W mỗi mắt (ước tính, sau driver 90%), thuộc nhóm chip nhỏ chứ không phải ba cột trên. Cùng công suất, số mắt chênh nhau tới 5 lần giữa XHP70.2 và JR5050C. Vậy chip Cree so với chip của các hãng khác khác ở điểm nào?
+Bảng cũng giúp đọc thông số đèn: BUFO4-50 có 50 mắt chip SMD cho 50W, tức khoảng 0,9W mỗi mắt (ước tính, sau driver 90%). Đó là nhóm chip nhỏ, không phải ba cột trên. Cùng công suất, số mắt chênh nhau khoảng 5-6 lần giữa XHP70.2 và JR5050C. Vậy chip Cree so với chip của các hãng khác khác ở điểm nào?
 
 ## So sánh chip Cree với Philips Lumileds, Samsung, Nichia, Bridgelux, Epistar
 
-Bảng dưới đặt cạnh nhau năm hãng chip hay gặp trong đèn nhà xưởng. Cột dòng chip là nhóm hãng hướng tới đèn công nghiệp hoặc nhóm thường thấy trong đèn nhà xưởng, không phải toàn bộ danh mục.
+Bảng dưới đặt cạnh nhau sáu hãng chip hay gặp trong đèn nhà xưởng, gồm cả Cree. Cột dòng chip là nhóm hãng hướng tới đèn công nghiệp hoặc nhóm thường thấy trong đèn nhà xưởng, không phải toàn bộ danh mục.
 
 | Hãng chip | Nước | Dòng chip hay gặp trong đèn nhà xưởng | Dạng chip |
 |---|---|---|---|
 | Cree LED | Mỹ (Durham) | XHP70.2, XHP50.2, J Series 5050 và 7070, COB CHA | SMD công suất cao, SMD ghép nhiều mắt, COB |
-| Philips Lumileds | Mỹ (San Jose) | LUXEON 3030 2D | SMD trung bình 6V |
+| Lumileds (trước đây là Philips Lumileds) | Hà Lan (Schiphol) | LUXEON 3030 2D | SMD trung bình 6V |
 | Samsung | Hàn Quốc | LM301D, LM302D | SMD trung bình 3V, 6V |
 | Nichia | Nhật Bản | Dòng 757 (SMD 3030) | SMD trung bình |
-| Bridgelux | Mỹ (Livermore) | COB Vero, Vero SE | COB |
+| Bridgelux | Mỹ (Fremont) | COB Vero, Vero SE | COB |
 | Epistar | Đài Loan | SMD 2835, COB | SMD trung bình, COB |
 
 Cách chọn theo kiểu ghép chip:
 
-- **Chọn Cree khi** cần chip công suất cao ghép ít mắt (XHP), hoặc cần datasheet và báo cáo duy trì quang thông công khai theo từng dòng để đối chiếu hồ sơ dự án.
-- **Chọn Samsung, Nichia hoặc Philips Lumileds khi** bộ đèn ghép nhiều mắt SMD trung bình, nhiệt trải đều trên mạch nhôm và nhà sản xuất đèn cung cấp được mã chip kèm hồ sơ.
+- **Chọn Cree khi** cần chip công suất cao ghép ít mắt (XHP), hoặc dự án chỉ định đúng hãng Cree.
+- **Chọn Samsung, Nichia hoặc Philips Lumileds khi** bộ đèn ghép nhiều mắt SMD trung bình, nhiệt trải đều trên mạch nhôm. Điều kiện đi kèm là nhà sản xuất đèn cung cấp được mã chip và hồ sơ.
 - **Chọn Bridgelux khi** thiết kế dùng COB, xem thêm bài [chip LED Bridgelux](https://denlednhaxuongcaocap.com/tu-van/danh-gia-chip-led-bridgelux/).
 - **Chọn Epistar khi** nhà sản xuất đèn dùng SMD 2835 hoặc COB và đưa được mã chip, xem thêm bài [chip LED Epistar](https://denlednhaxuongcaocap.com/tu-van/chip-led-epistar-chinh-hang/).
 
-Cả năm hãng đều cần mã chip đầy đủ để đối chiếu, nên hãng nào cũng không thay được hồ sơ. Còn chip tốt đến đâu thì hiệu suất bộ đèn vẫn thấp hơn hiệu suất chip.
+Với cả sáu hãng, kể cả Cree, bạn đều cần mã chip đầy đủ để đối chiếu, nên hãng nào cũng không thay được hồ sơ. Chip tốt đến đâu thì hiệu suất bộ đèn vẫn thấp hơn hiệu suất chip.
 
 ## Chip chỉ là một phần hiệu suất của bộ đèn nhà xưởng
 
@@ -136,7 +138,7 @@ Hai con số cuối gần nhau chỉ vì giả định chọn, không cho biết
 
 ### Dòng chạy chip, tản nhiệt và môi trường xưởng
 
-Dòng bin 1.050 mA của XHP70.2 bằng khoảng 44% dòng tối đa 2.400 mA. Đèn chạy chip gần dòng tối đa sáng hơn trên mỗi mắt nhưng hiệu suất giảm và mối nối nóng hơn. Chạy thấp hơn thì giữ sáng lâu hơn với số mắt nhiều hơn. Con số 161 lm/W đo ở mối nối 85 độ C, trong khi giới hạn là 150 độ C.
+Dòng bin 1.050 mA của XHP70.2 bằng khoảng 44% dòng tối đa 2.400 mA. Đèn chạy chip gần dòng tối đa sáng hơn trên mỗi mắt nhưng hiệu suất giảm và mối nối nóng hơn. Chạy thấp hơn thì giữ sáng lâu hơn với số mắt nhiều hơn. Con số 161 lm/W là số tự tính từ datasheet ở mối nối 85 độ C, trong khi giới hạn là 150 độ C.
 
 Chip đúng mã nhưng tản nhiệt kém vẫn giảm sáng nhanh, vì mối nối nóng hơn 85 độ C thì quang thông giảm.
 
@@ -176,8 +178,10 @@ Nhãn in trên đế như trong ảnh có thể do bất kỳ ai in, nên chưa 
 
 - **Chỉ có chữ "chip Cree", không có mã:** chưa đối chiếu được gì, xin hồ sơ như phần trên trước khi so giá.
 - **Lấy hiệu suất của chip làm hiệu suất của đèn:** ví dụ tính ở phần hiệu suất bộ đèn cho thấy hai con số khác nhau.
-- **Lấy kết quả của đèn pin làm chuẩn:** đèn pin dùng chip XHP70 chạy ngắn, còn xưởng chạy 12-24 giờ mỗi ngày, nên kết quả thử đèn pin không dùng để đánh giá đèn nhà xưởng.
-- **So giá hai đèn khác dòng chạy chip:** đèn chạy chip gần dòng tối đa cần ít mắt hơn nên giá rẻ hơn, nhưng mối nối nóng hơn. Hỏi dòng chạy của từng đèn trước khi so giá.
+- **Lấy kết quả của đèn pin làm chuẩn:** đèn pin dùng chip XHP70 chạy ngắn, còn xưởng chạy 12-24 giờ mỗi ngày. Kết quả thử đèn pin vì vậy không dùng để đánh giá đèn nhà xưởng.
+- **So giá hai đèn khác dòng chạy chip:** hai đèn cùng công suất có thể chênh giá chỉ vì số mắt chip khác nhau. Hỏi dòng chạy của từng đèn trước khi so giá.
+
+Hai thứ cần có trước khi so giá là mã chip đầy đủ và dòng chạy chip của từng đèn.
 
 ## Mua chip Cree rời hay mua đèn dùng chip Cree
 
@@ -192,17 +196,17 @@ Nhà thầu, đại lý cần đèn nhà xưởng chip Cree thì đi đường t
 
 ## Chọn đèn nhà xưởng dùng chip Cree cùng HLB
 
-Với chip LED Cree, hãy xin hồ sơ chip trước khi đặt, vì tên hãng trên thông số chưa đủ để kiểm. Nhìn chung, theo từng trường hợp:
+Tên hãng trên thông số chưa đủ để kiểm chip LED Cree. Theo từng trường hợp:
 
 - **Đèn công suất lớn, muốn ít mối hàn:** hỏi bộ đèn dùng XHP hoặc COB và kiểm tản nhiệt.
 - **Xưởng thấp tới vừa, cần sáng đều:** hỏi bộ đèn SMD ghép nhiều mắt như J Series.
 - **Dự án cần hồ sơ:** xin mã chip, datasheet và báo cáo duy trì quang thông trước khi đặt.
 
-HLB phân phối các dòng BUFO, B-series cho khách yêu cầu hãng chip theo dự án; BUFO4-50 (50W, 6.500 lm) có Cree trong danh sách hãng chip để chọn.
+Một số model BUFO, B-series như BUFO4-50 (50W, 6.500 lm) và B5-100 (100W, 13.000 lm) cho khách yêu cầu hãng chip theo dự án, trong đó có Cree.
 
-[ẢNH: Đèn LED nhà xưởng BUFO4-50 kiểu đĩa bay UFO | alt: Đèn LED nhà xưởng BUFO4-50 kiểu đĩa bay UFO cho chọn hãng chip theo dự án | tên file: den-led-nha-xuong-bufo4-50-kieu-dia-bay-ufo.jpg]
+[ẢNH: Đèn LED nhà xưởng BUFO4-50 kiểu đĩa bay UFO | alt: Đèn LED nhà xưởng BUFO4-50 kiểu đĩa bay UFO | tên file: den-led-nha-xuong-bufo4-50-kieu-dia-bay-ufo.jpg]
 
-Gửi HLB diện tích xưởng, chiều cao lắp, công suất hoặc số đèn muốn thay và hãng chip mong muốn qua Zalo 0967569588. Chúng tôi báo giá, đề xuất dòng đèn nhà xưởng chip Cree phù hợp, trao đổi hồ sơ chip dự án cần và tính số lượng bằng DIALux miễn phí khi bạn gửi kích thước xưởng và độ rọi yêu cầu. Bạn xem thêm [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/) để so công suất.
+Gửi HLB diện tích xưởng, chiều cao lắp, độ rọi yêu cầu và hãng chip mong muốn qua Zalo 0967569588. Chúng tôi báo giá, đề xuất dòng đèn nhà xưởng chip Cree phù hợp, trao đổi hồ sơ chip dự án cần và tính số lượng bằng DIALux miễn phí.
 
 ## Câu hỏi thường gặp về chip LED Cree
 
@@ -226,8 +230,9 @@ Có, khi thân đèn đạt IP65 trở lên. Chip LED không có cấp IP; cấp
 - Datasheet Cree LED (tải ở downloads.cree-led.com/files/ds/x/): XLamp XHP70.2 CLD-DS170 rev 8A, XHP50.2 CLD-DS150 rev 7B, XHP35.2 CLD-DS199 rev 14. Số trong bảng XHP: kích thước, góc, nhiệt trở, nhiệt độ mối nối tối đa 150 độ C, dòng tối đa 3V/6V/12V, Vf tối đa ở 85 độ C, bảng mã đặt hàng 5000K CRI 70 (nhóm cao nhất: XHP70.2 Q2 2.100 lm ở 12V 1.050 mA, XHP50.2 K4 1.290 lm ở 12V 700 mA, XHP35.2 High Density E4 635 lm ở 12V 350 mA), ghi chú "order codes specify only a minimum flux bin", mục Bin and Order-Code Format (XHP70B-00-0000-HJKLMMNNN: chữ D là Vf class 6V/12V, chữ B là CRI 70 tối thiểu, Q2 nhóm flux, 50E nhóm màu 5000K).
 - Trang sản phẩm Cree LED (cree-led.com/products/leds/): xlamp/xhp, xm (XM-L2 10W 3A, XM-L3 17W 5A), xp-xt (XP-G3 6W 2A), cob (CHA, CMA legacy: công suất điển hình, tối đa, lm/W ở 3000K CRI 90), j-series/5050 (JR5050C E 6V, JK5050B D 6V) và j-series/7070 (JU7070B 12V: 0,7A, 11,8V, 1.580 lm, 191 lm/W, tối đa 15W). Danh sách tài liệu "IES LM-80 Testing Results" (bài chỉ viết là báo cáo duy trì quang thông) cho XLamp (v96, 14/10/2026) và J Series (v36, 15/10/2026). Chân trang "a Penguin Solutions brand".
 - Penguin Solutions công bố ngày 04/11/2026 thỏa thuận bán Cree LED cho Transom Capital Group (ir.penguinsolutions.com, đã mở ở lượt nghiên cứu; đối chiếu lại ngày 16/12/2026 qua compoundsemiconductor.net và semiconductor-today.com: toàn bộ bằng tiền mặt, dự kiến đóng quý I/2027, Cree LED thành doanh nghiệp LED độc lập). Tên cũ Smart Global Holdings: trang IR Penguin "SGH Becomes Penguin Solutions", chân trang cree-led.com "Cree LED and Smart Global Holdings". Business Wire, newelectronics, inside.lighting trả 403 nên không dùng nguồn gốc năm 2021.
-- Hãng khác (bảng so sánh): Lumileds LUXEON 3030 2D (trang sản phẩm hãng, ứng dụng high bay, 6V mid-power), Samsung LED trang High & Low Bay (LM301D 0,2W 3V, LM302D 0,9W 6V), Nichia dòng 757 (NFSW757, SMD 3030, mục sản phẩm của nhà phân phối), Bridgelux Vero SE (trụ sở Livermore, California; thông cáo của hãng), Epistar (Hsinchu, Đài Loan). Dòng chip Bridgelux, Epistar lấy theo bài đã có trên website (ID 1999, 1951). Trụ sở Lumileds San Jose lấy từ tài liệu DOE và thông tin nhà phân phối (nguồn cũ, chưa thấy trang hãng nêu hiện tại).
+- Hãng khác (bảng so sánh): Lumileds LUXEON 3030 2D (trang sản phẩm hãng, ứng dụng high bay, 6V mid-power), Samsung LED trang High & Low Bay (LM301D 0,2W 3V, LM302D 0,9W 6V), Nichia dòng 757 (NFSW757, SMD 3030, mục sản phẩm của nhà phân phối), Bridgelux Vero SE (trụ sở Fremont, California: trang Contact của hãng, đối chiếu 17/12/2026; Livermore là địa chỉ cũ), Epistar (Hsinchu, Đài Loan). Dòng chip Bridgelux, Epistar lấy theo bài đã có trên website (ID 1999, 1951). Lumileds (trước đây là Philips Lumileds): trụ sở công ty Schiphol, Hà Lan theo trang Contact và báo cáo bền vững của hãng (lumileds.com, đối chiếu 17/12/2026); San Jose là trụ sở vận hành, không dùng trong bảng.
 - Trang sản phẩm HLB BUFO4-50: https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/cao-cap-50w/bufo4-50/ (mở 16/12/2026): 50W, 6.500 lm, 130 lm/W, IP54, bảo hành 24 tháng, 50 chip LED SMD, danh sách hãng chip khách có thể yêu cầu (Philips, Samsung, Cree, Bridgelux, Osram, Nichia, Epistar). Không nêu giá.
+- Trang sản phẩm HLB B5-100: https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/b5-100/ (mở 17/12/2026): 100W, 13.000 lm, IP40, danh sách hãng chip khách có thể yêu cầu có Cree.
 - Bảo hành và chính sách: Knowledge 1.1 (BUFO, B-series, B8 DX 2 năm; 15 ngày đầu đổi mới; xử lý 10-15 ngày; HLB chịu tháo lắp, vận chuyển), hotline 0967569588 và 02437 918 122.
 - Phép tính (Python, 16/12/2026): lm/W chip 2.100/(12,4 x 1,05) = 161,3; 1.290/(12,4 x 0,7) = 148,6; 635/(12,2 x 0,35) = 148,7. Công suất chip ở dòng bin: 13,02W, 8,26W, 2,252W. Số mắt = làm tròn lên (công suất đèn x 0,9 / công suất chip): 50W 3,46/5,45/19,98 thành 4/6/20; 100W 6,91/10,90/39,96 thành 7/11/40; 150W 10,37/16,34/59,95 thành 11/17/60; 200W 13,82/21,79/79,93 thành 14/22/80. XM-L2/XM-L3/XP-G3 ở 150W: 13,5/7,94/22,5 thành 14/8/23. Chuỗi hiệu suất: 161,3 x 0,9 = 145,2; x 0,9 = 130,6 (viết 131); 130,6/161,3 = 0,81, mất khoảng 19%. BUFO4-50: 6.500/50 = 130; 45W/50 mắt = 0,9W. MF: 6.500 x 0,7 = 4.550; x 0,6 = 3.900. Dòng bin 1.050/2.400 = 43,75%. Nhiệt trở 0,6/0,3 = 2 và 0,7/0,3 = 2,33.
 - Giả định MF theo Knowledge 8.2 (bụi trung bình 0,7, bụi nhiều 0,6). Số mắt chip chỉ là ước tính để so sánh giữa các dòng chip, đã ghi trong bài.
@@ -241,14 +246,14 @@ Có, khi thân đèn đạt IP65 trở lên. Chip LED không có cấp IP; cấp
 - /tu-van/cau-tao-cua-chip-led/ (ID 7102): câu về COB và SMD, anchor "dòng chip LED Cree cho đèn nhà xưởng".
 
 **5. Ảnh** (7 chỗ trong bài viết lại; 12 ảnh bài cũ đã xem, bỏ 1786, 1789, 1791, 1792, 1793, 1794, 1797 theo outline vì đời chip cũ, đèn pin, ô tô, sân golf hoặc không rõ model)
-- chip-led-cree-xhp70-gan-tren-de-nhom-hinh-sao.jpg = ảnh bài cũ media 1787
+- chip-led-cree-xhp70-gan-tren-de-hinh-sao.jpg = ảnh bài cũ media 1787
 - bon-chip-cob-cree-tron-tren-de-vuong.jpg = ảnh bài cũ media 1795 (alt cũ "phân phối chip" đã viết lại; ảnh chip SMD J Series từ trang Cree LED không dùng vì là hãng khác chưa được người dùng duyệt: H3 J Series và COB chỉ có ảnh COB)
 - chip-xm-l2-tren-de-ghi-nhom-u2-u3.jpg = ảnh bài cũ media 1790
 - den-highbay-choa-phan-quang-mach-nhieu-mat-chip-nho.jpg = ảnh bài cũ media 1798
 - so-do-chuoi-hieu-suat-tu-chip-161-lm-w-xuong-bo-den-131-lm-w.jpg = sơ đồ Python
 - chip-xhp50-12v-tren-de-hinh-sao-in-nhan-cree.jpg = ảnh bài cũ media 1788
 - den-led-nha-xuong-bufo4-50-kieu-dia-bay-ufo.jpg = ảnh sản phẩm website BUFO4-50
-- Không đặt ảnh: H2 "Chip LED Cree là gì" và H3 Penguin Solutions (ngoài kế hoạch ảnh trong outline), H3 bảng ước tính (bảng có số), H2 So sánh, Lỗi hay gặp, Mua chip rời, FAQ.
+- Không thêm ảnh ngoài kế hoạch mục 10 của outline đã duyệt (mục 10 chỉ định các chỗ đặt ảnh ở trên). Không đặt ảnh: H2 "Chip LED Cree là gì" và H3 Penguin Solutions (ngoài kế hoạch ảnh trong outline), H3 bảng ước tính (bảng có số), H2 So sánh, Lỗi hay gặp, Mua chip rời, FAQ.
 
 **6. Schema đề xuất:** Article, FAQPage.
 
@@ -282,5 +287,8 @@ Có, khi thân đèn đạt IP65 trở lên. Chip LED không có cấp IP; cấp
 | Chip đúng mã nhưng tản nhiệt kém vẫn giảm sáng nhanh | tản nhiệt kém | Chip chỉ là một phần hiệu suất của bộ đèn nhà xưởng |
 | Báo cáo duy trì quang thông là của chip, không phải của cả bộ đèn | báo cáo duy trì quang thông | Cách kiểm chip Cree thật trên đèn bạn mua |
 | Mã đặt hàng chỉ ghi nhóm flux tối thiểu, hãng có thể giao nhóm cao hơn | nhóm cao hơn | Cách kiểm chip Cree thật trên đèn bạn mua |
+| Hiệu suất chip và bộ đèn lệch nhau; số 161 lm/W là số tự tính | số tự tính | Chip chỉ là một phần hiệu suất của bộ đèn nhà xưởng |
+| Hai thứ cần có trước khi so giá: mã chip đầy đủ, dòng chạy chip | dòng chạy chip | Lỗi hay gặp khi mua đèn nhà xưởng ghi "chip Cree" |
+| Tải lại datasheet bản hiện hành lúc đặt hàng vì pháp nhân hãng có thể đổi | tải lại datasheet | Cree LED thuộc Penguin Solutions và thỏa thuận bán cho Transom Capital |
 | HLB phân phối đèn thành phẩm, không bán chip rời | không bán chip rời | Mua chip Cree rời hay mua đèn dùng chip Cree |
 | Chip không có cấp IP, IP thuộc thân đèn | chip LED không có cấp IP | Câu hỏi thường gặp về chip LED Cree |

@@ -14,14 +14,13 @@
 
 # Chip LED Nichia là gì? Dòng chip và cách chọn đèn nhà xưởng
 
-Chip LED Nichia là chip do hãng Nichia (Nhật Bản) sản xuất, và là một trong các hãng chip khách có thể yêu cầu khi đặt đèn nhà xưởng. Hãng công bố hiệu suất 162-230 lm/W cho các mã dòng 757, nhưng đó là số của chip riêng lẻ, không phải của cả bộ đèn. Bài này giải thích các dòng chip, cách so với hãng khác và cách kiểm chip khi mua đèn.
+Chip LED Nichia là chip do hãng Nichia (Nhật Bản) sản xuất, một trong các hãng chip khách có thể yêu cầu khi đặt đèn nhà xưởng. Nichia công bố hiệu suất 162-230 lm/W cho các mã dòng 757, nhưng đó là số của chip riêng lẻ, không phải của cả bộ đèn. Bài này giải thích các dòng chip, cách so với hãng khác và cách kiểm chip khi mua đèn.
 
 Trả lời nhanh: Nichia công bố rõ thông số từng mã chip, nhưng độ sáng và độ bền của đèn còn do driver, tản nhiệt và thiết kế quyết định. Khi mua, hãy xin mã chip kèm datasheet, rồi so hiệu suất của đèn hoàn chỉnh, không so số của chip.
 
 ## Chip LED Nichia là gì
 
-Nichia là hãng sản xuất LED của Nhật Bản, thành lập năm 1956 tại Anan, tỉnh Tokushima. Theo công bố của hãng, năm 1993 Nichia bắt đầu sản xuất hàng loạt LED xanh dương và năm 1996 phát triển LED trắng đầu tiên trên thế giới. Vì vậy chip LED Nichia của nước nào có đáp án gọn: Nhật Bản.
-
+Nichia là hãng sản xuất LED của Nhật Bản, thành lập năm 1956 tại Anan, tỉnh Tokushima. Theo công bố của hãng, năm 1993 Nichia bắt đầu sản xuất hàng loạt LED xanh dương và năm 1996 phát triển LED trắng đầu tiên trên thế giới.
 [ẢNH: Chip LED Nichia dòng 757 kích thước 3030 | alt: Chip LED Nichia dòng 757 kích thước 3030 | tên file: nichia-757-3030-chip-led-trang-hang.jpg]
 
 Chip LED là linh kiện phát sáng nằm trong đèn. Hãng đèn mua chip rồi lắp cùng driver và thân tản nhiệt, như giải thích ở bài [chip LED là gì](https://denlednhaxuongcaocap.com/tu-van/chip-led-la-gi/). Ba chỉ số hay gặp trong thông số chip:
@@ -30,11 +29,9 @@ Chip LED là linh kiện phát sáng nằm trong đèn. Hãng đèn mua chip r�
 - **Chỉ số hoàn màu Ra:** độ đúng màu của vật thể dưới ánh sáng đèn, thang tối đa 100.
 - **Nhiệt độ màu CCT (K):** 3000K là ánh vàng ấm, 5000K là ánh trắng trung tính, 6500K là trắng lạnh.
 
-Câu hỏi chip LED Nichia có tốt không cần trả lời bằng số liệu từng mã và giới hạn của chip, nên được tách ra ở các mục sau. Vậy Nichia có những dòng chip nào dùng cho đèn nhà xưởng? Cùng xem ở phần tiếp theo.
-
 ## Các dòng chip Nichia dùng trong đèn nhà xưởng
 
-Với đèn nhà xưởng, ba nhóm chip đáng biết là dòng 757, dòng 19 và nhóm Ra cao (H6, Optisolis). Số liệu dưới đây lấy từ [trang dòng 757 của Nichia](https://led-ld.nichia.co.jp/en/product/lighting_757.html) và các trang dòng 19, H6, Optisolis của hãng. Hiệu suất là số của chip riêng lẻ theo catalogue Nichia, mỗi mã một giá trị.
+Với đèn nhà xưởng, ba nhóm chip đáng biết là dòng 757, dòng 19 và nhóm Ra cao (H6, Optisolis). Hiệu suất ở bảng là số của chip riêng lẻ theo catalogue Nichia, mỗi mã một giá trị.
 
 | Dòng (kích thước) | Công suất mỗi chip | Hiệu suất | Ra | CCT |
 |---|---|---|---|---|
@@ -63,13 +60,15 @@ Mỗi chip chỉ vài phần mười watt, nên đèn 100W phải ghép rất nh
 
 Dòng 19 dùng nền gốm, kích thước 3,5 x 3,5 mm, chia ba cỡ 219 (khoảng 2W), 519 (khoảng 4W) và 719. Mã NVSW519A-V1 cho 177 lm/W, NVSW219GL cho 189 lm/W, NVSW219GF cho 173 lm/W, đều ở 5000K, Ra từ 70 trở lên. Dòng này còn có các lựa chọn Ra từ 70 đến 90 (R9 từ 80 trở lên) và CCT từ 1800K đến 6500K.
 
-Mỗi chip 2-4W cho nhiều lumen trên một điểm sáng: đèn 100W chỉ cần 25-50 chip, chia 100W cho 4W và cho 2W. Ít điểm sáng hơn nên hợp đèn có thấu kính gom sáng cho trần cao. Nichia lấy đèn đường làm ví dụ ứng dụng của dòng này, vì nền gốm chịu môi trường khắc nghiệt.
+Mỗi chip 2-4W cho nhiều lumen trên một điểm sáng: đèn 100W chỉ cần 25-50 chip, chia 100W cho 4W và cho 2W. Ít điểm sáng hơn nên hợp đèn có thấu kính gom sáng cho trần cao. Dòng này dùng cho high bay, đèn đường và chiếu sáng ngoài trời khắc nghiệt.
 
 ### Dòng Ra cao (H6, Optisolis)
 
-Phần lớn xưởng cơ khí, kho hàng chỉ cần Ra trên 70. Xưởng sơn, in, kiểm màu vải hoặc sản phẩm cần Ra từ 90, vì màu sai lệch sẽ dẫn tới phân loại nhầm.
+Phần lớn xưởng cơ khí, kho hàng chỉ cần Ra trên 70. Xưởng in, may, kiểm sản phẩm nên chọn Ra trên 80; xưởng so màu sơn hoặc kiểm màu chuẩn mới cần Ra từ 90, vì màu sai lệch sẽ dẫn tới phân loại nhầm.
 
-H6 đạt Ra≥90 (R9≥50, R15≥85) mà vẫn giữ hiệu suất cao: mã 757H-V2H6 cho 202 lm/W, mã NF2W757H-V3H6 cho 212 lm/W. Mã NFSW757H-V2H6 bản Ra≥95 (R9>80) còn 179 lm/W, và dòng H6 dạng COB có cỡ chip đến 84W. Optisolis đạt Ra 98-99, Nichia nêu nhà máy sơn và nhà in là nơi hợp, nhưng hiệu suất chip chỉ 122-134 lm/W ở mã 757, nên cùng độ rọi sẽ cần nhiều đèn hơn.
+Nhóm H6 đạt Ra từ 90 (R9≥50, R15≥85) mà vẫn giữ hiệu suất cao như các mã H6 ở bảng dòng 757. Mã NFSW757H-V2H6 bản Ra từ 95 (R9>80) còn 179 lm/W, và H6 dạng COB có cỡ chip đến 84W.
+
+Optisolis đạt Ra 98-99, hợp nhà máy sơn và nhà in. Hiệu suất chip chỉ 122-134 lm/W ở mã 757, nên cùng độ rọi sẽ cần nhiều đèn hơn.
 
 Biết chip Nichia có những dòng nào, câu hỏi tiếp theo là Nichia khác các hãng chip còn lại ở điểm nào.
 
@@ -82,7 +81,7 @@ Bảng dưới đặt Nichia cạnh bốn hãng chip hay được nhắc khi h�
 | Nichia | Nhật Bản | 757 (3030), 19 (3535), H6, Optisolis | Có dòng Ra từ 90 |
 | Cree LED | Mỹ | XHP, XM-L, XP-G, COB CHA, CMA | Chip công suất lớn, gom sáng bằng thấu kính |
 | Bridgelux | Mỹ | COB Vero, V Series; SMD 3030, 3535 | Tài liệu COB nêu ứng dụng kho và nhà xưởng |
-| Samsung | Hàn Quốc | LM301B, LM281B+ (3030), COB dòng LC | Đã thông báo ngừng LED chiếu sáng chung, đơn cuối 30/06/2025, giao cuối 31/12/2025 |
+| Samsung | Hàn Quốc | LM301B (3030), LM281B+ (2835), COB dòng LC | Đã thông báo ngừng LED chiếu sáng chung, đơn cuối 30/06/2025, giao cuối 31/12/2025 |
 | Epistar | Đài Loan | Chip nền và chip chiếu sáng, thuộc Ennostar | Thông số tùy nhà đóng gói, cần datasheet đúng mã |
 
 Chọn Nichia khi dự án muốn chỉ định mã chip cụ thể để đối chiếu với catalogue hãng, hoặc cần Ra từ 90 cho xưởng kiểm màu. Chọn Bridgelux hoặc Cree khi thiết kế đèn dùng COB hoặc chip công suất lớn với thấu kính cho trần cao. Chọn chip Samsung chỉ khi nhà cung cấp xác nhận được nguồn hàng thay thế sau này. Chip Epistar hợp khi hãng đèn đưa được datasheet của đúng mã chip.
@@ -97,7 +96,7 @@ Lấy đèn Highbay B1-100 làm ví dụ: quang thông 13.000 lm, công suất 1
 
 [ẢNH: Sơ đồ cột so hiệu suất chip Nichia dòng 757, dòng 19 với hiệu suất đèn nhà xưởng B1-100 tính từ thông số | alt: Sơ đồ so hiệu suất chip Nichia dòng 757, dòng 19 và đèn nhà xưởng B1-100 | tên file: so-do-hieu-suat-chip-nichia-va-den-nha-xuong.jpg]
 
-Các model B-series, BUFO và B8 DX trong bài này đều công bố 130 lm/W, dù khách có thể yêu cầu Nichia hay hãng chip khác. Số này vì vậy mô tả bộ đèn, không mô tả chip. Hai đèn cùng dùng chip Nichia vẫn cho quang thông khác nhau nếu driver, thấu kính và tản nhiệt khác nhau.
+Các model B-series, BUFO và B8 DX trong bài này đều cho 130 lm/W khi lấy quang thông chia công suất, dù khách có thể yêu cầu Nichia hay hãng chip khác. Số này vì vậy mô tả bộ đèn, không mô tả chip. Hai đèn cùng dùng chip Nichia vẫn cho quang thông khác nhau nếu driver, thấu kính và tản nhiệt khác nhau.
 
 Muốn biết đèn có sáng đủ không, hãy dùng quang thông của đèn trong hồ sơ, không dùng số lm/W của chip. Chip Nichia vì thế không tự bảo đảm đèn sáng hơn, và điều kiện xưởng mới quyết định bạn cần bao nhiêu đèn, như mục tiếp theo.
 
@@ -108,14 +107,17 @@ Môi trường quyết định cấp bảo vệ IP, tức mức chống bụi (s
 | Môi trường | IP tối thiểu | Mẫu đang bán đạt mức |
 |---|---|---|
 | Xưởng, kho khô, sạch, mái kín | IP40 | Mọi mẫu đang bán, gồm B-series, B8 DX có Nichia trong danh sách chip |
-| Bụi vừa, nước bắn khi vệ sinh | IP54 | BUFO1-4 có Nichia trong danh sách chip, và các mẫu IP65 |
+| Bụi vừa, nước bắn khi vệ sinh | IP54 | Các model BUFO có Nichia trong danh sách chip (trừ BUFO1-240 IP40), và các mẫu IP65 |
 | Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng, bột) | IP65 | Philips BY688P-120, BY698P-120 G3, BY239P, BPLCE-200w, BY218P-200w, BPLCE-250; Rạng Đông BD HB03L 290/100W, 350/150W, 390/250W |
 
 Nơi rửa bằng vòi áp lực hoặc ẩm cao cần IP65 trở lên, dùng nhóm mẫu IP65 ở dòng cuối. Kho lạnh nên chọn từ IP54, vì hơi nước ngưng tụ trên thân đèn mỗi khi mở cửa.
 
-Dự án cần cả IP65 lẫn chip Nichia nên hỏi HLB trước, vì hai điều kiện này chưa cùng nằm trên một trang sản phẩm.
+[ẢNH: Xưởng sản xuất có bụi và độ ẩm cao lắp đèn LED nhà xưởng | alt: Xưởng có bụi và ẩm lắp đèn LED nhà xưởng | tên file: xuong-co-bui-am-lap-den-led-nha-xuong.jpg]
 
-Ví dụ tính số đèn cho xưởng cơ khí 20 x 30 m (600 m²), bụi trung bình, dùng BUFO1-100 (13.000 lm, IP54):
+Xưởng nóng (gần lò, máy ép, dưới mái tôn) làm chip và driver nóng hơn, nên ưu tiên thân đèn có tản nhiệt lớn và chừa khoảng thoáng quanh đèn.
+Dự án cần cả IP65 lẫn chip Nichia nên hỏi HLB trước, vì các mẫu IP65 hiện có đều dùng chip theo thiết kế của Philips, Rạng Đông.
+
+Ví dụ tính số đèn cho xưởng cơ khí 20 x 30 m (600 m²), trần cao 7 m, bụi trung bình, dùng BUFO1-100 (13.000 lm, IP54):
 
 1. Giả định: độ rọi cần đạt E = 200 lux, UF = 0,8 (hệ số sử dụng, giá trị ước tính thường dùng).
 2. MF = 0,7 vì xưởng cơ khí có bụi mức trung bình.
@@ -140,7 +142,7 @@ Bốn việc đầu làm được từ trước khi đặt, việc cuối giữ 
 
 ## Đèn nhà xưởng chọn chip Nichia tại HLB
 
-HLB phân phối đèn của nhiều thương hiệu (HALEDCO, Philips, Rạng Đông, Điện Quang) và không bán chip rời. Trang sản phẩm của các model B-series, BUFO, B8 DX (HLB phân phối, lắp ráp tại nhà máy HALEDCO) liệt kê Nichia trong các hãng chip khách có thể yêu cầu theo dự án. Điều kiện cụ thể cho từng đơn được xác nhận khi báo giá.
+HLB phân phối đèn của nhiều thương hiệu (HALEDCO, Philips, Rạng Đông, Điện Quang) và không bán chip rời. Với các model B-series, BUFO, B8 DX (HLB phân phối, lắp ráp tại nhà máy HALEDCO), khách có thể yêu cầu chip Nichia theo dự án. Điều kiện cụ thể cho từng đơn được xác nhận khi báo giá.
 
 | Model | Công suất | Quang thông | Cấp bảo vệ | Giá tham khảo |
 |---|---|---|---|---|
@@ -156,15 +158,15 @@ Giá tham khảo tại thời điểm 16/12/2026, đổi theo số lượng, th�
 
 [ẢNH: Đèn LED nhà xưởng Highbay B1-100 | alt: Đèn LED nhà xưởng Highbay B1-100 chip COB | tên file: b1-100-den-led-nha-xuong-anh-san-pham.jpg]
 
-B1-100 dùng chip COB gom sáng, hợp điểm cần chiếu tập trung trong xưởng khô, giá khoảng 2,3 triệu đồng. B4-100 dùng chip SMD ở mức giá khoảng 1,5 triệu đồng, hợp kho hàng thông thường diện tích khoảng 500 m² khi không cần chống bụi. B8 DX-50 là lowbay đui xoáy 50W, lắp nhanh cho xưởng nhỏ, giá khoảng 0,7 triệu đồng.
+B1-100 dùng chip COB gom sáng, hợp điểm cần chiếu tập trung ở trần 6-8 m trong xưởng khô. B4-100 dùng chip SMD, ánh sáng trải đều hơn, hợp kho hàng thông thường khi không cần chống bụi. B8 DX-50 là lowbay đui xoáy 50W, lắp nhanh cho xưởng nhỏ.
 
 [ẢNH: Đèn LED nhà xưởng Highbay BUFO1-100 dạng đĩa bay | alt: Đèn LED nhà xưởng BUFO1-100 dạng đĩa bay | tên file: bufo1-100-den-led-nha-xuong-dia-bay-anh-san-pham.jpg]
 
-Dòng BUFO đạt IP54, hợp xưởng có bụi vừa như mục môi trường đã nêu. BUFO1-100 dùng 100 chip SMD, tức khoảng 1W mỗi chip, giá khoảng 3,2 triệu đồng. BUFO4-100 có giá khoảng 2,8 triệu đồng; BUFO4-150 và BUFO4-200 có giá khoảng 3,6 và 4,6 triệu đồng, đều nằm trong danh mục [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/) và [đèn LED nhà xưởng 200W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/). Mẫu 100W xem tại danh mục [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/).
+Các model BUFO đạt IP54 (trừ BUFO1-240 IP40), hợp xưởng có bụi vừa. BUFO1-100 dùng 100 chip SMD, tức khoảng 1W mỗi chip. BUFO4-150 hợp treo ở độ cao 8-10 m, BUFO4-200 hợp trần trên 10 m; hai model nằm trong danh mục [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/) và [đèn LED nhà xưởng 200W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/). BUFO4-100 và các mẫu 100W xem tại danh mục [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/).
 
 Đèn Philips, Rạng Đông, Điện Quang dùng chip theo thiết kế của hãng, không có Nichia trong danh sách chip. Philips BPLCE-200w dùng chip Philips hoặc Luxeon, còn Rạng Đông BD HB03L 290/100W dùng chip Samsung.
 
-Tóm lại, chip LED Nichia đáng chọn khi bạn cần chỉ định mã chip hoặc Ra từ 90, còn độ sáng của đèn phải đọc ở quang thông của cả bộ. Xưởng khô, trần 6-8 m dùng B-series IP40 là đủ. Xưởng bụi vừa nên chuyển sang BUFO IP54, xưởng bụi nhiều cần IP65 và cần hỏi HLB về chip trước khi đặt.
+Tóm lại, chip LED Nichia đáng chọn khi bạn cần chỉ định mã chip hoặc Ra từ 90 cho xưởng so màu sơn, kiểm màu chuẩn. Độ sáng của đèn phải đọc ở quang thông của cả bộ. Xưởng khô, sạch dùng B-series hoặc B8 DX IP40 là đủ. Xưởng bụi vừa nên chuyển sang BUFO IP54, xưởng bụi nhiều cần IP65 và cần hỏi HLB về chip trước khi đặt.
 
 Gửi diện tích, chiều cao trần, loại xưởng và hãng chip muốn dùng cho HLB qua hotline 0967569588 (có Zalo cùng số) để nhận tư vấn công suất, model và báo giá. Kèm độ rọi mong muốn, HLB tính bố trí đèn bằng DIALux miễn phí.
 
@@ -172,15 +174,15 @@ Gửi diện tích, chiều cao trần, loại xưởng và hãng chip muốn d�
 
 ### Chip LED Nichia có bền hơn chip khác không?
 
-Không. Chưa có căn cứ để nói chip Nichia bền hơn hãng khác trong đèn nhà xưởng, vì tuổi thọ đèn còn do driver, tản nhiệt, nhiệt độ và bụi bám quyết định. Muốn so công bằng, hãy xin mỗi hãng số liệu của đúng mã chip trong cùng điều kiện, rồi đối chiếu thời hạn bảo hành của đèn.
+Không. Chưa có căn cứ để nói chip Nichia bền hơn hãng khác trong đèn nhà xưởng, vì tuổi thọ đèn còn do driver, tản nhiệt, nhiệt độ và bụi bám quyết định. Muốn so công bằng, hãy đọc số liệu suy giảm quang thông trong datasheet của đúng mã chip, rồi đối chiếu thời hạn bảo hành của đèn.
 
 ### Có mua riêng chip Nichia để thay trong đèn cũ được không?
 
-Không nên. HLB không bán chip rời, và chip SMD được hàn cố định trên bản mạch nên khó thay từng chip. Chip thay phải cùng mã và đúng dòng điện của driver. Đèn cũ giảm sáng thì xem bảo hành hoặc thay cả bộ đèn, thay vì tự hàn chip.
+Không nên. Chip SMD được hàn cố định trên bản mạch nên khó thay từng chip. Chip thay phải cùng mã và đúng dòng điện của driver. Đèn cũ giảm sáng thì xem bảo hành hoặc thay cả bộ đèn, thay vì tự hàn chip.
 
 ### Đèn chip Nichia có cần bảo hành riêng cho chip không?
 
-Không cần giấy riêng. Phạm vi bảo hành tại HLB đã gồm chip LED và driver, cần có giấy tờ bảo hành, thời hạn 2 năm với B-series, BUFO, B8 DX. Điều nên có thêm là mã chip ghi trên phiếu hoặc hợp đồng, để chip thay thế đúng mã khi cần.
+Không cần giấy riêng. Bảo hành tại HLB gồm driver và chip LED, thời hạn 2 năm với B-series, BUFO, B8 DX. Điều nên có thêm là mã chip ghi trên phiếu hoặc hợp đồng, để chip thay thế đúng mã khi cần.
 
 # C. Ghi chú cho người duyệt
 
@@ -188,12 +190,12 @@ Không cần giấy riêng. Phạm vi bảo hành tại HLB đã gồm chip LED 
 
 **2. Nguồn đã dùng (truy cập 16/12/2026):**
 - Nichia dòng 757: https://led-ld.nichia.co.jp/en/product/lighting_757.html (NF2W757H-V3F1 230, NF2W757H-V3H6 212, NFSW757H-V2H6 202 và 179 bản Ra≥95 R9>80, NFSW757G-P5H6 185, NF2W757GR-V4H6 162; 3030; cỡ 0,2W và 1W; 5000K).
-- Nichia dòng 19: https://led-ld.nichia.co.jp/en/product/lighting_19.html (3535, nền gốm, NVSW519A-V1 177 lm/W cỡ 4W, NVSW219GL 189, NVSW219GF 173, 5000K Ra≥70; Ra≥70 đến Ra≥90 R9≥80; CCT 1800-6500K; đèn đường là ví dụ ứng dụng).
+- Nichia dòng 19: https://led-ld.nichia.co.jp/en/product/lighting_19.html (3535, nền gốm, NVSW519A-V1 177 lm/W cỡ 4W, NVSW219GL 189, NVSW219GF 173, 5000K Ra≥70; Ra≥70 đến Ra≥90 R9≥80; CCT 1800-6500K; ứng dụng: high bay, đèn đường, chiếu sáng ngoài trời khắc nghiệt).
 - Nichia H6: https://led-ld.nichia.co.jp/en/product/lighting_h6.html (Ra≥90, R9≥50, R15≥85; COB cỡ 3,1W đến 84W, 171-179 lm/W). Optisolis: https://led-ld.nichia.co.jp/en/product/lighting_optisolis.html (Ra 98-99; 757: 122 lm/W 5000K, 134 lm/W 3000K; ứng dụng gồm nhà máy sơn và nhà in).
 - Lịch sử hãng: https://www.nichia.co.jp/en/about_nichia/history.html (1956, Anan, Tokushima; LED xanh dương 1993; LED trắng 1996).
 - Cree LED: https://www.cree-led.com/products/leds/xlamp/xhp/ và /cob/ (XHP, COB CHA, CMA); nước Mỹ theo hiểu biết chung, trang không ghi quốc gia nên bảng không nêu chủ sở hữu. Dòng XM-L, XP-G lấy từ nghiên cứu bài Cree cùng ngày (outline Bai_chip-led-cree).
 - Bridgelux: https://www.bridgelux.com/company (Fremont, California; COB Vero, V Series; SMD indoor/outdoor; "Industrial & Warehouse" ở sell sheet COB Rev. A 01/2026 theo outline Bai_chip-led-bridgelux); gói SMD 3030, 3535 theo sell sheet SMD Rev. E.
-- Samsung: thông báo EOL LIGT-EOL 2024-002 ngày 31/12/2024 gửi DigiKey (https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6878/EOL_LIGT-EOL2024-002.pdf, đã đọc bằng pypdf): ngừng toàn bộ LED chiếu sáng chung gồm gói 3030, 3535, COB; đơn cuối 30/06/2025, giao cuối 31/12/2025; Appendix A có LM301B, LM281B+, COB LC.
+- Samsung: thông báo EOL LIGT-EOL 2024-002 ngày 31/12/2024 gửi DigiKey (https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6878/EOL_LIGT-EOL2024-002.pdf, đã đọc bằng pypdf): ngừng toàn bộ LED chiếu sáng chung gồm gói 3030, 3535, COB; đơn cuối 30/06/2025, giao cuối 31/12/2025; Appendix A có LM301B, LM281B+, COB LC. Gói: LM301B 3030; LM281B+ 2835 theo datasheet Samsung Rev 0.5 (https://download.led.samsung.com/led/file/resource/2022/05/Data_Sheet_LM281B_Plus_RG_Rev.0.5.pdf, qua kết quả tìm kiếm 17/12/2026).
 - Epistar: https://en.wikipedia.org/wiki/Epistar (1996, Hsinchu, thuộc Ennostar, chip nền và chip LED); bài không nêu ngày đổi tên, sáp nhập do nguồn mâu thuẫn.
 - Trang sản phẩm HLB đã mở: B1-100, B4-100, BUFO1-100, BUFO4-100, BUFO4-150, BUFO4-200, B8 DX-50 (thông số, danh sách hãng chip có Nichia); Rạng Đông BD HB03L 290/100W (IP65, chip Samsung), Philips BY239P LED180 PSU GM G2 (IP65, chip Philips), Philips BPLCE-200w (IP65, chip Philips hoặc Luxeon). Giá lấy từ https://denlednhaxuongcaocap.com/wp-json/wc/store/v1/products?slug=<slug>, trường prices.price, đúng với CSV 15/12/2026.
 - Quét 113 trang sản phẩm bằng script (16/12/2026): 85 trang liệt kê Nichia (67 model B-series, B8 DX IP40; 17 model BUFO IP54; 1 model BUFO IP40); 28 model Philips, Rạng Đông, Điện Quang không liệt kê Nichia; 9 model IP65 đều của Philips và Rạng Đông. Bảng môi trường dựa trên kết quả này.
@@ -214,13 +216,13 @@ Không cần giấy riêng. Phạm vi bảo hành tại HLB đã gồm chip LED 
 - so-do-hieu-suat-chip-nichia-va-den-nha-xuong.jpg = sơ đồ Python (cột chip NF2W757H-V3F1 230, NFSW757H-V2H6 202, NVSW519A-V1 177, NVSW219GL 189 lm/W theo catalogue Nichia; cột đèn B1-100 130 lm/W tính từ thông số)
 - b1-100-den-led-nha-xuong-anh-san-pham.jpg = ảnh sản phẩm website B1-100
 - bufo1-100-den-led-nha-xuong-dia-bay-anh-san-pham.jpg = ảnh sản phẩm website BUFO1-100
-- Outline mục 10 có chỗ ảnh xưởng thật có bụi hoặc ẩm cho H2 môi trường; bài không đặt `[ẢNH]` ở đó vì chưa có ảnh dự án HLB đã duyệt và ảnh đại diện sản phẩm đã có ở các mục khác (người duyệt cho ảnh xưởng thì thêm một chỗ ảnh dưới bảng môi trường).
+- xuong-co-bui-am-lap-den-led-nha-xuong.jpg = ảnh xưởng thật có bụi hoặc ẩm, đặt dưới bảng IP ở H2 môi trường theo outline mục 10; khó có ảnh thật: chưa có ảnh dự án HLB.
 
 **6. Schema đề xuất:** Article; FAQPage (3 câu).
 
 **7. Chênh lệch trên website:** B1-100 mô tả "chip Mỹ" nhưng mục xuất xứ liệt kê 6 hãng chip có Nichia; BUFO4-150 và BUFO4-200 mô tả "Cree, Samsung, Osram, Philips" và "Ra 90" trong khi bảng thông số ghi Ra >70 và danh sách chip có Nichia: bài theo bảng thông số và danh sách mục Xuất xứ chip. Trang B1-100, B4-100 ghi "Chứng nhận ISO, CE, RoHS" còn BUFO ghi "CE. RoHS": bài không nêu chứng nhận. Philips BY688P-120, BY698P-120 G3, BPLCE-250 giá 0 (liên hệ): bài không nêu giá.
 
-**8. Điểm cần người dùng quyết định:** (a) HLB có nhận đơn chỉ định chip Nichia hay không, giá chênh, số lượng tối thiểu, chứng từ nhập chip; bài đã viết "xác nhận khi báo giá". (b) Có thêm chỗ ảnh xưởng thật ở mục môi trường hay không (xem mục 5).
+**8. Điểm cần người dùng quyết định:** (a) HLB có nhận đơn chỉ định chip Nichia hay không, giá chênh, số lượng tối thiểu, chứng từ nhập chip; bài đã viết "xác nhận khi báo giá". (b) Có ảnh xưởng thật từ dự án HLB cho mục môi trường không (xem mục 5).
 
 **10. Bảng ý:**
 
@@ -237,5 +239,8 @@ Không cần giấy riêng. Phạm vi bảo hành tại HLB đã gồm chip LED 
 | Chọn IP theo môi trường, MF | hệ số duy trì MF; IP tối thiểu | Chọn đèn nhà xưởng dùng chip Nichia theo môi trường xưởng |
 | Cần cả IP65 và Nichia thì hỏi HLB | cả IP65 lẫn chip Nichia | Chọn đèn nhà xưởng dùng chip Nichia theo môi trường xưởng |
 | Hồ sơ cần xin khi mua đèn chip Nichia | Mã chip đầy đủ; chứng từ nhập chip; điều khoản thay chip | Cách kiểm chip Nichia khi mua đèn |
+| Xưởng nóng cần tản nhiệt lớn | Xưởng nóng; chừa khoảng thoáng | Chọn đèn nhà xưởng dùng chip Nichia theo môi trường xưởng |
+| Điểm khác biệt model B1-100, B4-100, BUFO | COB gom sáng; 100 chip SMD; treo ở độ cao 8-10 m | Đèn nhà xưởng chọn chip Nichia tại HLB |
+| Chip kém bền hơn hãng khác thì cần datasheet suy giảm quang thông | số liệu suy giảm quang thông | Câu hỏi thường gặp |
 | HLB không bán chip rời | không bán chip rời | Đèn nhà xưởng chọn chip Nichia tại HLB |
 | Bảo hành 2 năm gồm chip và driver | bảo hành tại HLB đã gồm chip LED | Câu hỏi thường gặp |

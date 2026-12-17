@@ -1,13 +1,13 @@
 {
   "file": "Bai_chip-led-bridgelux.md",
-  "sha256": "a7024721478fc6c3654b2df262b18e475836e95d974bc8713f94c8b7496824d1",
-  "diem": 82,
+  "sha256": "39d874f10adf16af1b3669fb287dd78a10d9af1e17bbe68a128e76b1be7ee3a9",
+  "diem": 99,
   "diem_cho_nguoi_dung": 0,
-  "diem_tinh": 82,
-  "loi_bat_buoc": 2,
+  "diem_tinh": 99,
+  "loi_bat_buoc": 0,
   "nguong": 95,
-  "ket_luan": "CAN_SUA",
-  "vong": 1,
-  "che_do": "du",
-  "thoi_gian": "2026-12-17T08:33:46+07:00"
+  "ket_luan": "DAT",
+  "vong": 2,
+  "che_do": "kiem-lai",
+  "thoi_gian": "2026-12-17T08:41:12+07:00"
 }
