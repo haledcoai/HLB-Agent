@@ -1,0 +1,50 @@
+URL: https://philipsmall.com.vn/phan-loai-chip-led-21/
+Lưu: 2026-12-21
+
+Như chúng ta đã biết công nghệ led đã thay đổi thế giới và cách chiếu sáng trên toàn thế giới. Trong đó, chip LED là một trong những bộ phận quan trọng nhất của bộ đèn led đảm bảo nguồn ánh sáng ổn định và hoạt động cũng như chất lượng của đèn. Chip led có tính năng dẫn điện và phát quang, vì vậy đèn LED có ánh sáng mạnh hay yếu phụ thuộc nhiều vào chip led. Có 3 loại chip LED phổ biến là: SMD, COB và DIP.
+Phân loại chip LED
+CHIP DIP
+Chip DIP (Duel In-Line Package) là loại chip LED truyền thống có chứa hai chân nối là anot và catot. DIP được thông qua các lỗ gắn với bảng mạch in.
+Chip Led DIP được sản xuất rộng rãi vào đầu thế kỷ thứ 21 nhưng do có chỉ số CRI thấp nên hiện nay loại chip led này được dùng trong một vài ứng dụng nhất định trong cuộc sống.
+Ứng dụng: đèn LED dây, biển quảng cáo Led, hay được gắn trên các thiết bị điều khiển TV, điều hòa trong gia đình…
+CHIP SMD
+Chip SMD (Surface mounted device-linh kiện gắn lên bề mặt) là dòng chip sử dụng nguồn sáng độc lập để tạo ra nguồn sáng chung, được gắn trực tiếp lên bảng mạch in (PCB-printed circuit board).
+Chip led SMD được đánh giá là bền bỉ và tính ứng dụng cao, khi mà nó thích hợp dùng để sản xuất cho hầu hết các dạng đèn LED, từ đèn LED dân dụng đến đèn LED công nghiệp.
+Dòng chip dán phổ biến và đa dạng chủng loại như SMD 2835, 3528, 5730, 3014, 5050, 3030… ứng với mỗi loại chip có 1 công suất tiêu thụ khác nhau, dòng điện áp rơi trên mỗi LED khác nhau.
+Chip SMD thường được sử dụng trong đèn LED panel , đèn LED dán trần ,…
+CHIP COB
+Chip COB (Chip on Board) là dòng chip hiện đại nhất trong các dòng sản phẩm chip hiện nay.
+Dòng chip LED cụm này được tổ hợp các cực chip tập trung thành 1 nhân lớn có tên gọi COB. Loại chip này có công suất cao, hiệu suất phát quang lớn.
+Thường dùng cho các loại đèn chiếu xa, và cần mức sáng cao như đèn LED pha, đèn nhà xưởng, đèn chiếu rọi,… có công suất khá đa dạng.
+Người ta thường sử dụng công nghệ chip COB cho các loại đèn LED ốp trần , đèn LED âm trần …
+Đặc điểm của các dòng chip led
+COB là Chip LED mà trong đó bao gồm nhiều LED SMD nhỏ.
+Bóng LED sử dụng COB không bị chồng bóng lên nhau so với loại sử dụng nhiều SMD LED để có cùng công suất:
+Chip COB có ưu điểm vượt trội hơn hẳn là khả năng rút ngắn đường dẫn nhiệt, làm giảm nhiệt trở. Do được gắn chặt trực tiếp với mạch in tản nhiệt, đồng thời nhiệt độ giữa chip và mạch in khá nhỏ, tản nhiệt tốt từ đó suy giảm quang thông thấp, đèn gắn chip COB có tuổi thọ rất cao.
+Ánh sáng phát ra từ chip COB cũng ôn hòa, dễ chịu và dịu hơn các loại chip truyền thống ở cùng một công suất.
+Nguồn sáng COB có góc chiếu rộng, giảm được hiện tượng chói mắt, dễ điều chỉnh nên được ưu tiên sử dụng hơn cả.
+Các hãng sản xuất chip led – các loại chip led hàng đầu
+CHIP LED SAMSUNG
+Samsung được biết đến là tập đoàn đa quốc gia tập trung nhiều nhất vào lĩnh vực điện tử tiêu dùng. Một trong số đó là chip LED cho các thiết bị chiếu sáng. Với hơn 80 năm hoạt động, Samsung sở hữu dây chuyền công nghệ cao và hiện đại. Vì vậy nên các model chip led Samsung đều đều sở hữu chất lượng vượt trội.
+Những ưu điểm không thể không nhắc đến của chip led Samsung như độ bền vượt trội với tuổi thọ lên tới 50.000 giờ chiếu sáng. Chip led samsung giúp phân bố ánh sáng đồng đều trong toàn bộ không gian với chất lượng ánh sáng vượt trội. Một số dòng chip led Samsung còn có khả năng chống thấm nước, chống bụi theo tiêu chuẩn IP68. Hiệu suất chiếu sáng cao giúp tiết kiệm điện đến 90%.
+Các model chip led đang có trên thị trường hiện nay:
+Chip led SMD samsung: chip led 2835, chip led 3030, chip led 3535, chip led 5630, chip led 5050
+Chip led COB samsung: chip led dòng C, chip led dòng D.
+CHIP LED LUMILEDS PHILIPS
+Lumileds là đơn vị tiên phong phát triển công nghệ chiếu sáng led hàng đầu thế giới. Công nghệ led do Philips phát triển đã làm thay đổi cả thế giới. Với dây chuyền sản xuất hiện đại, philips mang đến những sản phấm chất lượng cao. Dòng chip led Lumileds được ứng dụng trong các sản phẩm đèn led philips sở hữu chỉ số hoàn màu CRI>=80Ra giúp người dùng nhận điện vật thể một cách chân thực nhất.
+Cùng với đó, chip led Lumileds cũng sở hữu tuổi thọ vượt trội, khả năng chiếu sáng tốt với nguồn sáng chất lượng. Chip led Lumileds cũng giúp người dùng tiết kiệm điện năng tiêu thụ cũng như tiết kiệm chi phí bảo trì, thay mới sản phẩm.
+Các mẫu chip led philips phổ biến trên thị trường hiện nay: chip led Fortimo, chip led Fortimo FastFlex Gen4, chip led CentraFlux, chip led dải CentraFlux, chip led Fortimo DLM Flex.
+CHIP LED CREE
+Chip led Cree là một thương hiệu chip led nổi tiếng đến từ Mỹ. Với công nghệ và kỹ thuật hàng đầu thế giới, Cree mang đến những sản phẩm chip led chất lượng. Hai dòng chip led Cree nổi bật bao gồm: chip led SMD với công suất từ 1 – 5w và chip led COB với công suất cao từ 5w đến 200w. Hiện nay trên thị trường hầu hết các sản phẩm đèn led đều sử dụng chip led Cree. Hiệu suất chiếu sáng của chip led Cree có thể đạt ở mức 200lm/watt.
+CHIP LED OSRAM
+Osram là một thương hiệu nổi tiếng đến từ Đức, đây là một thương hiệu sản xuất chip led hàng đầu thế giới. Chip led Osram được ứng dụng chiếu sáng trong ngành công nghiệp ô tô. Trong chiếu sáng dân dụng, chip led Osram xuất hiện trong hầu hết các dòng chip SMD với mức công suất từ 1 – 5w.
+Trên đây là những thông tin về các dòng chip led trên thị trường hiện nay. Hi vọng rằng, với bài viết này, bạn có thể hiểu rõ hơn về các sản phẩm đèn chiếu sáng đang có hiện nay trên thị trường.
+Chia sẻ bài viết
+Chọn kênh thông tin bạn muốn chia sẻ
+Đánh giá
+Bạn có hài lòng với bài viết này không?
+Hài lòng
+Không hài lòng
+Nguyễn Đức Đạt
+Tôi là Nguyễn Đức Đạt, CEO Công ty TNHH Công Nghệ và Thương Mại Megaline (Elmall). Với hơn 10 năm kinh nghiệm trong lĩnh vực phân phối thiết bị chiếu sáng, tôi cùng đội ngũ Elmall cam kết mang đến cho khách hàng những sản phẩm đèn LED philipsg chính hãng, đèn LED philipsg OEM, đa dạng từ đèn panel, đèn pha, đèn đường, đèn nhà xưởng đến các giải pháp chiếu sáng chuyên dụng.
+Tôi luôn đặt trọng tâm vào chất lượng sản phẩm, sự minh bạch và dịch vụ tận tâm, nhằm đảm bảo mỗi đơn hàng không chỉ đúng - đủ - kịp thời, mà còn giúp khách hàng yên tâm về hiệu quả sử dụng lâu dài.

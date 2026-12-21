@@ -53,8 +53,8 @@
     - Bỏ câu này nếu H2 1 đã trả lời (tránh lặp ý); thay bằng câu khác nếu cần đủ 4 câu.
 
 **5. Dữ liệu cần dùng:**
-- Datasheet ams OSRAM (ams-osram.com) cho OSCONIQ P 3030 (GW QSSPA1.PM), OSCONIQ E 3030 (GW QSLPS1.EM), OSCONIQ S 3030 (GW QSLR31.PM), DURIS S 5, OSLON Square 3030. Chưa đọc trực tiếp trong phiên nghiên cứu (ams-osram.com bị chặn); số sơ bộ từ kết quả tìm kiếm: P 3030 trang hãng 88 lm/W typ, bin QSSPA1.PM 153 lm tại 1,0 W; E 3030 QSLPS1.EM 148 lm tại 0,93 W. Hai số này lệch nhau về cách đo nên chỉ dùng sau khi đọc datasheet. Người viết thử lại truy cập; vẫn bị chặn thì bỏ bảng lm/W, chỉ giữ cấu trúc dòng chip và LM-80.
-- Thông cáo ams về hoàn tất mua Osram (09/07/2020, ots.at hoặc ledsmagazine.com): ams sở hữu 69% cổ phần Osram tại thời điểm đóng giao dịch, giá trị khoảng 2,7 tỷ Euro (đã thấy trong kết quả tìm kiếm, chưa đọc nguyên văn).
+- Trang sản phẩm ams OSRAM (ams-osram.com, mở được qua WebFetch ngày 21/12/2026): OSCONIQ P 3030 GW QSSPA1.PM (153 lm, 1,0 W, 350 mA, CRI 70, 3,0 x 3,0 x 0,75 mm, bin 140-180 lm cho 3500-6500 K; lm/W tính 153, không phải số hãng ghi); OSCONIQ E 3030 GW QSLPS1.EM (148 lm điển hình, 0,93 W, 150 mA, CRI 80, 0,6 mm cao, tính khoảng 159 lm/W); DURIS S 5 GW PSLR31.PM (datasheet 154 lm/W tại 4000 K, có LM-80 theo kết quả tìm kiếm); OSLON Square 3030 và OSCONIQ S 3030 chưa đọc. Điện áp, dòng tối đa và LM-80 chưa đọc được trên trang; khi viết đọc datasheet PDF, không đọc được thì bỏ cột đó. Mọi lm/W do chúng tôi tính phải ghi rõ là tính từ lm và W.
+- Thông cáo ams (09/07/2020, ots.at, ledsmagazine.com): đóng giao dịch, ams nắm 69% cổ phần Osram; hợp đồng kiểm soát 22/09/2020; mua nốt 29% còn lại 03/03/2021; trụ sở ams tại Premstätten, Áo. Giá trị khoảng 2,7 tỷ Euro (chưa đọc nguyên văn, chỉ dùng khi đọc được).
 - Trang sản phẩm HLB BUFO4-50: https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/cao-cap-50w/bufo4-50/ (50W, 6.500 lm, 130 lm/W, khách chọn hãng chip, có Osram); chính sách bảo hành lấy ở Knowledge 1.1.
 - Thông số chip hãng khác: lấy từ bài đã có trên website và trang hãng; chỉ đưa số quét được.
 - Giá chip rời: không đưa.
@@ -64,7 +64,7 @@
 2. HLB có cấp được hồ sơ chip (datasheet, LM-80, xác nhận của HALEDCO) cho dự án khi khách chọn chip Osram không?
 3. Bài cũ ghi "Đèn LED Nhà Xưởng Cao Cấp đều sử dụng chip Osram" và nhắc số hotline: bài mới bỏ câu này (HLB phân phối, chip theo dòng và yêu cầu dự án), chính sách và số điện thoại chỉ lấy ở Knowledge 1.1, không nói HLB bán chip rời. Đồng ý không?
 4. Đồng ý không nêu giá chip rời trong bài mới (bài cũ có giá 150.000-230.000 đồng/chip không nguồn)?
-5. Nếu ams-osram.com vẫn bị chặn lúc viết bài: đồng ý bỏ bảng lm/W của chip (chỉ giữ kích thước, họ chip, LM-80) hay người dùng cho mở tên miền ams-osram.com để Agent đọc datasheet?
+5. Đồng ý chỉ dùng lm/W chip do chúng tôi tính từ lm và W trên trang ams OSRAM (ghi rõ là số tính, không phải số hãng công bố) cho bảng H2 2 không?
 
 **7. Gợi ý link:**
 - **Link nội bộ trong bài mới (5):**

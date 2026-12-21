@@ -1,6 +1,6 @@
 **Bước 1: Nghiên cứu SERP** (21/12/2026; từ khóa chính "chip led luxeon"; viết lại bài cũ ID 2063, đăng bằng `--update 2063`; Google Việt Nam qua SerpApi, 1 truy vấn, trang 1 có 8 kết quả organic)
 
-**Lưu ý trước khi duyệt:** (1) Phiên này không mở được lumileds.com, mouser, wikipedia, enavietnam.vn, thegioiic.com, banlinhkien.com (proxy chặn 403 hoặc không phân giải tên miền). Chỉ lưu được 1 văn bản bài top (haledco.com, `01-haledco.com.txt`); bài enavietnam.vn chỉ đọc được đoạn trích SERP. (2) Thông số chip Luxeon trong outline chỉ có số lấy từ kết quả tìm kiếm (mã datasheet, nhiệt độ mối nối, dòng tối đa); bảng thông số đầy đủ và tình trạng sở hữu Lumileds hiện nay phải quét lại từ datasheet Lumileds khi viết bài, ở phiên cho phép mở lumileds.com. Không quét được thì bỏ cột, bỏ ý. (3) Bài cũ ID 2063 không nằm trong 8 kết quả đầu.
+**Lưu ý trước khi duyệt:** (1) Làm lại SERP ngày 21/12/2026, lưu 4 văn bản (haledco.com, enavietnam.vn, banlinhkien.com đầy đủ; thegioiic.com chỉ 4 từ, trang chặn). Datasheet PDF Lumileds và mouser vẫn không mở được; trang sản phẩm lumileds.com mở được qua WebFetch (HL2X, HL4X, 3030 HE Plus: có số lm/W, CRI, mã dòng; không có dòng tối đa, nhiệt độ mối nối). (2) Số DS415 (5050 HE Plus: dòng tối đa 1.200 mA, mối nối 125 độ C, ứng dụng highbay) chỉ lấy từ bản tóm tắt nhà phân phối trong kết quả tìm kiếm, chưa đối chiếu PDF hãng: khi viết phải quét lại, không quét được thì bỏ số đó. (3) Tên dòng "HR30" của outline trước không xuất hiện trên trang sản phẩm Lumileds, đã bỏ khỏi outline. (4) Trang about của Lumileds không nêu chủ sở hữu hay quan hệ với Philips: ý sở hữu chỉ viết khi có nguồn hãng hoặc thông cáo. (5) Bài cũ ID 2063 không nằm trong 8 kết quả đầu.
 
 ## 1. Search intent
 
@@ -8,11 +8,11 @@ Người tìm chủ yếu muốn mua chip Luxeon rời (LED 1W, 3W, 5W, đế nh
 
 ## 2. Định dạng nội dung
 
-Trang danh mục hoặc sản phẩm: 6/8 (Shopee, dientumtu.com, dientutuyetnga.com, YouTube giới thiệu LUXEON C 2020, thegioiic.com, banlinhkien.com; hai trang cuối đã mở xác định là trang bán linh kiện qua đoạn trích SERP, vì proxy chặn). Bài blog: 2/8 (enavietnam.vn so sánh bốn hãng chip, haledco.com liệt kê chip 1W, 3W, 5W, COB, RGB kèm giá). Hướng hợp lý: bài blog kiến thức kết hợp hướng dẫn chọn, giới hạn ở đèn nhà xưởng. Chip rời cho linh kiện điện tử nằm ngoài phạm vi website, không làm trang danh mục. `danh_muc.py tim "chip led luxeon"` và "chip led": KHÔNG KHỚP, website không có danh mục chip nên không chuyển Agent Danh mục.
+Trang danh mục hoặc sản phẩm: 6/8 (Shopee, dientumtu.com, dientutuyetnga.com, YouTube giới thiệu LUXEON C 2020, thegioiic.com, banlinhkien.com; hai trang cuối đã mở: trang bán LED 1W, 3W rời). Bài blog: 2/8 (enavietnam.vn so sánh bốn hãng chip, haledco.com liệt kê chip 1W, 3W, 5W, COB, RGB kèm giá). Hướng hợp lý: bài blog kiến thức kết hợp hướng dẫn chọn, giới hạn ở đèn nhà xưởng. Chip rời cho linh kiện điện tử nằm ngoài phạm vi website, không làm trang danh mục. `danh_muc.py tim "chip led luxeon"` và "chip led": KHÔNG KHỚP, website không có danh mục chip nên không chuyển Agent Danh mục.
 
 Hai bài blog top:
 - haledco.com (2.765 từ, 28/07/2026): Luxeon thuộc Lumileds, trụ sở San Jose; chia theo chip 1W, 3W, 5W, mid-power, high-power, COB, RGB, thanh LED; kèm giá chip rời (1.700-9.000 đồng/chip 1W). Điểm yếu: thông số chip 1W/3W lẫn nhiều giá trị không nguồn (30-80 lm/W), giá chip rời, không nói dòng nào dùng cho đèn nhà xưởng.
-- enavietnam.vn (chỉ đọc đoạn trích): "Luxeon của Philips, CRI 80-85"; bảng so sánh bốn hãng. Điểm yếu suy từ đoạn trích: cho Luxeon là của Philips (đã lỗi thời).
+- enavietnam.vn (960 từ, đã đọc toàn văn, đăng 2018): so sánh Nichia, Cree, Luxeon, Bridgelux, Epistar chỉ bằng CRI và nhận xét chung; "Luxeon là dòng sản phẩm của Philips, CRI 80-85" (lỗi thời), không có dòng chip, không số lm/W, không nói nhà xưởng.
 Điểm yếu chung: không có dòng chip Luxeon dành cho highbay theo datasheet hiện hành, không giải thích chip khác bộ đèn, không có cách kiểm chip thật, không nhắc chủ sở hữu hiện nay của Lumileds.
 
 ## 3. Gộp hay tách

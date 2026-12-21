@@ -4,7 +4,7 @@
 
 **2. Phân tích bài đang xếp hạng:**
 - Ý bắt buộc: Luxeon là thương hiệu chip của Lumileds; các dòng chip (SMD mid-power, high-power, COB); ưu và nhược điểm; ứng dụng chiếu sáng công nghiệp, đường phố; so sánh với Cree, Bridgelux, Epistar.
-- Góc khác biệt: (1) chip Luxeon dành cho highbay theo datasheet hiện hành (3030 HE Plus, 5050 HE Plus, HR30), tách khỏi dòng không dành cho nhà xưởng (1W, 3W rời, UV, IR, thủy sinh) mà bài top trộn chung; (2) dòng HE Plus có lớp phủ chống lưu huỳnh: góc xưởng cao su, hóa chất, phân bón, bài top không nhắc; (3) ví dụ tính từ lm/W của chip đến lm/W của bộ đèn, kèm lý do; (4) cách kiểm chip Luxeon thật (hồ sơ cần xin, cách đọc mã đặt hàng), và đính chính "Luxeon của Philips" đã lỗi thời.
+- Góc khác biệt: (1) chip Luxeon dành cho highbay theo datasheet hiện hành (5050 HE Plus, HL2X, HL4X, 3030 HE Plus), tách khỏi dòng không dành cho nhà xưởng (1W, 3W rời, UV, IR, thủy sinh) mà bài top trộn chung; (2) dòng HE Plus có lớp phủ chống lưu huỳnh: góc xưởng cao su, hóa chất, phân bón, bài top không nhắc; (3) ví dụ tính từ lm/W của chip đến lm/W của bộ đèn, kèm lý do; (4) cách kiểm chip Luxeon thật (hồ sơ cần xin, cách đọc mã đặt hàng), và đính chính "Luxeon của Philips" đã lỗi thời.
 - Giới hạn: 6/8 kết quả đầu là trang bán chip rời; 2 bài blog nội dung chung, bài ngoài (enavietnam.vn) chỉ đọc được đoạn trích.
 
 **3. Từ khóa phụ** (chọn theo gợi ý SERP và tìm kiếm liên quan, chưa có lượng tìm kiếm):
@@ -22,11 +22,11 @@
     - Apollo nắm đa số, Philips giữ phần nhỏ; thương vụ bán cho San'an Optoelectronics (nghe nói đổ vỡ tháng 04/2026, cần đối chiếu nguồn hãng hoặc thông cáo trước khi viết). Hệ quả cho người mua: hỏi hồ sơ chip theo pháp nhân hiện hành. Không quét được nguồn thì bỏ H3 này.
 - H2: Các dòng chip LED Luxeon dùng cho đèn nhà xưởng
   - H3: Chip Luxeon 5050 HE Plus công suất lớn cho highbay
-    - Datasheet DS415 (2026): dòng tối đa 1.200 mA, nhiệt độ mối nối 125 độ C, ứng dụng highbay, lowbay, đèn đường, pha; bảng lm/W, nhiệt trở, CRI theo flux bin tối thiểu (quét lại từ datasheet). Hợp đèn ghép ít mắt.
+    - Datasheet DS415 (2026): dòng tối đa 1.200 mA, nhiệt độ mối nối 125 độ C, ứng dụng highbay, lowbay, đèn đường, pha; bảng lm/W, nhiệt trở, CRI theo flux bin tối thiểu (quét lại từ datasheet PDF; hiện chỉ có số dòng, nhiệt độ từ bản tóm tắt nhà phân phối). Hợp đèn ghép ít mắt.
   - H3: Chip Luxeon 3030 HE và HE Plus công suất trung bình ghép nhiều mắt
-    - Datasheet DS267 (07/2026): lớp phủ chống lưu huỳnh của HE Plus, nhiệt độ vỏ -40 đến 105 độ C, bin 3 SDCM (2 SDCM theo bộ kitting), thử ở 65 mA và 25 độ C; nằm trong catalog highbay, lowbay của Lumileds. Khi nào chọn mid-power nhiều mắt (ánh sáng đều, ít chói), khi nào chọn chip lớn.
-  - H3: Chip Luxeon HR30 và COB cho đèn highbay
-    - HR30 (DS217) ghi highbay, lowbay; COB: CoB Core Range, chỉ viết nếu quét được thông số hiện hành.
+    - Datasheet DS267 (07/2026): lớp phủ chống lưu huỳnh của HE Plus, nhiệt độ vỏ -40 đến 105 độ C, bin 3 SDCM (2 SDCM theo bộ kitting), thử ở 65 mA và 25 độ C; trang Lumileds: HE Plus 162-221 lm/W, CRI tối thiểu 70/80/90, 2200-6500K (đã đối chiếu 21/12/2026); trang Lumileds ghi dùng trong nhà và ngoài trời (không nêu riêng highbay); ở bước viết đối chiếu lại dòng tối đa và nhiệt độ mối nối, chưa thấy trên trang sản phẩm. Khi nào chọn mid-power nhiều mắt (ánh sáng đều, ít chói), khi nào chọn chip lớn.
+  - H3: Chip Luxeon HL2X và HL4X công suất lớn cho đèn highbay
+    - Trang Lumileds: HL2X ứng dụng outdoor và industrial, đèn đường, highbay; HL4X thêm sân vận động (HL4Z là bản không vòm). Quét thêm lm/W, Vf, dòng, nhiệt trở từ trang sản phẩm hoặc datasheet; ý nào không quét được thì bỏ. COB Luxeon chưa xác minh được trên trang hãng: không viết.
   - H3: Dòng Luxeon không dành cho đèn nhà xưởng
     - Một đoạn ngắn: chip 1W, 3W, 5W đế nhôm (đèn pin, DIY), UV, IR, RGB, thủy sinh; vì sao không dùng cho highbay. Trả lời ngắn "Luxeon 1W, 3W có dùng được cho đèn xưởng không".
   - H3: Bảng ước tính số mắt chip theo công suất đèn
@@ -60,8 +60,8 @@
     - Thay chip cần đúng mã, dòng chạy, mạch nhôm và hàn lại; khuyến nghị gửi hãng bảo hành.
 
 **5. Dữ liệu cần dùng:**
-- Datasheet Lumileds: DS415 LUXEON 5050 HE Plus (2026), DS267 LUXEON 3030 HE/HE Plus (07/2026), DS217 LUXEON HR30, catalog high bay low bay (otmm.lumileds.com, lumileds.com). **Chưa đọc trực tiếp trong phiên này** (proxy chặn lumileds.com); số trên chỉ lấy từ kết quả tìm kiếm, cần quét lại đủ flux, Vf, nhiệt trở, CRI trước khi viết; không quét được thì bỏ.
-- Tình trạng sở hữu Lumileds (Apollo 80,1%, Philips 19,9% từ 2017; thương vụ San'an 239 triệu USD đổ vỡ tháng 04/2026): từ kết quả tìm kiếm, chưa đối chiếu nguồn gốc; cần thông cáo hoặc trang hãng.
+- Trang sản phẩm Lumileds (lumileds.com/products/mid-power-leds/luxeon-3030-he-plus/, high-power-leds/luxeon-hl2x/, luxeon-hl4x/, luxeon5050/): **đã mở được qua WebFetch 21/12/2026** (lm/W, CRI, CCT, ứng dụng). Datasheet PDF DS415 (5050 HE Plus) và DS267 (3030): chưa mở được; dòng tối đa 1.200 mA, nhiệt độ mối nối 125 độ C, vỏ -40 đến 105 độ C chỉ từ bản tóm tắt nhà phân phối, phải quét lại, không quét được thì bỏ. Tên HR30 bỏ (không có trên trang hãng).
+- Tình trạng sở hữu Lumileds (Apollo 80,1%, Philips 19,9% từ 2017; thương vụ San'an đổ vỡ 04/2026): từ kết quả tìm kiếm; trang about Lumileds (bản quyền Lumileds Holding B.V., tiêu đề 18/08/2026 về cơ cấu vốn) không xác nhận. Cần thông cáo hãng, không có thì bỏ H3 và chỉ viết "Luxeon thuộc Lumileds, tách khỏi Philips" nếu nguồn hãng nói.
 - Trang sản phẩm HLB: BUFO4-100 (https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/bufo4-100/, 13.000 lm, 100W, 130 lm/W, danh sách hãng chip); chính sách bảo hành lấy ở Knowledge 1.1.
 - Thông số chip hãng khác (Cree, Samsung, Nichia, Bridgelux, Epistar): lấy từ bài đã có trên website; chỉ đưa số quét được.
 - Giá chip rời: không đưa.
@@ -72,7 +72,7 @@
 3. Bài cũ ghi "Denlednhaxuongcaocap.com, HaLEDco là đơn vị cung cấp chip Luxeon chính hãng, đầy đủ chứng từ" và nhắc haledco: bài mới bỏ, không nói HLB bán chip rời. Đồng ý không?
 4. Đồng ý không nêu giá chip rời trong bài mới?
 5. Tin Lumileds (thương vụ San'an đổ vỡ 04/2026) đưa vào H3 "tình trạng tại ngày viết" nếu đối chiếu được nguồn hãng. Đồng ý, hay bỏ vì dễ cũ?
-6. Phiên này không mở được lumileds.com: duyệt outline xong, phiên viết cần mạng cho phép lumileds.com và otmm.lumileds.com để quét datasheet. Nếu không, bài chỉ giữ ý không cần số liệu hãng.
+6. Trang sản phẩm lumileds.com mở được nhưng PDF datasheet (otmm.lumileds.com) chưa mở được: phiên viết thử lại; không quét được thì bỏ dòng tối đa, nhiệt độ mối nối, nhiệt trở khỏi bài.
 
 **7. Gợi ý link:**
 - **Link nội bộ trong bài mới (5):**
@@ -94,13 +94,13 @@
 | Media ID | Link xem | Ảnh cho thấy (theo alt) | Quyết định |
 |---|---|---|---|
 | 2064 | https://denlednhaxuongcaocap.com/?attachment_id=2064 | Chip Luxeon, alt ghi "của hãng Philips" | Bỏ: alt sai (Luxeon thuộc Lumileds); xem ảnh, nếu thấy rõ chữ Luxeon thì dùng ở H2 1 với alt mới |
-| 2065 | https://denlednhaxuongcaocap.com/?attachment_id=2065 | Chip COB Luxeon | Dùng ở H3 "Chip Luxeon HR30 và COB" nếu ảnh cho thấy COB; chú thích không nêu mã |
+| 2065 | https://denlednhaxuongcaocap.com/?attachment_id=2065 | Chip COB Luxeon | Xem ảnh; COB Luxeon chưa xác minh trên trang hãng nên bỏ, trừ khi ảnh là HL2X hoặc HL4X thì dùng ở H3 HL2X và HL4X |
 | 2066 | https://denlednhaxuongcaocap.com/?attachment_id=2066 | Chip MultiColor 2,5W cho đèn LED dây | Bỏ: ngoài phạm vi |
 | 2067 | https://denlednhaxuongcaocap.com/?attachment_id=2067 | Chip Luxeon 3030 2D | Dùng ở H3 "Chip Luxeon 3030 HE và HE Plus" nếu xem ảnh khớp; chú thích ghi 3030 2D, không ghi HE Plus |
 | 2069 | https://denlednhaxuongcaocap.com/?attachment_id=2069 | Chip Z, Z ES | Bỏ: dòng không dành cho nhà xưởng |
 | 2070 | https://denlednhaxuongcaocap.com/?attachment_id=2070 | Ảnh minh họa tiết kiệm tiền điện | Bỏ: ảnh trang trí |
 | 2071 | https://denlednhaxuongcaocap.com/?attachment_id=2071 | LED flash điện thoại | Bỏ: ngoài phạm vi |
-| 2072 | https://denlednhaxuongcaocap.com/?attachment_id=2072 | Chip COB Luxeon | Dùng nếu 2065 không dùng được, cùng H3 HR30 và COB |
+| 2072 | https://denlednhaxuongcaocap.com/?attachment_id=2072 | Chip COB Luxeon | Bỏ: COB không còn trong outline |
 | 2073 | https://denlednhaxuongcaocap.com/?attachment_id=2073 | Chip ma trận cho đèn nhà xưởng | Xem ảnh; dùng ở H3 "Từ lm/W của chip đến lm/W của bộ đèn" nếu là mạch đèn nhiều mắt, chú thích trung tính |
 | 2074 | https://denlednhaxuongcaocap.com/?attachment_id=2074 | Ảnh "Chọn mua từ DenLEDnhaxuongcaocap.com" | Bỏ: quảng cáo chip rời, không còn đúng nội dung bài |
 - **Chỗ ảnh mới:**
