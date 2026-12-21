@@ -1,0 +1,243 @@
+URL: https://meanwellvn.vn/nguon-to-ong-mean-well-lrs-series/
+Lưu: 2026-12-21
+
+1200 W
+48 VDC
+25 A
+Nguồn Meanwell LRS-1200-48 (1200W 48V 25A)
+1198.8 W
+36 VDC
+33.3 A
+Nguồn Tổ Ong Mean Well LRS-1200-36
+1200 W
+24 VDC
+50 A
+Nguồn MeanWell LRS-1200-24 (1200W 24V 50A)
+1104 W
+12 VDC
+92 A
+Nguồn Tổ Ong Mean Well LRS-1200-12
+599.4 W
+27 VDC
+22.2 A
+Nguồn Mean Well LRS-600-27 (599.4W 27V 22.2A)
+375 W
+5 VDC
+75 A
+Nguồn MeanWell LRS-450-5 (375W 5V 75A)
+597.6 W
+36 VDC
+16.6 A
+Nguồn MeanWell LRS-600-36 (597.6W 36V 16.6A)
+600 W
+15 VDC
+40 A
+Nguồn Mean Well LRS-600-15 (600W 15V 40A)
+450 W
+36 VDC
+12.5 A
+Nguồn Mean Well LRS-450-36 (450W 36V 12.5A)
+450 W
+15 VDC
+30 A
+Nguồn Mean Well LRS-450-15 (450W 15V 30A)
+500 W
+5 VDC
+100 A
+Nguồn Mean Well LRS-600-5 (500W 5V 100A)
+600 W
+48 VDC
+12.5 A
+Nguồn Mean Well LRS-600-48 (600W 48V 12.5A)
+600 W
+24 VDC
+25 A
+Nguồn MeanWell LRS-600-24 (600W 24V 25A)
+600 W
+12 VDC
+50 A
+Nguồn MeanWell LRS-600-12 (600W 12V 50A)
+451.2 W
+48 VDC
+9.4 A
+Nguồn Mean Well LRS-450-48 (451.2W 48V 9.4A)
+451.2 W
+24 VDC
+18.8 A
+Nguồn MeanWell LRS-450-24 (451.2W 24V 18.8A)
+450 W
+12 VDC
+37.5 A
+Nguồn MeanWell LRS-450-12 (450W 12V 37.5A)
+52.8 W
+48 VDC
+1.1 A
+Nguồn MeanWell LRS-50-48 (52.8W 48V 1.1A)
+52.2 W
+36 VDC
+1.45 A
+Nguồn Mean Well LRS-50-36 (52.2W 36V 1.45A)
+52.8 W
+24 VDC
+2.2 A
+Nguồn MeanWell LRS-50-24 (52.8W 24V 2.2A)
+51 W
+15 VDC
+3.4 A
+Nguồn Mean Well LRS-50-15 (51W 15V 3.4A)
+50.4 W
+12 VDC
+4.2 A
+Nguồn MeanWell LRS-50-12 (50.4W 12V 4.2A)
+50 W
+5 VDC
+10 A
+Nguồn Mean Well LRS-50-5 (50W 5V 10A)
+33 W
+3.3 VDC
+10 A
+Nguồn MeanWell LRS-50-3.3 (33W 3.3V 10A)
+150 W
+15 VDC
+10 A
+Nguồn Mean Well LRS-150F-15 (150W 15V 10A)
+158.4 W
+48 VDC
+3.3 A
+Nguồn Mean Well LRS-150F-48 (158.4W 48V 3.3A)
+154.8 W
+36 VDC
+4.3 A
+Nguồn Mean Well LRS-150F-36 (154.8W 36V 4.3A)
+156 W
+24 VDC
+6.5 A
+Nguồn Mean Well LRS-150F-24 (156W 24V 6.5A)
+150 W
+12 VDC
+12.5 A
+Nguồn Mean Well LRS-150F-12 (150W 12V 12.5A)
+110 W
+5 VDC
+22 A
+Nguồn MeanWell LRS-150F-5 (110W 5V 22A)
+158.4 W
+48 VDC
+3.3 A
+Nguồn MeanWell LRS-150-48 (158.4W 48V 3.3A)
+154.8 W
+36 VDC
+4.3 A
+Nguồn Mean Well LRS-150-36 (154.8W 36V 4.3A)
+156 W
+24 VDC
+6.5 A
+Nguồn MeanWell LRS-150-24 (156W 24V 6.5A)
+150 W
+15 VDC
+10 A
+Nguồn Tổ Ong Mean Well LRS-150-15 (150W 15V 10A)
+150 W
+12 VDC
+12.5 A
+Nguồn MeanWell LRS-150-12 (150W 12V 12.5A)
+38.4 W
+48 VDC
+0.8 A
+Nguồn Mean Well LRS-35-48 (38.4W 48V 0.8A)
+36 W
+36 VDC
+1 A
+Nguồn Mean Well LRS-35-36 (36W 36V 1A)
+36 W
+24 VDC
+1.5 A
+Nguồn MeanWell LRS-35-24 (36W 24V 1.5A)
+36 W
+15 VDC
+2.4 A
+Nguồn Mean Well LRS-35-15 (36W 15V 2.4A)
+36 W
+12 VDC
+3 A
+Nguồn MeanWell LRS-35-12 (36W 12V 3A)
+35 W
+5 VDC
+7 A
+Nguồn Mean Well LRS-35-5 (35W 5V 7A)
+110.4 W
+48 VDC
+2.3 A
+Nguồn Mean Well LRS-100-48 (110.4W 48V 2.3A)
+100.8 W
+36 VDC
+2.8 A
+Nguồn Mean Well LRS-100-36 (100.8W 36V 2.8A)
+108 W
+24 VDC
+4.5 A
+Nguồn MeanWell LRS-100-24 (108W 24V 4.5A)
+105 W
+15 VDC
+7 A
+Nguồn Mean Well LRS-100-15 (105W 15V 7A)
+102 W
+12 VDC
+8.5 A
+Nguồn MeanWell LRS-100-12 (102W 12V 8.5A)
+90 W
+5 VDC
+18 A
+Nguồn Mean Well LRS-100-5 (90W 5V 18A)
+66 W
+3.3 VDC
+20 A
+Nguồn Mean Well LRS-100-3.3 (66W 3.3V 20A)
+252 W
+4.2 VDC
+60 A
+Nguồn Mean Well LRS-350-4.2 (252W 4.2V 60A)
+198 W
+3.3 VDC
+60 A
+Nguồn Mean Well LRS-350-3.3 (198W 3.3V 60A)
+168 W
+4.2 VDC
+40 A
+Nguồn Mean Well LRS-200-4.2 (168W 4.2V 40A)
+132 W
+3.3 VDC
+40 A
+Nguồn Mean Well LRS-200-3.3 (132W 3.3V 40A)
+75 W
+15 VDC
+5 A
+Nguồn Mean Well LRS-75-15 (75W 15V 5A)
+212.4 W
+36 VDC
+5.9 A
+Nguồn Mean Well LRS-200-36 (212.4W 36V 5.9A)
+211.2 W
+48 VDC
+4.4 A
+Nguồn MeanWell LRS-200-48 (211.2W 48V 4.4A)
+211.2 W
+24 VDC
+8.8 A
+Nguồn MeanWell LRS-200-24 (211.2W 24V 8.8A)
+210 W
+15 VDC
+14 A
+Nguồn Mean Well LRS-200-15 (210W 15V 14A)
+204 W
+12 VDC
+17 A
+Nguồn Mean Well LRS-200-12 (204W 12V 17A)
+200 W
+5 VDC
+40 A
+Nguồn Mean Well LRS-200-5 (200W 5V 40A)
+76.8 W
+48 VDC
+1.6 A
+Nguồn Mean Well LRS-75-48 (76.8W 48V 1.6A)
