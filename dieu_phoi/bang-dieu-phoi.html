@@ -554,6 +554,8 @@ function nhanHtml(r) {
   if (r.goi_agent_kq === "dinh_ky") return `<div class="stt"><span class="l1 warn">${goi} Không gọi được Agent.</span><span class="l2">${r.goi_agent_loi ? esc(r.goi_agent_loi) + " " : ""}Việc đã lưu trên bảng. Bấm Gọi lại Agent để thử lại.</span></div>`;
   if (treNhan(r) && r.goi_agent_kq === "may") return `<div class="stt"><span class="l1 warn">${goi} Máy chưa nhận việc sau hơn 45 phút.</span><span class="l2">${mayHuongDan()} Không ngồi máy thì đổi Nơi chạy sang Cloud ở đầu trang.</span></div>`;
   if (treNhan(r)) return `<div class="stt"><span class="l1 warn">${goi} Agent chưa xác nhận nhận việc sau hơn 10 phút.</span><span class="l2">Bấm Gọi lại Agent.</span></div>`;
+  if (r.goi_agent_kq === "may" && !mayKhoa && mayCuoi && ms(mayCuoi.ket_thuc) > ms(goiLuc(r)))
+    return `<div class="stt"><span class="l1 warn">${goi} Lượt máy chạy xong lúc ${ngayGio(mayCuoi.ket_thuc)} nhưng chưa nhận việc này.</span><span class="l2">Bấm Mở nhật ký ở đầu trang để xem lý do, rồi bấm Gọi lại Agent.</span></div>`;
   if (r.goi_agent_kq === "may") return `<div class="stt"><span class="l1">${goi} Chờ máy nhận việc.</span><span class="l2">${mayHuongDan()}</span></div>`;
   const cho = r.goi_agent_kq === "ngay" || r.goi_agent_kq === "chua_ro" ? "Agent đã được gọi, sẽ xác nhận nhận việc trong vài phút. Đừng bấm gọi lại trước 10 phút để không mở trùng lượt." : "Đang gọi Agent.";
   return `<div class="stt"><span class="l1">${goi} Chờ Agent xác nhận.</span><span class="l2">${cho}</span></div>`;
@@ -1194,6 +1196,7 @@ async function mayKiem() {
   if (mayDangKiem) return;
   if (desktop && desktop.permissions && mayQuyen !== "granted") { try { mayQuyen = await desktop.permissions.state("full-access"); } catch (e) {} }
   if (!mayTuChay()) { renderMay(); return; }
+  batCauNoi();
   mayDangKiem = true;
   try {
     const tt = await mayLenh("trang-thai"); mayKhoa = tt.dang_chay; mayCuoi = tt.luot_cuoi; mayLoi = "";
@@ -1213,6 +1216,7 @@ async function mayKiem() {
   } catch (e) { mayLoi = "Không chạy được tools/chay_ngam.py trong " + (mayDir || MAY_DIR_MAC_DINH) + ": " + String((e && e.message) || e).slice(0, 200); }
   mayDangKiem = false;
   renderMay();
+  render();
 }
 function renderMay() {
   const el = $("#mayBox"); if (!el) return;
@@ -1273,6 +1277,82 @@ async function khoiDongMay(d) {
   if (desktop.permissions) { try { mayQuyen = await desktop.permissions.state("full-access"); } catch (e) {} }
   renderMay();
   if (desktop.childProcess) { setInterval(mayKiem, 60e3); mayKiem(); }
+}
+
+// Cầu nối cho lượt chạy ngầm (người dùng chốt 21/12/2026): phiên `claude -p` của tools/chay_ngam.py không có ArtifactData,
+// nên ứng dụng bảng chép dữ liệu ra .chay_ngam/bang/<collection>.json và ghi giúp các lệnh Agent để ở .chay_ngam/hop_thu/
+// (Agent dùng `python tools/bang.py`). Chỉ chạy khi ứng dụng có quyền chạy lệnh trên máy.
+const CAU_NOI_COLL = ["tu_khoa", "cau_hinh", "anh", "yeu_cau", "bai_viet", "da_xoa", "cham_bai", "audit_xu_ly"];
+let cauNoiBat = false, cauNoiDangDoc = false;
+const guong = {}, guongHen = {};
+async function cauNoiDir(con) { return (await mayThuMuc()).replace(/[\\/]+$/, "") + "/.chay_ngam/" + con; }
+async function ghiGuong(coll) {
+  try {
+    const dir = await cauNoiDir("bang");
+    await desktop.fs.mkdir(dir, { recursive: true });
+    await desktop.fs.writeFile(dir + "/" + coll + ".json.tmp", JSON.stringify(guong[coll] || {}), "utf8");
+    await desktop.fs.rename(dir + "/" + coll + ".json.tmp", dir + "/" + coll + ".json");
+    await ghiSong();
+  } catch (e) { mayLoi = "Không chép được dữ liệu bảng ra máy: " + String((e && e.message) || e).slice(0, 150); renderMay(); }
+}
+async function ghiSong() {
+  try { const dir = await cauNoiDir("bang"); await desktop.fs.mkdir(dir, { recursive: true }); await desktop.fs.writeFile(dir + "/_song.json", JSON.stringify({ luc: now() }), "utf8"); } catch (e) {}
+}
+function batCauNoi() {
+  if (cauNoiBat || !db || !mayTuChay()) return;
+  cauNoiBat = true;
+  for (const c of CAU_NOI_COLL) {
+    db.collection(c).onSnapshot(q => {
+      const m = {}; q.docs.forEach(d => { m[d.id] = d.data(); }); guong[c] = m;
+      clearTimeout(guongHen[c]); guongHen[c] = setTimeout(() => ghiGuong(c), 800);
+    }, () => {});
+  }
+  setInterval(ghiSong, 30e3);
+  setInterval(docHopThu, 3000);
+}
+async function docHopThu() {
+  if (cauNoiDangDoc) return;
+  cauNoiDangDoc = true;
+  try {
+    const dir = await cauNoiDir("hop_thu");
+    if (!(await desktop.fs.exists(dir))) return;
+    const ds = (await desktop.fs.readdir(dir)).filter(e => e.isFile && e.name.endsWith(".json")).map(e => e.name).sort();
+    if (!ds.length) return;
+    await desktop.fs.mkdir(dir + "/ket_qua", { recursive: true });
+    for (const ten of ds) {
+      let kq;
+      try {
+        const l = JSON.parse(await desktop.fs.readFile(dir + "/" + ten, "utf8"));
+        if (readOnly) throw new Error("Tài khoản đang mở ứng dụng chỉ có quyền xem bảng");
+        if (l.op === "tai_anh" || l.op === "xoa_anh") {
+          const as = await claude.use("assets");
+          if (!as) throw new Error("Ứng dụng không có quyền tải ảnh lên bảng (cần quyền sửa bảng)");
+          if (l.op === "xoa_anh") { const r = await as.delete(l.asset_id); kq = { ok: true, op: l.op, deleted: r.deleted }; }
+          else {
+            const b64 = await desktop.fs.readFile((await mayThuMuc()).replace(/[\\/]+$/, "") + "/" + l.file, "base64");
+            const bin = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+            const r = await as.upload(new Blob([bin], { type: l.type || "image/jpeg" }));
+            kq = { ok: true, op: l.op, file: l.file, url: r.url, asset_id: r.id };
+          }
+        }
+        if (!kq && !/^[a-z_]+\/[^/]+$/.test(l.duong || "")) throw new Error("Đường dẫn sai: " + l.duong);
+        const ref = kq ? null : db.doc(l.duong);
+        if (!kq && l.neu_cap_nhat) {
+          const cur = await ref.get(), cu = ((cur.data && cur.data()) || {}).cap_nhat || null;
+          if (cu !== l.neu_cap_nhat) { kq = { ok: false, xung_dot: true, cap_nhat_hien_tai: cu, loi: "Tài liệu đã đổi từ lúc đọc (cap_nhat khác). Đọc lại rồi ghi." }; }
+        }
+        if (!kq) {
+          if (l.op === "set") await ref.set(l.data);
+          else if (l.op === "update") await ref.update(l.data);
+          else if (l.op === "delete") await ref.delete();
+          else throw new Error("Lệnh không hỗ trợ: " + l.op);
+          kq = { ok: true, op: l.op, duong: l.duong, luc: now() };
+        }
+      } catch (e) { kq = { ok: false, loi: String((e && (e.code ? e.code + ": " + e.message : e.message)) || e).slice(0, 300) }; }
+      await desktop.fs.writeFile(dir + "/ket_qua/" + ten, JSON.stringify(kq), "utf8");
+      await desktop.fs.rm(dir + "/" + ten, { force: true });
+    }
+  } catch (e) {} finally { cauNoiDangDoc = false; }
 }
 
 // Máy còn sống (người dùng chốt 16/12/2026): ứng dụng bảng trên máy (chạy được chay_ngam.py) ghi cau_hinh/chung.may_song_luc mỗi phút.

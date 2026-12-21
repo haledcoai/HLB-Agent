@@ -22,7 +22,7 @@ Việc của trưởng phòng. Agent viết đặt `[ẢNH]` theo Knowledge 9.5,
 
 ## Trang duyệt ảnh
 
-Người dùng duyệt ảnh ở tab **Kiểm duyệt hình ảnh** của **Bảng điều phối HLB**: https://claude.ai/artifact/57apPM1U3HKFqe2PVvFsXM. Dữ liệu đọc ghi bằng công cụ `ArtifactData` với URL trên:
+Người dùng duyệt ảnh ở tab **Kiểm duyệt hình ảnh** của **Bảng điều phối HLB**: https://claude.ai/artifact/57apPM1U3HKFqe2PVvFsXM. Dữ liệu đọc ghi bằng công cụ `ArtifactData` với URL trên (lượt chạy ngầm trên máy dùng `python tools/bang.py`, kể cả tải ảnh bằng `tai-anh`, xem `DIEU_PHOI.md` mục 2):
 - Collection `anh`, mã tài liệu `<tên bài>--<tên file>` (ví dụ `Bai_cach-chon-den-led-nha-xuong--cap-bao-ve-ip-den-nha-xuong.jpg`). Trường: `bai`, `tieu_de_bai`, `ten`, `thu_tu`, `muc`, `alt`, `nguon`, `url`, `asset_id`, `rong`, `cao`, `vong`, `trang_thai` (`cho_duyet` | `duyet` | `lam_lai` | `loai_bo`), `ghi_chu` (của người dùng), `ghi_chu_agent`, `cap_nhat`.
 - Collection `yeu_cau`: ảnh người dùng xin thêm. Trường: `bai`, `noi_dung` (tên file hoặc mô tả), `ghi_chu`, `trang_thai` (`moi` | `da_xu_ly`), `phan_hoi`, `tao_luc`.
 
