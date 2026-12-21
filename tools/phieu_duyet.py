@@ -173,9 +173,14 @@ def da_kiem_co_hoc(article):
         return "bài đã sửa sau lần chạy tools/kiem_tra_bai.py gần nhất"
     if d.get("loi", 1):
         return "tools/kiem_tra_bai.py còn %s LỖI trên bản này" % d.get("loi")
-    if (datetime.datetime.now() - luc).total_seconds() > HAN_DA_KIEM:
+    if qua_han_da_kiem(luc):
         return "lần chạy tools/kiem_tra_bai.py gần nhất đã quá 2 giờ"
     return None
+
+
+def qua_han_da_kiem(luc):
+    """So voi gio hien tai cung kieu (co hoac khong mui gio), tranh TypeError khi tron hai kieu."""
+    return (datetime.datetime.now(luc.tzinfo) - luc).total_seconds() > HAN_DA_KIEM
 
 
 def ghi(args):
@@ -208,7 +213,8 @@ def ghi(args):
     with open(phieu_path(args.article), "w", encoding="utf-8", newline="\n") as f:
         json.dump(phieu, f, ensure_ascii=False, indent=2)
     them_nhat_ky(dict(phieu, loai="cham", thang_cham=thang_cua(args.article), tieu_chi=tieu_chi, van_de=van_de))
-    luu_dang_cham({})  # cham xong, Stop hook duoc nhac lai neu bai bi sua tiep
+    # Khong xoa dau "dang cham" o day: nhieu bai cham song song trong cung phien, xoa het se lam hong luot cham
+    # cua cac bai con lai (loi sua 21/12/2026). Dau cua luot nay duoc bo khi sub agent ket thuc (xong-cham).
     print("Đã ghi phiếu: %s (và một dòng nhật ký)" % phieu_path(args.article))
     print("Kết luận: %s (điểm %d/100, điểm tính ngưỡng %d/100, cần từ %d; lỗi bắt buộc %d; vòng %d)"
           % (phieu["ket_luan"], args.diem, diem_tinh, NGUONG, args.loi_bat_buoc, args.vong))
@@ -517,10 +523,35 @@ def luu_dang_cham(state):
         json.dump(state, f, ensure_ascii=False, indent=2)
 
 
+def _cac_luot(v):
+    """Moi phien giu danh sach thoi diem bat dau cac luot cham dang chay (file cu ghi mot so: doi thanh danh sach)."""
+    return [v] if isinstance(v, (int, float)) else list(v or [])
+
+
 def dang_cham():
     """Co luot cham bat dau chua qua HAN_DANG_CHAM giay khong (o bat ky phien nao)."""
     now = datetime.datetime.now().timestamp()
-    return any(now - t < HAN_DANG_CHAM for t in doc_dang_cham().values())
+    return any(now - t < HAN_DANG_CHAM for v in doc_dang_cham().values() for t in _cac_luot(v))
+
+
+def them_dang_cham(sid):
+    now = datetime.datetime.now().timestamp()
+    state = doc_dang_cham()
+    state[sid] = [t for t in _cac_luot(state.get(sid)) if now - t < HAN_DANG_CHAM] + [now]
+    luu_dang_cham(state)
+
+
+def bot_dang_cham(sid):
+    """Mot luot cham trong phien ket thuc: bo mot dau (cu nhat), giu dau cua cac luot cham song song con lai."""
+    state = doc_dang_cham()
+    if sid not in state:
+        return
+    luot = sorted(_cac_luot(state[sid]))[1:]
+    if luot:
+        state[sid] = luot
+    else:
+        del state[sid]
+    luu_dang_cham(state)
 
 
 def la_luot_cham(tool_input):
@@ -536,18 +567,14 @@ def bat_dau_cham(_args):
     data = doc_stdin()
     if not la_luot_cham(data.get("tool_input") or {}):
         return
-    state = doc_dang_cham()
-    state[data.get("session_id") or "khong-ro"] = datetime.datetime.now().timestamp()
-    luu_dang_cham(state)
+    them_dang_cham(data.get("session_id") or "khong-ro")
 
 
 def xong_cham(_args):
     data = doc_stdin()
     if data.get("agent_type") not in (None, AGENT_DU_PHONG) + AGENTS_DANH_GIA:
         return  # sub agent khac (vi du tao-anh) ket thuc, luot cham van dang chay
-    state = doc_dang_cham()
-    if state.pop(data.get("session_id") or "khong-ro", None) is not None:
-        luu_dang_cham(state)
+    bot_dang_cham(data.get("session_id") or "khong-ro")
 
 
 # ---------- Nhac cham lai sau khi sua bai (PostToolUse + Stop) ----------

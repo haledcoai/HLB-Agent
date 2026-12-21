@@ -45,6 +45,7 @@ def file_moi_nhat():
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")  # in tieng Viet khi output di qua pipe (Git Bash, agent), khong crash cp1252
     ap = argparse.ArgumentParser()
     ap.add_argument("tu_khoa")
     ap.add_argument("--cot", help="các cột cần in, cách nhau bằng dấu phẩy")

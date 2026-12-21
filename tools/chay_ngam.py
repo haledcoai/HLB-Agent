@@ -122,7 +122,14 @@ def chay(args):
         return
     luc = gio_vn()
     file_nk = NHAT_KY / (luc[:19].replace(":", "-") + ".log")
-    KHOA.write_text(json.dumps({"pid": os.getpid(), "luc": luc, "nhat_ky": file_nk.relative_to(ROOT).as_posix()}), encoding="utf-8")
+    # Tao file khoa nguyen tu (O_EXCL): hai luot goi sat nhau thi chi mot luot tao duoc, luot kia bo qua
+    try:
+        fd = os.open(KHOA, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    except FileExistsError:
+        print("Đang có lượt chạy, bỏ qua.")
+        return
+    with os.fdopen(fd, "w", encoding="utf-8") as f:
+        f.write(json.dumps({"pid": os.getpid(), "luc": luc, "nhat_ky": file_nk.relative_to(ROOT).as_posix()}))
     ma = None
     try:
         with open(file_nk, "w", encoding="utf-8") as f:

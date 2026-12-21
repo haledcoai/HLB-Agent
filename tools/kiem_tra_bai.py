@@ -757,9 +757,10 @@ def check_san_pham_dm(rep, article, body):
     except (OSError, ValueError):
         rep.error(None, "Chưa có danh sách sản phẩm của danh mục. Chạy python tools/danh_muc.py doc <slug> trước khi viết")
         return
-    ten = " ".join(s["ten"] for s in sp)
+    ten = set(tim_model(" ".join(s["ten"] for s in sp)))
+    ten |= {m.group(1) for m in (re.match(r"(BY\d{3}P)-", c) for c in ten) if m}  # bai ghi tat "BY218P"
     for no, line in body:
-        for code in sorted(set(MODEL.findall(PLACEHOLDER.sub(" ", line)))):
+        for code in sorted(set(tim_model(PLACEHOLDER.sub(" ", line)))):
             if code not in ten:
                 rep.error(no, "Model %s không có trong danh mục này (%s), chỉ nêu sản phẩm đang bán trong danh mục"
                           % (code, os.path.relpath(path, ROOT)))
@@ -940,15 +941,30 @@ def check_placeholders(rep, body, notes):
 
 # ---------- Doi chieu voi file CSV san pham ----------
 
-MODEL = re.compile(r"\b[A-Z]{2,}[A-Z0-9]*-\d+W?\b|\bHB0\dL \d+/\d+W\b")
+# Ma model: chu hoa dau, chu hoa/so, gach, so, "w"/"W" tuy y (B1-100, B11-200w, BUFO1-200w, BY218P-200w, HLEP1-80w);
+# den Rang Dong "HB02L 430/100W"; Philips "BY239P" (CSV ghi "BY239P LED180 PSU GM G2", khong co gach).
+# Truoc 21/12/2026 regex doi 2 chu cai dau va chi nhan "W" hoa nen bo sot 73/113 dong CSV (ca dong B1..B11).
+MODEL = re.compile(r"\b(?:[A-Z][A-Z0-9]*-\d+[Ww]?|HB0\dL \d+/\d+W|BY\d{3}P(?![\w-]))\b")
+
+
+def chuan_model(code):
+    """Ma so sanh: bo chu W cuoi sau gach (CSV ghi lan "B1-200" va "B11-200w", bai co the ghi "B11-200W")."""
+    return re.sub(r"(-\d+)[Ww]$", r"\1", code)
+
+
+def tim_model(text):
+    return [chuan_model(c) for c in MODEL.findall(text)]
 
 
 def load_csv(path):
     models = {}
     with open(path, encoding="utf-8-sig") as f:
         for row in csv.DictReader(f):
-            for code in MODEL.findall(row["name"]):
+            for code in tim_model(row["name"]):
                 models[code] = row
+                m = re.match(r"(BY\d{3}P)-", code)
+                if m:
+                    models.setdefault(m.group(1), row)  # bai ghi tat "BY218P"
     return models
 
 
@@ -988,6 +1004,12 @@ def check_standard(rep, no, code, verified, notes_text):
                      "Tra nguồn chính thức rồi thêm vào danh sách, hoặc để [CẦN KIỂM TRA]" % code)
 
 
+def so_csv(val):
+    """O chi so trong CSV: so thuong -> int; muc "tren X" (">0.95") hoac khoang ("50000-65000") giu chuoi de khop() so."""
+    val = val.strip()
+    return to_int(val) if re.fullmatch(r"[\d.,\s]+", val) else val
+
+
 def nums(pattern, text):
     return [to_int(x) for x in re.findall(pattern, text)]
 
@@ -995,11 +1017,15 @@ def nums(pattern, text):
 def check_against_csv(rep, body, models, csv_name, notes_text=""):
     prices = {to_int(r["price"]) for r in models.values() if r["price"].strip("0 ")}
     verified = load_tieu_chuan()
-    certs_csv = set()
-    for r in models.values():
-        for tok in re.split(r"[,.;\s]+", "%s %s" % (r.get("cert", ""), r.get("ip", ""))):
-            if tok:
-                certs_csv.add(tok.lower())
+    def certs_cua(rows):
+        out = set()
+        for r in rows:
+            for tok in re.split(r"[,.;\s]+", "%s %s" % (r.get("cert", ""), r.get("ip", ""))):
+                if tok:
+                    out.add(tok.lower())
+        return out
+
+    certs_csv = certs_cua(models.values())
     for no, line in body:
         text = PLACEHOLDER.sub(" ", line)
         if re.match(r"^#{1,4} ", line):
@@ -1017,15 +1043,26 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
                 rep.warn(no, "Giá %s không khớp sản phẩm nào trong %s" % (m.group(0), csv_name))
 
         # Chung nhan khong co trong du lieu san pham
+        # Dong co model: so voi chung nhan cua chinh model do (it nhat mot model trong dong co); dong khong co model
+        # (cau chung ve hang): so voi ca CSV. Truoc 21/12/2026 luon so voi ca CSV nen model chi co CE, RoHS
+        # van gan duoc ISO. "ISO 9001" la tieu chuan he thong, de check_standard xu ly.
+        ma = [models[x] for x in dict.fromkeys(tim_model(text)) if x in models]
+        cho_phep = certs_cua(ma) if ma else certs_csv
         for c in CERTS:
-            if re.search(r"(?<![\w-])%s(?![\w-])" % re.escape(c), text) and c.lower() not in certs_csv:
-                ma = [models.get(x) for x in MODEL.findall(text) if models.get(x)]
+            mau = r"(?<![\w-])%s(?![\w-])" % re.escape(c) + (r"(?!\s?\d)" if c == "ISO" else "")
+            if re.search(mau, text) and c.lower() not in cho_phep:
                 if re.search(r"philips|rạng đông|điện quang|signify", text, re.I) and \
                         not any(re.search(r"cao cấp|haledco", r.get("brand", ""), re.I) for r in ma):
                     rep.warn(no, "Chứng nhận \"%s\" của hãng khác: chỉ giữ khi hãng công bố, ghi nguồn ở phần C" % c)
                     continue
-                rep.error(no, "Chứng nhận \"%s\" không có trong %s. Chỉ nêu chứng nhận trang sản phẩm công bố, "
-                              "chưa có nguồn thì để [CẦN KIỂM TRA]" % (c, csv_name))
+                if ma:
+                    rep.error(no, "Chứng nhận \"%s\" không có trong %s cho %s (CSV ghi: %s). Chỉ nêu chứng nhận trang "
+                                  "sản phẩm công bố, chưa có nguồn thì để [CẦN KIỂM TRA]"
+                              % (c, csv_name, ", ".join(x for x in dict.fromkeys(tim_model(text)) if x in models),
+                                 "; ".join(dict.fromkeys(r.get("cert", "") for r in ma))))
+                else:
+                    rep.error(no, "Chứng nhận \"%s\" không có trong %s. Chỉ nêu chứng nhận trang sản phẩm công bố, "
+                                  "chưa có nguồn thì để [CẦN KIỂM TRA]" % (c, csv_name))
         # Ma tieu chuan chua co nguon
         for m in STANDARD.finditer(text):
             check_standard(rep, no, re.sub(r"\s+", " ", m.group(0)), verified, notes_text)
@@ -1034,7 +1071,7 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
                 or re.search(r"\bđã (lắp|cung cấp|thi công|lắp đặt)( đặt)? (cho|tại)\b", text, re.I):
             rep.warn(no, "Nêu dự án, khách hàng cụ thể: chỉ dùng khi người dùng đã cung cấp (Knowledge mục 1)")
 
-        codes = sorted(set(MODEL.findall(text)))
+        codes = sorted(set(tim_model(text)))
         if not codes:
             continue
         known = {}
@@ -1042,7 +1079,8 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
             if code in models:
                 known[code] = models[code]
             else:
-                rep.warn(no, "Model %s không có trong %s, kiểm tra lại tên model" % (code, csv_name))
+                goc = {chuan_model(c): c for c in MODEL.findall(text)}  # bao dung cach viet trong bai (TL3-9W)
+                rep.warn(no, "Model %s không có trong %s, kiểm tra lại tên model" % (goc.get(code, code), csv_name))
         if not known:
             continue
         names = ", ".join(known)
@@ -1074,7 +1112,7 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
                     (rep.error if error else rep.warn)(no, msg)
 
         cmp("quang thông (lm)", nums(r"(\d{1,3}(?:\.\d{3})+|\d{4,})\s*lm\b", text),
-            {to_int(x) for r in known.values() for x in r["lm"].split("/") if x.strip()})  # CSV co the ghi nhieu muc "16500/16500/15750"
+            {so_csv(x) for r in known.values() for x in r["lm"].split("/") if x.strip()})  # CSV co the ghi nhieu muc "16500/16500/15750"
         cmp("PF", [x.replace(",", ".") for x in re.findall(r"PF\D{0,10}(\d[,.]\d+)", text)],
             {r["pf"] for r in known.values()})
         cmp("Ra", re.findall(r"\bRa\D{0,10}(\d{2})\b", text), {r["ra"] for r in known.values()})
@@ -1091,13 +1129,13 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
         # Cong suat, tuoi tho: dong co the nhac den den cu (cao ap 250W, 10.000 gio) nen chi canh bao
         no_codes = MODEL.sub(" ", text)
         cmp("công suất (W)", [int(x) for x in re.findall(r"(?<![\d.,/])(\d{2,3})\s?W\b(?!/)", no_codes)],
-            {to_int(r["w"]) for r in known.values() if r["w"].strip()}, error=False)
+            {so_csv(r["w"]) for r in known.values() if r["w"].strip()}, error=False)
         cmp("tuổi thọ (giờ)", [x for x in nums(r"(\d{1,3}(?:\.\d{3})+|\d{5,})\s*giờ", text) if x >= 10000],
-            {r["life"].strip() if "-" in r["life"] else to_int(r["life"]) for r in known.values() if r["life"].strip()},
+            {so_csv(r["life"]) for r in known.values() if r["life"].strip()},
             error=False)
         eff = [float(x.replace(",", ".")) for x in re.findall(r"(\d{2,3}(?:,\d+)?)\s*lm/W", text)]
-        calc = [to_int(x) / to_int(r["w"]) for r in known.values() if r["w"].strip()
-                for x in r["lm"].split("/") if x.strip()]
+        calc = [so_csv(x) / so_csv(r["w"]) for r in known.values() if isinstance(so_csv(r["w"]), int) and so_csv(r["w"])
+                for x in r["lm"].split("/") if isinstance(so_csv(x), int)]
         if eff and calc and not any(abs(e - c) <= 1 for e in eff for c in calc):
             rep.warn(no, "%s: hiệu suất trong bài %s lm/W, tính từ CSV %s lm/W" % (
                 names, ", ".join("%g" % e for e in eff), ", ".join("%.0f" % c for c in calc)))

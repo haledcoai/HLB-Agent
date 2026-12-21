@@ -213,6 +213,11 @@ def tai(url):
     return trich_van_ban(data.decode(charset, "replace"))
 
 
+def dong_dau(path):
+    with open(path, encoding="utf-8") as f:
+        return f.readline().strip()
+
+
 def luu_serp(args):
     folder = os.path.join(thu_muc_bai(args.bai), "serp")
     os.makedirs(folder, exist_ok=True)
@@ -221,8 +226,10 @@ def luu_serp(args):
     loi = 0
     for url in args.url:
         host = urllib.parse.urlparse(url).netloc.replace("www.", "") or "nguon"
-        da_co = [p for p in glob.glob(os.path.join(folder, "*.txt")) if open(p, encoding="utf-8").readline().strip() == "URL: " + url]
-        path = da_co[0] if da_co else os.path.join(folder, "%02d-%s.txt" % (len(glob.glob(os.path.join(folder, "*.txt"))) + 1, host))
+        da_co = [p for p in glob.glob(os.path.join(folder, "*.txt")) if dong_dau(p) == "URL: " + url]
+        # so thu tu = so lon nhat dang co + 1 (dem so file se de file cu khi giua chung da xoa mot file)
+        so = [int(m.group(1)) for m in (re.match(r"(\d+)-", os.path.basename(p)) for p in glob.glob(os.path.join(folder, "*.txt"))) if m]
+        path = da_co[0] if da_co else os.path.join(folder, "%02d-%s.txt" % (max(so, default=0) + 1, host))
         try:
             if args.tu_file:
                 with open(args.tu_file, encoding="utf-8") as f:
