@@ -36,6 +36,24 @@ def ghi(_args):
         "claude_code_remote": os.environ.get("CLAUDE_CODE_REMOTE"),
     }, ensure_ascii=False, indent=2), encoding="utf-8")
     print("Hook SessionStart da chay (kiem_hook.py): phien nay co nap .claude/settings.json.")
+    bao_lech_quy_tac()
+
+
+def bao_lech_quy_tac():
+    """File cham lam tu ban quy tac cu thi bao ngay dau phien (21/12/2026: lech 13 ngay khong ai thay,
+    agent cham Opus phai doc ca file goc moi lan cham)."""
+    try:
+        sys.path.insert(0, str(ROOT / "tools"))
+        import kiem_tra_bai as k
+        import re
+        for path, dm in ((k.QUY_TAC, False), (k.QUY_TAC_DM, True)):
+            m = re.search(r"^Mã nguồn: (.*)$", Path(path).read_text(encoding="utf-8"), re.M)
+            if not m or m.group(1).strip() != "; ".join(k.ma_nguon(dm)):
+                print("CANH BAO: %s lech ma nguon (file 1, viet_*, Knowledge da doi). Doi chieu thay doi, chep quy tac "
+                      "cham moi vao file nay, roi chay python tools/kiem_tra_bai.py --cap-nhat-quy-tac%s."
+                      % (Path(path).name, " --danh-muc" if dm else ""))
+    except Exception as e:  # hook khong duoc lam hong phien
+        print("kiem_hook: khong kiem duoc ma nguon file cham (%s)" % e)
 
 
 def xem(_args):

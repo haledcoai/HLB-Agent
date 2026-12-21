@@ -531,25 +531,35 @@ MANG = True  # tat bang --khong-mang
 
 
 def check_urls_live(rep, urls):
-    """Mo tung link: 404/410 la LOI (link doan, bai da xoa), chuyen huong sang trang khac la CANH BAO."""
+    """Mo cac link song song (truoc 21/12/2026 mo lan luot, 5 giay moi link): 404/410 la LOI (link doan, bai da xoa),
+    chuyen huong sang trang khac la CANH BAO, loi mang chi ghi THONG TIN (khong chan dang)."""
+    import concurrent.futures
     import urllib.error
     import urllib.request
-    loi_mang = []
-    for url in urls:
+
+    def mo(url):
         req = urllib.request.Request(url, headers={"User-Agent": "HLB-kiem-tra/1.0"})
         try:
             with urllib.request.urlopen(req, timeout=5) as r:
-                final = r.geturl()
+                return url, r.geturl(), None
+        except urllib.error.HTTPError as e:
+            return url, None, e.code
+        except (urllib.error.URLError, OSError):
+            return url, None, 0
+
+    loi_mang = []
+    urls = list(dict.fromkeys(urls))
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+        ket_qua = list(ex.map(mo, urls))  # giu thu tu link de bao cao on dinh
+    for url, final, code in ket_qua:
+        if final is not None:
             if final.rstrip("/") != url.rstrip("/"):
                 rep.warn(None, "Link %s chuyển hướng sang %s, dùng URL đích" % (url, final))
-        except urllib.error.HTTPError as e:
-            if e.code in (404, 410):
-                rep.error(None, "Link không tồn tại (HTTP %d): %s. Không tự ghép URL, dùng URL đã mở được "
-                                "hoặc [LINK: tên trang]" % (e.code, url))
-            else:
-                loi_mang.append("%s (HTTP %d)" % (url, e.code))
-        except (urllib.error.URLError, OSError) as e:
-            loi_mang.append(url)
+        elif code in (404, 410):
+            rep.error(None, "Link không tồn tại (HTTP %d): %s. Không tự ghép URL, dùng URL đã mở được "
+                            "hoặc [LINK: tên trang]" % (code, url))
+        else:
+            loi_mang.append("%s (HTTP %d)" % (url, code) if code else url)
     if loi_mang:
         rep.info(None, "Chưa mở được để kiểm tra link: " + ", ".join(loi_mang))
 
@@ -781,6 +791,31 @@ def check_faq(rep, body):
         rep.info(None, "Không thấy mục FAQ (H2 \"Câu hỏi thường gặp\"), kiểm tra outline đã chốt có FAQ không")
     elif not 3 <= n <= 5:
         rep.warn(start, "FAQ có %d câu, nên 3-5 câu (ít hơn chỉ khi không đủ câu có giá trị)" % n)
+
+
+# Cau dan rong o cuoi H2 (checklist S12, loi bi cham 28/109 lan): chi bao "phan sau noi gi", khong chot y
+CAU_DAN_RONG = re.compile(r"\b(phần|mục) (tiếp theo|sau|dưới)\b|\bdưới đây\b|\b(hãy )?cùng (tìm hiểu|xem|điểm qua)\b|"
+                          r"\bsẽ (được )?(trình bày|giải thích|phân tích|đề cập|hướng dẫn)\b|\btiếp tục (tìm hiểu|xem)\b", re.I)
+
+
+def check_cau_ket_h2(rep, body):
+    """Moi H2 (tru FAQ va ket bai: H2 cuoi truoc FAQ) ket bang mot doan van chot y: khong ket bang bang, danh sach
+    hay H3 trong (anh cuoi muc bo qua, xet dong truoc anh), cau cuoi khong mo dau bang cau dan rong ("Phan tiep
+    theo...", "Bang duoi day..."). Cau chot y roi moi goi sang phan sau la dung. Chi canh bao, agent cham quyet (S12)."""
+    muc = [m for m in muc_h2(body) if not re.match(r"(?i)(câu hỏi thường gặp|faq)\b", m[1])]
+    for no_h2, tieu_de, dong in muc[:-1]:  # muc cuoi (khong tinh FAQ) la ket bai
+        noi_dung = [(no, l.strip()) for no, l in dong if l.strip() and l.strip() != "---" and not IMAGE.search(l)]
+        if not noi_dung:
+            continue
+        no, cuoi = noi_dung[-1]
+        if cuoi.startswith("|") or cuoi.startswith("#") or re.match(r"^(- |\* |\d+\. )", cuoi):
+            loai = "bảng" if cuoi.startswith("|") else "heading" if cuoi.startswith("#") else "danh sách"
+            rep.warn(no, "H2 \"%s\" kết bằng %s, thiếu câu kết chốt ý và gợi sang H2 sau (S12)" % (short(tieu_de, 50), loai))
+            continue
+        cs = cau(PLACEHOLDER.sub(" ", cuoi))
+        if cs and CAU_DAN_RONG.search(" ".join(cs[-1].split()[:5])) and not re.search(r"\d", cs[-1]):
+            rep.warn(no, "H2 \"%s\" kết bằng câu dẫn rỗng: \"%s\". Câu kết phải chốt ý có thông tin rồi mới gợi sang H2 sau (S12)"
+                     % (short(tieu_de, 50), short(cs[-1])))
 
 
 LAP_Y = 0.5        # cau o hai muc H2 khac nhau trung tu 50% cum 3 tu tro len thi canh bao (chot 07/12/2026)
@@ -1136,7 +1171,10 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
         eff = [float(x.replace(",", ".")) for x in re.findall(r"(\d{2,3}(?:,\d+)?)\s*lm/W", text)]
         calc = [so_csv(x) / so_csv(r["w"]) for r in known.values() if isinstance(so_csv(r["w"]), int) and so_csv(r["w"])
                 for x in r["lm"].split("/") if isinstance(so_csv(x), int)]
-        if eff and calc and not any(abs(e - c) <= 1 for e in eff for c in calc):
+        # Dong noi ve chip (LM301B 220 lm/W o 65 mA, SMD 2835 201 lm/W) so hieu suat chip voi ca bo den: so lm/W
+        # trong dong la cua chip, khong so voi CSV (bao nham o bai chip Bridgelux, Samsung, 21/12/2026)
+        chip = re.search(r"\bchip\b|\b\d+\s?mA\b|\bLM\d{3}[A-Z]?\b", text, re.I)
+        if eff and calc and not chip and not any(abs(e - c) <= 1 for e in eff for c in calc):
             rep.warn(no, "%s: hiệu suất trong bài %s lm/W, tính từ CSV %s lm/W" % (
                 names, ", ".join("%g" % e for e in eff), ", ".join("%.0f" % c for c in calc)))
 
@@ -1301,6 +1339,7 @@ def main():
     check_seo(rep, seo, b)
     check_trinh_bay(rep, b, seo.get("Focus keyword", (None, ""))[1])
     check_faq(rep, b)
+    check_cau_ket_h2(rep, b)
     check_lap_y(rep, b)
     check_bang_y(rep, b, c)
     if not DM:

@@ -15,7 +15,7 @@ Chuan SEO dung lai hang so cua tools/kiem_tra_bai.py (title, H1 55-65 ky tu; met
 
 Ket qua: .audit/<yyyy-mm-dd>.json (moi loi mot dong, so voi lan truoc: moi / con / da_het).
 Dua len Bang dieu phoi: python dieu_phoi/audit_len_bang.py (tab Audit).
-So nghia: EmbeddingGemma 2 (google/embeddinggemma-2, can HF_TOKEN da chap nhan giay phep Gemma), float32 tren CPU.
+So nghia: EmbeddingGemma 2 (google/embeddinggemma-2, mo hinh mo tren Hugging Face, khong can HF_TOKEN; co bien HF_TOKEN thi dung), float32 tren CPU.
 """
 import argparse
 import concurrent.futures

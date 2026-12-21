@@ -13,8 +13,8 @@ Neu co anh/<ten bai>/anh.json (do tools/tao_anh.py ghi): xem truoc chen anh tron
 --post tai anh len thu vien Media (anh nguon website thi dung lai URL co san), dien alt,
 chen vao dung cho [ANH] va dat anh dai dien. Anh da tai luu media_id vao anh.json de khong tai lai.
 
-Ban nhap chi co noi dung bai (nguoi dung chot 08/12/2026): xuat khoi Gutenberg, anh la khoi Image can giua
-kem chu thich; moi luu y (anh thieu, placeholder, ghi chu ve anh) in o muc LUU Y de bao nguoi dung truoc khi --post.
+Ban nhap chi co noi dung bai (nguoi dung chot 08/12/2026): HTML thuong cho trinh soan thao Classic (16/12/2026),
+anh chen bang [caption] can giua kem chu thich; moi luu y (anh thieu, placeholder, ghi chu ve anh) in o muc LUU Y de bao nguoi dung truoc khi --post.
 
 Thong tin dang nhap doc tu bien moi truong WP_USER va WP_APP_PASSWORD
 (Application Password tao trong wp-admin > Nguoi dung > Ho so).
@@ -26,6 +26,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -51,16 +52,10 @@ def inline(text):
     return out
 
 
-def blk(name, inner, attrs=None):
-    """Mot khoi Gutenberg (WordPress 6.3 tren website): comment mo, HTML, comment dong."""
-    a = " " + json.dumps(attrs, ensure_ascii=False) if attrs else ""
-    return "<!-- wp:%s%s -->\n%s\n<!-- /wp:%s -->" % (name, a, inner, name)
-
-
-def md_to_html(lines, headings=True, blocks=False, danh_so_h=False):
-    """headings=False: bien heading thanh doan in dam (khoi ghi chu cua Trang nhap danh muc).
-    blocks=True: xuat khoi Gutenberg (doan, heading, danh sach, bang) de ban nhap bai blog mo ra trong trinh soan
-    thao la cac khoi rieng, anh la khoi Image can giua (nguoi dung chot 08/12/2026). Danh muc giu HTML thuong."""
+def md_to_html(lines, headings=True, danh_so_h=False):
+    """Markdown phan B -> HTML thuong (bai blog va danh muc; trinh soan thao cua website la Classic, 16/12/2026).
+    headings=False: bien heading thanh doan in dam (khoi ghi chu cua Trang nhap danh muc).
+    danh_so_h=True: danh so H2, H3 bai blog."""
     out, para, items, list_tag, table = [], [], [], None, []
     dem = {"h2": 0, "h3": 0, "faq": False}  # danh so H2, H3 bai blog (nguoi dung chot 16/12/2026)
 
@@ -85,20 +80,10 @@ def md_to_html(lines, headings=True, blocks=False, danh_so_h=False):
         nonlocal para, items, list_tag, table
         if para:
             text = " ".join(para)
-            if blocks and re.fullmatch(r"@@ANH:[^@]+@@", text):
-                out.append(text)  # cho anh, insert_images thay bang khoi Image
-            elif blocks:
-                out.append(blk("paragraph", "<p>%s</p>" % inline(text)))
-            else:
-                out.append("<p>%s</p>" % inline(text))
+            out.append("<p>%s</p>" % inline(text))
             para = []
         if items:
-            if blocks:
-                li = "".join(blk("list-item", "<li>%s</li>" % inline(i)) for i in items)
-                out.append(blk("list", "<%s>%s</%s>" % (list_tag, li, list_tag),
-                               {"ordered": True} if list_tag == "ol" else None))
-            else:
-                out.append("<%s>%s</%s>" % (list_tag, "".join("<li>%s</li>" % inline(i) for i in items), list_tag))
+            out.append("<%s>%s</%s>" % (list_tag, "".join("<li>%s</li>" % inline(i) for i in items), list_tag))
             items, list_tag = [], None
         if table:
             rows = [r for r in table if not re.fullmatch(r"\|[\s:|-]+\|", r)]
@@ -106,8 +91,7 @@ def md_to_html(lines, headings=True, blocks=False, danh_so_h=False):
             head = "".join("<th>%s</th>" % inline(c) for c in cells[0])
             body = "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % inline(c) for c in r) for r in cells[1:])
             t = "<table><thead><tr>%s</tr></thead><tbody>%s</tbody></table>" % (head, body)
-            out.append(blk("table", '<figure class="wp-block-table">%s</figure>' % t, {"hasFixedLayout": False})
-                       if blocks else t)
+            out.append(t)
             table = []
 
     for raw in lines:
@@ -121,9 +105,6 @@ def md_to_html(lines, headings=True, blocks=False, danh_so_h=False):
             m = re.match(r"^(#{2,4}) (.+)$", "%s %s" % (m.group(1), danh_so(level, m.group(2))))
             if not headings:
                 out.append("<p><strong>%s</strong></p>" % inline(m.group(2)))
-            elif blocks:
-                out.append(blk("heading", '<h%d class="wp-block-heading">%s</h%d>' % (level, inline(m.group(2)), level),
-                               {"level": level} if level != 2 else None))
             else:
                 out.append("<h%d>%s</h%d>" % (level, inline(m.group(2)), level))
         elif line.startswith("|"):
@@ -145,7 +126,7 @@ def md_to_html(lines, headings=True, blocks=False, danh_so_h=False):
                 flush()
             para.append(line.strip())
     flush()
-    return "\n\n".join(out) if blocks else "\n".join(out)
+    return "\n".join(out)
 
 
 # ---------- Doc file bai viet (phan A, B, C) ----------
@@ -205,12 +186,26 @@ def call(method, path, data=None, auth=None):
     if data is not None:
         body = json.dumps(data).encode("utf-8")
         req.add_header("Content-Type", "application/json; charset=utf-8")
-    try:
-        with urllib.request.urlopen(req, body, timeout=60) as r:
-            return json.loads(r.read().decode("utf-8"))
-    except urllib.error.HTTPError as e:
-        detail = e.read().decode("utf-8", "replace")[:500]
-        raise RuntimeError("%s %s -> HTTP %s: %s" % (method, path, e.code, detail))
+    # Thu lai loi tam thoi, cho tang dan 2, 5, 10 giay (theo Retry-After neu co). GET thu lai moi loi tam thoi;
+    # POST, PUT chi thu lai 429, 503 (may chu tu choi truoc khi xu ly), de khong tao trung ban nhap.
+    cho = [2, 5, 10]
+    for lan in range(len(cho) + 1):
+        try:
+            with urllib.request.urlopen(req, body, timeout=60) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            tam_thoi = e.code in (429, 503) or (method == "GET" and e.code in (500, 502, 504))
+            if not tam_thoi or lan == len(cho):
+                detail = e.read().decode("utf-8", "replace")[:500]
+                raise RuntimeError("%s %s -> HTTP %s: %s" % (method, path, e.code, detail))
+            doi = e.headers.get("Retry-After", "")
+            giay = int(doi) if doi.isdigit() and int(doi) <= 60 else cho[lan]
+        except urllib.error.URLError as e:
+            if method != "GET" or lan == len(cho):
+                raise RuntimeError("%s %s -> lỗi mạng: %s" % (method, path, e.reason))
+            giay = cho[lan]
+        print("  %s %s lỗi tạm thời, thử lại sau %d giây (lần %d/%d)" % (method, path, giay, lan + 1, len(cho)))
+        time.sleep(giay)
 
 
 def category_id(name):
@@ -319,24 +314,16 @@ def image_size(a):
         return None, None
 
 
-def insert_images(content, images, src_of, preview=False, blocks=False):
+def insert_images(content, images, src_of, preview=False):
     """Chen anh can giua kem chu thich ta anh ben duoi, khong gi khac: ghi chu cho nguoi dung (ghi_chu_duoi_anh,
     nghi van ve anh) khong vao ban nhap, wp_draft in o phan LUU Y truoc khi dang (nguoi dung chot 08/12/2026,
     thay quy tac 02/12/2026 in "Ghi chu: ..." duoi anh).
-    blocks=True (khong con dung cho bai blog tu 16/12/2026: trinh soan thao cua website la Classic, khoi Image khong nhan align va chu thich): khoi Image cua Gutenberg, align center, co id media, alt, chu thich.
-    blocks=False (danh muc): kieu [caption] cu (theme co CSS .aligncenter, .wp-caption); preview doi sang <figure>."""
+    Kieu [caption] (theme co CSS .aligncenter, .wp-caption), dung cho bai blog va danh muc; preview doi sang <figure>."""
     def repl(m):
         a = images[m.group(1)]
         alt = html.escape(hoa_dau(a["alt"]))
         cap = caption_html(a)
         mid = a.get("media_id")
-        if blocks:
-            attrs = {"id": mid} if mid else {}
-            attrs.update(sizeSlug="full", linkDestination="none", align="center")
-            img = '<img src="%s" alt="%s"%s/>' % (html.escape(src_of(a)), alt,
-                                                  ' class="wp-image-%d"' % mid if mid else "")
-            return blk("image", '<figure class="wp-block-image aligncenter size-full">%s'
-                                '<figcaption class="wp-element-caption">%s</figcaption></figure>' % (img, cap), attrs)
         w, h = image_size(a)
         size = ' width="%d" height="%d"' % (w, h) if w else ""
         if preview:
@@ -447,7 +434,7 @@ def fill_rank_math(post_id, seo, auth):
              {"objectType": "post", "objectID": post_id, "meta": meta}, auth=auth)
         print("Da dien SEO title, meta description, focus keyword vao Rank Math.")
     except RuntimeError as e:
-        print("Chua dien duoc Rank Math tu dong (thong tin SEO van nam trong khoi ghi chu):", e)
+        print("Chua dien duoc Rank Math tu dong, dien tay SEO title, meta description, focus keyword (phan A cua file bai):", e)
 
 
 def main():

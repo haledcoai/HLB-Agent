@@ -100,6 +100,40 @@ def test_gio_da_kiem_co_hoac_khong_mui_gio():
         p.qua_han_da_kiem(datetime.datetime.fromisoformat(luc))
 
 
+def test_lm_w_cua_chip_khong_bao_nham():
+    """Nhom 3 diem 7: dong so hieu suat chip (201 lm/W) voi ca bo den khong bi bao lech CSV."""
+    _, canh_bao = _loi(["B1-100 dùng chip SMD 2835 201 lm/W, cả bộ đèn còn 130 lm/W."])
+    assert not any("hiệu suất" in m for _, m in canh_bao), canh_bao
+    _, canh_bao = _loi(["B1-100 đạt 160 lm/W."])  # dong khong noi ve chip van duoc kiem
+    assert any("hiệu suất" in m for _, m in canh_bao), canh_bao
+
+
+def test_cau_ket_h2():
+    """S12: H2 ket bang danh sach hoac cau dan rong thi canh bao; chot y roi goi sang phan sau thi khong."""
+    body = ["## Mục một", "Đoạn mở.", "- ý a", "- ý b",
+            "## Mục hai", "Đoạn mở.", "Phần tiếp theo hướng dẫn cách chọn.",
+            "## Mục ba", "Đoạn mở.", "Chip tốt chỉ là một nửa, nên phần tiếp theo nói về nguồn.",
+            "## Kết bài", "- tóm tắt", "## Câu hỏi thường gặp", "### Hỏi?", "- đáp"]
+    rep = k.Report()
+    k.check_cau_ket_h2(rep, list(enumerate(body, 1)))
+    msg = " ".join(m for _, m in rep.items["CẢNH BÁO"])
+    assert "Mục một" in msg and "Mục hai" in msg, msg
+    assert "Mục ba" not in msg and "Kết bài" not in msg and "Câu hỏi" not in msg, msg
+
+
+def test_file_cham_khop_ma_nguon():
+    """cham_chung.md, cham_danh_muc.md lam tu dung ban file 1, viet_*, Knowledge hien tai. Lech thi agent cham
+    (Opus) phai doc ca file goc moi lan cham (08/12 -> 21/12/2026 lech 13 ngay khong ai thay).
+    Sua: doi chieu thay doi cua file goc, chep quy tac cham moi vao file cham, roi chay
+    python tools/kiem_tra_bai.py --cap-nhat-quy-tac (va --cap-nhat-quy-tac --danh-muc)."""
+    import re
+    for path, dm in ((k.QUY_TAC, False), (k.QUY_TAC_DM, True)):
+        text = open(path, encoding="utf-8").read()
+        m = re.search(r"^Mã nguồn: (.*)$", text, re.M)
+        assert m and m.group(1).strip() == "; ".join(k.ma_nguon(dm)), \
+            "%s lech ma nguon: file goc da doi tu lan cap nhat truoc" % os.path.basename(path)
+
+
 if __name__ == "__main__":
     tests = [v for n, v in sorted(globals().items()) if n.startswith("test_")]
     for t in tests:
