@@ -9,6 +9,8 @@ Cach dung:
   python tools/nghien_cuu.py luu-serp Bai_<slug>.md <url> [<url> ...]     # tai va luu van ban bai top (may co mang)
   python tools/nghien_cuu.py luu-serp Bai_<slug>.md <url> --tu-file <file> # luu van ban da lay bang WebFetch
   python tools/nghien_cuu.py xem Bai_<slug>.md
+  python tools/nghien_cuu.py bai-cu Bai_<slug>.md <ID>                    # bai cu tren website (REST) thanh van ban da bo HTML,
+                                                                           # luu nghien_cuu/<ten bai>/bai_cu.txt
 
 Thu muc: nghien_cuu/<ten bai>/outline.md va nghien_cuu/<ten bai>/serp/NN-<ten mien>.txt.
 Outline doc cac dong "H2: ..." (dang bullet cua bang dieu phoi) hoac "## ..." (markdown).
@@ -356,6 +358,30 @@ def xem(args):
         print("Chưa có thư mục %s" % os.path.relpath(folder, ROOT))
 
 
+def bai_cu(args):
+    """Doc bai cu qua REST, bo HTML, giu heading dang '## ...', luu bai_cu.txt de agent doc chu thay vi HTML."""
+    folder = thu_muc_bai(args.bai)
+    os.makedirs(folder, exist_ok=True)
+    url = "https://denlednhaxuongcaocap.com/wp-json/wp/v2/posts/%s?_fields=id,title,link,content" % args.id
+    try:
+        d = tai_json(url)
+    except (OSError, ValueError) as e:
+        sys.exit("Không đọc được bài %s (%s). Ghi \"chưa đọc được bài gốc\", không thử lại." % (args.id, e))
+    raw = d.get("content", {}).get("rendered", "")
+    raw = re.sub(r"<h([1-4])[^>]*>(.*?)</h\1>", lambda m: "\n\n%s %s\n\n" % ("#" * int(m.group(1)), m.group(2)), raw, flags=re.S | re.I)
+    raw = re.sub(r"<img[^>]*>", lambda m: " [ảnh: %s] " % (re.search(r'alt="([^"]*)"', m.group(0)) or [None, ""])[1], raw, flags=re.I)
+    raw = re.sub(r"</(p|li|tr|div)>|<br\s*/?>", "\n", raw, flags=re.I)
+    raw = re.sub(r"<t[dh][^>]*>", " | ", raw, flags=re.I)
+    text = html.unescape(re.sub(r"<[^>]+>", "", raw))
+    text = "\n".join(re.sub(r"[ \t]+", " ", l).strip() for l in text.splitlines())
+    text = re.sub(r"\n{3,}", "\n\n", text).strip()
+    title = html.unescape(re.sub(r"<[^>]+>", "", d.get("title", {}).get("rendered", "")))
+    path = os.path.join(folder, "bai_cu.txt")
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write("ID: %s\nTiêu đề: %s\nLink: %s\nLưu: %s\n\n%s\n" % (args.id, title, d.get("link", ""), datetime.date.today().isoformat(), text))
+    print("- Đã lưu %s (%d ký tự chữ, HTML gốc %d ký tự)" % (os.path.relpath(path, ROOT), len(text), len(raw)))
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(allow_abbrev=False)
@@ -374,10 +400,13 @@ def main():
     p.add_argument("--luu", action="store_true", help="tải và lưu văn bản các bài blog trong top")
     p = sub.add_parser("xem")
     p.add_argument("bai")
+    p = sub.add_parser("bai-cu")
+    p.add_argument("bai")
+    p.add_argument("id")
     for _sp in sub.choices.values():  # lenh con khong ke thua allow_abbrev: chan viet tat --pos, --bo...
         _sp.allow_abbrev = False
     args = ap.parse_args()
-    {"luu-outline": luu_outline, "luu-serp": luu_serp, "serp": serp, "xem": xem}[args.lenh](args)
+    {"luu-outline": luu_outline, "luu-serp": luu_serp, "serp": serp, "xem": xem, "bai-cu": bai_cu}[args.lenh](args)
 
 
 if __name__ == "__main__":

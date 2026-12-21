@@ -57,7 +57,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 5. **Dữ liệu cần dùng:** model, số liệu nào lấy từ `san_pham.md`.
 6. **Câu hỏi cho người dùng:** đánh số, không có thì ghi "Không có".
 7. **Link nội bộ:** 2-6 link: bài blog liên quan (Knowledge 2.4), danh mục cha/con hoặc công suất gần. Không link về chính danh mục này.
-8. **Ảnh** (người dùng chốt 15/12/2026, như bài blog `viet_blog/nghien_cuu.md` Bước 2 mục 10): ảnh trong nội dung cũ của danh mục (`python tools/tao_anh.py anh-bai-cu DM_<slug>.md`, đọc từ `nghien_cuu/DM_<slug>/danh_muc.json`) dùng ở heading nào hoặc bỏ kèm lý do; chỗ ảnh mới ở khối dưới kèm nguồn dự kiến, ưu tiên ảnh sản phẩm đang bán trong danh mục. Khối trên không đặt ảnh.
+8. **Ảnh** (người dùng chốt 15/12/2026, như bài blog `viet_blog/nghien_cuu.md` Bước 2 mục 6): ảnh trong nội dung cũ của danh mục (`python tools/tao_anh.py anh-bai-cu DM_<slug>.md`, đọc từ `nghien_cuu/DM_<slug>/danh_muc.json`) dùng ở heading nào hoặc bỏ kèm lý do; chỗ ảnh mới ở khối dưới kèm nguồn dự kiến, ưu tiên ảnh sản phẩm đang bán trong danh mục. Khối trên không đặt ảnh.
 
 ### Bước 3: Viết
 

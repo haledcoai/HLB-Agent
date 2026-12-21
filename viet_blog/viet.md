@@ -1,6 +1,6 @@
 # Quy tắc Agent Blog: viết bài
 
-Phiên bản: 08/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trước:** quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn, phần Cấm, trình bày chung nằm ở đó, áp cho cả blog và danh mục. File này chỉ ghi phần riêng của bài blog: quy trình viết, sapo, đoạn trả lời nhanh, kết bài, SEO, đầu ra. Bước nghiên cứu ở `viet_blog/nghien_cuu.md`, bước sửa ở `viet_blog/sua.md`.
+Phiên bản: 21/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trước:** quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn, phần Cấm, trình bày chung nằm ở đó, áp cho cả blog và danh mục. File này chỉ ghi phần riêng của bài blog: quy trình viết, sapo, đoạn trả lời nhanh, kết bài, SEO, đầu ra. Bước nghiên cứu ở `viet_blog/nghien_cuu.md`, bước sửa ở `viet_blog/sua.md`.
 
 ## 1. Quy trình viết (tiếp theo `viet_blog/nghien_cuu.md`)
 
@@ -10,7 +10,8 @@ Phiên bản: 08/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trư
 - Chỉ viết khi người dùng đã chốt outline. Chưa rõ đã chốt hay chưa thì hỏi lại một câu ngắn.
 - Người dùng sửa outline thì dùng đúng bản đã sửa.
 - **Lưu outline đã chốt** (26/10/2026): `python tools/nghien_cuu.py luu-outline Bai_<slug>.md --tu <file outline hoặc JSON từ bảng>`. `kiem_tra_bai.py` so heading bài với file này: thêm, bớt, đổi thứ tự, đổi cấp hay đổi chữ heading là LỖI, chặn đăng nháp (lệch ở phần FAQ chỉ cảnh báo). Người dùng duyệt đổi heading sau đó thì lưu lại kèm `--ly-do`, không sửa heading bài trước khi outline được lưu lại.
-- Câu hỏi ở Bước 2 mục 6 nào chưa được trả lời: nếu là dữ liệu công khai thì tự tra rồi viết (quy tắc "Tự tra trước, hỏi sau" dưới đây); chỉ thông tin nội bộ HLB mới chèn `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp, không hỏi lại.
+- **Đọc `nghien_cuu/Bai_<slug>/ghi_chu_viet.md`** (người dùng chốt 21/12/2026): nguồn dữ liệu, link (nội bộ, ngoài, từ bài cũ về), lưu ý cho từng heading, ý bỏ chi tiết và ảnh bỏ của bài cũ mà bước nghiên cứu đã chọn. Dùng làm điểm xuất phát, không tra lại từ đầu; ý bỏ của bài cũ và link từ bài cũ về chép sang phần C. Bài cũ cần đọc lại thì dùng `nghien_cuu/Bai_<slug>/bai_cu.txt` (hoặc `python tools/nghien_cuu.py bai-cu`), không đọc HTML thô. Trang không mở được: thử một lần, không thử lại, bỏ ý cần trang đó.
+- Câu hỏi ở Bước 2 mục 4 nào chưa được trả lời: nếu là dữ liệu công khai thì tự tra rồi viết (quy tắc "Tự tra trước, hỏi sau" dưới đây); chỉ thông tin nội bộ HLB mới chèn `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp, không hỏi lại.
 - **Quét dữ liệu trước khi viết** (người dùng chốt 07/12/2026): với từng heading của outline đã duyệt, quét đủ nguồn ở file 1 mục 4 (trang sản phẩm HLB, website hãng, văn bản tiêu chuẩn, trang bán hàng công khai) để bài có nhiều thông tin nhất có thể. Thông số, chỉ số nào không quét được, hoặc các nguồn ghi khác nhau mà trang hãng không nói rõ, thì **bỏ hẳn**: không nhắc trong bài, không để placeholder, không ghi chú cho người dùng, không viết câu kiểu "trang chưa công bố", "thông số chưa đồng nhất".
 - **Lập bảng ý trước khi viết** (chốt 07/12/2026, chống lặp ý): mỗi ý chính thuộc heading nào, mỗi ý một chỗ. Từ 08/12/2026 bảng ý ghi vào phần C theo Knowledge mục 10 (cột Ý chính, Cụm nhận diện, Heading giữ ý), không chỉ ghi nháp. Ý an toàn quan trọng cũng chỉ giải thích một lần; chỗ khác cần thì dẫn ngắn bằng link neo hoặc nửa câu, không giải thích lại. Sapo, đoạn trả lời nhanh và kết bài là chỗ tóm tắt, được nhắc ý chính nhưng không chép câu của thân bài.
 

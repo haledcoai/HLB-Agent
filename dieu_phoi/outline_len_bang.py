@@ -9,9 +9,10 @@ Dùng:
 
 Đọc nghien_cuu/<tên bài>/serp_bao_cao.md và outline_de_xuat.md, chép nguyên văn vào JSON: không qua tay AI
 nên outline trên bảng đúng bản Agent con viết. Với kết luận có lập outline (VIET_BLOG, VIET_DANH_MUC,
-CHUA_CO_DANH_MUC; mặc định theo tên file), outline phải đủ 10 mục
-(bài blog, viet_blog/nghien_cuu.md Bước 2) hoặc 8 mục (danh mục, viet_danh_muc.md Bước 2) và qua các phép kiểm
-máy đo được. Các kết luận khác chỉ cần serp_bao_cao.md, outline (nếu có) chép nguyên văn, không kiểm.
+CHUA_CO_DANH_MUC; mặc định theo tên file), outline phải đủ 6 mục
+(bài blog, viet_blog/nghien_cuu.md Bước 2, người dùng chốt 21/12/2026) hoặc 8 mục (danh mục, viet_danh_muc.md
+Bước 2) và qua các phép kiểm máy đo được. Bài blog còn có ghi_chu_viet.md (cho agent viết, không lên bảng):
+kiểm số link nội bộ ở đó. Các kết luận khác chỉ cần serp_bao_cao.md, outline (nếu có) chép nguyên văn, không kiểm.
 """
 import argparse
 import json
@@ -46,6 +47,7 @@ kiem_outline = (a.ket_luan or ("VIET_DANH_MUC" if la_dm else "VIET_BLOG")) in CO
 thu_muc = GOC / "nghien_cuu" / p.stem
 f_serp = thu_muc / "serp_bao_cao.md"
 f_outline = thu_muc / "outline_de_xuat.md"
+f_ghi_chu = thu_muc / "ghi_chu_viet.md"
 
 loi, canh_bao = [], []
 
@@ -144,12 +146,16 @@ serp = doc(f_serp, True)
 outline = doc(f_outline, kiem_outline)
 
 if serp:
-    _, thieu = chia_muc(serp, 5)
+    muc_serp, thieu = chia_muc(serp, 5)
+    if not la_dm:  # mỗi mục SERP 1-2 câu (người dùng chốt 21/12/2026); mục 5 có thể kèm bảng ý Giữ của bài cũ
+        for n in range(1, 5):
+            if n in muc_serp and len(muc_serp[n]) > 700:
+                canh_bao.append("Mục SERP %d dài %d ký tự: mỗi mục 1-2 câu, chi tiết để ở ghi_chu_viet.md" % (n, len(muc_serp[n])))
     if thieu:
         canh_bao.append("serp_bao_cao.md không thấy tiêu đề mục %s (cần đủ 5 mục SERP)" % ", ".join(map(str, thieu)))
 
 if kiem_outline and outline:
-    so_muc = 8 if la_dm else 10  # mục Ảnh thêm 15/12/2026
+    so_muc = 8 if la_dm else 6  # blog 6 mục từ 21/12/2026 (link, dữ liệu sang ghi_chu_viet.md)
     muc, thieu = chia_muc(outline, so_muc)
     if thieu:
         loi.append("Outline thiếu mục %s (cần đủ %d mục, tiêu đề dạng '**1. ...**' hoặc '## 1. ...')" % (
@@ -170,19 +176,34 @@ if kiem_outline and outline:
             if p.stem[3:] and any(u.rstrip("/").endswith("/" + p.stem[3:]) for u in urls):
                 loi.append("Mục 7 link về chính danh mục này")
     else:
-        if 4 in muc:
-            kiem_do_dai(muc[4], "H1", 55, 65, True)
-            kiem_do_dai(muc[4], "SEO title", 55, 65, True)
-        if 7 in muc:
-            urls = link_noi_bo(muc[7], ["link ngoài", "từ bài cũ"])
-            if not 3 <= len(urls) <= 5:
-                loi.append("Mục 7 có %d link nội bộ trong bài mới, cần 3-5 (không tính trang Liên hệ)" % len(urls))
-            so_dm = sum(1 for u in urls if not u.startswith("/tu-van/"))
-            if not 1 <= so_dm <= 3:
-                canh_bao.append("Mục 7 có %d link về trang danh mục (không thuộc /tu-van/), Knowledge 9.3 yêu cầu 1-3" % so_dm)
+        if 3 in muc:
+            kiem_do_dai(muc[3], "H1", 55, 65, True)
+            kiem_do_dai(muc[3], "SEO title", 55, 65, True)
+            # Mỗi heading một dòng ghi chú khoảng 20 từ (người dùng chốt 21/12/2026)
+            for l in muc[3].splitlines()[1:]:
+                if re.search(r"^\s*(?:[-*+]\s+)?\**(H[1-4]|SEO title)\b", l):
+                    continue
+                so_tu = len(re.sub(r"[*`_]", "", l).split())
+                if so_tu > 30:
+                    loi.append("Ghi chú dưới heading dài %d từ, cần khoảng 20 (chi tiết để ở ghi_chu_viet.md): %s" % (so_tu, l.strip()[:100]))
+        ghi_chu = doc(f_ghi_chu, True)
+        if ghi_chu:
+            m = re.search(r"^#{1,3}\s*Link.*?(?=^#{1,3}\s|\Z)", ghi_chu, re.M | re.S)
+            if not m:
+                loi.append("ghi_chu_viet.md không có mục '## Link'")
+            else:
+                urls = link_noi_bo(m.group(0), ["link ngoài", "từ bài cũ"])
+                if not 3 <= len(urls) <= 5:
+                    loi.append("ghi_chu_viet.md có %d link nội bộ trong bài mới, cần 3-5 (không tính trang Liên hệ)" % len(urls))
+                so_dm = sum(1 for u in urls if not u.startswith("/tu-van/"))
+                if not 1 <= so_dm <= 3:
+                    canh_bao.append("ghi_chu_viet.md có %d link về trang danh mục (không thuộc /tu-van/), Knowledge 9.3 yêu cầu 1-3" % so_dm)
+            if re.search(r"https?://(?:www\.)?haledco\.com", ghi_chu):
+                loi.append("ghi_chu_viet.md có link haledco.com")
     # Tiêu đề viết như báo cáo gửi người duyệt (người dùng chốt 15/12/2026)
-    if 4 in muc:
-        for l in muc[4].splitlines():
+    n_ol = 4 if la_dm else 3
+    if n_ol in muc:
+        for l in muc[n_ol].splitlines():
             if re.search(r"\b(H[1-4]|SEO title)\b", l) and re.search(r"lên Google|đã gặp nhưng|chưa đưa vào danh sách|các mẫu đã kiểm", l, re.I):
                 loi.append("Tiêu đề viết như báo cáo (\"đang lên Google\", \"chưa đưa vào danh sách\"...), viết cho người tìm mua: " + l.strip()[:120])
     if re.search(r"https?://(?:www\.)?haledco\.com", outline):

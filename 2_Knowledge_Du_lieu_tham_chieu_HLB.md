@@ -294,7 +294,7 @@ Quy tắc so sánh thương hiệu (nguồn, cùng điều kiện, công bằng,
 
 ### 8.6 CTA
 
-Nội dung chốt ở Bước 2 mục 8, cách viết ở `1_Project_Instructions_HLB.md` mục 7.2 và `viet_blog/viet.md` mục 2.3. Đặt cuối kết bài, 1-2 câu, nói rõ khách gửi gì và nhận gì, chỉ nhắc dịch vụ ở mục 1, link về trang Liên hệ hoặc danh mục liên quan. Ví dụ: "Gửi kích thước nhà xưởng, chiều cao lắp và độ rọi mong muốn, HLB tính số lượng đèn bằng DIALux cho bạn."
+Nội dung chốt ở Bước 2 mục CTA (blog mục 5), cách viết ở `1_Project_Instructions_HLB.md` mục 7.2 và `viet_blog/viet.md` mục 2.3. Đặt cuối kết bài, 1-2 câu, nói rõ khách gửi gì và nhận gì, chỉ nhắc dịch vụ ở mục 1, link về trang Liên hệ hoặc danh mục liên quan. Ví dụ: "Gửi kích thước nhà xưởng, chiều cao lắp và độ rọi mong muốn, HLB tính số lượng đèn bằng DIALux cho bạn."
 
 ---
 
@@ -335,7 +335,7 @@ Anchor text:
 
 Người viết chỉ đặt chỗ `[ẢNH]`; chọn, cắt, kích thước ảnh và chú thích là việc của `tao-anh` (`quy_trinh/anh.md`).
 
-- **Kế hoạch ảnh trong outline** (người dùng chốt 15/12/2026, thay quy tắc 14/12 cho người viết tự chọn ảnh cũ lúc viết): ảnh bài cũ dùng chỗ nào, bỏ ảnh nào, chỗ ảnh mới nào lấy nguồn gì được chốt ở mục Ảnh của outline (blog mục 10, danh mục mục 8), người dùng duyệt cùng outline. Người viết đặt `[ẢNH]` đúng theo mục đó, không tự thêm, bớt hay đổi ảnh cũ; đổi gì thì ghi lý do ở phần C. Ảnh cũ dùng lại: nội dung và alt tả đúng cái ảnh cũ cho thấy.
+- **Kế hoạch ảnh trong outline** (người dùng chốt 15/12/2026, thay quy tắc 14/12 cho người viết tự chọn ảnh cũ lúc viết): ảnh bài cũ dùng chỗ nào, bỏ ảnh nào, chỗ ảnh mới nào lấy nguồn gì được chốt ở mục Ảnh của outline (blog mục 6, danh mục mục 8), người dùng duyệt cùng outline. Người viết đặt `[ẢNH]` đúng theo mục đó, không tự thêm, bớt hay đổi ảnh cũ; đổi gì thì ghi lý do ở phần C. Ảnh cũ dùng lại: nội dung và alt tả đúng cái ảnh cũ cho thấy.
 - **Phần C mục Ảnh** (máy đọc để hiện bảng chỗ ảnh ở bước duyệt bài): mỗi chỗ `[ẢNH]` một dòng `- <tên file>.jpg = <nguồn>`, nguồn là một trong: `ảnh bài cũ media <ID>`, `ảnh sản phẩm website <model>`, `ảnh trang hãng <tên hãng>` (thêm `, hãng khác` khi HLB không bán hãng đó), `khung video`, `sơ đồ Python`. Chỗ chưa chắc có ảnh thật thêm `(khó có ảnh thật: <lý do>)`.
 - **Số lượng:** tối thiểu 1 ảnh cho mỗi phần nội dung. H2 không có H3 cần 1 ảnh; H2 chia H3 thì mỗi H3 ưu tiên 1 ảnh. FAQ, kết bài không cần.
 - **Vị trí:** ảnh cần đọc kèm hướng dẫn đặt phía trên hoặc ngay cạnh đoạn mô tả; ảnh minh họa, chứng minh kết quả đặt sau đoạn nội dung.

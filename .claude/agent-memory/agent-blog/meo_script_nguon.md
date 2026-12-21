@@ -9,7 +9,7 @@ metadata:
 - Windows: chạy script có tiếng Việt cần `PYTHONIOENCODING=utf-8`. WebFetch mở được trang Hasoco, Duhal, Lizuvi, Zalaa, haledco.com; PDF datasheet không đọc được.
 - Trang haledco.com/den-led/den-led-chong-chay-no/<model>.html: hlep4-50w có, hlep2-50w 404 (02/12/2026).
 - SerpApi gọi trực tiếp bằng python urllib (engine google, start=10/20 cho trang 2/3) khi cần quét nhiều truy vấn; google_shopping cho từ khóa đèn trả toàn trà (vô dụng). mpe.vn chặn, dùng www.mpe.com.vn; WebFetch được paragon.com.vn, ledbanmai.com, hasoco.vn.
-- outline_len_bang.py --kiem: mục 7 cần 3-5 link nội bộ trong bài mới (7 link là LỖI).
+- outline_len_bang.py --kiem: từ 21/12/2026 link nội bộ (3-5) kiểm ở ghi_chu_viet.md mục '## Link'; ghi chú dưới heading quá 30 từ là LỖI.
 - Đèn chống nổ "0.6m": đa số trang là đại lý không ghi nhà sản xuất; Paragon BZD133 đại lý ghi 0m6 nhưng trang hãng 760 mm.
 - kiem_tra_bai.py báo LỖI khi bài nêu chữ "GS", "CE" (chứng nhận không có trong CSV): viết "một số nhãn chứng nhận không kèm số". Meta thiếu ký tự thì thêm từ gợi hành động.
 - python -I bỏ qua PYTHONIOENCODING: dùng `python -I -X utf8` khi in tiếng Việt. Trang sản phẩm B-series ghi cao lắp/khoảng cách ở mục "Cách lắp và khoảng cách lắp đèn" (curl + bỏ thẻ HTML là đọc được).
