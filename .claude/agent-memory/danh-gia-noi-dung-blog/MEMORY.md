@@ -1,4 +1,5 @@
 - [Lỗi hay gặp ở bài chip LED](loi_hay_gap_bai_chip.md) — MF lắp ráp 0,7; Lumileds không còn là Philips; nguồn thị trường cũ
 - [Nguồn và lỗi bài chip LED](nguon_chip_led.md) — web.archive chặn, Samsung 404; công suất danh định, hạ hãng chip khác
 - [Nguồn hãng chip](nguon_hang_chip.md) — curl bảng bridgelux.com; lỗi ghép CRI/CCT khác thế hệ vào dòng Gen 9
+- [Datasheet Mean Well](nguon_datasheet_meanwell.md) — đọc PDF bằng pypdf; lỗi lấy hiệu suất cả dòng áp cho model
 - [Lỗi hay gặp ở toplist](loi_hay_gap_toplist.md) — G10 còn sót, lặp vế nhãn Ex, kết bài xếp sai loại đèn; nguồn hãng WebFetch được
