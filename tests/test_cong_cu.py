@@ -19,7 +19,9 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 sys.stdout.reconfigure(encoding="utf-8")
 
 import kiem_tra_bai as k  # noqa: E402
+import bang  # noqa: E402
 import chay_ngam  # noqa: E402
+import lam_moi_csv  # noqa: E402
 import phieu_duyet as p  # noqa: E402
 import tien_ich  # noqa: E402
 import wp_draft  # noqa: E402
@@ -304,6 +306,129 @@ def test_trao_so_giua_hai_model():
     assert not trao("B1-100 đạt 13.000 lm và B1-150 đạt 19.500 lm.")
     assert not trao("B1-100 và B1-150 lần lượt đạt 13.000 lm và 19.500 lm.")
     assert not trao("B1-150 sáng hơn B1-100 (13.000 lm).")
+
+
+def test_inline_url_va_placeholder():
+    i = wp_draft.inline
+    assert i("[a](https://e.com/a**b) và **đậm**") == '<a href="https://e.com/a**b">a</a> và <strong>đậm</strong>'
+    assert i("**[CẦN BỔ SUNG: giá]**") == "<strong>[CẦN BỔ SUNG: giá]</strong>"
+    assert i("**Giá [CẦN BỔ SUNG: giá] đồng** [LINK: x]") == \
+        "<strong>Giá [CẦN BỔ SUNG: giá] đồng</strong> <strong>[LINK: x]</strong>"
+    assert i("**[x](https://a.vn/?a=1&b=2)**") == '<strong><a href="https://a.vn/?a=1&amp;b=2">x</a></strong>'
+
+
+def test_tai_anh_loi_giua_chung_khong_tai_trung():
+    """429 thi thu lai; buoc ghi mo ta loi thi media_id van da luu, lan sau chi ghi mo ta."""
+    goc_mo, goc_ngu = wp_draft.urllib.request.urlopen, wp_draft.time.sleep
+    loi429 = lambda: urllib.error.HTTPError("u", 429, "x", None, io.BytesIO(b""))
+    kich_ban, goi, luu = [], [], []
+
+    def gia(req, body=None, timeout=None):
+        goi.append(req.full_url.rsplit("/wp/v2/", 1)[1])
+        x = kich_ban.pop(0)
+        if isinstance(x, Exception):
+            raise x
+        return contextlib.closing(io.BytesIO(x))
+    wp_draft.urllib.request.urlopen, wp_draft.time.sleep = gia, lambda s: None
+    try:
+        with tempfile.TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()):
+            f = os.path.join(d, "a.jpg")
+            open(f, "wb").write(b"anh")
+            a = {"file": f, "alt": "đèn", "ten": "a.jpg", "mo_ta": "đèn", "nguon": "ve", "chu_thich_da_ghi": "cu"}
+            kich_ban[:] = [loi429(), b'{"id": 7, "source_url": "https://x/a.jpg"}', TimeoutError("het gio")]
+            try:
+                wp_draft.tai_anh_bai(a, "x", lambda: luu.append(dict(a)))
+                raise AssertionError("phai bao loi khi ghi mo ta hong")
+            except RuntimeError:
+                pass
+            assert luu[-1]["media_id"] == 7 and luu[-1]["chua_ghi_mo_ta"] and "chu_thich_da_ghi" not in luu[-1]
+            goi.clear()
+            kich_ban[:] = [b"{}"]
+            wp_draft.tai_anh_bai(a, "x", lambda: luu.append(dict(a)))
+            assert goi == ["media/7"] and "chua_ghi_mo_ta" not in luu[-1], goi
+            goi.clear()
+            wp_draft.tai_anh_bai(a, "x", lambda: None)
+            assert not goi
+    finally:
+        wp_draft.urllib.request.urlopen, wp_draft.time.sleep = goc_mo, goc_ngu
+
+
+def test_phieu_lech_tong_diem_khong_ghi():
+    import argparse
+    goc = p.da_kiem_co_hoc, p.PHIEU_DIR, p.BAN_CHAM, p.NHAT_KY
+    with tempfile.TemporaryDirectory() as d:
+        bai = os.path.join(d, "Bai_thu.md")
+        open(bai, "w").close()
+        p.da_kiem_co_hoc = lambda a: None
+        p.PHIEU_DIR, p.BAN_CHAM, p.NHAT_KY = d, os.path.join(d, "ban"), os.path.join(d, "nk.jsonl")
+        try:
+            assert os.path.dirname(p.phieu_path(bai)) == d, "test khong duoc ghi vao .danh_gia that"
+            tc = {m: v[1] for m, v in p.tieu_chi_cua(bai).items()}
+            a = argparse.Namespace(article=bai, tieu_chi=",".join("%s=%d" % x for x in tc.items()), van_de=None,
+                                   diem=sum(tc.values()) - 1, diem_cho=0, loi_bat_buoc=0, vong=1, che_do="du")
+            try:
+                p.ghi(a)
+                raise AssertionError("lech tong diem ma van ghi")
+            except SystemExit:
+                assert not os.path.exists(p.phieu_path(bai)) and not os.path.exists(p.NHAT_KY)
+            a.diem += 1
+            with contextlib.redirect_stdout(io.StringIO()):
+                p.ghi(a)
+            assert tien_ich.doc_json(p.phieu_path(bai))["ket_luan"] == "DAT"
+        finally:
+            p.da_kiem_co_hoc, p.PHIEU_DIR, p.BAN_CHAM, p.NHAT_KY = goc
+
+
+def test_chay_ngam_chi_xoa_khoa_cua_minh():
+    goc = chay_ngam.KHOA
+    with tempfile.TemporaryDirectory() as d:
+        chay_ngam.KHOA = chay_ngam.Path(d) / "khoa.json"
+        try:
+            chay_ngam.KHOA.write_text('{"pid": 2}', encoding="utf-8")
+            chay_ngam.bo_khoa({"pid": 1})
+            assert chay_ngam.KHOA.exists()
+            chay_ngam.bo_khoa({"pid": 2})
+            assert not chay_ngam.KHOA.exists()
+        finally:
+            chay_ngam.KHOA = goc
+
+
+def test_bang_file_do_va_rut_lenh():
+    goc = bang.HOP_THU, bang.KET_QUA, bang.ROOT, bang.can_song, bang.CHO_SAU_RUT
+    with tempfile.TemporaryDirectory() as d:
+        g = bang.Path(d)
+        bang.ROOT, bang.HOP_THU, bang.KET_QUA = g, g / "ht", g / "ht" / "kq"
+        bang.can_song, bang.CHO_SAU_RUT = lambda: None, 0
+        try:
+            f = g / "a.json"
+            f.write_text('{"ok": tr', encoding="utf-8")
+            assert bang.doc_ket_qua(f) is None and f.exists()
+            f.write_text('{"ok": true}', encoding="utf-8")
+            assert bang.doc_ket_qua(f) == {"ok": True} and not f.exists()
+            for moc, con in ((None, 0), ("2026-12-22", 1)):
+                try:
+                    with contextlib.redirect_stdout(io.StringIO()):
+                        bang.ghi("set", "tu_khoa/x", {}, moc, 0)
+                    raise AssertionError("het gio phai bao loi")
+                except SystemExit:
+                    assert len(list(bang.HOP_THU.glob("*.json"))) == con, moc
+        finally:
+            bang.HOP_THU, bang.KET_QUA, bang.ROOT, bang.can_song, bang.CHO_SAU_RUT = goc
+
+
+def test_csv_rong_giu_file_cu():
+    goc = lam_moi_csv.lay_san_pham, lam_moi_csv.ROOT, sys.argv
+    with tempfile.TemporaryDirectory() as d:
+        cu = os.path.join(d, "du_lieu_san_pham_HLB_01-01-2026.csv")
+        open(cu, "w").close()
+        lam_moi_csv.lay_san_pham, lam_moi_csv.ROOT, sys.argv = lambda: [], d, ["x"]
+        try:
+            lam_moi_csv.main()
+            raise AssertionError("website tra rong phai dung")
+        except SystemExit as e:
+            assert "giữ nguyên" in str(e) and os.listdir(d) == [os.path.basename(cu)]
+        finally:
+            lam_moi_csv.lay_san_pham, lam_moi_csv.ROOT, sys.argv = goc
 
 
 def load_tests(_loader, _tests, _pattern):

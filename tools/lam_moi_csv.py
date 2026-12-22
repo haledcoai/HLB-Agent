@@ -151,6 +151,8 @@ def main():
     args = ap.parse_args()
 
     rows = lay_san_pham()
+    if not rows:
+        sys.exit("Website không trả về sản phẩm nào, giữ nguyên file cũ. Chạy lại sau.")
     loi = [r for r in rows if r.pop("_loi", None)]
     cu = csv_moi_nhat()
     old_rows = list(csv.DictReader(open(cu, encoding="utf-8-sig"))) if cu else []
@@ -165,11 +167,12 @@ def main():
         sys.exit("Có trang sản phẩm không mở được, giữ nguyên file cũ. Chạy lại sau.")
     ten = "du_lieu_san_pham_HLB_%s.csv" % datetime.date.today().strftime("%d-%m-%Y")
     path = os.path.join(ROOT, ten)
-    with open(path, "w", encoding="utf-8-sig", newline="") as f:
+    with open(path + ".tmp", "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=COLS, quoting=csv.QUOTE_ALL)
         w.writeheader()
         for r in sorted(rows, key=lambda r: r["url"]):
             w.writerow({k: r.get(k, "") for k in COLS})
+    os.replace(path + ".tmp", path)
     if cu and os.path.abspath(cu) != os.path.abspath(path):
         os.remove(cu)
     print("Đã ghi %s%s" % (ten, ", xóa %s" % os.path.basename(cu) if cu and os.path.basename(cu) != ten else ""))

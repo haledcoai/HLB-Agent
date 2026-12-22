@@ -194,6 +194,9 @@ def ghi(args):
     TIEU_CHI = tieu_chi_cua(args.article)
     tieu_chi = doc_tieu_chi(args.tieu_chi, TIEU_CHI)
     van_de = doc_van_de(args.van_de, TIEU_CHI)
+    if len(tieu_chi) == len(TIEU_CHI) and sum(tieu_chi.values()) != args.diem:
+        sys.exit("Chưa ghi phiếu: tổng điểm tiêu chí %d khác --diem %d. Cộng lại điểm rồi chạy lại lệnh ghi."
+                 % (sum(tieu_chi.values()), args.diem))
     diem_tinh = min(100, args.diem + args.diem_cho)
     dat = args.loi_bat_buoc == 0 and diem_tinh >= NGUONG
     phieu = {
@@ -211,16 +214,13 @@ def ghi(args):
     }
     os.makedirs(BAN_CHAM, exist_ok=True)
     shutil.copyfile(args.article, ban_cham_path(args.article))
-    with open(phieu_path(args.article), "w", encoding="utf-8", newline="\n") as f:
-        json.dump(phieu, f, ensure_ascii=False, indent=2)
+    tien_ich.ghi_json(phieu_path(args.article), phieu)
     them_nhat_ky(dict(phieu, loai="cham", thang_cham=thang_cua(args.article), tieu_chi=tieu_chi, van_de=van_de))
     # Khong xoa dau "dang cham" o day: nhieu bai cham song song trong cung phien, xoa het se lam hong luot cham
     # cua cac bai con lai (loi sua 21/12/2026). Dau cua luot nay duoc bo khi sub agent ket thuc (xong-cham).
     print("Đã ghi phiếu: %s (và một dòng nhật ký)" % phieu_path(args.article))
     print("Kết luận: %s (điểm %d/100, điểm tính ngưỡng %d/100, cần từ %d; lỗi bắt buộc %d; vòng %d)"
           % (phieu["ket_luan"], args.diem, diem_tinh, NGUONG, args.loi_bat_buoc, args.vong))
-    if tieu_chi and len(tieu_chi) == len(TIEU_CHI) and sum(tieu_chi.values()) != args.diem:
-        print("Cảnh báo: tổng điểm tiêu chí %d khác --diem %d" % (sum(tieu_chi.values()), args.diem))
     if not tieu_chi:
         print("Cảnh báo: thiếu --tieu-chi, trang theo dõi sẽ không có điểm từng tiêu chí cho lần chấm này")
 

@@ -49,10 +49,18 @@ BOLD = re.compile(r"\*\*(.+?)\*\*")
 def inline(text):
     out = html.escape(text, quote=False)
     out = out.replace("`", "")
+    # Cat URL ra truoc khi in dam: URL co ** khong bi chen <strong> vao href (22/12/2026)
+    url = []
+
+    def cat_url(m):
+        url.append(m.group(2))
+        return '<a href="\0%d\0">%s</a>' % (len(url) - 1, m.group(1))
+    out = LINK.sub(cat_url, out)
     out = BOLD.sub(r"<strong>\1</strong>", out)
-    out = LINK.sub(lambda m: '<a href="%s">%s</a>' % (m.group(2), m.group(1)), out)
-    out = PLACEHOLDER.sub(lambda m: "<strong>%s</strong>" % m.group(0), out)
-    return out
+    # Placeholder da nam trong doan in dam thi khong boc them <strong>
+    out = re.sub(r"<strong>.*?</strong>|" + PLACEHOLDER.pattern,
+                 lambda m: m.group(0) if m.group(0).startswith("<strong>") else "<strong>%s</strong>" % m.group(0), out)
+    return re.sub("\0(\\d+)\0", lambda m: url[int(m.group(1))], out)
 
 
 def md_to_html(lines, headings=True, danh_so_h=False):
@@ -179,12 +187,16 @@ def call(method, path, data=None, auth=None):
     if data is not None:
         body = json.dumps(data).encode("utf-8")
         req.add_header("Content-Type", "application/json; charset=utf-8")
+    return gui(req, body, method, path)
+
+
+def gui(req, body, method, path, timeout=60):
     # Thu lai loi tam thoi, cho tang dan 2, 5, 10 giay (theo Retry-After neu co). GET thu lai moi loi tam thoi;
     # POST, PUT chi thu lai 429, 503 (may chu tu choi truoc khi xu ly), de khong tao trung ban nhap.
     cho = [2, 5, 10]
     for lan in range(len(cho) + 1):
         try:
-            with urllib.request.urlopen(req, body, timeout=60) as r:
+            with urllib.request.urlopen(req, body, timeout=timeout) as r:
                 return json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
             tam_thoi = e.code in (429, 503) or (method == "GET" and e.code in (500, 502, 504))
@@ -209,8 +221,8 @@ def category_id(name):
     return [res[0]["id"]] if res else []
 
 
-def upload_media(path, alt, title, description, auth):
-    """Tai mot file anh len thu vien Media, dien Alt, Tieu de, Mo ta; tra ve (id, source_url)."""
+def gui_anh(path, auth):
+    """Tai mot file anh len thu vien Media (chua dien Alt, Tieu de, Mo ta); tra ve (id, source_url)."""
     name = os.path.basename(path)
     req = urllib.request.Request(API + "/wp/v2/media", method="POST")
     req.add_header("User-Agent", "HLB-draft-agent/1.0")
@@ -219,13 +231,30 @@ def upload_media(path, alt, title, description, auth):
     req.add_header("Content-Disposition", 'attachment; filename="%s"' % name)
     with open(path, "rb") as f:
         body = f.read()
-    try:
-        with urllib.request.urlopen(req, body, timeout=120) as r:
-            media = json.loads(r.read().decode("utf-8"))
-    except urllib.error.HTTPError as e:
-        raise RuntimeError("POST /wp/v2/media -> HTTP %s: %s" % (e.code, e.read().decode("utf-8", "replace")[:500]))
-    call("POST", "/wp/v2/media/%d" % media["id"], {"alt_text": alt, "title": title, "description": description}, auth=auth)
+    media = gui(req, body, "POST", "/wp/v2/media", timeout=120)
     return media["id"], media["source_url"]
+
+
+def tai_anh_bai(a, auth, luu):
+    """Tai anh `a` (muc trong anh.json) len Media neu chua tai hoac file da doi, roi dien Alt, Tieu de, Mo ta.
+    luu() ghi anh.json ngay sau moi buoc: buoc sau loi thi lan chay lai dung media_id da co, khong tai trung (22/12/2026)."""
+    import hashlib
+    path = os.path.join(ROOT, a["file"])
+    with open(path, "rb") as f:
+        digest = hashlib.sha256(f.read()).hexdigest()
+    if a.get("media_id") and a.get("url_da_tai") and a.get("sha_da_tai") == digest:
+        print("Dùng lại ảnh đã tải:", a["url_da_tai"])
+    else:
+        a["media_id"], a["url_da_tai"] = gui_anh(path, auth)
+        a["sha_da_tai"], a["chua_ghi_mo_ta"] = digest, True
+        a.pop("chu_thich_da_ghi", None)  # media moi chua co chu thich
+        luu()
+        print("Đã tải ảnh lên Media ID %d: %s" % (a["media_id"], a["url_da_tai"]))
+    if a.get("chua_ghi_mo_ta"):
+        call("POST", "/wp/v2/media/%d" % a["media_id"], {
+            "alt_text": hoa_dau(a["alt"]), "title": hoa_dau(a["alt"]), "description": media_description(a)}, auth=auth)
+        del a["chua_ghi_mo_ta"]
+        luu()
 
 
 def hoa_dau(text):
@@ -539,21 +568,17 @@ def main():
     # Tai anh len thu vien Media; anh nguon website dung lai URL co san; anh da tai va chua doi thi khong tai lai
     featured = None
     if images:
-        import hashlib
+        def luu():
+            with open(manifest_path(args.article), encoding="utf-8") as f:
+                manifest = json.load(f)
+            manifest["anh"] = [images.get(t, a) for t, a in all_images.items()]
+            tien_ich.ghi_json(manifest_path(args.article), manifest)
+
         for a in images.values():
             if a["nguon"] == "website":
                 bo_sung_media_website(a, auth)
             else:
-                path = os.path.join(ROOT, a["file"])
-                with open(path, "rb") as f:
-                    digest = hashlib.sha256(f.read()).hexdigest()
-                if a.get("media_id") and a.get("url_da_tai") and a.get("sha_da_tai") == digest:
-                    print("Dung lai anh da tai:", a["url_da_tai"])
-                else:
-                    a["media_id"], a["url_da_tai"] = upload_media(path, hoa_dau(a["alt"]), hoa_dau(a["alt"]),
-                                                                  media_description(a), auth)
-                    a["sha_da_tai"] = digest
-                    print("Da tai anh len Media ID %d: %s" % (a["media_id"], a["url_da_tai"]))
+                tai_anh_bai(a, auth, luu)
                 # Anh dung lai tu bai khac: media dung chung, khong ghi de chu thich cua bai goc
                 if not a.get("dung_lai_tu") and a.get("chu_thich_da_ghi") != image_caption(a):
                     call("POST", "/wp/v2/media/%d" % a["media_id"], {
@@ -562,11 +587,7 @@ def main():
                     a["chu_thich_da_ghi"] = image_caption(a)
             if a.get("dai_dien"):
                 featured = a.get("media_id")
-        with open(manifest_path(args.article), encoding="utf-8") as f:
-            manifest = json.load(f)
-        manifest["anh"] = [images.get(t, a) for t, a in all_images.items()]
-        with open(manifest_path(args.article), "w", encoding="utf-8", newline="\n") as f:
-            json.dump(manifest, f, ensure_ascii=False, indent=2)
+        luu()
         content = insert_images(content, images, lambda a: a.get("url_da_tai") or a["url_website"])
 
     if args.draft_id:

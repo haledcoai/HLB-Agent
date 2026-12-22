@@ -24,6 +24,8 @@ Cách dùng (thay cho ArtifactData trong phiên chạy ngầm):
 `--neu-cap-nhat` thay cho if_version: ứng dụng bảng chỉ ghi khi trường `cap_nhat` hiện tại của tài liệu
 còn bằng giá trị đã đọc, khác thì trả `xung_dot` (thường do người dùng vừa bấm nút): đọc lại rồi làm tiếp.
 Lệnh ghi chờ ứng dụng bảng xác nhận (mặc định 90 giây). Ứng dụng không chạy thì báo lỗi, không ghi gì.
+Hết giờ chờ: lệnh có `--neu-cap-nhat` nằm lại chờ ứng dụng mở lại (ghi muộn vẫn an toàn), lệnh khác được rút để
+không ghi đè dữ liệu mới.
 """
 import argparse
 import datetime
@@ -39,6 +41,9 @@ BANG = ROOT / ".chay_ngam" / "bang"
 HOP_THU = ROOT / ".chay_ngam" / "hop_thu"
 KET_QUA = HOP_THU / "ket_qua"
 SONG_TOI_DA = 180  # giây: ứng dụng bảng ghi _song.json mỗi 30 giây
+
+
+CHO_SAU_RUT = 5  # giây
 
 
 def loi(msg, ma=1):
@@ -95,6 +100,19 @@ def tach(duong):
     return duong.split("/")
 
 
+def doc_ket_qua(p):
+    """Ket qua ung dung bang tra ve; chua co hoac dang ghi do thi None de lan sau doc lai."""
+    try:
+        kq = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    try:
+        p.unlink(missing_ok=True)
+    except OSError:
+        pass  # ung dung bang con mo file: ten lenh khong dung lai nen de lai cung khong sao
+    return kq
+
+
 def ghi(op, duong, data, neu_cap_nhat, cho, them=None, thoat=True):
     can_song()
     if duong:
@@ -104,20 +122,28 @@ def ghi(op, duong, data, neu_cap_nhat, cho, them=None, thoat=True):
     lenh = {"op": op, "duong": duong, "data": data, "neu_cap_nhat": neu_cap_nhat, **(them or {})}
     tam = HOP_THU / (ten + ".tmp")
     tam.write_text(json.dumps(lenh, ensure_ascii=False), encoding="utf-8")
-    tam.rename(HOP_THU / (ten + ".json"))  # đổi tên sau khi ghi xong để bảng không đọc file dở
+    lenh_file = HOP_THU / (ten + ".json")
+    os.replace(tam, lenh_file)  # đổi tên sau khi ghi xong để bảng không đọc file dở
     kq_file = KET_QUA / (ten + ".json")
-    het = time.time() + cho
-    while time.time() < het:
-        if kq_file.is_file():
-            kq = json.loads(kq_file.read_text(encoding="utf-8"))
-            kq_file.unlink(missing_ok=True)
+    het, da_rut = time.time() + cho, False
+    while True:
+        kq = doc_ket_qua(kq_file)
+        if kq is not None:
             if not thoat:
                 return kq
             print(json.dumps(kq, ensure_ascii=False))
             sys.exit(0 if kq.get("ok") else 1)
+        if time.time() >= het:
+            if neu_cap_nhat or da_rut:
+                break
+            # Rut lenh, roi cho them vai giay: ung dung co the da doc lenh ngay truoc khi rut
+            lenh_file.unlink(missing_ok=True)
+            da_rut, het = True, time.time() + CHO_SAU_RUT
         time.sleep(1)
-    loi("Ứng dụng bảng chưa xác nhận sau %d giây. Lệnh vẫn nằm ở %s, bảng sẽ ghi khi mở lại; đọc lại trước khi ghi tiếp."
-        % (cho, (HOP_THU / (ten + ".json")).relative_to(ROOT).as_posix()))
+    if da_rut:
+        loi("Ứng dụng bảng chưa xác nhận sau %d giây, đã rút lệnh. Đọc lại bảng xem đã ghi chưa rồi mới chạy lại." % cho)
+    loi("Ứng dụng bảng chưa xác nhận sau %d giây. Lệnh vẫn nằm ở %s, bảng sẽ ghi khi mở lại nếu tài liệu chưa đổi; "
+        "đọc lại trước khi ghi tiếp." % (cho, lenh_file.relative_to(ROOT).as_posix()))
 
 
 def main():

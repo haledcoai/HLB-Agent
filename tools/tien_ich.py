@@ -41,6 +41,16 @@ def _thu_lai(viec):
     return viec()
 
 
+def ghi_json(path, obj):
+    """Ghi JSON qua file tam roi thay the: tien trinh chet giua chung khong de lai file ghi do."""
+    path = str(path)
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    tam = "%s.%d.tmp" % (path, os.getpid())
+    with open(tam, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=2)
+    _thu_lai(lambda: os.replace(tam, path))
+
+
 @contextlib.contextmanager
 def sua_json(path):
     """with sua_json(p) as state: sua state. Khoa file trong luc doc-sua-ghi, ghi qua file tam roi thay the,
@@ -62,10 +72,7 @@ def sua_json(path):
     try:
         state = doc_json(path)
         yield state
-        tam = "%s.%d.tmp" % (path, os.getpid())
-        with open(tam, "w", encoding="utf-8", newline="\n") as f:
-            json.dump(state, f, ensure_ascii=False, indent=2)
-        _thu_lai(lambda: os.replace(tam, path))
+        ghi_json(path, state)
     finally:
         with contextlib.suppress(OSError):
             _thu_lai(lambda: os.remove(khoa))

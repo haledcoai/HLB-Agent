@@ -433,7 +433,8 @@ def lens_qua_wordpress(path, loai):
     shutil.copyfile(path, tam)
     media_id = None
     try:
-        media_id, url = wp_draft.upload_media(tam, "", "Ảnh tạm kiểm tra Google Lens, tự xóa", "", auth)
+        media_id, url = wp_draft.gui_anh(tam, auth)  # co media_id ngay, buoc sau loi van xoa duoc anh tam
+        wp_draft.call("POST", "/wp/v2/media/%d" % media_id, {"title": "Ảnh tạm kiểm tra Google Lens, tự xóa"}, auth=auth)
         return google_lens(url, loai, bo_qua=(urllib.parse.urlparse(wp_draft.API).netloc,))
     finally:
         shutil.rmtree(tmp_dir, ignore_errors=True)

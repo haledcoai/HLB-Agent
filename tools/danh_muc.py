@@ -94,8 +94,7 @@ def doc_json(path, mac_dinh=None):
 
 def ghi_json(path, data):
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
+    tien_ich.ghi_json(path, data)
 
 
 def ten_file(article):
@@ -415,20 +414,15 @@ def chuan_bi_anh(article, tren, duoi, auth=None):
     images, missing = wp_draft.split_images(images, tren + duoi)
     if auth and images:
         all_images = wp_draft.load_images(article)
+
+        def luu():
+            manifest = doc_json(wp_draft.manifest_path(article), {})
+            manifest["anh"] = [images.get(t, a) for t, a in all_images.items()]
+            ghi_json(wp_draft.manifest_path(article), manifest)
         for a in images.values():
-            if a["nguon"] == "website":
-                continue
-            path = os.path.join(ROOT, a["file"])
-            with open(path, "rb") as f:
-                digest = hashlib.sha256(f.read()).hexdigest()
-            if not (a.get("media_id") and a.get("url_da_tai") and a.get("sha_da_tai") == digest):
-                a["media_id"], a["url_da_tai"] = wp_draft.upload_media(
-                    path, wp_draft.hoa_dau(a["alt"]), wp_draft.hoa_dau(a["alt"]), wp_draft.media_description(a), auth)
-                a["sha_da_tai"] = digest
-                print("Đã tải ảnh lên Media ID %d: %s" % (a["media_id"], a["url_da_tai"]))
-        manifest = doc_json(wp_draft.manifest_path(article), {})
-        manifest["anh"] = [images.get(t, a) for t, a in all_images.items()]
-        ghi_json(wp_draft.manifest_path(article), manifest)
+            if a["nguon"] != "website":
+                wp_draft.tai_anh_bai(a, auth, luu)
+        luu()
     return images, missing, (lambda a: a.get("url_da_tai") or a.get("url_website") or a["file"])
 
 

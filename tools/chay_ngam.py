@@ -96,6 +96,12 @@ def khoa_hieu_luc():
     return k
 
 
+def bo_khoa(cua_minh):
+    """Xoa khoa khi con la khoa cua luot nay: luot chay qua han co the da bi luot moi thay khoa."""
+    if doc_json(KHOA) == cua_minh:
+        KHOA.unlink(missing_ok=True)
+
+
 def trang_thai(_args):
     print(json.dumps({"dang_chay": khoa_hieu_luc(), "luot_cuoi": doc_json(CUOI)}, ensure_ascii=False))
 
@@ -132,8 +138,9 @@ def chay(args):
     except FileExistsError:
         print("Đang có lượt chạy, bỏ qua.")
         return
+    cua_minh = {"pid": os.getpid(), "luc": luc, "nhat_ky": file_nk.relative_to(ROOT).as_posix()}
     with os.fdopen(fd, "w", encoding="utf-8") as f:
-        f.write(json.dumps({"pid": os.getpid(), "luc": luc, "nhat_ky": file_nk.relative_to(ROOT).as_posix()}))
+        f.write(json.dumps(cua_minh))
     ma = None
     try:
         with open(file_nk, "w", encoding="utf-8") as f:
@@ -151,7 +158,7 @@ def chay(args):
     finally:
         CUOI.write_text(json.dumps({"bat_dau": luc, "ket_thuc": gio_vn(), "ma": ma,
                                     "nhat_ky": file_nk.relative_to(ROOT).as_posix()}, ensure_ascii=False), encoding="utf-8")
-        KHOA.unlink(missing_ok=True)
+        bo_khoa(cua_minh)
     # Xóa nhật ký cũ, giữ 30 lượt gần nhất
     for cu in sorted(NHAT_KY.glob("*.log"))[:-30]:
         cu.unlink(missing_ok=True)
