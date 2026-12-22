@@ -2,7 +2,7 @@
 
 Bước 1: python dieu_phoi/anh_len_bang.py Bai_<slug>.md
         In danh sách file JPG cần tải lên trang (Artifact publish, asset: true, file_paths).
-        Ảnh dùng lại hoặc ảnh có sẵn trên website không cần tải, trang hiện bằng URL website.
+        Tải mọi ảnh, kể cả ảnh dùng lại và ảnh có sẵn trên website: bảng không hiện được ảnh từ website ngoài.
 Bước 2: ghi kết quả tải lên vào một file JSON {"<tên file>.jpg": {"url": "...", "asset_id": "..."}}, rồi
         python dieu_phoi/anh_len_bang.py Bai_<slug>.md --tai-san <file.json> --out <thư mục tạm>
         Script ghi mỗi ảnh một file JSON và in mảng `writes` để dán vào ArtifactData batch.
@@ -52,15 +52,10 @@ if not ds:
     sys.exit("Bài không có ảnh cần đưa lên bảng")
 
 
-def url_san(x):
-    """Anh da co URL cong khai (dung lai, nguon website) thi trang hien bang URL do, khong tai len trang."""
-    return x.get("url_da_tai") if x.get("dung_lai_tu") else (x.get("url_website") if x["nguon"] == "website" else None)
-
-
 if not a.tai_san:
-    can_tai = [os.path.join(tao_anh.ROOT, x["file"]) for x in ds if not url_san(x)]
+    can_tai = [os.path.join(tao_anh.ROOT, x["file"]) for x in ds]
     print(json.dumps(can_tai, ensure_ascii=False))
-    print("%d ảnh cần tải lên trang, %d ảnh dùng URL có sẵn." % (len(can_tai), len(ds) - len(can_tai)), file=sys.stderr)
+    print("%d ảnh cần tải lên trang." % len(can_tai), file=sys.stderr)
     sys.exit(0)
 
 if not a.out:
@@ -76,9 +71,7 @@ writes, thieu = [], []
 from PIL import Image  # noqa: E402
 
 for x in ds:
-    if url_san(x):
-        url, asset = url_san(x), ""
-    elif x["ten"] in tai_san:
+    if x["ten"] in tai_san:
         url, asset = tai_san[x["ten"]]["url"], tai_san[x["ten"]].get("asset_id", "")
     else:
         thieu.append(x["ten"])

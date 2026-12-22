@@ -82,7 +82,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
-- **Nút "Mở ảnh" cho ảnh website trên tab Kiểm duyệt hình ảnh (22/12/2026, người dùng chốt):** bảng trên claude.ai chặn ảnh nạp từ tên miền ngoài nên ảnh dùng link website ra khung xám. Thẻ các ảnh đó nay hiện nút "Mở ảnh" (mở tab mới), không tải ảnh lên bảng.
+- **Mọi ảnh duyệt đều tải lên bảng (22/12/2026, người dùng chốt):** bảng trên claude.ai chặn ảnh nạp từ tên miền ngoài nên ảnh dùng link website ra khung xám. `anh_len_bang.py` nay in cả ảnh website, ảnh dùng lại vào danh sách cần tải; tải bù 22 ảnh cũ, giữ trạng thái duyệt.
 - **Chấm sau góp ý người dùng chỉ chấm phần đã sửa (22/12/2026, người dùng chốt):** `CLAUDE.md` ghi chấm toàn bài, còn file agent chấm và hai checklist ghi chỉ chấm phần đã sửa; lần chấm lại bài Luxeon vì vậy đọc 154.000 ký tự. Nay thống nhất theo file agent chấm; heading đổi hoặc chưa có bản lúc chấm thì chấm đủ, `kiem_tra_bai.py` luôn chạy cả bài.
 - **Báo cáo chấm lưu thành file, giao đúng đường dẫn (22/12/2026, người dùng chốt):** lượt sửa bài chip Philips được giao `.danh_gia/ban_cham/` (bản chép của bài) thay cho báo cáo. `phieu_duyet.py ghi` nay in và ghi vào phiếu đường dẫn `.danh_gia/bao_cao/<bài>_<ngày giờ>_vong<n>.md`; agent chấm lưu báo cáo đầy đủ vào đó, trả về ngắn. Agent sửa không thấy báo cáo thì dừng, không đoán.
 - **Agent Blog không mở nguyên bài khác làm mẫu (22/12/2026, người dùng chốt):** cả 4 lượt viết ngày 22/12 đều mở bài cùng loạt để xem bố cục, chiếm khoảng 14-25% dữ liệu đọc. Thêm khung phần A, B, C vào `viet.md` mục 4; bài cùng loạt chỉ Grep đúng đoạn. Bỏ câu cũ trong `cham_blog.md` bảo Agent Blog tự rà cả checklist.
