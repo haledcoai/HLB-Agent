@@ -1,0 +1,48 @@
+{
+  "bai": "Bai_nguon-meanwell.md",
+  "anh": [
+    {
+      "ten": "cac-kieu-dang-nguon-meanwell-driver-led-ray-din-to-ong.jpg",
+      "file": "anh/Bai_nguon-meanwell/cac-kieu-dang-nguon-meanwell-driver-led-ray-din-to-ong.jpg",
+      "nguon": "python",
+      "alt": "Ba kiểu nguồn Meanwell: driver LED thân dài có dây ra, nguồn gắn ray DIN và nguồn tổ ong vỏ lưới",
+      "chu_thich": "Từ trái sang phải: driver LED thân dài có dây ra hai đầu, nguồn gắn thanh ray DIN và nguồn tổ ong vỏ lưới.",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "Ảnh nhỏ gốc 600 px nên hơi mờ; ảnh ghép lại, không phải ảnh nguyên media 6055",
+      "mo_ta": "Các kiểu nguồn Meanwell: driver LED thân dài có dây ra hai đầu, nguồn gắn thanh ray DIN và nguồn tổ ong vỏ lưới",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": true,
+      "ghi_chu": "Ghép ô cắt từ ảnh bài cũ media 6055 (xóa watermark bằng cách cắt ô), người dùng chọn ở outline",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "kieu": "ghep-anh-that",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Đoạn so sánh driver LED và nguồn tổ ong; ảnh cho thấy ba kiểu nguồn đặt cạnh nhau",
+      "trang_thai": "cho_duyet"
+    },
+    {
+      "file": "anh/Bai_chip-led-cree/den-led-nha-xuong-bufo4-50-kieu-dia-bay-ufo.jpg",
+      "nguon": "nguoi-dung",
+      "media_id": 9120,
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-led-nha-xuong-bufo4-50-kieu-dia-bay-ufo.jpg",
+      "sha_da_tai": "ae423a8d4fbac9ad4948d0931cd9ee33aff730209029194cc82bb0f0b771e47b",
+      "chu_thich_da_ghi": "Đèn LED nhà xưởng BUFO4-50 (50W, 6.500 lm) kiểu đĩa bay UFO, một model HLB cho khách yêu cầu hãng chip theo dự án",
+      "ghi_chu": "Ảnh bài cũ media 5008, người dùng chọn ở outline; giữ watermark website HLB; phóng/đệm lên 820 px",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "ten": "den-led-cong-nghiep-bufo4-50-kieu-dia-bay-ufo.jpg",
+      "alt": "Đèn LED công nghiệp BUFO4-50 kiểu đĩa bay UFO thân đen, mặt thấu kính phía dưới",
+      "chu_thich": "Đèn BUFO4-50 kiểu đĩa bay UFO, một trong các bộ đèn nhà xưởng HLB báo giá theo cấu hình nguồn.",
+      "mo_ta_media": "",
+      "mo_ta": "Đèn LED công nghiệp BUFO4-50 kiểu đĩa bay UFO",
+      "url_website": null,
+      "dai_dien": false,
+      "dung_lai_tu": "Bai_chip-led-cree--den-led-nha-xuong-bufo4-50-kieu-dia-bay-ufo.jpg",
+      "khop_ngu_canh": "Mục đèn nhà xưởng HLB dùng nguồn Meanwell; ảnh cho thấy đèn UFO BUFO4-50",
+      "trang_thai": "cho_duyet"
+    }
+  ]
+}
