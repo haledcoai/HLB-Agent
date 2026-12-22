@@ -24,6 +24,8 @@ metadata:
 - Bảng chọn theo trần: kiểm thêm mỗi dòng có model IP65 không (xưởng bụi ở tầm trần "đúng tầm" hay bị bỏ trống).
 - Lệnh nhanh: kiem_tra_bai.py --gon; curl các link nội bộ; phieu_duyet.py nhan trước khi đặt nhãn.
 - phieu_duyet.py ghi: lặp cờ --van-de cho từng vấn đề (một cờ nhiều giá trị bị báo unrecognized arguments).
+- Vòng 2: agent sửa thêm câu vào đoạn (quy số bộ, tách câu dài) hay làm đoạn thành 5 câu; đếm câu mỗi đoạn đã đổi (DM 80w, 22/12).
+- Script báo "BNX-50: IP54/65000" ở câu "Chọn A khi..., chọn dòng HLB khi cần IP54..." là dương tính giả (gán nhầm model trong cùng dòng).
 - Hay sót (DM 50w, 22/12): khối trên gán IP54 cho "nhiều bụi" (đúng là bụi vừa); giá trong câu chưa viết triệu đồng; CTA DIALux thiếu kích thước, độ rọi.
 
 **Why:** rút từ lần chấm DM_den-chong-chay-no-0-6m vòng 1 (25/11/2026).

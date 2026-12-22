@@ -6978,5 +6978,35 @@
   "bai": "DM_den-led-nha-xuong-100w",
   "vong": 2,
   "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "Doan sau bang chon theo tran 5 cau 80 tu, vuot muc 2-4 cau",
+  "ma": "L132",
+  "bai": "DM_den-led-nha-xuong-80w",
+  "vong": 2,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "trung-tinh-can-moq",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "chon_mua",
+  "mo_ta": "Den 4000-4500K dat theo yeu cau co can toi thieu 100 bo khong",
+  "ma": "L132",
+  "bai": "DM_den-led-nha-xuong-80w",
+  "vong": 2,
+  "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "Con 3 cau 31-33 tu: H2 chon doan duoi bang, H2 ket cau 3, FAQ dien cau 1",
+  "ma": "L133",
+  "bai": "DM_den-led-nha-xuong-50w",
+  "vong": 2,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
  }
 ]
