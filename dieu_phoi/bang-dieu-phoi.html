@@ -867,9 +867,14 @@ function renderAnh() {
     ${!bais.length ? `<div class="empty">Chưa có ảnh nào. Ảnh xuất hiện ở đây sau khi Agent tạo ảnh xong.</div>` : ""}
     ${bais.length && locAnh !== "tat_ca" && !anh.some(a => show.includes(a.bai) && (a.trang_thai || "cho_duyet") === locAnh) ? `<div class="empty">${locAnh === "cho_duyet" ? "Không còn ảnh nào chờ bạn duyệt." : locAnh === "lam_lai" ? "Không có ảnh nào đang chờ làm lại." : locAnh === "loai_bo" ? "Chưa loại bỏ ảnh nào." : "Chưa có ảnh nào được duyệt."}</div>` : ""}
     ${show.map(b => {
+      const tk = rows.find(r => r.trang_thai === "cho_duyet_anh" && r.file_bai === b + ".md");
+      const thieu = tk && Array.isArray(tk.anh_thieu) ? tk.anh_thieu : [];
       const rs = anh.filter(a => a.bai === b).sort((x, y) => (x.thu_tu ?? 99) - (y.thu_tu ?? 99));
       const sh = rs.filter(a => locAnh === "tat_ca" || (a.trang_thai || "cho_duyet") === locAnh);
+      // Đang lọc theo trạng thái thì ẩn bài không có ảnh khớp, trừ bài kẹt vì thiếu ảnh (22/12/2026)
+      if (!sh.length && locAnh !== "tat_ca" && !locBai && !(locAnh === "cho_duyet" && thieu.length)) return "";
       return `<section class="pane"><div class="bai-head"><h3>${esc((rs[0] && rs[0].tieu_de_bai) || b)}</h3><span class="mono">${esc(b)}.md, đã duyệt ${rs.filter(a => a.trang_thai === "duyet").length}/${rs.filter(a => a.trang_thai !== "loai_bo").length}${rs.some(a => a.trang_thai === "loai_bo") ? `, loại bỏ ${rs.filter(a => a.trang_thai === "loai_bo").length}` : ""}</span></div>
+        ${thieu.length ? `<div class="anote">Agent chưa nhận việc tiếp vì bài còn thiếu ${thieu.length} ảnh: ${thieu.map(esc).join(", ")}. Gửi ảnh cho Agent, hoặc báo Agent bỏ chỗ ảnh này.</div>` : ""}
         ${sh.length ? `<div class="agrid">${sh.map(card).join("")}</div>` : ""}${req(b)}</section>`;
     }).join("")}`;
   const n = c.cho_duyet, el = $("#cntAnh"); el.hidden = !n; el.textContent = n;
