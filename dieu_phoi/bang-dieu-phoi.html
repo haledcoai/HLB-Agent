@@ -240,6 +240,7 @@ a.btn.main:hover { color: var(--color_body); }
 .icard.loai_bo { border-style: dashed; }
 .icard.loai_bo img { opacity: .35; filter: grayscale(1); }
 .icard img { display: block; width: 100%; height: auto; background: var(--gray_200); }
+.anhweb { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 16px; background: var(--gray_200); font-size: 13px; }
 .icard .body { padding: 14px 16px 16px; display: grid; gap: 10px; min-width: 0; }
 .icard .top { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; justify-content: space-between; }
 .icard .ten { font-family: var(--mono); font-size: 13px; font-weight: 700; overflow-wrap: anywhere; }
@@ -827,7 +828,7 @@ function renderAnh() {
   const card = a => {
     const st = a.trang_thai || "cho_duyet", note = drafts["anh:" + a.id] ?? a.ghi_chu ?? "";
     return `<article class="icard ${st}">
-      ${a.url ? `<img src="${esc(a.url)}" alt="${esc(a.alt)}" loading="lazy" width="${esc(a.rong || 820)}" height="${esc(a.cao || 461)}">` : ""}
+      ${/^https?:/i.test(a.url || "") ? `<div class="anhweb"><a class="btn redo" href="${esc(a.url)}" target="_blank" rel="noopener">Mở ảnh</a><span>Ảnh trên website, mở ở tab mới</span></div>` : a.url ? `<img src="${esc(a.url)}" alt="${esc(a.alt)}" loading="lazy" width="${esc(a.rong || 820)}" height="${esc(a.cao || 461)}">` : ""}
       <div class="body">
         <div class="top"><span class="ten">${esc(a.ten)}</span><span class="pill ${st === "duyet" ? "done" : st === "lam_lai" ? "you" : st === "loai_bo" ? "off" : "agent"}">${ALABEL[st] || esc(st)}${a.vong > 1 ? ", lần " + esc(a.vong) : ""}</span></div>
         <dl><dt>Mục</dt><dd>${esc(a.muc)}</dd><dt>Alt</dt><dd>${esc(a.alt)}</dd>
