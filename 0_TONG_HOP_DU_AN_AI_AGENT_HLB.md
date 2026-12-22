@@ -82,6 +82,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **Agent Blog không mở nguyên bài khác làm mẫu (22/12/2026, người dùng chốt):** cả 4 lượt viết ngày 22/12 đều mở bài cùng loạt để xem bố cục, chiếm khoảng 14-25% dữ liệu đọc. Thêm khung phần A, B, C vào `viet.md` mục 4; bài cùng loạt chỉ Grep đúng đoạn. Bỏ câu cũ trong `cham_blog.md` bảo Agent Blog tự rà cả checklist.
 - **Agent Danh mục không đọc `cham_danh_muc.md` (22/12/2026, người dùng chốt):** như Agent Blog. Đã đối chiếu từng mục checklist với `viet_danh_muc.md`, file 1, Knowledge; yêu cầu nào file viết chưa ghi (dòng đèn không hợp, gợi ý chọn đèn có điều kiện, số đếm bằng script, FAQ trước khi mua, CTA gửi gì nhận gì, phân vai với blog ở phần C) thì thêm vào `viet_danh_muc.md`. Bước 4 thêm 6 lỗi hay bị chấm, rút từ 4 lần chấm danh mục (ít dữ liệu, cần xem kỹ bài danh mục đầu tiên sau khi sửa).
 - **Agent viết không đọc `cham_blog.md`, bảng dữ liệu có cột "Đúng cho" (22/12/2026, người dùng chốt):** từ 08/12 chỉ 11/39 lần chấm vòng 1 ĐẠT dù Agent viết đã rà cả checklist. Thay bằng 4 lỗi hay gặp nhất ở `viet.md` mục 1.2; `ghi_chu_viet.md` ghi phạm vi áp dụng của từng số. Xem lại sau 5 bài: tỷ lệ ĐẠT vòng 1 không hơn 28% thì quay lại như cũ.
 - **Lượt cloud không đăng tạm nháp bài chưa ĐẠT (22/12/2026, người dùng chốt):** quyết định 08/12 cho đăng tạm khi người dùng báo nay chỉ áp cho phiên trên máy, vì cloud không nạp hook. Sửa `CLAUDE.md` Điều cấm, `DIEU_PHOI.md` mục 5, prompt lịch cloud.

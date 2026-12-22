@@ -1,6 +1,6 @@
 # Quy tắc Agent Blog: viết bài
 
-Phiên bản: 21/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trước:** quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn, phần Cấm, trình bày chung nằm ở đó, áp cho cả blog và danh mục. File này chỉ ghi phần riêng của bài blog: quy trình viết, sapo, đoạn trả lời nhanh, kết bài, SEO, đầu ra. Bước nghiên cứu ở `viet_blog/nghien_cuu.md`, bước sửa ở `viet_blog/sua.md`.
+Phiên bản: 22/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trước:** quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn, phần Cấm, trình bày chung nằm ở đó, áp cho cả blog và danh mục. File này chỉ ghi phần riêng của bài blog: quy trình viết, sapo, đoạn trả lời nhanh, kết bài, SEO, đầu ra. Bước nghiên cứu ở `viet_blog/nghien_cuu.md`, bước sửa ở `viet_blog/sua.md`.
 
 ## 1. Quy trình viết (tiếp theo `viet_blog/nghien_cuu.md`)
 
@@ -14,6 +14,8 @@ Phiên bản: 21/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trư
 - Câu hỏi ở Bước 2 mục 4 nào chưa được trả lời: nếu là dữ liệu công khai thì tự tra rồi viết (quy tắc "Tự tra trước, hỏi sau" dưới đây); chỉ thông tin nội bộ HLB mới chèn `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp, không hỏi lại.
 - **Quét dữ liệu trước khi viết** (người dùng chốt 07/12/2026): với từng heading của outline đã duyệt, quét đủ nguồn ở file 1 mục 4 (trang sản phẩm HLB, website hãng, văn bản tiêu chuẩn, trang bán hàng công khai) để bài có nhiều thông tin nhất có thể. Thông số, chỉ số nào không quét được, hoặc các nguồn ghi khác nhau mà trang hãng không nói rõ, thì **bỏ hẳn**: không nhắc trong bài, không để placeholder, không ghi chú cho người dùng, không viết câu kiểu "trang chưa công bố", "thông số chưa đồng nhất".
 - **Lập bảng ý trước khi viết** (chốt 07/12/2026, chống lặp ý): mỗi ý chính thuộc heading nào, mỗi ý một chỗ. Từ 08/12/2026 bảng ý ghi vào phần C theo Knowledge mục 10 (cột Ý chính, Cụm nhận diện, Heading giữ ý), không chỉ ghi nháp. Ý an toàn quan trọng cũng chỉ giải thích một lần; chỗ khác cần thì dẫn ngắn bằng link neo hoặc nửa câu, không giải thích lại. Sapo, đoạn trả lời nhanh và kết bài là chỗ tóm tắt, được nhắc ý chính nhưng không chép câu của thân bài.
+
+- **Không mở nguyên bài khác làm mẫu** (người dùng chốt 22/12/2026): bố cục phần A, B, C theo khung ở mục 4. Bài cùng loạt (ví dụ các bài chip LED) chỉ tìm bằng Grep đúng đoạn cần để số liệu thống nhất, không trùng ý; không đọc cả file. Bài cũ của chính từ khóa này (`bai_cu.txt`) vẫn đọc như trên.
 
 **Khi viết**
 - Viết trọn bài trong một lần trả lời, không chia cụm chờ xác nhận.
@@ -65,4 +67,61 @@ Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md --truoc-cham` tới khi
 
 ## 4. Đầu ra
 
-Trả bài theo 3 phần: **A. Thông tin SEO**, **B. Nội dung bài viết** (Markdown), **C. Ghi chú cho người duyệt**. Yêu cầu chi tiết ở Knowledge mục 10. Đăng bản nháp là việc của trưởng phòng: `quy_trinh/dang_ban_nhap.md`.
+Trả bài theo 3 phần: **A. Thông tin SEO**, **B. Nội dung bài viết** (Markdown), **C. Ghi chú cho người duyệt**. Yêu cầu chi tiết ở Knowledge mục 10, khung dưới đây chỉ để giữ đúng dạng. Đăng bản nháp là việc của trưởng phòng: `quy_trinh/dang_ban_nhap.md`.
+
+```
+# A. Thông tin SEO
+
+| Trường | Nội dung |
+|---|---|
+| Focus keyword | <từ khóa chính> |
+| SEO title | <55-65 ký tự, không dùng dấu "|"> |
+| Meta description | <150-155 ký tự> |
+| Slug | <slug> |
+| Category | Tư vấn |
+| Tag | <3-5 tag, cách nhau dấu phẩy> |
+| Excerpt | <1-2 câu, dưới 200 ký tự> |
+
+# B. Nội dung bài viết
+
+# <H1 theo outline>
+
+<sapo, đoạn trả lời nhanh>
+
+## <H2 theo outline, không gõ số thứ tự>
+
+<nội dung>
+
+[ẢNH: <nội dung ảnh> | alt: <alt> | tên file: <ten-file>.jpg]
+
+<câu kết chốt ý>
+
+## <H2 kết bài>
+
+<tóm tắt theo trường hợp, CTA>
+
+## <H2 FAQ theo outline>
+
+### <câu hỏi>
+
+<trả lời>
+
+# C. Ghi chú cho người duyệt
+
+**1. Placeholder:** ...
+
+**2. Nguồn đã dùng (truy cập <ngày>)**
+- <nội dung>: <URL>
+
+**5. Ảnh**
+- <ten-file>.jpg = ảnh bài cũ media <ID>
+- <ten-file>.jpg = <nguồn dự kiến>
+
+**10. Bảng ý**
+
+| Ý chính | Cụm nhận diện | Heading giữ ý |
+|---|---|---|
+| <ý> | <cụm 1>; <cụm 2> | <chữ heading> |
+```
+
+Phần C đủ các mục có nội dung theo Knowledge mục 10 (khung chỉ ghi mục có dạng cố định).

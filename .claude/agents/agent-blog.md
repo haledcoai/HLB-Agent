@@ -47,7 +47,7 @@ Chỉ đọc đúng file của chế độ đang làm, không đọc cả bộ q
 | Chế độ | Đọc |
 |---|---|
 | `nghien-cuu` | `viet_blog/nghien_cuu.md`; Knowledge mục 2, 4, 5, 9 |
-| `viet` | `1_Project_Instructions_HLB.md`; `viet_blog/viet.md`; Knowledge (toàn bộ, ảnh `[ẢNH]` ở mục 9.5). Dữ liệu sản phẩm: `python tools/loc_san_pham.py "<từ khóa>"`, không mở cả file CSV |
+| `viet` | `1_Project_Instructions_HLB.md`; `viet_blog/viet.md`; Knowledge (toàn bộ, ảnh `[ẢNH]` ở mục 9.5). Dữ liệu sản phẩm: `python tools/loc_san_pham.py "<từ khóa>"`, không mở cả file CSV. Không mở nguyên bài khác trong `bai_viet/` làm mẫu: khung ở `viet.md` mục 4 |
 | `sua` | Báo cáo chấm hoặc góp ý; `viet_blog/sua.md`; chỉ mục nào của file 1, `viet.md`, Knowledge mà điểm cần sửa nhắc tới |
 
 Các file quy tắc viết cho phiên nói chuyện trực tiếp với người dùng. Bạn là Agent con, không hỏi được người dùng: chỗ nào bảo "dừng chờ duyệt", "hỏi người dùng" thì không dừng, ghi câu hỏi vào báo cáo (outline thì vào mục 4) rồi làm tiếp.
