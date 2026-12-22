@@ -12,13 +12,12 @@
 # B. Nội dung danh mục
 
 [KHỐI TRÊN]
-Đèn LED nhà xưởng 120w trong danh mục này gồm 11 model highbay của Philips, Rạng Đông và dòng B-series do HLB phân phối, hợp với xưởng, kho có trần cao vừa phải. Các model cùng công suất 120W nhưng khác nhau về quang thông (từ 11.400 đến 16.000 lm), góc chiếu và giá.
+Đèn LED nhà xưởng 120w trong danh mục này gồm 11 model highbay của Philips, Rạng Đông và dòng B-series do HLB phân phối, hợp nhất với xưởng, kho có trần khoảng 6-8 m. Các model cùng công suất 120W nhưng khác nhau về quang thông (từ 11.400 đến 16.000 lm), góc chiếu và giá.
 
-Bạn có thể xem bảng chọn nhanh theo chiều cao lắp, bảng so sánh các dòng đèn và giá tham khảo từ 1,5 đến 3,3 triệu đồng cho 9 model có giá niêm yết. Gọi hotline 0967569588 (có Zalo cùng số) để nhận báo giá theo số lượng.
+Xưởng khô, sạch chọn trong 9 model IP40, giá tham khảo từ 1,5 đến 3,3 triệu đồng; xưởng bụi, ẩm nên chọn 2 model Philips IP65. Gọi hotline 0967569588 (có Zalo cùng số) để nhận báo giá theo số lượng.
 
 [KHỐI DƯỚI]
-Phần dưới giúp bạn chọn model theo chiều cao lắp và diện tích, so sánh các dòng đèn, xem giá tham khảo và chính sách mua hàng. Mỗi thông số lấy đúng từ trang sản phẩm của từng model.
-
+Phần dưới giúp bạn chọn model theo chiều cao lắp và diện tích, so sánh các dòng đèn, xem giá tham khảo và chính sách mua hàng.
 ## Cách chọn đèn LED nhà xưởng 120w theo chiều cao trần và diện tích
 
 Chiều cao lắp quyết định 120W có hợp hay không. Treo càng cao, ánh sáng xuống tới sàn càng ít, nên cần góc chiếu (độ mở của chùm sáng) hẹp hơn và công suất lớn hơn. Bảng dưới là kinh nghiệm phổ biến cho xưởng mặt bằng rộng, độ rọi khoảng 200-300 lux, không phải tiêu chuẩn.
@@ -26,7 +25,7 @@ Chiều cao lắp quyết định 120W có hợp hay không. Treo càng cao, án
 | Chiều cao lắp | 120W có hợp không | Góc chiếu nên chọn | Model 120w trong danh mục |
 |---|---|---|---|
 | Dưới 4 m | Thường thừa sáng, nên xét công suất thấp hơn | - | - |
-| 4-6 m | Dùng được khi xưởng cần độ rọi cao hoặc đèn đặt thưa | 90-120 độ | B1, B2, B3, B5, B11 (90/120 độ), Philips OEM HB-120 và BY688P-120 (120 độ) |
+| 4-6 m | Dùng được khi xưởng cần độ rọi cao hoặc đèn đặt thưa | 90-120 độ | B1, B2, B3, B5, B11 (90/120 độ), Rạng Đông HB03L (45/60/90/120 độ), Philips OEM HB-120 và BY688P-120 (120 độ) |
 | 6-8 m | Đúng tầm của 120W | 90 độ | B1, B2, B3, B4, B5, B11, Rạng Đông HB02L, HB03L |
 | 8-10 m | Thường không đủ, nên xét [đèn LED nhà xưởng 150w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/); nếu vẫn dùng 120W thì chọn góc 60 độ | 60 độ | Rạng Đông HB03L (45/60/90/120 độ), Philips BY698P-120 G3 (60/100 độ) |
 | Trên 10 m | Không đủ, chuyển sang công suất lớn hơn | - | - |
@@ -61,7 +60,7 @@ Với [đèn nhà xưởng 120w Philips](https://denlednhaxuongcaocap.com/den-le
 
 ## Giá đèn LED nhà xưởng 120w và cách nhận báo giá theo số lượng
 
-Giá tham khảo tại thời điểm 22/12/2026: 9 model có giá niêm yết từ 1.494.000 đồng (B5-120) đến 3.331.000 đồng (Rạng Đông HB03L). Hai model Philips BY698P-120 G3 và BY688P-120 báo giá theo liên hệ.
+Giá tham khảo tại thời điểm 22/12/2026: 9 model có giá niêm yết từ 1,5 triệu đồng (B5-120) đến 3,3 triệu đồng (Rạng Đông HB03L). Hai model Philips BY698P-120 G3 và BY688P-120 báo giá theo liên hệ.
 
 | Model | Giá tham khảo (đồng) | Dòng |
 |---|---|---|
@@ -85,7 +84,7 @@ Giá thay đổi theo số lượng, thời điểm đặt hàng và cấu hình
 
 ## Đèn nhà xưởng 120w cho xưởng bụi, ẩm: khi nào chọn IP65
 
-IP40 đủ cho xưởng khô, sạch, mái kín. Xưởng nhiều bụi hoặc bụi mịn (gỗ, dệt, xi măng, bột), xưởng ẩm cao hoặc rửa bằng vòi áp lực cần IP65, tức kín bụi và chịu được tia nước. Danh mục không có model IP54, nên xưởng bụi vừa hoặc có nước bắn cũng nên chọn trong nhóm IP65.
+IP40 đủ cho xưởng khô, sạch, mái kín. Xưởng nhiều bụi hoặc bụi mịn (gỗ, dệt, xi măng, bột), xưởng ẩm cao hoặc có tia nước bắn vào đèn cần IP65, tức kín bụi và chịu được tia nước. Khu rửa bằng vòi áp lực cần IP66 trở lên, cao hơn mức IP65 của các model 120W đang bán. Danh mục không có model IP54, nên xưởng bụi vừa cũng nên chọn trong nhóm IP65.
 
 [ẢNH: Đèn LED highbay 120w Philips BY688P-120 dạng tròn, thân có cánh tản nhiệt | alt: Đèn LED highbay 120w Philips BY688P-120 dạng tròn, thân có cánh tản nhiệt | tên file: den-led-highbay-120w-philips-by688p-xuong-bui.jpg]
 
@@ -107,7 +106,7 @@ Chín model IP40 không hợp chỗ ẩm ướt hoặc nhiều bụi: bụi bám
 
 Nhìn chung, chiều cao lắp và môi trường quyết định model, giá chỉ để chọn trong các model đã hợp:
 
-- **Xưởng khô, sạch, trần 6-8 m, cần giá thấp:** B-series, từ 1.494.000 đồng (B5-120) đến 2.750.700 đồng (B11-120).
+- **Xưởng khô, sạch, trần 6-8 m, cần giá thấp:** B-series, từ 1,5 triệu đồng (B5-120) đến 2,8 triệu đồng (B11-120).
 - **Cần chọn góc chiếu theo chiều cao trần:** Rạng Đông BD HB03L 310/120W với bốn mức góc 45, 60, 90, 120 độ.
 - **Xưởng bụi, ẩm:** Philips BY688P-120 (trần thấp hơn) hoặc BY698P-120 G3 (trần cao hơn), cả hai IP65.
 - **Trần trên 8 m:** nên chuyển sang nhóm 150w thay vì kéo 120W lên cao.

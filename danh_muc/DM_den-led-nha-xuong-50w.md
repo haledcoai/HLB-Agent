@@ -13,9 +13,9 @@
 
 [KHỐI TRÊN]
 
-Đèn LED nhà xưởng 50w hợp với xưởng nhỏ, kho và khu lắp ráp có trần thấp, treo ở độ cao khoảng 3-5 m. Đây là mức công suất đủ sáng mà không phải đầu tư công suất lớn. Danh mục gồm đèn highbay, lowbay và đèn công nghiệp 50w của Philips, Rạng Đông, Điện Quang cùng 14 model HLB phân phối, trong đó có dòng IP54 cho khu vực nhiều bụi.
+Đèn LED nhà xưởng 50w hợp với xưởng nhỏ, kho và khu lắp ráp có trần thấp, treo ở độ cao khoảng 3-5 m. Danh mục gồm đèn highbay 50w, đèn lowbay 50w và đèn công nghiệp 50w của Philips, Rạng Đông, Điện Quang. Đi cùng ba hãng này là 14 model HLB phân phối, trong đó 4 model BUFO đạt IP54 cho khu vực bụi vừa hoặc có nước bắn.
 
-Mỗi mẫu đều có giá niêm yết và thông số riêng. Gửi diện tích, chiều cao trần và số lượng qua hotline 0967569588 (có Zalo), chúng tôi tư vấn model phù hợp và báo giá theo số lượng.
+Gửi kích thước xưởng, chiều cao trần và số lượng qua hotline 0967569588 (có Zalo), chúng tôi tư vấn model phù hợp và báo giá theo số lượng.
 
 [KHỐI DƯỚI]
 
@@ -23,9 +23,9 @@ Lowbay là đèn lắp ở trần thấp, highbay là đèn lắp cao hơn, cả
 
 ## Cách chọn đèn LED nhà xưởng 50w theo chiều cao trần và môi trường
 
-Đèn 50W thường treo ở độ cao 3-5 m. Ở độ cao này, khoảng cách giữa hai đèn khoảng 4-5 m, tức mỗi đèn phủ khoảng 16-25 m² (ước tính theo lưới đèn, chưa tính độ rọi yêu cầu của từng loại xưởng).
+Đèn 50W thường treo ở độ cao 3-5 m. Ở độ cao này, khoảng cách giữa hai đèn thường là 4-5 m. Mỗi đèn vì vậy phủ khoảng 16-25 m² (ước tính theo lưới đèn, chưa tính độ rọi yêu cầu của từng loại xưởng).
 
-[ẢNH: Đèn LED công nghiệp B7-50 công suất 50W dùng cho nhà xưởng trần thấp | alt: Đèn LED công nghiệp B7-50 50W, đèn lowbay 50w cho nhà xưởng trần thấp | tên file: den-led-cong-nghiep-b7-50-cho-xuong-tran-thap.jpg]
+[ẢNH: Đèn LED công nghiệp B7-50 công suất 50W | alt: Đèn LED công nghiệp B7-50 công suất 50W | tên file: den-led-cong-nghiep-b7-50-cho-xuong-tran-thap.jpg]
 
 | Chiều cao lắp | Góc chiếu nên chọn | Diện tích mỗi đèn (ước tính) | Ghi chú |
 |---|---|---|---|

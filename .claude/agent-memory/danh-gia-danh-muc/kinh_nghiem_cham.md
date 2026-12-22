@@ -11,7 +11,19 @@ metadata:
 - Hay sót: bảng chọn của danh mục mâu thuẫn với bài blog anh em đã đăng (ví dụ bài 1m2): luôn so bảng chọn với Bai_*.md cùng nhóm.
 - Hay sót: từ khóa phụ outline chỉ nằm trong tên file ảnh, alt, không có trong chữ: đếm bằng Python trên phần B.
 - Câu gợi ý viết sẵn ở vòng trước phải tự đếm từ (~20) và so với khối trên trước khi đưa, tránh vòng sau tự bắt lỗi chính câu mình gợi ý.
+- Hay sót (100w, 22/12): giải thích IP40 sai ("vật rắn lớn"); đổi trả theo nhu cầu bỏ điều kiện còn mới, chưa dùng; bảng chọn trần mâu thuẫn câu "trên X m xem công suất khác".
+- Danh mục có thể chứa model công suất khác (B11-50 trong 100w): so số đếm bài với lưới, xếp 2b.
+- Script báo "X lm/đồng ghi cho model Y" ở câu khoảng giá hoặc chênh lệch (A đến B, chênh tới X): thường dương tính giả, tính lại.
+- Hay sót: bảng chọn theo trần liệt kê model theo góc chiếu nhưng sót model có nhiều mức góc (vd HB03L 45/60/90/120): so từng dòng với --tra.
+- Hay sót: "rửa vòi áp lực cần IP65" (IP65 chỉ tia nước, tia mạnh cần IP66); giá trong câu phải viết triệu đồng 1 số lẻ.
+- Trang sản phẩm B-series: phần mô tả ghi "hệ số công suất nguồn 0.98" nhưng bảng thông số và CSV ghi ">0,95"; bắt khi bài ghi 0,98 (DM 80w, 22/12/2026).
+- Trang sản phẩm có mục "Lưu ý" (vd B1-80 khuyên chóa nông 120 độ): so với gợi ý chọn model của bài. Kích thước, cân nặng nằm ở dòng 181-184 khi tách text trang.
+- Python -I bỏ qua PYTHONIOENCODING; in tiếng Việt dùng `python -X utf8`.
+- Kiểm HTML thật khi nghi lỗi định dạng: python -c "import sys;sys.path.insert(0,'tools');import danh_muc;print(danh_muc.noi_dung('<file>')[2][:400])".
+- Bảng chọn theo trần: kiểm thêm mỗi dòng có model IP65 không (xưởng bụi ở tầm trần "đúng tầm" hay bị bỏ trống).
 - Lệnh nhanh: kiem_tra_bai.py --gon; curl các link nội bộ; phieu_duyet.py nhan trước khi đặt nhãn.
+- phieu_duyet.py ghi: lặp cờ --van-de cho từng vấn đề (một cờ nhiều giá trị bị báo unrecognized arguments).
+- Hay sót (DM 50w, 22/12): khối trên gán IP54 cho "nhiều bụi" (đúng là bụi vừa); giá trong câu chưa viết triệu đồng; CTA DIALux thiếu kích thước, độ rọi.
 
 **Why:** rút từ lần chấm DM_den-chong-chay-no-0-6m vòng 1 (25/11/2026).
 **How to apply:** dùng ở bước kiểm tra cơ học và đối chiếu dữ liệu của mỗi lần chấm danh mục.
