@@ -14,13 +14,13 @@
 
 # Chip LED Luxeon cho đèn nhà xưởng: dòng chip và cách chọn
 
-Chip LED Luxeon là chip của hãng Lumileds. Với đèn nhà xưởng, bốn dòng đáng biết là 5050 HE Plus, HL2X, HL4X cho highbay công suất lớn và 3030 HE Plus công suất trung bình, ghép nhiều mắt. Bài so các dòng đó, tính số mắt chip theo công suất đèn và chỉ cách kiểm chip thật.
+Chip LED Luxeon là chip của hãng Lumileds. Với đèn nhà xưởng, bốn dòng đáng biết là 5050 HE Plus, HL2X, HL4X cho highbay (đèn nhà xưởng treo cao) công suất lớn, và 3030 HE Plus công suất trung bình. Dòng 3030 ghép nhiều mắt. Bài so các dòng đó, tính số mắt chip theo công suất đèn và chỉ cách kiểm chip thật.
 
 Nếu chưa rõ khái niệm nền, bạn xem trước [chip LED là gì](https://denlednhaxuongcaocap.com/tu-van/chip-led-la-gi/). HLB phân phối đèn nhiều thương hiệu và các dòng BUFO, B-series, nên bài viết theo góc người chọn đèn, không theo góc nhà sản xuất chip.
 
 ## Chip LED Luxeon là gì và hiện thuộc về ai
 
-Luxeon là tên dòng chip LED của Lumileds, công ty có pháp nhân Lumileds Holding B.V. đặt tại Hà Lan. Câu trả lời cho "chip LED Luxeon của nước nào" vì vậy là Hà Lan, với gốc từ mảng LED của Philips.
+Luxeon là tên dòng chip LED của Lumileds, công ty có pháp nhân Lumileds Holding B.V. đặt tại Hà Lan. Câu trả lời cho "chip LED Luxeon của nước nào" vì vậy là Hà Lan.
 
 Lumileds thành lập năm 1999 từ liên doanh giữa Philips Lighting và Agilent Technologies, sau đó thuộc Philips, và từ năm 2017 hoạt động như công ty độc lập. Cách nói "chip Luxeon của Philips" trên nhiều trang bán hàng vì thế đã lỗi thời.
 
@@ -32,7 +32,7 @@ Ngày 18/08/2026, Lumileds thông báo quỹ Gallant Capital Partners đã mua p
 
 Với người mua đèn, thông tin này không đổi mã chip. Bạn vẫn hỏi hồ sơ theo pháp nhân Lumileds Holding B.V. và tải lại datasheet bản hiện hành lúc đặt hàng, vì thông tin trên đúng tại ngày 22/12/2026 và có thể đổi.
 
-Biết chip thuộc hãng nào là biết hồ sơ hỏi ai, còn dòng nào hợp đèn nhà xưởng là phần tiếp theo.
+Hồ sơ chip vì vậy tra theo Lumileds; câu hỏi tiếp là trong danh mục Luxeon, dòng nào được hãng ghi cho đèn nhà xưởng.
 
 ## Các dòng chip LED Luxeon dùng cho đèn nhà xưởng
 
@@ -43,13 +43,13 @@ Mỗi dòng đo ở điều kiện riêng: mối nối 25 độ C với 5050 và
 | Dòng chip | Dòng thử, nhiệt độ mối nối | Quang thông, hiệu suất | Nhiệt trở (độ C/W) |
 |---|---|---|---|
 | 5050 HE Plus (HH0, 6V) | 640 mA, 25 độ C | 746 lm, 199 lm/W | 1,1 |
-| HL2X | 700 mA, 85 độ C | 375 lm, 193 lm/W | 0,9 |
+| HL2X (mã đuôi A) | 700 mA, 85 độ C | 375 lm, 193 lm/W | 0,9 |
 | HL4X | 1.400 mA, 85 độ C | 699 lm, 174 lm/W | 1,0 |
-| 3030 HE Plus | 65 mA, 25 độ C | 39,0 lm, 221 lm/W | 10 |
+| 3030 HE Plus (bản B1) | 65 mA, 25 độ C | 39,0 lm, 221 lm/W | 10 |
 
 ### Chip Luxeon 5050 HE Plus công suất lớn cho highbay
 
-Luxeon 5050 là họ chip SMD gói 5050 cho highbay, lowbay, đèn đường và đèn pha (datasheet DS174, bản 17/12/2026). HE Plus là bản hiệu suất cao nhất của họ này, chạy 6V.
+Luxeon 5050 là họ chip SMD gói 5050 cho highbay, lowbay, đèn đường và đèn pha (datasheet DS174). Trong họ này, khi so ở cùng dòng chạy, bản HE Plus chỉ có bản 6V.
 
 Bản HH0 6V có dòng tối đa 1.200 mA và nhiệt độ mối nối tối đa 125 độ C. Mỗi mắt tiêu thụ khoảng 3,7W ở dòng thử, nên đèn công suất lớn cần ít mắt và ít mối hàn hơn. Đổi lại mỗi mắt nóng hơn, nên mạch nhôm và tản nhiệt phải dẫn nhiệt tốt.
 
@@ -57,11 +57,13 @@ Bản HH0 6V có dòng tối đa 1.200 mA và nhiệt độ mối nối tối đ
 
 ### Chip Luxeon 3030 HE và HE Plus công suất trung bình ghép nhiều mắt
 
-Luxeon 3030 HE Plus là chip SMD gói 3030, 3V, dòng thử 65 mA, tức khoảng 0,18W mỗi mắt. Ở 4000K, CRI 70, chip cho 39,0 lm, tương đương 221 lm/W. Nhiệt độ vỏ chip chịu -40 đến 105 độ C.
+Luxeon 3030 HE Plus là chip SMD gói 3030, 3V, dòng thử 65 mA, tức khoảng 0,18W mỗi mắt. Ở 4000K, CRI 70, bản B1 (L130-4070HA30000B1) cho 39,0 lm, tương đương 221 lm/W. Nhiệt độ vỏ chip chịu -40 đến 105 độ C. Bản 3030 HE (L130-4070HB30000B1) cho 37,5 lm, 206 lm/W, nhiệt trở 23 độ C/W và không có lớp phủ chống lưu huỳnh.
 
-Màu chia bin 3 SDCM, ghép bộ chip (kitting) xuống được 2 SDCM. SDCM là mức chênh màu giữa các chip, số càng nhỏ thì màu càng đều. Ứng dụng chính của datasheet DS267 (bản 01/07/2026) là đèn panel, linear, troffer, downlight, wall pack. Highbay không nằm trong danh sách đó, nên bộ đèn nhà xưởng dùng 3030 là thiết kế ghép nhiều mắt trên mạch nhôm của hãng đèn.
+Màu chia bin 3 SDCM, ghép bộ chip (kitting) xuống được 2 SDCM. SDCM là mức chênh màu giữa các chip, số càng nhỏ thì màu càng đều. Ứng dụng chính của datasheet DS267 là đèn panel, linear, troffer, downlight, wall pack. High Bay không nằm trong danh sách đó, nên bộ đèn nhà xưởng dùng 3030 là thiết kế ghép nhiều mắt trên mạch nhôm của hãng đèn.
 
-Theo kinh nghiệm tư vấn, nhiều mắt nhỏ cho ánh sáng trải đều trên mặt đèn và ít chói, hợp trần thấp tới vừa. Nhiệt cũng dàn đều: ở dòng thử, một mắt 3030 HE Plus có nhiệt trở 10 độ C/W nhưng chỉ 0,18W, nên mối nối cao hơn điểm hàn khoảng 1,8 độ C. Với 5050 HE Plus con số này khoảng 4,1 độ C (cả hai là ước tính, coi toàn bộ công suất điện là nhiệt).
+Theo kinh nghiệm tư vấn, nhiều mắt nhỏ cho ánh sáng trải đều trên mặt đèn và ít chói, hợp trần thấp tới vừa.
+
+Nhiệt cũng dàn đều: ở dòng thử, một mắt 3030 HE Plus bản B1 có nhiệt trở 10 độ C/W nhưng chỉ 0,18W, nên mối nối cao hơn điểm hàn khoảng 1,8 độ C. Với 5050 HE Plus con số này khoảng 4,1 độ C (cả hai là ước tính, coi toàn bộ công suất điện là nhiệt).
 
 Chọn chip lớn khi cần ít mối hàn và chùm sáng gom bằng thấu kính cho trần cao.
 
@@ -69,17 +71,17 @@ Chọn chip lớn khi cần ít mối hàn và chùm sáng gom bằng thấu kí
 
 ### Chip Luxeon HL2X và HL4X công suất lớn cho đèn highbay
 
-HL2X là chip có vòm, gói 3535, hãng thiết kế cho đèn đường và highbay (datasheet DS288, bản 12/10/2026). Ở 700 mA và mối nối 85 độ C, bản 4000K, CRI 70 cho 375 lm, 193 lm/W, nhiệt trở 0,9 độ C/W. Góc nhìn 120 độ.
+HL2X là chip có vòm, gói 3535, hãng thiết kế cho đèn đường và đèn nhà xưởng treo cao (datasheet DS288). Ở 700 mA và mối nối 85 độ C, bản 4000K, CRI 70, mã đuôi A cho 375 lm, 193 lm/W, nhiệt trở 0,9 độ C/W. Góc nhìn 120 độ.
 
-HL4X cùng gói 3535 nhưng dòng thử 1.400 mA, cho 699 lm ở 174 lm/W và chịu dòng tới 4 A (DS550, bản 12/10/2026). Quang thông mỗi mắt gấp 1,9 lần HL2X, đổi lại hiệu suất thấp hơn vì chạy dòng gấp đôi. Ứng dụng của HL4X gồm cả đèn pha và sân vận động bên cạnh highbay; HL4Z cùng cỡ 3535 nhưng không vòm.
+HL4X cùng gói 3535 nhưng dòng thử 1.400 mA, cho 699 lm ở 174 lm/W và chịu dòng tới 4 A (DS550). Quang thông mỗi mắt gấp 1,9 lần HL2X, đổi lại hiệu suất thấp hơn vì chạy dòng gấp đôi. Ứng dụng của HL4X gồm cả đèn pha và sân vận động bên cạnh High Bay; HL4Z cùng cỡ 3535 nhưng không vòm.
 
-HL2X hợp đèn highbay cần hiệu suất cao ở dòng vừa phải. HL4X hợp đèn pha hoặc đèn treo cao dùng ít mắt, mỗi mắt một thấu kính hướng sáng, nhờ quang thông mỗi mắt lớn.
+HL2X hợp đèn nhà xưởng treo cao cần hiệu suất cao ở dòng vừa phải. HL4X hợp đèn pha hoặc đèn treo cao dùng ít mắt, mỗi mắt một thấu kính hướng sáng, nhờ quang thông mỗi mắt lớn.
 
 ### Dòng Luxeon không dành cho đèn nhà xưởng
 
-Ngoài bốn dòng trên, danh mục Luxeon còn các họ không dành cho nhà xưởng: dòng màu (Color Line, RGBW), UV, hồng ngoại, SunPlus cho đèn trồng cây và các dòng ô tô. Chip nhỏ 1W, 3W bán rời trên sàn thương mại cũng nên loại khỏi lựa chọn cho highbay, vì cần nhiều mắt hơn.
+Ngoài bốn dòng trên, danh mục Luxeon còn các họ không dành cho nhà xưởng: dòng màu (Color Line, RGBW), UV, hồng ngoại, SunPlus cho đèn trồng cây và các dòng ô tô.
 
-Giả định driver 90%, đèn 100W cần 90 mắt chip 1W hoặc 30 mắt chip 3W, trong khi 5050 HE Plus cần khoảng 25 mắt. Với nhà xưởng, bạn chọn trong bốn dòng trên, và chỉ chấp nhận mã khác khi datasheet của đúng mã đó nêu ứng dụng highbay hoặc nhà xưởng.
+Chip nhỏ 1W, 3W bán rời trên sàn thương mại cũng nên loại khỏi lựa chọn cho đèn nhà xưởng. Chip rời trên sàn khó kiểm nguồn gốc, còn 5050, HL2X, HL4X là dòng có High Bay trong danh sách ứng dụng của datasheet. Với nhà xưởng, bạn chọn trong bốn dòng trên, và chỉ chấp nhận mã khác khi datasheet của đúng mã đó nêu ứng dụng High Bay hoặc nhà xưởng.
 
 ### Bảng ước tính số mắt chip theo công suất đèn
 
@@ -110,7 +112,7 @@ Bảng đặt sáu hãng chip hay gặp trong đèn nhà xưởng cạnh nhau. C
 
 Cách chọn theo kiểu ghép chip:
 
-- **Chọn Luxeon khi** bộ đèn dùng chip công suất lớn gói 3535 hoặc 5050 cho highbay, hoặc dự án chỉ định mã Luxeon để đối chiếu với datasheet Lumileds.
+- **Chọn Luxeon khi** bộ đèn dùng chip công suất lớn gói 3535 hoặc 5050 cho đèn nhà xưởng treo cao, hoặc dự án chỉ định mã Luxeon để đối chiếu với datasheet Lumileds.
 - **Chọn Cree khi** cần chip công suất rất lớn ghép ít mắt (XHP70.2) hoặc COB dòng CHA.
 - **Chọn Bridgelux khi** thiết kế dùng COB, xem thêm bài [chip LED Bridgelux](https://denlednhaxuongcaocap.com/tu-van/danh-gia-chip-led-bridgelux/).
 - **Chọn Epistar khi** nhà sản xuất đèn dùng SMD 2835 hoặc COB và đưa được mã chip, xem thêm bài [chip LED Epistar](https://denlednhaxuongcaocap.com/tu-van/chip-led-epistar-chinh-hang/).
@@ -137,7 +139,7 @@ Ví dụ cho thấy khoảng 19% hiệu suất của chip mất trước khi án
 
 ### Môi trường xưởng: bụi, nóng, lưu huỳnh
 
-Đèn chạy chip gần dòng tối đa sáng hơn trên mỗi mắt nhưng hiệu suất giảm và mối nối nóng hơn. Chip 5050 HE Plus HH0 có dòng thử 640 mA, bằng 53% dòng tối đa 1.200 mA, nên còn biên để chạy thấp hơn và giữ sáng lâu hơn. Chip đúng mã mà tản nhiệt kém thì mối nối vẫn nóng và quang thông giảm.
+Đèn chạy chip gần dòng tối đa sáng hơn trên mỗi mắt nhưng hiệu suất giảm và mối nối nóng hơn. Dòng thử 640 mA của 5050 HE Plus HH0 bằng 53% dòng tối đa 1.200 mA; chạy quanh dòng thử thì mối nối mát hơn và quang thông giảm chậm hơn. Chip đúng mã mà tản nhiệt kém thì mối nối vẫn nóng và quang thông giảm.
 
 Bụi bám lên kính và thân đèn làm giảm quang thông và giữ nhiệt. Khi tính số đèn, xưởng cơ khí bụi trung bình dùng hệ số duy trì MF 0,7, xưởng gỗ, dệt, đúc bụi nhiều dùng MF 0,6. Đèn 13.000 lm còn khoảng 9.100 lm ở MF 0,7 và 7.800 lm ở MF 0,6.
 
@@ -170,12 +172,12 @@ Ký tự cuối của mã đổi cả thông số ở dòng khác. HL2X mã L1HX
 
 Nhóm flux và nhóm màu nằm ở nhãn bin trên cuộn chip, không nằm trong mã đặt hàng. Chữ đầu của nhãn là nhóm flux, nhưng cùng chữ L là 600-650 lm ở 5050 Round LES và 650-675 lm ở 5050 HE và HE Plus, nên phải tra đúng bảng của dòng. Chữ LUXEON in trên đế chip như ảnh đầu bài chưa chứng minh nguồn gốc; mã đặt hàng và chứng từ mới đối chiếu được.
 
-Có mã rồi, bạn còn phải tránh vài lỗi khi so đèn.
+Mã đặt hàng cho biết dòng, màu và điện áp, nhưng chưa cho biết đèn chạy chip ở dòng nào, nên vẫn còn vài lỗi khi so đèn.
 
 ## Lỗi hay gặp khi mua đèn nhà xưởng ghi "chip Luxeon"
 
 - **Chỉ có chữ "chip Luxeon", không có mã:** chưa đối chiếu được gì, xin hồ sơ như phần trên trước khi so giá.
-- **Nhầm chip rời 1W, 3W trên sàn với chip highbay:** mã nào cũng phải đối chiếu với bốn dòng nêu ở phần các dòng chip.
+- **Nhầm chip rời 1W, 3W trên sàn với chip đèn nhà xưởng:** mã nào cũng phải đối chiếu với bốn dòng nêu ở phần các dòng chip.
 - **Tin chip Luxeon thuộc Philips nên cho rằng có bảo hành Philips:** bảo hành đèn là cam kết của nơi bán kèm giấy tờ, không đi theo hãng chip.
 - **So giá hai đèn khác dòng chạy chip:** hai đèn cùng công suất có thể chênh giá vì số mắt chip khác nhau. Hỏi dòng chạy chip của từng đèn trước khi so giá.
 
@@ -195,7 +197,7 @@ Nhà thầu, đại lý cần đèn nhà xưởng chip Luxeon thì đi đường
 
 Đèn BUFO4-100 cho khách chọn hãng chip theo dự án, danh sách hãng hiện gồm Cree, Bridgelux, Samsung, Osram, Philips, Nichia và Epistar. [CẦN BỔ SUNG: HLB có nhận đơn chỉ định chip Luxeon (Lumileds) cho dòng BUFO, B-series không, kèm điều kiện số lượng]
 
-Muốn chốt chip cho dự án, bạn đi tiếp sang bước chọn đèn.
+Với cả hai mẫu, căn cứ để chốt là mã chip của đúng lô hàng; có căn cứ đó rồi thì chọn đèn theo mặt bằng xưởng.
 
 ## Chọn đèn nhà xưởng đúng chip cùng HLB
 
@@ -205,7 +207,7 @@ Chip LED Luxeon đáng cân nhắc khi mã chip và datasheet đúng dòng nằm
 - **Xưởng thấp tới vừa, cần sáng đều:** hỏi bộ đèn 3030 HE Plus ghép nhiều mắt.
 - **Dự án cần hồ sơ:** xin mã chip, datasheet và báo cáo duy trì quang thông trước khi đặt.
 
-Một mẫu để tham khảo thông số là BUFO4-100 (100W, 13.000 lm, IP54).
+BUFO4-100 (100W, 13.000 lm, IP54) chỉ là mẫu tham khảo thông số bộ đèn; với chip Luxeon, bạn hỏi HLB trước.
 
 [ẢNH: Đèn LED nhà xưởng BUFO4-100 kiểu đĩa bay, thân đen có vòng treo | alt: Đèn LED nhà xưởng BUFO4-100 kiểu đĩa bay thân đen có vòng treo | tên file: den-led-nha-xuong-bufo4-100-kieu-dia-bay-than-den.jpg]
 
@@ -215,7 +217,7 @@ Gửi HLB diện tích xưởng, chiều cao lắp, độ rọi yêu cầu và h
 
 ### Đèn dùng chip Luxeon bảo hành bao lâu tại HLB?
 
-Dòng BUFO, B-series, B8 DX do HLB phân phối bảo hành 2 năm cho driver và chip LED, cần có giấy tờ bảo hành. Trong 15 ngày đầu, sản phẩm lỗi còn nguyên tem nhãn, chưa qua sử dụng được đổi mới. Sau đó HLB thay linh kiện lỗi trong khoảng 10-15 ngày và chịu chi phí tháo lắp, vận chuyển. Đèn Philips bảo hành theo từng model. Hotline kỹ thuật và bảo hành: 02437 918 122.
+Thời hạn bảo hành đi theo dòng đèn, không theo hãng chip. Đèn Philips như BPLCE-200W bảo hành theo từng model. Dòng BUFO, B-series, B8 DX do HLB phân phối bảo hành 2 năm cho linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành. Trong 15 ngày đầu, lỗi còn nguyên tem nhãn được đổi mới. Hotline kỹ thuật và bảo hành: 02437 918 122.
 
 ### Chip Luxeon có dùng được cho đèn IP65 ngoài trời không?
 
@@ -231,7 +233,7 @@ Không. Chip thay phải đúng mã, đúng dòng chạy của driver, rồi hà
 
 **2. Nguồn đã dùng (truy cập 22/12/2026)**
 - Datasheet Lumileds tải từ lumileds.com (liên kết DS... chuyển tới otmm.lumileds.com): DS174 LUXEON 5050 (bản 20261217), DS288 LUXEON HL2X (bản 20261012), DS550 LUXEON HL4X (bản 20261012), DS267 LUXEON 3030 HE và HE Plus (bản 20260701). Outline ghi "DS415" cho 5050 HE Plus: sai số, datasheet đúng là DS174; số dòng tối đa 1.200 mA, mối nối 125 độ C, vỏ -40 đến 105 độ C nay đã đối chiếu PDF hãng.
-- Số trong bảng dòng chip (4000K, CRI tối thiểu 70, giá trị điển hình): 5050 HE Plus HH0 6V mã L150-4070500600HH0: 640 mA, Tj 25 độ C, 746 lm (tối thiểu 694), 199 lm/W, Vf điển hình 5,85V, nhiệt trở 1,1 độ C/W (EH0: 1,0), dòng tối đa 1.200 mA (EH0 800 mA), mối nối tối đa 125 độ C, nhiệt độ vỏ -40 đến 105 độ C. HL2X mã L1HX-40702E000000A: 700 mA, Tj 85 độ C, 375 lm (tối thiểu 340), 193 lm/W, Vf 2,77V, nhiệt trở 0,9 (mã đuôi E0000000: 367 lm, 189 lm/W, 1,1), góc nhìn 120 độ, góc chứa 90% quang thông 160 độ. HL4X mã L1HX-4070400000000: 1.400 mA, Tj 85 độ C, 699 lm, 174 lm/W, Vf 2,87V, nhiệt trở 1,0, dòng tối đa 4,0 A (bảng Table 4 có hai cột 2,0 A và 4,0 A, trang sản phẩm hãng ghi "maximum drive current at 4A"). 3030 HE Plus mã L130-4070HA30000B1 (bản B1): 65 mA, Tj 25 độ C, 39,0 lm, 221 lm/W, Vf 2,70V, nhiệt trở 10 độ C/W (bản C1 10, D1 4,0), bin 3 SDCM kitting 2 SDCM, vỏ -40 đến 105 độ C. Bản D1 cho tới 232 lm/W: bài dùng bản B1 để nhất quán, không dùng số "162-221 lm/W" của trang tóm tắt.
+- Số trong bảng dòng chip (4000K, CRI tối thiểu 70, giá trị điển hình): 5050 HE Plus HH0 6V mã L150-4070500600HH0: 640 mA, Tj 25 độ C, 746 lm (tối thiểu 694), 199 lm/W, Vf điển hình 5,85V, nhiệt trở 1,1 độ C/W (EH0: 1,0), dòng tối đa 1.200 mA (EH0 800 mA), mối nối tối đa 125 độ C, nhiệt độ vỏ -40 đến 105 độ C. HL2X mã L1HX-40702E000000A (mã đuôi A): 700 mA, Tj 85 độ C, 375 lm (tối thiểu 340), 193 lm/W, Vf 2,77V, nhiệt trở 0,9 (mã đuôi E0000000: 367 lm, 189 lm/W, 1,1), góc nhìn 120 độ, góc chứa 90% quang thông 160 độ. HL4X mã L1HX-4070400000000: 1.400 mA, Tj 85 độ C, 699 lm, 174 lm/W, Vf 2,87V, nhiệt trở 1,0, dòng tối đa 4,0 A (bảng Table 4 có hai cột 2,0 A và 4,0 A, trang sản phẩm hãng ghi "maximum drive current at 4A"). 3030 HE Plus mã L130-4070HA30000B1 (bản B1): 65 mA, Tj 25 độ C, 39,0 lm, 221 lm/W, Vf 2,70V, nhiệt trở 10 độ C/W (bản C1 10, D1 4,0), bin 3 SDCM kitting 2 SDCM, vỏ -40 đến 105 độ C. Bản D1 là 40,8 lm, 232 lm/W, 4,0 độ C/W: bài ghi rõ "bản B1" ở bảng và các dòng dùng số này, không dùng số "162-221 lm/W" của trang tóm tắt. Bản 3030 HE (L130-4070HB30000B1, DS267): 37,5 lm, 206 lm/W, nhiệt trở 23 độ C/W, không có lớp phủ chống lưu huỳnh.
 - Ứng dụng: DS174 (street lights, high bay, low bay, flood lights, wall pack, landscape, downlights), DS288 (high mast, floodlights, spotlights, high bay, low bay, torch), DS550 (outdoor high mast, floodlights, spotlights, high bay, low bay, torch; trang hãng thêm stadium), DS267 (panel/soft lights, spotlights, linear, troffers, downlights, wall pack, horticulture: không có highbay, nên bài viết 3030 theo hướng ghép nhiều mắt, không nói "dành cho highbay"). Lớp phủ chống lưu huỳnh: DS267 ghi cho 3030 HE Plus; DS174 ghi cho 5050 Square LES và Square Plus, không ghi cho HE Plus (khác ý của outline, bài đã viết đúng theo datasheet).
 - Cách đọc mã: DS174 mục Part Number Nomenclature (L150-AAAA50BBCCCCC, 00HH0 = 5050 HE Plus base part), mục Decoding Product Bin Labeling (CAT code, ví dụ L3A1) và bảng Table 5a, 5c (nhóm flux L = 600-650 lm ở Round LES, 650-675 lm ở HE và HE Plus). DS288 mục nomenclature và Table 1, 3 (hai mã đuôi A và 0). Mục Lumen Maintenance của DS174, DS267, DS550: "liên hệ đại diện Lumileds".
 - Trang sản phẩm Lumileds (lumileds.com/products/...: luxeon5050, luxeon-hl2x, luxeon-hl4x, mid-power-leds/luxeon-3030-he-plus) và menu danh mục (Color Line, RGBW, UV, Infrared, SunPlus, Automotive; Rebel nhóm dưới 3W).
@@ -239,7 +241,7 @@ Không. Chip thay phải đúng mã, đúng dòng chạy của driver, rồi hà
 - Samsung ngừng dòng LED chiếu sáng thông dụng, hãng Cree, Nichia, Bridgelux, Epistar trong bảng so sánh: lấy từ các bài đã có trên website (bài Samsung, Cree, Nichia, Bridgelux ID 1999, Epistar ID 1951), không quét lại. Cột "nguồn thông số" của outline không đưa vào bảng vì là thông tin quy trình nghiên cứu.
 - Trang sản phẩm HLB BUFO4-100 (https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/bufo4-100/, mở 22/12/2026): 100W, 13.000 lm, 130 lm/W, IP54, danh sách hãng chip khách có thể yêu cầu (Cree, Bridgelux, Samsung, Osram, Philips, Nichia, Epistar), không có Luxeon. Trang BPLCE-200W Philips (https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/philips-200w/bplce-200/, mở 22/12/2026): 200W, 26.000 lm, IP65, "chip LED SMD3030 hãng Philips hoặc Luxeon". Không nêu giá.
 - Bảo hành và chính sách: Knowledge 1.1 (BUFO, B-series, B8 DX 2 năm; 15 ngày đầu đổi mới; xử lý 10-15 ngày; HLB chịu tháo lắp, vận chuyển; Philips theo từng model), hotline 0967569588 và 02437 918 122.
-- Phép tính (Python, 22/12/2026): công suất mỗi mắt 0,640 x 5,85 = 3,744W; 0,7 x 2,77 = 1,939W; 1,4 x 2,87 = 4,018W; 0,065 x 2,70 = 0,1755W. lm/W: 746/3,744 = 199,3; 375/1,939 = 193,4; 699/4,018 = 174,0; 39,0/0,1755 = 222,2 (datasheet ghi 221). Số mắt = làm tròn lên (0,9 x công suất đèn / công suất mắt): 100W 24,04/46,42/22,40 thành 25/47/23; 150W 36,06/69,62/33,60 thành 37/70/34; 200W 48,08/92,83/44,80 thành 49/93/45. Chip 1W, 3W ở 100W: 90 và 30 mắt. Chuỗi hiệu suất HL2X: 193,4 x 0,9 = 174,1; x 0,9 = 156,7 (viết 157); mất 19%; chênh với 130 lm/W là 27 lm/W. 699/375 = 1,86 (viết 1,9). Dòng thử / dòng tối đa 5050 HE Plus: 640/1.200 = 53%. Tăng nhiệt mối nối so với điểm hàn: 0,1755 x 10 = 1,8 độ C; 3,744 x 1,1 = 4,1 độ C (coi toàn bộ công suất điện là nhiệt). MF: 13.000 x 0,7 = 9.100; x 0,6 = 7.800. Dòng tối đa 3030 HE Plus theo DS267 Table 4 là 240/480/270 mA (HE / HE Plus 0B1, 0C1 / HE Plus 0D1), thấp nhất 240 mA lớn hơn 3,6 lần dòng thử 65 mA (bài viết "thấp hơn nhiều").
+- Phép tính (Python, 22/12/2026): công suất mỗi mắt 0,640 x 5,85 = 3,744W; 0,7 x 2,77 = 1,939W; 1,4 x 2,87 = 4,018W; 0,065 x 2,70 = 0,1755W. lm/W: 746/3,744 = 199,3; 375/1,939 = 193,4; 699/4,018 = 174,0; 39,0/0,1755 = 222,2 (datasheet ghi 221). Số mắt = làm tròn lên (0,9 x công suất đèn / công suất mắt): 100W 24,04/46,42/22,40 thành 25/47/23; 150W 36,06/69,62/33,60 thành 37/70/34; 200W 48,08/92,83/44,80 thành 49/93/45. Chuỗi hiệu suất HL2X: 193,4 x 0,9 = 174,1; x 0,9 = 156,7 (viết 157); mất 19%; chênh với 130 lm/W là 27 lm/W. 699/375 = 1,86 (viết 1,9). Dòng thử / dòng tối đa 5050 HE Plus: 640/1.200 = 53%. Tăng nhiệt mối nối so với điểm hàn: 0,1755 x 10 = 1,8 độ C; 3,744 x 1,1 = 4,1 độ C (coi toàn bộ công suất điện là nhiệt). MF: 13.000 x 0,7 = 9.100; x 0,6 = 7.800. Dòng tối đa 3030 HE Plus theo DS267 Table 4 là 240/480/270 mA (HE / HE Plus 0B1, 0C1 / HE Plus 0D1), thấp nhất 240 mA lớn hơn 3,6 lần dòng thử 65 mA (bài viết "thấp hơn nhiều").
 - Giả định MF theo Knowledge 8.2 (bụi trung bình 0,7, bụi nhiều 0,6). Số mắt chip chỉ là ước tính để so sánh giữa các dòng chip, đã ghi trong bài.
 
 **3. Link chưa xác minh:** không có. Link nội bộ đã mở HTTP 200 ngày 22/12/2026 (5 link: chip-led-la-gi, danh-gia-chip-led-bridgelux, chip-led-epistar-chinh-hang, den-led-nha-xuong-100w, den-led-nha-xuong-150w). Link ngoài: 0.
@@ -286,8 +288,8 @@ Không. Chip thay phải đúng mã, đúng dòng chạy của driver, rồi hà
 | Luxeon thuộc Lumileds, đã tách khỏi Philips | Luxeon của Philips | Chip LED Luxeon là gì và hiện thuộc về ai |
 | Thông cáo Gallant ngày 18/08/2026 không đổi mã chip, tải lại datasheet bản hiện hành | Gallant Capital; tải lại datasheet | Tình trạng sở hữu Lumileds tại ngày viết |
 | Điều kiện đo mỗi dòng khác nhau nên lm/W không đặt thẳng cạnh nhau | điều kiện riêng | Các dòng chip LED Luxeon dùng cho đèn nhà xưởng |
-| 3030 HE Plus không có highbay trong ứng dụng, ghép nhiều mắt | ghép nhiều mắt trên mạch nhôm | Chip Luxeon 3030 HE và HE Plus công suất trung bình ghép nhiều mắt |
-| Chip 1W, 3W cần nhiều mắt hơn, chỉ chấp nhận mã khác khi datasheet nêu highbay | 90 mắt chip 1W; nêu ứng dụng highbay | Dòng Luxeon không dành cho đèn nhà xưởng |
+| 3030 HE Plus không có High Bay trong ứng dụng, ghép nhiều mắt | ghép nhiều mắt trên mạch nhôm | Chip Luxeon 3030 HE và HE Plus công suất trung bình ghép nhiều mắt |
+| Chip rời 1W, 3W trên sàn khó kiểm nguồn; chỉ chấp nhận mã khác khi datasheet nêu High Bay | khó kiểm nguồn gốc; nêu ứng dụng High Bay | Dòng Luxeon không dành cho đèn nhà xưởng |
 | 3030 HE Plus không đưa vào bảng số mắt vì dòng thử thấp | phóng đại | Bảng ước tính số mắt chip theo công suất đèn |
 | Hiệu suất chip khác hiệu suất bộ đèn (hao ở driver, quang học) | sau driver; sau quang học | Từ lm/W của chip đến lm/W của bộ đèn |
 | Không suy ngược chip từ lm/W của bộ đèn | suy ngược chip | Từ lm/W của chip đến lm/W của bộ đèn |
