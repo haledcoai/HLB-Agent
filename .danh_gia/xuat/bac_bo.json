@@ -38,5 +38,13 @@
   "nhan": "khang-dinh-chua-co-nguon",
   "ly_do": "Trang haledco.com/den-led/den-led-chong-chay-no/hlep2-80.html (mở lại 15/12/2026) ghi 'các chip LED gắn trên bảng mạch phân bổ đều xung quanh mặt đèn'; bài không nêu hãng chip cho HLEP2",
   "ngay": "2026-12-15"
+ },
+ {
+  "ma": "B124",
+  "bai": "chip-led-luxeon",
+  "vong": 2,
+  "nhan": "bao-hanh-bo-dieu-kien",
+  "ly_do": "Knowledge 1.1 (người dùng xác nhận 22/12/2026): bảo hành sản phẩm lỗi không đòi còn mới 100%, chưa qua sử dụng; điều kiện đó chỉ áp dụng đổi trả khi không lỗi",
+  "ngay": "2026-12-22"
  }
 ]

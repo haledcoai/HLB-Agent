@@ -12,7 +12,7 @@
       "mo_ta": "Chip LED SMD 3030 vuông phủ lớp phosphor vàng",
       "url_website": "https://denlednhaxuongcaocap.com/wp-content/uploads/2019/12/Chip-led-Osram-3030.jpg",
       "media_id": 2084,
-      "dai_dien": false,
+      "dai_dien": true,
       "ghi_chu": "Ảnh bài cũ media 2084 (người dùng chọn ở outline), gốc 600 px nên đặt giữa nền trắng 820 px, không phóng to; không có mã in nên không nêu hãng",
       "prompt": "",
       "tac_gia": "",
@@ -21,7 +21,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nhiệt trở chip 3030 cần ảnh chip 3030; ảnh cho thấy chip SMD vuông phủ phosphor vàng, không có mã in",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "so-do-chuoi-hieu-suat-chip-osram-160-lm-w-xuong-bo-den-130-lm-w.jpg",
@@ -34,7 +35,7 @@
       "mo_ta": "Sơ đồ chuỗi từ 160,4 lm/W của chip xuống 144,4 lm/W sau driver và 129,9 lm/W sau quang học",
       "url_website": null,
       "media_id": null,
-      "dai_dien": true,
+      "dai_dien": false,
       "ghi_chu": "Số từ bài: 160,4 x 0,9 = 144,4; x 0,9 = 129,9; script ve_so_do.py",
       "prompt": "",
       "tac_gia": "",
@@ -45,24 +46,24 @@
       "trang_thai": "cho_duyet"
     },
     {
-      "ten": "den-led-ufo-bufo4-50-kieu-dia-bay.jpg",
-      "file": "anh/Bai_chip-led-osram/den-led-ufo-bufo4-50-kieu-dia-bay.jpg",
+      "ten": "den-led-nha-xuong-bufo2-150-than-tron-mat-phang.jpg",
+      "file": "anh/Bai_chip-led-osram/den-led-nha-xuong-bufo2-150-than-tron-mat-phang.jpg",
       "nguon": "website",
-      "alt": "Đèn LED nhà xưởng BUFO4-50 kiểu đĩa bay UFO màu đen",
-      "chu_thich": "Đèn BUFO4-50 (50W) kiểu đĩa bay UFO, một trong các model nhà xưởng HLB nhận đặt theo hãng chip.",
+      "alt": "Đèn LED nhà xưởng BUFO2-150 thân tròn, mặt đèn phẳng, có móc treo",
+      "chu_thich": "Đèn BUFO2-150 (150W) thân tròn mặt phẳng; hãng chip, gồm Osram, là tùy chọn khách yêu cầu khi đặt.",
       "mo_ta_media": "",
       "ghi_chu_duoi_anh": "",
-      "mo_ta": "Đèn LED nhà xưởng BUFO4-50 kiểu đĩa bay UFO",
-      "url_website": "https://denlednhaxuongcaocap.com/wp-content/uploads/2021/07/kieu-dang-cua-den-led-nha-xuong-BUFO4-50.jpg",
-      "media_id": 5008,
+      "mo_ta": "Đèn LED nhà xưởng BUFO2-150 thân tròn, mặt đèn phẳng, có móc treo",
+      "url_website": "https://denlednhaxuongcaocap.com/wp-content/uploads/2021/07/kieu-dang-cua-den-led-nha-xuong-BUFO2-150.jpg",
+      "media_id": 5099,
       "dai_dien": false,
-      "ghi_chu": "Media 5008 trang sản phẩm bufo4-50; gốc 600x600 đặt giữa nền trắng 820x600",
+      "ghi_chu": "Media 5099 trang sản phẩm bufo2-150; gốc 600x600 đặt giữa nền trắng 820x600, không phóng to",
       "prompt": "",
       "tac_gia": "",
       "url_nguon": "",
       "kieu": "",
       "ly_do_doi_ten": "",
-      "khop_ngu_canh": "Đoạn nêu model BUFO4-50 50W 6.500 lm; ảnh là đúng BUFO4-50 kiểu UFO",
+      "khop_ngu_canh": "Đoạn nêu BUFO2-150 cho khách yêu cầu hãng chip theo dự án; ảnh là BUFO2-150 thân tròn, mặt phẳng, có móc treo",
       "trang_thai": "cho_duyet"
     }
   ]
