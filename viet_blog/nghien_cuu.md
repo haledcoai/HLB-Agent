@@ -58,7 +58,7 @@ Không viết nội dung bài ở bước này. `outline_de_xuat.md` có đúng 
    - **Chỗ ảnh mới:** mỗi dòng một chỗ: heading, ảnh cần cho thấy gì, nguồn dự kiến (ảnh sản phẩm trên website HLB kèm model, ảnh trang hãng kèm tên hãng, khung video, sơ đồ Python). Ảnh sản phẩm của hãng HLB không bán thì ghi rõ "hãng khác" để người dùng quyết dùng hay không. Chỗ chưa chắc có ảnh thật thì ghi "khó có ảnh thật" kèm lý do ngắn, không đặt chỗ ảnh mà biết trước chỉ vẽ được.
 
 **`ghi_chu_viet.md`** (cho agent viết, không lên bảng), tiêu đề mục dạng `## ...`:
-- **Dữ liệu cần dùng:** thông số, giá sẽ đưa vào bài và nguồn cụ thể (URL trang sản phẩm, website chính thức của hãng); trang chưa đọc được.
+- **Dữ liệu cần dùng:** bảng 3 cột **Số liệu** (thông số, giá sẽ đưa vào bài) | **Nguồn** (URL trang sản phẩm, website chính thức của hãng) | **Đúng cho** (cả dòng, hay chỉ một phiên bản, mã, mức điện áp, dòng chạy nào; người dùng chốt 22/12/2026). Dưới bảng ghi trang chưa đọc được.
 - **Link** (theo file Knowledge, mục 9.3): **link nội bộ trong bài mới** 3-5 link tới trang khác trên denlednhaxuongcaocap.com, trong đó 1-3 link về trang danh mục sản phẩm, ghi anchor text và vị trí dự kiến; **link ngoài trong bài mới** 0-3, chỉ khi bài dẫn số liệu hoặc tiêu chuẩn cần nguồn; **link từ bài cũ về bài mới** 3-5 bài, ghi URL bài cũ, câu đặt link, anchor text.
 - **Lưu ý khi viết:** điều kiện kỹ thuật cho từng heading (mã datasheet, "không quét được thì bỏ H3"), cách chọn mẫu.
 - **Bài cũ** (khi có ID): ý bỏ chi tiết kèm lý do; ảnh cũ bỏ (media ID, lý do).

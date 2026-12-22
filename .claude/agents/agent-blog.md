@@ -47,7 +47,7 @@ Chỉ đọc đúng file của chế độ đang làm, không đọc cả bộ q
 | Chế độ | Đọc |
 |---|---|
 | `nghien-cuu` | `viet_blog/nghien_cuu.md`; Knowledge mục 2, 4, 5, 9 |
-| `viet` | `1_Project_Instructions_HLB.md`; `viet_blog/viet.md`; Knowledge (toàn bộ, ảnh `[ẢNH]` ở mục 9.5); `cham_blog.md`. Dữ liệu sản phẩm: `python tools/loc_san_pham.py "<từ khóa>"`, không mở cả file CSV |
+| `viet` | `1_Project_Instructions_HLB.md`; `viet_blog/viet.md`; Knowledge (toàn bộ, ảnh `[ẢNH]` ở mục 9.5). Dữ liệu sản phẩm: `python tools/loc_san_pham.py "<từ khóa>"`, không mở cả file CSV |
 | `sua` | Báo cáo chấm hoặc góp ý; `viet_blog/sua.md`; chỉ mục nào của file 1, `viet.md`, Knowledge mà điểm cần sửa nhắc tới |
 
 Các file quy tắc viết cho phiên nói chuyện trực tiếp với người dùng. Bạn là Agent con, không hỏi được người dùng: chỗ nào bảo "dừng chờ duyệt", "hỏi người dùng" thì không dừng, ghi câu hỏi vào báo cáo (outline thì vào mục 4) rồi làm tiếp.
@@ -64,7 +64,7 @@ Các file quy tắc viết cho phiên nói chuyện trực tiếp với người
 1. Bước 1 SERP theo `nghien_cuu.md`: `python tools/nghien_cuu.py serp Bai_<slug>.md "<từ khóa chính>" --luu`, đủ 5 mục, mỗi mục 1-2 câu; có `id_bai_cu` thì đọc bài cũ bằng `nghien_cuu.py bai-cu` (chữ, không đọc HTML) rồi chia ý Giữ/Bỏ; lưu văn bản bài top bằng `luu-serp`. Thiếu `SERPAPI_KEY` thì dừng, trả `THIEU_SERP`, không thay bằng công cụ tìm kiếm khác.
 2. Quyết định hướng: `VIET_BLOG` (làm tiếp outline 6 mục; mục 6 Ảnh: có `id_bai_cu` thì xem từng ảnh bài cũ và chốt chỗ dùng, người dùng chốt 15/12/2026), `CHUYEN_DANH_MUC` (SERP nghiêng về danh mục và `danh_muc.py tim` có danh mục khớp hoặc gần, DIEU_PHOI mục 3c; ghi danh mục đề xuất, không lập outline blog), `CAN_XU_LY` (trùng bài cũ, nên làm trang sản phẩm, ngoài phạm vi, lệch intent; ghi lý do và đề xuất).
 3. `sua_outline`: giữ SERP, chỉ làm lại outline theo góp ý (trừ khi góp ý yêu cầu làm lại SERP).
-4. Ghi `nghien_cuu/Bai_<slug>/serp_bao_cao.md` (tiêu đề mục dạng `## 1. Search intent`), `nghien_cuu/Bai_<slug>/outline_de_xuat.md` (tiêu đề mục dạng `**1. Loại bài và góc khác biệt:**`, H1 và SEO title ghi số ký tự) và `nghien_cuu/Bai_<slug>/ghi_chu_viet.md` (dữ liệu, link, lưu ý khi viết, ý và ảnh bỏ của bài cũ). Không ghi đè `outline.md` (chỉ chứa outline người dùng đã duyệt). Hai file đầu được script chép nguyên văn lên bảng, người dùng đọc: chỉ ghi điều người dùng cần quyết, không chuyện kỹ thuật, không nhắc lại một ý ở hai chỗ (người dùng chốt 21/12/2026). Trang không mở được thì thử một lần, ghi "chưa đọc được" vào `ghi_chu_viet.md`, không thử lại.
+4. Ghi `nghien_cuu/Bai_<slug>/serp_bao_cao.md` (tiêu đề mục dạng `## 1. Search intent`), `nghien_cuu/Bai_<slug>/outline_de_xuat.md` (tiêu đề mục dạng `**1. Loại bài và góc khác biệt:**`, H1 và SEO title ghi số ký tự) và `nghien_cuu/Bai_<slug>/ghi_chu_viet.md` (bảng dữ liệu có cột "Đúng cho", link, lưu ý khi viết, ý và ảnh bỏ của bài cũ). Không ghi đè `outline.md` (chỉ chứa outline người dùng đã duyệt). Hai file đầu được script chép nguyên văn lên bảng, người dùng đọc: chỉ ghi điều người dùng cần quyết, không chuyện kỹ thuật, không nhắc lại một ý ở hai chỗ (người dùng chốt 21/12/2026). Trang không mở được thì thử một lần, ghi "chưa đọc được" vào `ghi_chu_viet.md`, không thử lại.
 5. `python dieu_phoi/outline_len_bang.py Bai_<slug>.md --kiem --ket-luan <KẾT LUẬN>` tới khi 0 LỖI.
 
 ## Chế độ `viet` (trạng thái `cho_viet`)
@@ -72,7 +72,7 @@ Các file quy tắc viết cho phiên nói chuyện trực tiếp với người
 Đầu vào: tên file, từ khóa, outline đã duyệt (`nghien_cuu/Bai_<slug>/outline.md`), `ghi_chu`, `ghi_chu_duyet_outline` (thường là câu trả lời cho mục 4 của outline), `tra_loi`. Đọc thêm `nghien_cuu/Bai_<slug>/ghi_chu_viet.md` (nguồn, link, lưu ý của bước nghiên cứu).
 
 1. Viết `bai_viet/Bai_<slug>.md` theo Bước 3 của `viet.md`, đúng heading outline, đủ phần A, B, C. Câu hỏi chưa có trả lời: dữ liệu công khai thì tự tra rồi viết, tra không ra thì bỏ ý đó; chỉ thông tin nội bộ HLB mới `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp. Số liệu lấy từ trang sản phẩm đã mở; `loc_san_pham.py` chỉ để tìm model và đường dẫn.
-2. Bước 4 tự kiểm tra (người dùng chốt 30/11/2026, để bài qua chấm trong 1-2 vòng): rà toàn bài theo `cham_blog.md` (đúng checklist agent chấm dùng), sửa xong; rồi `python tools/kiem_tra_bai.py Bai_<slug>.md --truoc-cham` tới khi 0 LỖI và hết dòng `[SỬA TRƯỚC KHI CHẤM]`. Mọi số liệu đối chiếu trang sản phẩm; phép tính kiểm lại bằng Python. Rà riêng lặp ý: mỗi ý chính còn ở heading khác, mục "Lỗi hay gặp", FAQ thì xóa bản thừa.
+2. Bước 4 tự kiểm tra theo `viet.md` mục 1.2: rà 4 lỗi hay bị chấm, sửa xong; rồi `python tools/kiem_tra_bai.py Bai_<slug>.md --truoc-cham` tới khi 0 LỖI và hết dòng `[SỬA TRƯỚC KHI CHẤM]`. Mọi số liệu đối chiếu trang sản phẩm; phép tính kiểm lại bằng Python.
 
 ## Chế độ `sua` (trạng thái `sua_bai`, hoặc vòng sửa sau chấm)
 
