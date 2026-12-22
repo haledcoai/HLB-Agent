@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "Ảnh nhỏ gốc 600 px nên hơi mờ; ảnh ghép lại, không phải ảnh nguyên media 6055",
       "mo_ta": "Các kiểu nguồn Meanwell: driver LED thân dài có dây ra hai đầu, nguồn gắn thanh ray DIN và nguồn tổ ong vỏ lưới",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9166,
       "dai_dien": true,
       "ghi_chu": "Ghép ô cắt từ ảnh bài cũ media 6055 (xóa watermark bằng cách cắt ô), người dùng chọn ở outline",
       "prompt": "",
@@ -20,7 +20,11 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn so sánh driver LED và nguồn tổ ong; ảnh cho thấy ba kiểu nguồn đặt cạnh nhau",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/cac-kieu-dang-nguon-meanwell-driver-led-ray-din-to-ong.jpg",
+      "sha_da_tai": "509242d149d49bfb33f77510bed1ae13de3eaed55d3655304df3233392d371ff",
+      "chu_thich_da_ghi": "Từ trái sang phải: driver LED thân dài có dây ra hai đầu, nguồn gắn thanh ray DIN và nguồn tổ ong vỏ lưới"
     },
     {
       "file": "anh/Bai_chip-led-cree/den-led-nha-xuong-bufo4-50-kieu-dia-bay-ufo.jpg",
@@ -42,7 +46,8 @@
       "dai_dien": false,
       "dung_lai_tu": "Bai_chip-led-cree--den-led-nha-xuong-bufo4-50-kieu-dia-bay-ufo.jpg",
       "khop_ngu_canh": "Mục đèn nhà xưởng HLB dùng nguồn Meanwell; ảnh cho thấy đèn UFO BUFO4-50",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Ảnh lỗi không hiển thị nhỉ (vấn đề ở đâu báo lại tôi)"
     },
     {
       "ten": "trang-tra-thoi-han-bao-hanh-nguon-meanwell-theo-serial.jpg",
