@@ -55,6 +55,7 @@ Không viết nội dung bài ở bước này. `outline_de_xuat.md` có đúng 
 5. **CTA:** 1-2 câu, khách gửi gì, nhận gì. Mọi bài đều có (người dùng chốt 28/10/2026).
 6. **Ảnh** (người dùng chốt 15/12/2026: chọn ảnh ở bước outline). Quy tắc chung ở Knowledge 9.5, mục "Kế hoạch ảnh trong outline". Chỉ ghi chỗ có ảnh:
    - **Ảnh bài cũ dùng lại** (chỉ khi viết lại bài có ID): chạy `python tools/tao_anh.py anh-bai-cu <ID bài cũ>`, tải từng ảnh về xem bằng Read (`tao_anh.py tai <src> anh/Bai_<slug>/_goc/<tên>.jpg`). Bảng chỉ gồm ảnh dùng: media ID, link xem ảnh (`https://denlednhaxuongcaocap.com/?attachment_id=<ID>`), ảnh cho thấy gì, heading dùng. Ảnh bỏ chỉ ghi một dòng đếm ("Bỏ 6 ảnh cũ"); media ID và lý do bỏ ghi ở `ghi_chu_viet.md`. Bài mới thì ghi "Bài mới, không có ảnh cũ".
+   - **Model đèn:** chọn theo quy tắc luân phiên ở file 1 mục 5.3 (dòng ít bài dùng nhất mà vẫn khớp nội dung; số bài đã dùng in ở cuối kết quả `loc_san_pham.py`). Áp cho cả model làm ví dụ, gợi ý mua trong outline.
    - **Chỗ ảnh mới:** mỗi dòng một chỗ: heading, ảnh cần cho thấy gì, nguồn dự kiến (ảnh sản phẩm trên website HLB kèm model, ảnh trang hãng kèm tên hãng, khung video, sơ đồ Python). Ảnh sản phẩm của hãng HLB không bán thì ghi rõ "hãng khác" để người dùng quyết dùng hay không. Chỗ chưa chắc có ảnh thật thì ghi "khó có ảnh thật" kèm lý do ngắn, không đặt chỗ ảnh mà biết trước chỉ vẽ được.
 
 **`ghi_chu_viet.md`** (cho agent viết, không lên bảng), tiêu đề mục dạng `## ...`:

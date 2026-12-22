@@ -243,7 +243,7 @@ Căn cứ: Trilux (hãng đèn Đức) dùng 0,8 cho nơi rất sạch, bảo tr
 
 **Ví dụ mẫu:**
 
-Nhà kho hàng thông thường 400 m², trần cao 5 m, giả sử cần độ rọi trung bình 200 lux, dùng đèn BUFO4-50 (quang thông công bố 6.500 lm).
+Nhà kho hàng thông thường 400 m², trần cao 5 m, giả sử cần độ rọi trung bình 200 lux, dùng đèn 50W có quang thông công bố 6.500 lm (khi viết bài thay bằng model chọn theo file 1 mục 5.3).
 
 1. Giả định UF = 0,8, MF = 0,7 (kho có bụi mức trung bình)
 2. N = (200 x 400) / (6.500 x 0,8 x 0,7) = 80.000 / 3.640 = 21,98

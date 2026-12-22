@@ -8,7 +8,8 @@ Agent khong doc ca file CSV nua, chi doc ket qua loc de bot token.
 
 Cach loc: so cong suat trong tu khoa (150w, 150 w) loc theo cot w; ten hang (Philips, Rang Dong,
 Dien Quang, HALEDCO) va ten dong (BUFO, B1..B11, B8 DX) loc theo cot name, brand. Khong co dieu
-kien nao thi in tat ca dong va bao. Luon dung file du_lieu_san_pham_HLB_*.csv moi nhat.
+kien nao thi in tat ca dong va bao. Cuoi bang in so bai blog da dung tung dong den, de luan phien
+model giua cac bai (file 1 muc 5.3, nguoi dung chot 22/12/2026). Luon dung file du_lieu_san_pham_HLB_*.csv moi nhat.
 """
 import argparse
 import csv
@@ -42,6 +43,25 @@ def file_moi_nhat():
         m = re.search(r"(\d{2})-(\d{2})-(\d{4})", f)
         return (m.group(3), m.group(2), m.group(1)) if m else ("0", "0", "0")
     return max(files, key=ngay)
+
+
+def dong_den(ten):
+    """Ten dong cua model: BUFO4-50 -> BUFO4, B5-100 -> B5, BY698P-120 G3 -> BY698P, BD HB02L 430/100W -> HB02L."""
+    m = re.search(r"\b(B8 DX|BUFO\d|BY\d+P|HB\d{2}L|[A-Z]+\d{0,2}(?=-\d{2,3}))", ten.upper())
+    return m.group(1) if m else None
+
+
+def so_bai_da_dung(dong, thu_muc=None):
+    """{dong: so bai blog co nhac model cua dong do trong phan B}."""
+    dem = dict.fromkeys(dong, 0)
+    for f in glob.glob(os.path.join(thu_muc or os.path.join(GOC, "bai_viet"), "Bai_*.md")):
+        with open(f, encoding="utf-8") as fh:
+            t = fh.read().upper()
+        t = re.split(r"^# C\.", re.split(r"^# B\.[^\n]*", t, maxsplit=1, flags=re.M)[-1], maxsplit=1, flags=re.M)[0]
+        for d in dem:
+            duoi = r"\b" if re.match(r"B8 DX|BUFO\d|BY\d+P|HB\d{2}L", d) else r"-\d{2,3}"
+            dem[d] += bool(re.search(r"\b" + d + duoi, t))
+    return dem
 
 
 def main():
@@ -91,6 +111,10 @@ def main():
     print("|" + "---|" * len(cot))
     for r in kq:
         print("| " + " | ".join((r.get(c) or "").replace("|", "/") for c in cot) + " |")
+    dem = so_bai_da_dung({d for d in (dong_den(r.get("name", "")) for r in kq) if d})
+    if dem:
+        print("Số bài blog đã dùng từng dòng (ưu tiên dòng ít dùng mà vẫn khớp nội dung, file 1 mục 5.3): "
+              + ", ".join("%s %d" % x for x in sorted(dem.items(), key=lambda x: (x[1], x[0]))))
 
 
 if __name__ == "__main__":

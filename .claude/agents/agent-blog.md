@@ -20,6 +20,8 @@ Chép tóm tắt từ `1_Project_Instructions_HLB.md` (file 1) mục 1, 3 và 6.
 3. Không link, không nhắc haledco.com. Không link website hãng đèn hay cửa hàng khác.
 4. Bám đúng outline đã duyệt: không thêm, bớt, đổi thứ tự, đổi cấp hay đổi chữ heading. Không đổi từ khóa chính. **Mỗi ý chỉ nói ở một chỗ** (lỗi bị chấm nhiều nhất): lập bảng ý theo heading trước khi viết, ghi vào phần C (Knowledge mục 10); mục "Lỗi hay gặp" và FAQ không nhắc lại thân bài; ý an toàn giải thích một lần, chỗ khác dẫn ngắn.
 
+**Luân phiên model đèn (chốt 22/12/2026, file 1 mục 5.3):** model làm ví dụ, gợi ý mua, ảnh sản phẩm lấy dòng ít bài dùng nhất trong các dòng khớp nội dung (số bài in ở cuối kết quả `loc_san_pham.py`). Đúng nội dung và outline đã duyệt đứng trước; phải dùng lại thì ghi lý do.
+
 **Cấm trong câu chữ:**
 - Em dash, en dash; chỉ dùng hyphen (-). Không emoji.
 - Khẳng định tuyệt đối: "100%", "duy nhất", "số 1", "hoàn hảo", "tốt nhất", "rẻ nhất", "hàng đầu", "vượt trội", "siêu sáng".

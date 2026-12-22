@@ -26,6 +26,7 @@ import danh_muc  # noqa: E402
 import doi_chieu_bang  # noqa: E402
 import duong_dan  # noqa: E402
 import lam_moi_csv  # noqa: E402
+import loc_san_pham  # noqa: E402
 import phieu_duyet as p  # noqa: E402
 import tien_ich  # noqa: E402
 import wp_draft  # noqa: E402
@@ -621,6 +622,20 @@ def test_get_rut_gon_giu_loi_nguoi_dung():
     assert r["outline"].startswith(bang.DAU_BO_BOT) and len(r["outline"]) < 200
     assert r["gop_y_bai"] == d["gop_y_bai"] and r["ghi_chu"] == d["ghi_chu"]
     assert bang.con_bo_bot(r) and not bang.con_bo_bot(d)
+
+
+def test_dem_dong_den_da_dung():
+    """Luan phien model: dem so bai co nhac dong den trong phan B, khong tinh phan C, khong nham B1 voi B11, L70B10."""
+    ten = {"Đèn LED highbay BUFO4-50": "BUFO4", "Đèn B5-100": "B5", "Đèn B8 DX-150": "B8 DX",
+           "Philips BY698P-120 G3": "BY698P", "Rạng Đông BD HB02L 430/100W": "HB02L"}
+    for t, d in ten.items():
+        assert loc_san_pham.dong_den(t) == d, (t, loc_san_pham.dong_den(t))
+    with tempfile.TemporaryDirectory() as d:
+        for n, b, c in (("a", "BUFO4-50, BUFO4-100, B11-100, L70B10", "B5-100"), ("b", "đèn BUFO4", "")):
+            with open(os.path.join(d, "Bai_%s.md" % n), "w", encoding="utf-8") as f:
+                f.write("# A. SEO\nB5-50\n# B. Nội dung\n%s\n# C. Ghi chú\n%s\n" % (b, c))
+        kq = loc_san_pham.so_bai_da_dung(["BUFO4", "B1", "B10", "B11", "B5"], d)
+    assert kq == {"BUFO4": 2, "B1": 0, "B10": 0, "B11": 1, "B5": 0}, kq
 
 
 def load_tests(_loader, _tests, _pattern):
