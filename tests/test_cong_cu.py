@@ -562,6 +562,20 @@ def test_doi_chieu_bang():
     assert ma == 1 and "chấm lại" in chu and "không có dòng tu_khoa" not in chu, chu
 
 
+def test_thieu_anh_theo_outline():
+    """H2 khong co cho anh trong muc Anh cua outline da duyet: khong canh bao. Outline co dat ma bai thieu: canh bao."""
+    than = [(1, "# T"), (2, "## Bảng so sánh nhanh các dòng"), (3, "a"), (4, "## Nguồn Meanwell là gì"), (5, "b"),
+            (6, "## Đèn dùng nguồn Meanwell tại HLB"), (7, "c"), (8, "## Kết"), (9, "d")]
+    muc = ['- H2 "Bảng so sánh nhanh các dòng": không ảnh (bảng).', '- H2 "Đèn dùng nguồn Meanwell...": ảnh sản phẩm BUFO4-50.']
+
+    def thieu(muc_anh):
+        rep = k.Report()
+        k.check_trinh_bay(rep, than, "", muc_anh)
+        return [no for no, m in rep.items["CẢNH BÁO"] if "chưa có ảnh" in m]
+    assert thieu(muc) == [6], thieu(muc)
+    assert thieu(None) == [2, 4, 6]  # outline cu khong co muc Anh
+
+
 def load_tests(_loader, _tests, _pattern):
     """De python -m unittest discover -s tests chay duoc cac ham test_ o tren."""
     return unittest.TestSuite(unittest.FunctionTestCase(v) for n, v in sorted(globals().items()) if n.startswith("test_"))

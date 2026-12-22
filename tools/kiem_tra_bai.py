@@ -422,7 +422,16 @@ def doc_loai_bo(article):
     return {a["ten"]: a.get("muc", "") for a in ds if a.get("trang_thai") == "loai_bo"}
 
 
-def check_trinh_bay(rep, body, kw):
+KHONG_DAT_ANH = re.compile(r"không (đặt|cần|có|dùng)?\s*(chỗ )?ảnh|khó có ảnh thật|\bbỏ( chỗ này)?\s*[:.]", re.I)
+
+
+def outline_co_cho_anh(muc_anh, heading):
+    """Muc Anh cua outline co dat anh cho heading nay khong. So 4 tu dau vi outline hay ghi tat ten heading."""
+    dau = " ".join(norm(heading).split()[:4])
+    return any(dau in norm(l) and not KHONG_DAT_ANH.search(l) for l in muc_anh)
+
+
+def check_trinh_bay(rep, body, kw, muc_anh=None):
     kwn = norm(kw) if kw else ""
     phan = khoi(body)[0] if DM else body
     if not DM:
@@ -465,19 +474,26 @@ def check_trinh_bay(rep, body, kw):
     i_faq = [i for i, (_, ten, _) in enumerate(muc) if FAQ_H.search(ten)]
     # Bai cu (truoc 07/12/2026) co FAQ dung truoc ket bai: ket bai van la H2 cuoi, chi canh bao thu tu
     i_ket = (i_faq[0] - 1) if i_faq and i_faq[-1] == len(muc) - 1 else len(muc) - 1
-    thieu_h3 = []
+    thieu_h3, theo_outline = [], []
     for i, (no, ten, lines) in enumerate(muc):
         if FAQ_H.search(ten) or i == i_ket:
             continue
         h3 = [j for j, (_, l) in enumerate(lines) if re.match(r"^### ", l)]
         if not h3:
-            if not co_anh(ten, lines):
+            if co_anh(ten, lines):
+                pass
+            elif muc_anh is not None and not outline_co_cho_anh(muc_anh, ten):
+                theo_outline.append(ten)  # nguoi dung chot 22/12/2026: khong tru diem
+            else:
                 rep.warn(no, "H2 \"%s\" chưa có ảnh (H2 không có H3 cần ít nhất 1 ảnh)" % short(ten, 50))
             continue
         for k, j in enumerate(h3):
             doan_h3 = lines[j:h3[k + 1] if k + 1 < len(h3) else len(lines)]
             if not co_anh(lines[j][1][4:].strip(), doan_h3):
                 thieu_h3.append(lines[j][1][4:].strip())
+    if theo_outline:
+        rep.info(None, "H2 không có ảnh theo outline đã duyệt (không trừ điểm, không thêm ảnh): "
+                 + "; ".join(short(t, 40) for t in theo_outline))
     if thieu_h3:
         rep.info(None, "H3 chưa có ảnh (ưu tiên mỗi H3 một ảnh): " + "; ".join(short(t, 40) for t in thieu_h3))
     # Ket bai: H2 ngay truoc FAQ (FAQ la H2 cuoi, chot 07/12/2026), tom tat, danh gia, co tu khoa chinh, co CTA
@@ -1424,7 +1440,7 @@ def main():
     check_links(rep, b)
     check_images(rep, b, (seo.get("Slug", (None, ""))[1] or " ").split(" ")[0])
     check_seo(rep, seo, b)
-    check_trinh_bay(rep, b, seo.get("Focus keyword", (None, ""))[1])
+    check_trinh_bay(rep, b, seo.get("Focus keyword", (None, ""))[1], nghien_cuu.muc_anh_outline(args.article))
     check_faq(rep, b)
     check_cau_ket_h2(rep, b)
     check_lap_y(rep, b)

@@ -79,6 +79,23 @@ def doc_outline(article):
         return heading_outline(f.read())
 
 
+def muc_anh_outline(article):
+    """Cac dong muc Anh cua outline da chot; None khi chua luu outline hoac outline cu khong co muc nay."""
+    path = os.path.join(thu_muc_bai(article), "outline.md")
+    if not os.path.isfile(path):
+        return None
+    out = None
+    with open(path, encoding="utf-8") as f:
+        for line in f.read().splitlines():
+            if re.match(r"^[#*\s]*\d{1,2}\.\s*\**\s*Ảnh\b", line):
+                out = []
+            elif out is not None and re.match(r"^(#{1,3}\s+\**|\*\*)\s*\d{1,2}\.", line):
+                break
+            elif out is not None:
+                out.append(line)
+    return out
+
+
 def vung_faq(heads):
     """Danh dau heading nam duoi H2 cau hoi thuong gap."""
     out, trong = [], False

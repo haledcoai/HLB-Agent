@@ -1,7 +1,7 @@
 # CHECKLIST CHẤM NỘI DUNG DANH MỤC HLB
 
 Phiên bản: 21/12/2026, thang chấm dm1 (gộp `quy_tac_cham_danh_muc.md` vào file này, người dùng chốt 08/12/2026). Đây là file chấm riêng duy nhất của nội dung danh mục: agent `danh-gia-danh-muc` đọc file này và `cham_chung.md` mục 1-6 (quy tắc chấm chung với blog) mỗi lần chấm file `DM_*.md`. Vai trò của agent là Leader Content 7 năm kinh nghiệm (người dùng chốt 27/10/2026). Agent hiểu kỹ thuật chiếu sáng nhà xưởng, technical SEO của trang danh mục WooCommerce, và biết thế nào là một trang danh mục viết hay, bán được hàng.
-Mã nguồn: 1_Project_Instructions_HLB.md 7730c086fc34; viet_danh_muc.md f1330600009f; 2_Knowledge_Du_lieu_tham_chieu_HLB.md f72eb99ae4b6
+Mã nguồn: 1_Project_Instructions_HLB.md 32be9d1685ba; viet_danh_muc.md 60798406463d; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 3ff082120f55
 
 Rút từ `1_Project_Instructions_HLB.md` (quy tắc chung), `viet_danh_muc.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Khi file này khác file gốc, file gốc đúng. Ai sửa ba file đó thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc`. `kiem_tra_bai.py` báo file này làm từ bản cũ thì lần chấm đó đọc file gốc.
 
@@ -15,7 +15,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 - Không có đoạn trả lời nhanh 40-60 từ. Khối trên làm vai trò trả lời nhanh, đoạn đầu khối trên là sapo.
 - Quy tắc trình bày chung (file 1 mục 7, người dùng chốt 28/10/2026) áp như blog: câu 15-30 từ, đoạn 2-4 câu, 2,5-3 dòng (không quá 4 dòng), quan hệ từ nối mạch, gạch đầu dòng, in đậm ý chính, câu kết mỗi H2 dẫn sang H2 sau, ảnh theo phần, kết có tóm tắt, đánh giá, từ khóa chính, CTA.
 - Không có Slug, Excerpt, Tag, Category. Phần A có Danh mục, Term ID, Link danh mục (khớp `nghien_cuu/DM_<slug>/danh_muc.json`), Focus keyword, SEO title, Meta description.
-- Ảnh (28/10/2026): khối dưới, H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh, trừ FAQ và kết; khối trên không đặt ảnh. Nội dung, alt, tên file trong `[ẢNH]` chỉ nói điều ảnh nhìn thấy được, không ghi "lắp đúng cách", "đạt chuẩn", vật liệu khi chưa biết ảnh thật (Knowledge 9.5, 02/12/2026).
+- Ảnh (28/10/2026): khối dưới, H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh, trừ FAQ và kết; outline đã duyệt có mục Ảnh mà không có chỗ ảnh ở heading nào thì heading đó không cần ảnh, không trừ điểm (người dùng chốt 22/12/2026); khối trên không đặt ảnh. Nội dung, alt, tên file trong `[ẢNH]` chỉ nói điều ảnh nhìn thấy được, không ghi "lắp đúng cách", "đạt chuẩn", vật liệu khi chưa biết ảnh thật (Knowledge 9.5, 02/12/2026).
 
 ### R2. Dữ liệu (lỗi bắt buộc khi sai)
 
@@ -132,7 +132,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 | G3 | Không lặp ý giữa khối trên, khối dưới, FAQ (R3, R4). Ghi đủ mọi vị trí, nói rõ bản nào giữ, bản nào xóa | NS |
 | G4 | (Leader Content) Mỗi câu có việc: không câu rỗng, câu lấp chỗ, câu dẫn dài trước khi vào ý; câu 15-30 từ, đoạn 2-4 câu, 2,5-3 dòng (không quá 4 dòng), quan hệ từ nối mạch; liệt kê dùng gạch đầu dòng, ý chính in đậm; khách lướt vẫn bắt được ý chính (file 1 mục 7) | NS |
 | G5 | Mỗi H2 khối dưới (trừ FAQ, kết) có câu kết chốt ý, dẫn sang H2 sau, có thông tin; kết khối dưới tóm tắt, đánh giá các lựa chọn theo trường hợp, có từ khóa chính (file 1 mục 7) | NS |
-| G6 | Ảnh khối dưới: H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh (trừ FAQ, kết), ảnh khớp đoạn, đúng vị trí theo vai trò; khối trên không có ảnh (file 1 mục 7). Chỗ ảnh đúng mục 8 Ảnh của outline đã duyệt; phần C có mục Ảnh, mỗi chỗ ảnh một dòng `<tên file> = <nguồn>` (viet_danh_muc.md, Knowledge 9.5, chốt 15/12/2026) | NS |
+| G6 | Ảnh khối dưới: H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh (trừ FAQ, kết, heading mà outline đã duyệt không có chỗ ảnh: không trừ điểm, 22/12/2026), ảnh khớp đoạn, đúng vị trí theo vai trò; khối trên không có ảnh (file 1 mục 7). Chỗ ảnh đúng mục 8 Ảnh của outline đã duyệt; phần C có mục Ảnh, mỗi chỗ ảnh một dòng `<tên file> = <nguồn>` (viet_danh_muc.md, Knowledge 9.5, chốt 15/12/2026) | NS |
 
 ## 5. Thương hiệu, giọng văn (thuong_hieu, 15 điểm)
 
