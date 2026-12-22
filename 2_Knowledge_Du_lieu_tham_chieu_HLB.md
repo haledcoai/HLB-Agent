@@ -46,8 +46,9 @@ Thông tin HLB cần cho bài mà thiếu thì để `[CẦN BỔ SUNG: ...]` (t
 
 **Đổi mới, bảo hành tại HLB (áp dụng chung cho mọi thương hiệu HLB bán; thời hạn theo bảng dưới):**
 - Phạm vi bảo hành: linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành.
-- Trong 15 ngày đầu: sản phẩm lỗi, còn mới 100%, chưa qua sử dụng, còn nguyên tem nhãn thì được đổi mới.
-- Sau 15 ngày, trong thời hạn bảo hành: thay thế linh kiện bị lỗi, hư hỏng.
+- Bảo hành (sản phẩm lỗi, kể cả đã lắp, đã dùng; người dùng xác nhận 22/12/2026): trong 15 ngày đầu, còn nguyên tem nhãn thì được đổi mới. Không đòi điều kiện "chưa qua sử dụng" cho sản phẩm lỗi.
+- Sau 15 ngày, trong thời hạn bảo hành: sửa chữa hoặc thay thế linh kiện bị lỗi, hư hỏng.
+- Đổi trả khi sản phẩm không lỗi (khách đổi ý, đặt nhầm): sản phẩm phải còn mới 100%, chưa qua sử dụng (xem mục "Đổi trả theo nhu cầu khách hàng" bên dưới).
 - Hàng lỗi do nhà sản xuất: đổi trả hoàn toàn miễn phí, không tính phí 10%.
 - HLB chịu chi phí tháo lắp, vận chuyển khi bảo hành.
 - Thời gian xử lý bảo hành: khoảng 10-15 ngày.

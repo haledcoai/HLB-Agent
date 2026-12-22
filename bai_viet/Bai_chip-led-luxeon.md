@@ -49,7 +49,7 @@ Mỗi dòng đo ở điều kiện riêng: mối nối 25 độ C với 5050 và
 
 ### Chip Luxeon 5050 HE Plus công suất lớn cho highbay
 
-Luxeon 5050 là họ chip SMD gói 5050 cho highbay, lowbay, đèn đường và đèn pha (datasheet DS174). Trong họ này, khi so ở cùng dòng chạy, bản HE Plus chỉ có bản 6V.
+Luxeon 5050 là họ chip SMD gói 5050 cho highbay, lowbay, đèn đường và đèn pha (datasheet DS174). Trong họ này, bản HE Plus chỉ có bản 6V.
 
 Bản HH0 6V có dòng tối đa 1.200 mA và nhiệt độ mối nối tối đa 125 độ C. Mỗi mắt tiêu thụ khoảng 3,7W ở dòng thử, nên đèn công suất lớn cần ít mắt và ít mối hàn hơn. Đổi lại mỗi mắt nóng hơn, nên mạch nhôm và tản nhiệt phải dẫn nhiệt tốt.
 
@@ -57,7 +57,7 @@ Bản HH0 6V có dòng tối đa 1.200 mA và nhiệt độ mối nối tối đ
 
 ### Chip Luxeon 3030 HE và HE Plus công suất trung bình ghép nhiều mắt
 
-Luxeon 3030 HE Plus là chip SMD gói 3030, 3V, dòng thử 65 mA, tức khoảng 0,18W mỗi mắt. Ở 4000K, CRI 70, bản B1 (L130-4070HA30000B1) cho 39,0 lm, tương đương 221 lm/W. Nhiệt độ vỏ chip chịu -40 đến 105 độ C. Bản 3030 HE (L130-4070HB30000B1) cho 37,5 lm, 206 lm/W, nhiệt trở 23 độ C/W và không có lớp phủ chống lưu huỳnh.
+Luxeon 3030 HE Plus là chip SMD gói 3030, 3V, dòng thử 65 mA, tức khoảng 0,18W mỗi mắt. Ở 4000K, CRI 70, bản B1 (L130-4070HA30000B1) cho 39,0 lm, tương đương 221 lm/W. Nhiệt độ vỏ chip chịu -40 đến 105 độ C. Bản 3030 HE (L130-4070HB30000B1) cho 37,5 lm, 206 lm/W và nhiệt trở 23 độ C/W.
 
 Màu chia bin 3 SDCM, ghép bộ chip (kitting) xuống được 2 SDCM. SDCM là mức chênh màu giữa các chip, số càng nhỏ thì màu càng đều. Ứng dụng chính của datasheet DS267 là đèn panel, linear, troffer, downlight, wall pack. High Bay không nằm trong danh sách đó, nên bộ đèn nhà xưởng dùng 3030 là thiết kế ghép nhiều mắt trên mạch nhôm của hãng đèn.
 
@@ -217,7 +217,9 @@ Gửi HLB diện tích xưởng, chiều cao lắp, độ rọi yêu cầu và h
 
 ### Đèn dùng chip Luxeon bảo hành bao lâu tại HLB?
 
-Thời hạn bảo hành đi theo dòng đèn, không theo hãng chip. Đèn Philips như BPLCE-200W bảo hành theo từng model. Dòng BUFO, B-series, B8 DX do HLB phân phối bảo hành 2 năm cho linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành. Trong 15 ngày đầu, lỗi còn nguyên tem nhãn được đổi mới. Hotline kỹ thuật và bảo hành: 02437 918 122.
+Thời hạn bảo hành đi theo dòng đèn, không theo hãng chip. Đèn Philips như BPLCE-200W bảo hành theo từng model. Dòng BUFO, B-series, B8 DX do HLB phân phối bảo hành 2 năm cho linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành.
+
+Với đèn lỗi, kể cả đã lắp và đã dùng, 15 ngày đầu còn nguyên tem nhãn thì được đổi mới. Sau 15 ngày, trong thời hạn bảo hành, đèn được sửa chữa hoặc thay linh kiện lỗi. Đổi trả khi đèn không lỗi (đổi ý, đặt nhầm) là chính sách riêng: đèn phải còn mới nguyên, chưa qua sử dụng. Hotline kỹ thuật và bảo hành: 02437 918 122.
 
 ### Chip Luxeon có dùng được cho đèn IP65 ngoài trời không?
 
