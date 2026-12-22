@@ -100,6 +100,8 @@ UNVERIFIED = {
     # Hang OEM mang ten model rieng (nguoi dung chot 22/12/2026): khong ghi "theo cong bo cua HALEDCO"
     r"^(?!.*theo dây chuyền sản xuất của haledco).*(graphene|tcplus)|(graphene|tcplus).*theo công bố của haledco|theo công bố của haledco.*(graphene|tcplus)":
         "Graphene, TCPlus 5s phải ghi \"theo dây chuyền sản xuất của HALEDCO\", không ghi \"theo công bố của HALEDCO\"",
+    r"(graphene|tcplus).*\d\s*(%|°\s?c|độ c\b)|\d\s*(%|°\s?c|độ c\b).*(graphene|tcplus)":
+        "Graphene, TCPlus 5s chỉ mô tả công nghệ, không nêu số liệu hiệu quả tản nhiệt (người dùng chốt 22/12/2026)",
 }
 
 # Vai tro thuong hieu (Knowledge muc 1)

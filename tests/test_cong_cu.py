@@ -282,6 +282,13 @@ def test_graphene_theo_day_chuyen():
         assert any("Graphene" in m for _, m in _kiem(cau % sai)["LỖI"]), sai
 
 
+def test_graphene_khong_neu_so():
+    cau = "B1-100 dùng tản nhiệt Graphene, TCPlus 5s theo dây chuyền sản xuất của HALEDCO, %s."
+    for so in ("tuổi thọ tăng 30%", "giảm 5-6 °C", "giảm 5 độ C"):
+        assert any("số liệu" in m for _, m in _kiem(cau % so)["LỖI"]), so
+    assert not _kiem(cau % "quang thông 13.000 lm")["LỖI"]
+
+
 def test_ma_tieu_chuan_khong_la_model():
     assert k.tim_model("ISO-9001, LM-80, TM-21, IP-65, IEC-60598, B1-100") == ["B1-100"]
     assert any("ISO 9001" in m for _, m in _kiem("Nhà máy đạt ISO-9001.")["CẢNH BÁO"])
