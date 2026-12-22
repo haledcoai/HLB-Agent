@@ -41,6 +41,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import duong_dan  # noqa: E402
+import tien_ich  # noqa: E402
 import wp_draft  # noqa: E402  (call, credentials, md_to_html, inline, anh)
 
 SITE = wp_draft.SITE
@@ -68,7 +69,7 @@ def get(url, as_json=True):
 
 
 def auth_hoac_none():
-    if os.environ.get("WP_USER") and os.environ.get("WP_APP_PASSWORD"):
+    if tien_ich.bien_moi_truong("WP_USER") and tien_ich.bien_moi_truong("WP_APP_PASSWORD"):
         return wp_draft.credentials()
     return None
 

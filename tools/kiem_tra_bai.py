@@ -26,10 +26,12 @@ import json
 import os
 import re
 import sys
+import time
 import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import duong_dan  # noqa: E402
+import tien_ich  # noqa: E402
 import nghien_cuu  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -41,6 +43,8 @@ NGUON_QUY_TAC = ("1_Project_Instructions_HLB.md", "viet_blog/nghien_cuu.md", "vi
 QUY_TAC_DM = os.path.join(ROOT, "cham_danh_muc.md")
 NGUON_QUY_TAC_DM = ("1_Project_Instructions_HLB.md", "viet_danh_muc.md", "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
 DA_KIEM = os.path.join(ROOT, ".danh_gia", "_da_kiem.json")
+LINK_DA_MO = os.path.join(ROOT, ".danh_gia", "_link_da_mo.json")
+HAN_LINK = 2 * 3600  # giay, bang han cua lan kiem tra co hoc (phieu_duyet.HAN_DA_KIEM)
 SITE_HOST = "denlednhaxuongcaocap.com"
 HOTLINES = {"0967569588", "02437918122"}
 
@@ -532,7 +536,9 @@ MANG = True  # tat bang --khong-mang
 
 def check_urls_live(rep, urls):
     """Mo cac link song song (truoc 21/12/2026 mo lan luot, 5 giay moi link): 404/410 la LOI (link doan, bai da xoa),
-    chuyen huong sang trang khac la CANH BAO, loi mang chi ghi THONG TIN (khong chan dang)."""
+    chuyen huong sang trang khac la CANH BAO, loi mang chi ghi THONG TIN (khong chan dang).
+    Link mo duoc thi nho HAN_LINK giay, de luc dang (phieu_duyet.kiem chay lai script) khong mo lai; link loi luon mo lai.
+    urlopen chi doc header, khong doc than trang, nen khong can HEAD (nhieu may chu tra sai voi HEAD)."""
     import concurrent.futures
     import urllib.error
     import urllib.request
@@ -549,8 +555,16 @@ def check_urls_live(rep, urls):
 
     loi_mang = []
     urls = list(dict.fromkeys(urls))
+    now = time.time()
+    nho = {u: v for u, v in tien_ich.doc_json(LINK_DA_MO).items() if now - v["luc"] < HAN_LINK}
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
-        ket_qua = list(ex.map(mo, urls))  # giu thu tu link de bao cao on dinh
+        moi = {r[0]: r for r in ex.map(mo, [u for u in urls if u not in nho])}
+    if any(r[1] for r in moi.values()):
+        with tien_ich.sua_json(LINK_DA_MO) as state:
+            for u in [u for u, v in state.items() if now - v["luc"] >= HAN_LINK]:
+                del state[u]
+            state.update({u: {"dich": r[1], "luc": now} for u, r in moi.items() if r[1]})
+    ket_qua = [moi.get(u) or (u, nho[u]["dich"], None) for u in urls]  # giu thu tu link de bao cao on dinh
     for url, final, code in ket_qua:
         if final is not None:
             if final.rstrip("/") != url.rstrip("/"):
@@ -1171,9 +1185,9 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
         eff = [float(x.replace(",", ".")) for x in re.findall(r"(\d{2,3}(?:,\d+)?)\s*lm/W", text)]
         calc = [so_csv(x) / so_csv(r["w"]) for r in known.values() if isinstance(so_csv(r["w"]), int) and so_csv(r["w"])
                 for x in r["lm"].split("/") if isinstance(so_csv(x), int)]
-        # Dong noi ve chip (LM301B 220 lm/W o 65 mA, SMD 2835 201 lm/W) so hieu suat chip voi ca bo den: so lm/W
-        # trong dong la cua chip, khong so voi CSV (bao nham o bai chip Bridgelux, Samsung, 21/12/2026)
-        chip = re.search(r"\bchip\b|\b\d+\s?mA\b|\bLM\d{3}[A-Z]?\b", text, re.I)
+        # Dong lay hieu suat CHIP lam moc (co dong do "65 mA", hoac "muc chip", "hieu suat cua chip"): so lm/W la cua chip,
+        # khong so voi CSV. Chi nhac chu "chip" ("B1-100 dung chip Nichia dat 190 lm/W") thi van so (22/12/2026)
+        chip = re.search(r"\b\d+\s?mA\b|\b(mức|mốc|hiệu suất|số)\s+(của\s+)?chip\b", text, re.I)
         if eff and calc and not chip and not any(abs(e - c) <= 1 for e in eff for c in calc):
             rep.warn(no, "%s: hiệu suất trong bài %s lm/W, tính từ CSV %s lm/W" % (
                 names, ", ".join("%g" % e for e in eff), ", ".join("%.0f" % c for c in calc)))
@@ -1266,18 +1280,11 @@ def tra(value, csv_path):
 
 def ghi_da_kiem(article, n_err):
     """Ghi lai lan chay tren noi dung nay, de phieu_duyet.py ghi biet da kiem tra co hoc dung ban dang cham."""
-    try:
-        with open(DA_KIEM, encoding="utf-8") as f:
-            state = json.load(f)
-    except (OSError, ValueError):
-        state = {}
     with open(article, "rb") as f:
         sha = hashlib.sha256(f.read()).hexdigest()
-    state[os.path.basename(article)] = {"sha256": sha, "loi": n_err,
-                                        "luc": datetime.datetime.now().isoformat(timespec="seconds")}
-    os.makedirs(os.path.dirname(DA_KIEM), exist_ok=True)
-    with open(DA_KIEM, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(state, f, ensure_ascii=False, indent=1)
+    luc = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).isoformat(timespec="seconds")  # gio VN
+    with tien_ich.sua_json(DA_KIEM) as state:
+        state[os.path.basename(article)] = {"sha256": sha, "loi": n_err, "luc": luc}
 
 
 # ---------- Chay ----------

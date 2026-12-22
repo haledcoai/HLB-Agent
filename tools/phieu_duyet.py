@@ -45,6 +45,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import duong_dan  # noqa: E402
+import tien_ich  # noqa: E402
 
 NGUONG = 95
 THANG_CHAM = "v3"  # v1: nguong 80 (21/10/2026), v2: nguong 95, diem cho nguoi dung, v3: cham_blog.md, cham khat khe (27/10/2026)
@@ -459,15 +460,35 @@ LENH_GHI = re.compile(r">>?\s*\S*\.danh_gia|\b(set-content|add-content|out-file|
                       r"sed\s+-i|writealltext|writealllines|truncate|dd)\b", re.I)
 
 
+# Ghi bang code trong lenh (python -c, heredoc, node -e). Dau ngoac kep, don da bi bo truoc khi so. Chi xet duong dan
+# ghi thang trong loi goi ham, nen doc .danh_gia/ roi ghi ket qua ra cho khac van duoc. Duong dan ghep qua bien thi
+# khong bat duoc: day la hang rao chong lam nham, khong phai lop bao mat.
+_PHIEU = r"\.danh_gia[/\\]+(?P<f>[^\s;|&),(]*)"
+_GHI = r"(?:mode\s*=\s*)?(?:[wax][bt]?\+?[bt]?|r[bt]?\+[bt]?)\s*[,)]"
+CODE_GHI = [re.compile(x, re.I) for x in (
+    r"\bopen\([^)]*?" + _PHIEU + r"\s*,\s*" + _GHI,
+    _PHIEU + r"\s*\)\s*\.(?:write_text|write_bytes|unlink|rename|replace|touch|open\(\s*" + _GHI + r")",
+    r"\b(?:os\.(?:remove|unlink|rename|replace|truncate)|shutil\.\w+|(?:write|append|copy|rename|unlink|rm)(?:file)?sync)\("
+    r"[^)]*?" + _PHIEU,
+)]
+
+
 def chan_ghi_phieu_bang_lenh(phang):
     """Lenh Bash/PowerShell ghi de, chep, xoa file phieu trong .danh_gia/: chan (chi phieu_duyet.py duoc ghi)."""
     # bo chuyen huong vo hai (2>&1, >/dev/null, 2>$null) truoc khi tim lenh ghi
     sach = re.sub(r"\d*>&\d|\d*>\s*(/dev/null|\$null|nul)\b", " ", phang, flags=re.I)
     for m in re.finditer(r"\.danh_gia[/\\]+([^\s;|&)]*)", sach):
         if la_file_phieu(os.path.join(PHIEU_DIR, m.group(1))) and LENH_GHI.search(sach):
-            print("Chặn: không ghi, chép hay xóa phiếu duyệt, nhật ký trong .danh_gia/ bằng lệnh. "
-                  "Phiếu chỉ do agent đánh giá ghi qua phieu_duyet.py ghi (CLAUDE.md, Điều cấm).", file=sys.stderr)
-            sys.exit(2)
+            bao_chan_ghi_phieu()
+    for mau in CODE_GHI:
+        if any(la_file_phieu(os.path.join(PHIEU_DIR, m.group("f"))) for m in mau.finditer(sach)):
+            bao_chan_ghi_phieu()
+
+
+def bao_chan_ghi_phieu():
+    print("Chặn: không ghi, chép hay xóa phiếu duyệt, nhật ký trong .danh_gia/ bằng lệnh. "
+          "Phiếu chỉ do agent đánh giá ghi qua phieu_duyet.py ghi (CLAUDE.md, Điều cấm).", file=sys.stderr)
+    sys.exit(2)
 
 
 def chan_sua_phieu(_args):
@@ -492,14 +513,14 @@ def chi_agent_danh_gia_ghi(data):
     """Chi sub agent danh gia (danh-gia-noi-dung-blog, danh-gia-danh-muc) duoc ghi phieu.
 
     Ban Claude Code moi gui agent_type trong du lieu hook khi lenh chay trong sub agent: dung no.
-    Ban cu khong gui truong nay: cho ghi khi dang co luot cham chay (danh dau boi bat-dau-cham).
+    Ban cu khong gui truong nay: cho ghi khi chinh phien do dang co luot cham chay (danh dau boi bat-dau-cham).
     """
     agent = data.get("agent_type")
     if agent in AGENTS_DANH_GIA:
         return
     # Phien khong nap duoc .claude/agents thi agent general-purpose doc file agent danh gia de cham (CLAUDE.md):
     # cho ghi khi bat-dau-cham da danh dau luot cham do
-    if agent in (None, AGENT_DU_PHONG) and dang_cham():
+    if agent in (None, AGENT_DU_PHONG) and dang_cham(data.get("session_id") or "khong-ro"):
         return
     print("Chặn ghi phiếu duyệt: chỉ sub agent %s được chạy 'phieu_duyet.py ghi' sau khi chấm. "
           "Gọi agent đánh giá chấm bài. Muốn đăng khi bài chưa đạt thì người dùng tự chạy lệnh trong terminal."
@@ -509,49 +530,29 @@ def chi_agent_danh_gia_ghi(data):
 
 # ---------- Danh dau dang cham (PreToolUse Agent|Task + SubagentStop) ----------
 
-def doc_dang_cham():
-    try:
-        with open(DANG_CHAM, encoding="utf-8") as f:
-            return json.load(f)
-    except (OSError, ValueError):
-        return {}
-
-
-def luu_dang_cham(state):
-    os.makedirs(PHIEU_DIR, exist_ok=True)
-    with open(DANG_CHAM, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(state, f, ensure_ascii=False, indent=2)
-
-
-def _cac_luot(v):
-    """Moi phien giu danh sach thoi diem bat dau cac luot cham dang chay (file cu ghi mot so: doi thanh danh sach)."""
-    return [v] if isinstance(v, (int, float)) else list(v or [])
-
-
-def dang_cham():
-    """Co luot cham bat dau chua qua HAN_DANG_CHAM giay khong (o bat ky phien nao)."""
+def _con_han(v):
+    """Cac luot cham chua qua HAN_DANG_CHAM cua mot phien (file cu ghi mot so thay vi danh sach)."""
     now = datetime.datetime.now().timestamp()
-    return any(now - t < HAN_DANG_CHAM for v in doc_dang_cham().values() for t in _cac_luot(v))
+    return sorted(t for t in ([v] if isinstance(v, (int, float)) else v or []) if now - t < HAN_DANG_CHAM)
+
+
+def dang_cham(sid):
+    """Phien nay co luot cham dang chay khong. Chi xet dung phien: luot cham o phien khac khong mo quyen ghi phieu
+    va khong tat Stop hook cua phien nay. session_id trong hook cua sub agent la cua phien goi no."""
+    return bool(_con_han(tien_ich.doc_json(DANG_CHAM).get(sid)))
 
 
 def them_dang_cham(sid):
-    now = datetime.datetime.now().timestamp()
-    state = doc_dang_cham()
-    state[sid] = [t for t in _cac_luot(state.get(sid)) if now - t < HAN_DANG_CHAM] + [now]
-    luu_dang_cham(state)
+    with tien_ich.sua_json(DANG_CHAM) as state:
+        state[sid] = _con_han(state.get(sid)) + [datetime.datetime.now().timestamp()]
 
 
 def bot_dang_cham(sid):
     """Mot luot cham trong phien ket thuc: bo mot dau (cu nhat), giu dau cua cac luot cham song song con lai."""
-    state = doc_dang_cham()
-    if sid not in state:
-        return
-    luot = sorted(_cac_luot(state[sid]))[1:]
-    if luot:
-        state[sid] = luot
-    else:
-        del state[sid]
-    luu_dang_cham(state)
+    with tien_ich.sua_json(DANG_CHAM) as state:
+        state[sid] = _con_han(state.get(sid))[1:]
+        for k in [k for k, v in state.items() if not _con_han(v)]:
+            del state[k]
 
 
 def la_luot_cham(tool_input):
@@ -574,7 +575,24 @@ def xong_cham(_args):
     data = doc_stdin()
     if data.get("agent_type") not in (None, AGENT_DU_PHONG) + AGENTS_DANH_GIA:
         return  # sub agent khac (vi du tao-anh) ket thuc, luot cham van dang chay
+    if data.get("agent_type") not in AGENTS_DANH_GIA and la_viec_khac(data.get("agent_transcript_path")):
+        return  # general-purpose lam viec khac ket thuc, khong tru vao luot cham
     bot_dang_cham(data.get("session_id") or "khong-ro")
+
+
+def la_viec_khac(transcript):
+    """Doc loi giao viec (dong user dau tien) cua sub agent: True khi chac chan khong phai luot cham.
+    Dung cung dieu kien voi la_luot_cham. Khong doc duoc thi tra False (coi nhu luot cham, nhu truoc)."""
+    try:
+        with open(transcript, encoding="utf-8") as f:
+            for line in f:
+                d = json.loads(line)
+                if d.get("type") == "user":
+                    loi = json.dumps(d.get("message"), ensure_ascii=False)
+                    return not any(a in loi for a in AGENTS_DANH_GIA)
+    except (OSError, ValueError, TypeError, AttributeError):
+        pass
+    return False
 
 
 # ---------- Nhac cham lai sau khi sua bai (PostToolUse + Stop) ----------
@@ -584,20 +602,6 @@ def doc_stdin():
         return json.loads(sys.stdin.buffer.read().decode("utf-8") or "{}")
     except ValueError:
         return {}
-
-
-def doc_can_cham():
-    try:
-        with open(CAN_CHAM, encoding="utf-8") as f:
-            return json.load(f)
-    except (OSError, ValueError):
-        return {}
-
-
-def luu_can_cham(state):
-    os.makedirs(PHIEU_DIR, exist_ok=True)
-    with open(CAN_CHAM, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(state, f, ensure_ascii=False, indent=2)
 
 
 def phieu_khop(article):
@@ -616,34 +620,31 @@ def da_sua(_args):
         return
     if not os.path.isabs(path):
         path = os.path.join(data.get("cwd") or ROOT, path)
-    state = doc_can_cham()
-    files = state.setdefault(data.get("session_id") or "khong-ro", {})
-    files[os.path.normpath(path)] = 0
-    luu_can_cham(state)
+    with tien_ich.sua_json(CAN_CHAM) as state:
+        state.setdefault(data.get("session_id") or "khong-ro", {})[os.path.normpath(path)] = 0
 
 
 def stop(_args):
     data = doc_stdin()
     sid = data.get("session_id") or "khong-ro"
-    if dang_cham():
+    if dang_cham(sid):
         return  # luot cham dang chay (thuong la chay nen), khi xong phien duoc goi lai va Stop hook chay lai
-    state = doc_can_cham()
-    files = state.get(sid, {})
+    if not tien_ich.doc_json(CAN_CHAM).get(sid):
+        return
     chua, bo_qua = [], []
-    for path in list(files):
-        if not os.path.isfile(path) or phieu_khop(path):
-            del files[path]
-        elif files[path] >= MAX_NHAC:
-            bo_qua.append(os.path.basename(path))
-            del files[path]
-        else:
-            files[path] += 1
-            chua.append(os.path.basename(path))
-    if files:
-        state[sid] = files
-    else:
-        state.pop(sid, None)
-    luu_can_cham(state)
+    with tien_ich.sua_json(CAN_CHAM) as state:
+        files = state.get(sid, {})
+        for path in list(files):
+            if not os.path.isfile(path) or phieu_khop(path):
+                del files[path]
+            elif files[path] >= MAX_NHAC:
+                bo_qua.append(os.path.basename(path))
+                del files[path]
+            else:
+                files[path] += 1
+                chua.append(os.path.basename(path))
+        if not files:
+            state.pop(sid, None)
     if chua:
         print(json.dumps({
             "decision": "block",

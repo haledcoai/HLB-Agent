@@ -1,19 +1,28 @@
-"""Kiem tra tu dong cac loi cong cu da sua 21/12/2026. Chay: python tests/test_cong_cu.py (in OK hoac dung o loi dau tien).
+"""Kiem tra tu dong cac loi cong cu da sua 21/12/2026. Chay: python tests/test_cong_cu.py (in OK hoac dung o loi dau tien),
+hoac python -m unittest discover -s tests, hoac pytest.
 
 Chay lai moi khi sua kiem_tra_bai.py, phieu_duyet.py hoac doi file CSV san pham.
 """
+import contextlib
 import csv
+import io
 import json
 import os
+import subprocess
 import sys
 import tempfile
+import unittest
+import urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 sys.stdout.reconfigure(encoding="utf-8")
 
 import kiem_tra_bai as k  # noqa: E402
+import chay_ngam  # noqa: E402
 import phieu_duyet as p  # noqa: E402
+import tien_ich  # noqa: E402
+import wp_draft  # noqa: E402
 
 
 def test_moi_dong_csv_deu_nhan_model():
@@ -81,14 +90,15 @@ def test_ghi_phieu_khong_xoa_dau_dang_cham_cua_bai_khac():
             for _ in range(5):
                 p.them_dang_cham("phien-1")
             p.bot_dang_cham("phien-1")
-            assert p.dang_cham(), "con 4 luot cham ma dang_cham() tra False"
+            assert p.dang_cham("phien-1"), "con 4 luot cham ma dang_cham() tra False"
             for _ in range(4):
                 p.bot_dang_cham("phien-1")
-            assert not p.dang_cham()
+            assert not p.dang_cham("phien-1")
             # file dang cu: {phien: timestamp} van doc duoc
             with open(p.DANG_CHAM, "w", encoding="utf-8") as f:
                 json.dump({"phien-cu": __import__("time").time()}, f)
-            assert p.dang_cham()
+            assert p.dang_cham("phien-cu")
+            assert not p.dang_cham("phien-khac"), "luot cham cua phien khac khong duoc tinh"
         finally:
             p.DANG_CHAM = goc
 
@@ -102,8 +112,12 @@ def test_gio_da_kiem_co_hoac_khong_mui_gio():
 
 def test_lm_w_cua_chip_khong_bao_nham():
     """Nhom 3 diem 7: dong so hieu suat chip (201 lm/W) voi ca bo den khong bi bao lech CSV."""
-    _, canh_bao = _loi(["B1-100 dùng chip SMD 2835 201 lm/W, cả bộ đèn còn 130 lm/W."])
+    _, canh_bao = _loi(["B1-100 dùng chip SMD, nên so với mức chip SMD 2835 trong bảng là 201 lm/W."])
     assert not any("hiệu suất" in m for _, m in canh_bao), canh_bao
+    _, canh_bao = _loi(["Lấy LM301B làm mốc: 220 lm/W ở 65 mA. Bộ đèn 13.000 lm như B1-100 tính ra như sau."])
+    assert not any("hiệu suất" in m for _, m in canh_bao), canh_bao
+    _, canh_bao = _loi(["B1-100 dùng chip Nichia đạt 190 lm/W."])  # chi nhac chu chip: so nay van la cua bo den
+    assert any("hiệu suất" in m for _, m in canh_bao), canh_bao
     _, canh_bao = _loi(["B1-100 đạt 160 lm/W."])  # dong khong noi ve chip van duoc kiem
     assert any("hiệu suất" in m for _, m in canh_bao), canh_bao
 
@@ -132,6 +146,129 @@ def test_file_cham_khop_ma_nguon():
         m = re.search(r"^Mã nguồn: (.*)$", text, re.M)
         assert m and m.group(1).strip() == "; ".join(k.ma_nguon(dm)), \
             "%s lech ma nguon: file goc da doi tu lan cap nhat truoc" % os.path.basename(path)
+
+
+def test_sua_json_song_song_khong_mat_du_lieu():
+    """8 tien trinh cung ghi mot file trang thai: khong mat luot nao, khong con file khoa, file tam."""
+    lenh = ("import sys; sys.path.insert(0, sys.argv[1]); import tien_ich\n"
+            "for i in range(15):\n"
+            "    with tien_ich.sua_json(sys.argv[2]) as s: s.setdefault('ds', []).append(1)")
+    with tempfile.TemporaryDirectory() as d:
+        path = os.path.join(d, "x.json")
+        ps = [subprocess.Popen([sys.executable, "-c", lenh, os.path.join(ROOT, "tools"), path]) for _ in range(8)]
+        assert [q.wait() for q in ps] == [0] * 8
+        assert len(tien_ich.doc_json(path)["ds"]) == 120
+        assert os.listdir(d) == ["x.json"], os.listdir(d)
+
+
+def test_khoa_cua_tien_trinh_chet_duoc_bo():
+    with tempfile.TemporaryDirectory() as d:
+        path = os.path.join(d, "x.json")
+        open(path + ".lock", "w").close()
+        os.utime(path + ".lock", (0, 0))
+        with tien_ich.sua_json(path) as s:
+            s["a"] = 1
+        assert tien_ich.doc_json(path) == {"a": 1}
+
+
+def test_general_purpose_viec_khac_khong_tru_luot_cham():
+    with tempfile.TemporaryDirectory() as d:
+        def ban_ghi(ten, loi):
+            path = os.path.join(d, ten)
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(json.dumps({"type": "user", "message": {"role": "user", "content": loi}}, ensure_ascii=False) + "\n")
+            return path
+        assert p.la_viec_khac(ban_ghi("a.jsonl", "Tìm giá đèn trên website hãng"))
+        assert not p.la_viec_khac(ban_ghi("b.jsonl", "Đọc .claude/agents/danh-gia-noi-dung-blog.md rồi chấm bài"))
+        assert not p.la_viec_khac(None) and not p.la_viec_khac(os.path.join(d, "khong-co"))
+
+
+def test_hook_chan_ghi_phieu_bang_code():
+    def bi_chan(lenh):
+        try:
+            with contextlib.redirect_stderr(io.StringIO()):
+                p.chan_ghi_phieu_bang_lenh(lenh.replace('"', "").replace("'", ""))
+        except SystemExit:
+            return True
+        return False
+    for lenh in ("""python -c "open('.danh_gia/Bai_x.json','w').write('{}')" """,
+                 """python -c "open('.danh_gia/nhat_ky.jsonl', mode='a')" """,
+                 """python -c "json.dump(d, open(r'.danh_gia/Bai_x.json', 'w', encoding='utf-8'))" """,
+                 """python -c "Path('.danh_gia/Bai_x.json').write_text('{}')" """,
+                 """python -c "import os; os.remove('.danh_gia/Bai_x.json')" """,
+                 """node -e "fs.writeFileSync('.danh_gia/Bai_x.json','{}')" """,
+                 "cp a.json .danh_gia/Bai_x.json"):
+        assert bi_chan(lenh), lenh
+    for lenh in ("""python -c "print(open('.danh_gia/nhat_ky.jsonl', encoding='utf-8').read())" """,
+                 """python -c "d=open('.danh_gia/nhat_ky.jsonl','r').read(); open('ra.txt','w').write(d)" """,
+                 """python -c "open('.danh_gia/bao_cao/x.md','w')" """,
+                 "cat .danh_gia/Bai_x.json"):
+        assert not bi_chan(lenh), lenh
+
+
+def test_pid_dung_tien_trinh_python():
+    assert chay_ngam.pid_con_song(os.getpid())
+    assert not chay_ngam.pid_con_song(None)
+    if os.name == "nt":
+        assert not chay_ngam.pid_con_song(4), "PID 4 la System, khong phai luot chay ngam"
+
+
+def test_wp_call_thu_lai():
+    """429 khong kem header van thu lai duoc; GET het gio thi thu lai; POST het gio thi khong (tranh trung ban nhap)."""
+    goc_mo, goc_ngu = wp_draft.urllib.request.urlopen, wp_draft.time.sleep
+    kich_ban = []
+
+    def gia(req, body=None, timeout=None):
+        x = kich_ban.pop(0)
+        if isinstance(x, Exception):
+            raise x
+        return contextlib.closing(io.BytesIO(x))
+    wp_draft.urllib.request.urlopen, wp_draft.time.sleep = gia, lambda s: None
+    try:
+        with contextlib.redirect_stdout(io.StringIO()):
+            kich_ban[:] = [urllib.error.HTTPError("u", 429, "x", None, io.BytesIO(b"")), b'{"ok": 1}']
+            assert wp_draft.call("POST", "/a", {}) == {"ok": 1}
+            kich_ban[:] = [TimeoutError("het gio"), b'{"ok": 1}']
+            assert wp_draft.call("GET", "/a") == {"ok": 1}
+            kich_ban[:] = [TimeoutError("het gio"), b'{"ok": 1}']
+            try:
+                wp_draft.call("POST", "/a", {})
+                raise AssertionError("POST het gio khong duoc thu lai")
+            except RuntimeError:
+                assert len(kich_ban) == 1
+    finally:
+        wp_draft.urllib.request.urlopen, wp_draft.time.sleep = goc_mo, goc_ngu
+
+
+def test_link_da_mo_khong_mo_lai():
+    """Link mo duoc thi lan sau dung ket qua da nho; link 404 luon mo lai va van la LOI."""
+    import urllib.request
+    goc_mo, goc_nho, dem = urllib.request.urlopen, k.LINK_DA_MO, []
+
+    class TraLoi(io.BytesIO):
+        def geturl(self):
+            return "https://a.vn/tot"
+
+    def gia(req, timeout=None):
+        dem.append(req.full_url)
+        if req.full_url.endswith("hong"):
+            raise urllib.error.HTTPError(req.full_url, 404, "x", None, io.BytesIO(b""))
+        return TraLoi()
+    with tempfile.TemporaryDirectory() as d:
+        k.LINK_DA_MO, urllib.request.urlopen = os.path.join(d, "l.json"), gia
+        try:
+            for _ in range(2):
+                rep = k.Report()
+                k.check_urls_live(rep, ["https://a.vn/tot", "https://a.vn/hong"])
+                assert len(rep.items["LỖI"]) == 1 and not rep.items["CẢNH BÁO"], rep.items
+            assert sorted(dem) == ["https://a.vn/hong"] * 2 + ["https://a.vn/tot"], dem
+        finally:
+            k.LINK_DA_MO, urllib.request.urlopen = goc_nho, goc_mo
+
+
+def load_tests(_loader, _tests, _pattern):
+    """De python -m unittest discover -s tests chay duoc cac ham test_ o tren."""
+    return unittest.TestSuite(unittest.FunctionTestCase(v) for n, v in sorted(globals().items()) if n.startswith("test_"))
 
 
 if __name__ == "__main__":

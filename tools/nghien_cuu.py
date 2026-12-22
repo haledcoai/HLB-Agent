@@ -28,6 +28,9 @@ import unicodedata
 import urllib.parse
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tien_ich  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 THU_MUC = os.path.join(ROOT, "nghien_cuu")
 # Nhan ca dang "H2: ...", "**H2:** ..." va dang danh so "**H2 1. ...**", "- **H3 2.1. ...**" (outline danh muc)
@@ -269,9 +272,9 @@ def khong_dau(text):
 
 def serp(args):
     """Top 10 Google Viet Nam qua SerpApi: in vi tri, tieu de, link, doan trich, cau hoi 'Moi nguoi cung hoi', luu JSON."""
-    key = os.environ.get("SERPAPI_KEY")
+    key = tien_ich.bien_moi_truong("SERPAPI_KEY")
     if not key:
-        sys.exit("Chưa có biến SERPAPI_KEY. Người dùng thêm key vào cloud environment (không dán vào chat)")
+        sys.exit("Chưa có biến SERPAPI_KEY. Người dùng thêm key vào biến môi trường của máy hoặc cloud environment (không dán vào chat)")
     q = urllib.parse.urlencode({"engine": "google", "q": args.tu_khoa, "google_domain": "google.com.vn", "gl": "vn",
                                 "hl": "vi", "num": 10, "api_key": key})
     try:

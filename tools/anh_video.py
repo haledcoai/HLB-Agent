@@ -29,6 +29,9 @@ import sys
 import urllib.parse
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tien_ich  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Bo loc tim kiem YouTube (tham so sp): Full HD + Creative Commons, Full HD
 SP_CC_HD, SP_HD = "EgQgATAB", "EgIgAQ%3D%3D"
@@ -114,7 +117,7 @@ def tim_youtube(tu_khoa, so):
 
 
 def tim_serpapi(tu_khoa, nen, so):
-    key = os.environ.get("SERPAPI_KEY")
+    key = tien_ich.bien_moi_truong("SERPAPI_KEY")
     if not key:
         sys.exit("Thiếu biến môi trường SERPAPI_KEY để tìm video %s" % TEN_NEN[nen])
     q = "site:%s %s" % (SITE[nen], tu_khoa)
@@ -399,7 +402,7 @@ def kiem_google(args):
 
 def google_lens(url, loai, bo_qua=()):
     """Tim anh tren Google Lens (SerpApi). Trang trung (tru chinh link anh va cac ten mien bo_qua) them vao loai."""
-    key = os.environ.get("SERPAPI_KEY")
+    key = tien_ich.bien_moi_truong("SERPAPI_KEY")
     if not key:
         sys.exit("Thiếu biến môi trường SERPAPI_KEY")
     q = urllib.parse.urlencode({"engine": "google_lens", "url": url, "type": "exact_matches", "api_key": key})

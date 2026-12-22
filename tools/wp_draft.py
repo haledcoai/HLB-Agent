@@ -31,6 +31,9 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tien_ich  # noqa: E402
+
 SITE = "https://denlednhaxuongcaocap.com"
 API = SITE + "/wp-json"
 
@@ -161,17 +164,7 @@ def parse_article(path):
 # ---------- REST API ----------
 
 def credentials():
-    user = os.environ.get("WP_USER")
-    pwd = os.environ.get("WP_APP_PASSWORD")
-    if (not user or not pwd) and sys.platform == "win32":
-        import winreg
-        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as k:
-            def read(name):
-                try:
-                    return winreg.QueryValueEx(k, name)[0]
-                except FileNotFoundError:
-                    return None
-            user, pwd = user or read("WP_USER"), pwd or read("WP_APP_PASSWORD")
+    user, pwd = tien_ich.bien_moi_truong("WP_USER"), tien_ich.bien_moi_truong("WP_APP_PASSWORD")
     if not user or not pwd:
         sys.exit("Chua co WP_USER va WP_APP_PASSWORD. Xem huong dan trong tools/HUONG_DAN_DANG_NHAP.md")
     return base64.b64encode(("%s:%s" % (user, pwd)).encode()).decode()
@@ -198,11 +191,11 @@ def call(method, path, data=None, auth=None):
             if not tam_thoi or lan == len(cho):
                 detail = e.read().decode("utf-8", "replace")[:500]
                 raise RuntimeError("%s %s -> HTTP %s: %s" % (method, path, e.code, detail))
-            doi = e.headers.get("Retry-After", "")
+            doi = (e.headers.get("Retry-After") if e.headers else None) or ""
             giay = int(doi) if doi.isdigit() and int(doi) <= 60 else cho[lan]
-        except urllib.error.URLError as e:
+        except OSError as e:  # URLError, va het gio hay dut ket noi luc doc tra loi (TimeoutError, ConnectionError)
             if method != "GET" or lan == len(cho):
-                raise RuntimeError("%s %s -> lỗi mạng: %s" % (method, path, e.reason))
+                raise RuntimeError("%s %s -> lỗi mạng: %s" % (method, path, getattr(e, "reason", e)))
             giay = cho[lan]
         print("  %s %s lỗi tạm thời, thử lại sau %d giây (lần %d/%d)" % (method, path, giay, lan + 1, len(cho)))
         time.sleep(giay)

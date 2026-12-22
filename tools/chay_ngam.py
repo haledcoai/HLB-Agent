@@ -15,6 +15,7 @@ Phiên chạy ngầm không có người bấm Allow: chạy ở chế độ quy
 việc khác do bộ kiểm tra của chế độ auto quyết định, việc bị từ chối ghi trong nhật ký. Lượt chạy đặt sẵn
 PYTHONIOENCODING=utf-8 nên agent gọi python không cần tiền tố biến môi trường. Hook trong .claude/settings.json vẫn chạy như phiên thường.
 """
+import csv
 import datetime
 import json
 import os
@@ -60,9 +61,11 @@ def pid_con_song(pid):
     if not pid:
         return False
     if os.name == "nt":
-        r = subprocess.run(["tasklist", "/FI", "PID eq %d" % pid, "/NH"], capture_output=True, text=True,
-                           creationflags=0x08000000)
-        return str(pid) in r.stdout
+        r = subprocess.run(["tasklist", "/FI", "PID eq %d" % pid, "/FO", "CSV", "/NH"], capture_output=True, text=True,
+                           errors="replace", creationflags=0x08000000)
+        # Cot 1 la ten tien trinh, cot 2 la PID. Doi ca ten: PID cua luot da chet co the duoc cap cho chuong trinh khac
+        return any(len(c) > 1 and c[1] == str(pid) and c[0].lower().startswith("python")
+                   for c in csv.reader(r.stdout.splitlines()))
     try:
         os.kill(pid, 0)
         return True
@@ -87,7 +90,8 @@ def khoa_hieu_luc():
     except Exception:
         qua_han = True
     if qua_han or not pid_con_song(k.get("pid")):
-        KHOA.unlink(missing_ok=True)
+        if doc_json(KHOA) == k:  # luot khac co the vua thay khoa cu bang khoa cua no
+            KHOA.unlink(missing_ok=True)
         return None
     return k
 
