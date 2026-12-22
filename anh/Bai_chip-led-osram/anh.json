@@ -21,7 +21,7 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nhiệt trở chip 3030 cần ảnh chip 3030; ảnh cho thấy chip SMD vuông phủ phosphor vàng, không có mã in",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "ghi_chu_duyet": "",
       "bo_sung_media_da_ghi": true
     },
     {
@@ -34,7 +34,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ chuỗi từ 160,4 lm/W của chip xuống 144,4 lm/W sau driver và 129,9 lm/W sau quang học",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9172,
       "dai_dien": false,
       "ghi_chu": "Số từ bài: 160,4 x 0,9 = 144,4; x 0,9 = 129,9; script ve_so_do.py",
       "prompt": "",
@@ -43,7 +43,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói 19% hiệu suất chip mất trước khi ánh sáng ra khỏi đèn; biểu đồ 3 cột 160,4, 144,4, 129,9",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-chuoi-hieu-suat-chip-osram-160-lm-w-xuong-bo-den-130-lm-w.jpg",
+      "sha_da_tai": "0a2222b43c78b3ee46349ef8dbce51dbd83cababca5d814ee8c98c71b6541ee5",
+      "chu_thich_da_ghi": "Hiệu suất giảm từ chip 160,4 lm/W xuống 144,4 lm/W sau driver và 129,9 lm/W sau quang học"
     },
     {
       "ten": "den-led-nha-xuong-bufo2-150-than-tron-mat-phang.jpg",
@@ -64,7 +68,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nêu BUFO2-150 cho khách yêu cầu hãng chip theo dự án; ảnh là BUFO2-150 thân tròn, mặt phẳng, có móc treo",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     }
   ]
 }
