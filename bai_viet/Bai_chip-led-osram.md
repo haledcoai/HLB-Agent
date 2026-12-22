@@ -178,9 +178,9 @@ Chip LED Osram chỉ phát huy khi tản nhiệt và driver của bộ đèn ph�
 - **Xưởng cần sáng đều hoặc phân biệt màu với Ra 90:** hỏi bộ đèn ghép nhiều mắt chạy nhẹ tải như OSCONIQ S 3030.
 - **Dự án cần hồ sơ:** xin đủ bộ hồ sơ ở phần kiểm chip trước khi đặt. [CẦN BỔ SUNG: HLB có cấp được hồ sơ chip (datasheet, báo cáo duy trì quang thông, xác nhận của HALEDCO) cho dự án chọn chip Osram hay không]
 
-Các model BUFO4-50 (50W, 6.500 lm), BUFO1-100 và B5-100 (100W, 13.000 lm) cho khách yêu cầu hãng chip theo từng dự án, trong đó có Osram. Khi đặt, bạn nêu mã chip mong muốn theo bảng ở trên.
+Các model BUFO2-150 (150W, 19.500 lm), BUFO3-100 và B2-100 (100W, 13.000 lm) cho khách yêu cầu hãng chip theo từng dự án, trong đó có Osram. Khi đặt, bạn nêu mã chip mong muốn theo bảng ở trên.
 
-[ẢNH: Đèn LED nhà xưởng BUFO4-50 kiểu đĩa bay UFO | alt: Đèn LED nhà xưởng BUFO4-50 kiểu đĩa bay UFO | tên file: den-led-ufo-bufo4-50-kieu-dia-bay.jpg]
+[ẢNH: Đèn LED nhà xưởng BUFO2-150 thân tròn, mặt đèn phẳng, có móc treo | alt: Đèn LED nhà xưởng BUFO2-150 thân tròn mặt đèn phẳng | tên file: den-led-nha-xuong-bufo2-150-than-tron-mat-phang.jpg]
 
 Gửi HLB diện tích xưởng, chiều cao lắp và hãng chip mong muốn qua Zalo 0967569588. Chúng tôi báo giá, đề xuất dòng đèn nhà xưởng chip Osram trong nhóm BUFO, B-series và tính số lượng bằng DIALux miễn phí.
 
@@ -192,11 +192,11 @@ Không. Chip rời phải đúng mã, đúng nhóm độ sáng và hợp dòng c
 
 ### Đèn dùng chip Osram bảo hành bao lâu tại HLB?
 
-Dòng BUFO, B-series, B8 DX do HLB phân phối bảo hành 2 năm cho driver và chip LED, cần có giấy tờ bảo hành. Trong 15 ngày đầu, sản phẩm lỗi còn nguyên tem nhãn, chưa qua sử dụng được đổi mới. Sau đó HLB thay linh kiện lỗi trong khoảng 10-15 ngày và chịu chi phí tháo lắp, vận chuyển. Hotline kỹ thuật và bảo hành: 02437 918 122.
+Dòng BUFO, B-series, B8 DX do HLB phân phối bảo hành 2 năm cho driver và chip LED, cần có giấy tờ bảo hành. Trong 15 ngày đầu, sản phẩm lỗi còn nguyên tem nhãn được đổi mới, kể cả đã lắp, đã dùng. Sau đó, trong thời hạn bảo hành, HLB sửa chữa hoặc thay linh kiện lỗi trong khoảng 10-15 ngày và chịu chi phí tháo lắp, vận chuyển. Hotline kỹ thuật và bảo hành: 02437 918 122.
 
 ### Chip Osram có dùng được cho đèn IP65 ngoài trời không?
 
-Có, khi thân đèn đạt IP65 trở lên. Chip LED không có cấp IP; cấp IP thuộc thân đèn, gioăng, kính và hộp driver. Đèn đặt ngoài trời cần model có IP65-IP66, hãng chip nào cũng vậy, còn BUFO4-50 là IP54 nên chỉ dùng trong xưởng kín.
+Có, khi thân đèn đạt IP65 trở lên. Chip LED không có cấp IP; cấp IP thuộc thân đèn, gioăng, kính và hộp driver. Đèn đặt ngoài trời cần model có IP65-IP66, hãng chip nào cũng vậy, còn BUFO2-150 là IP54 nên chỉ dùng trong xưởng kín.
 
 # C. Ghi chú cho người duyệt
 
@@ -210,9 +210,10 @@ Là thông tin nội bộ HLB. Nếu trả lời "không cấp được hồ sơ
 - Sở hữu: ams about-us (Premstätten/Graz, đồng trụ sở Munich); ams hoàn tất mua Osram 09/07/2020, nắm 69% (ots.at và ledsmagazine.com qua kết quả tìm kiếm; ots.at trả 403 khi mở trực tiếp, nên số "27 tỷ Euro" không đưa vào bài); mua nốt 29% còn lại 03/03/2021 (marketscreener, tiêu đề tin qua kết quả tìm kiếm). LEDVANCE khai thác thương hiệu OSRAM: ams-osram.com/support/brand-licensing-program/osram-general-lighting-products (Ledvance GmbH, đèn thông thường và bộ đèn, ngoài Canada, Puerto Rico, Mỹ) và thông cáo gia hạn 05/09/2024.
 - Nhà máy Kulim (Malaysia): ngày khánh thành các nguồn không thống nhất (optics.org không mở được, kết quả tìm kiếm ghi 27/11/2017 và 23/10, bài cũ ghi 23/11/2017) nên bỏ khỏi bài theo outline ("chỉ giữ nếu kiểm lại còn đúng"), kéo theo bỏ ảnh 2088.
 - Bảng hãng chip (H2 3): lấy từ các bài đã có trên website: chip LED Cree (cree-led.com, 16/12/2026), Samsung (EOL LIGT-EOL 2024-002), Nichia, Bridgelux, Epistar (Hsinchu, Đài Loan), Philips Lumileds (Schiphol, Hà Lan; LUXEON 3030 2D). Không mở lại nguồn gốc của các hãng này trong lượt viết này; bảng không có cột lm/W.
-- Trang sản phẩm HLB BUFO4-50: https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/cao-cap-50w/bufo4-50/ (mở 22/12/2026): 50W, 6.500 lm, IP54, bảo hành 24 tháng, 50 chip LED SMD, danh sách hãng chip khách có thể yêu cầu (Philips, Samsung, Cree, Bridgelux, Osram, Nichia, Epistar). Không nêu giá.
-- Trang sản phẩm HLB BUFO1-100: https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/bufo1-100/ (mở 22/12/2026): 100W, 13.000 lm, IP54, 100 chip SMD, liệt kê Samsung, Osram, Philips, Nichia, Cree, Bridgelux, Epistar, câu "Khách hàng có thể yêu cầu loại chip LED ... theo đặc thù của từng dự án". Trang B5-100: https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/b5-100/ (mở 22/12/2026): 100W, 13.000 lm, IP40, cùng câu và danh sách hãng chip gồm Osram.
-- Bảo hành, đổi trả: Knowledge 1.1 (BUFO, B-series, B8 DX 2 năm; 15 ngày đầu đổi mới; xử lý 10-15 ngày; HLB chịu tháo lắp, vận chuyển); hotline 02437 918 122 và 0967569588.
+- Thay model theo góp ý người dùng 22/12/2026 (outline đã duyệt ghi BUFO4-50): BUFO4-50, BUFO1-100, B5-100 đổi sang BUFO2-150, BUFO3-100, B2-100, ba dòng chưa bài blog nào dùng (file 1 mục 5.3).
+- Trang sản phẩm HLB BUFO2-150: https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/bufo2-150/ (mở 22/12/2026): 150W, 19.500 lm, IP54, bảo hành 24 tháng, liệt kê chip Osram, câu khách hàng có thể yêu cầu loại chip LED theo từng dự án. Không nêu giá.
+- Trang BUFO3-100: https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/bufo3-100/ (mở 22/12/2026): 100W, 13.000 lm, IP54, cùng câu, có Osram. Trang B2-100: https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/b2-100/ (mở 22/12/2026): 100W, 13.000 lm, IP40, cùng câu, có Osram.
+- Bảo hành, đổi trả: Knowledge 1.1 (BUFO, B-series, B8 DX 2 năm; 15 ngày đầu sản phẩm lỗi còn nguyên tem nhãn được đổi mới, kể cả đã lắp, đã dùng; xử lý 10-15 ngày; HLB chịu tháo lắp, vận chuyển); hotline 02437 918 122 và 0967569588.
 - Phép tính (Python, 22/12/2026): công suất chip = V x A: P 0,9975W, E 0,9285W, S 0,17615W, DURIS 0,93W, OSLON 1,96W; lm/W tính lại 160,4 / 165,9 / 227,1 / 165,6 / 182,1 (khớp số datasheet 160,4 / 166 / 227 / 165 / 182). Số mắt đèn 100W với driver 90%: 90 / 0,9975 = 90,2 (91), 90 / 0,9285 = 96,9 (97), 90 / 0,17615 = 510,9 (511). Nhiệt trở 13 / 4,9 = 2,65. Chuỗi hiệu suất: 160,4 x 0,9 = 144,36; x 0,9 = 129,92; 1 - 129,92 / 160,4 = 19%; 129,92 x 100 = 12.992 lm (làm tròn 13.000). N = 120.000 / (13.000 x 0,8 x 0,7) = 16,48 (17); với MF 0,6: 19,23 (20); với 16.040 lm: 13,36 (14); độ rọi thực 14 đèn: 14 x 13.000 x 0,56 / 600 = 169,9 lux. Dải nhóm độ sáng 180 / 140 = 1,286.
 - Giả định MF theo Knowledge 8.2 (bụi trung bình 0,7, bụi nhiều 0,6), UF 0,8, độ rọi 200 lux là giả định.
 
@@ -227,7 +228,7 @@ Là thông tin nội bộ HLB. Nếu trả lời "không cấp được hồ sơ
 **5. Ảnh** (3 chỗ; 13 ảnh bài cũ đã xét theo outline)
 - chip-led-smd-3030-vuong-phu-phosphor-vang.jpg = ảnh bài cũ media 2084 (đặt sau đoạn nhiệt trở trong H3 OSCONIQ; mô tả theo ảnh đã xem: chip SMD vuông phủ phosphor vàng, không có mã in, nên alt không nêu hãng)
 - so-do-chuoi-hieu-suat-chip-osram-160-lm-w-xuong-bo-den-130-lm-w.jpg = sơ đồ Python (160,4 / 144,4 / 129,9 lm/W)
-- den-led-ufo-bufo4-50-kieu-dia-bay.jpg = ảnh sản phẩm website BUFO4-50
+- den-led-nha-xuong-bufo2-150-than-tron-mat-phang.jpg = ảnh sản phẩm website BUFO2-150, media 5099
 - Bỏ ảnh 2087, 2081, 2082, 2080, 2085, 2077, 2089, 2079, 2078, 2083, 2090 theo outline. Ảnh 2088 (cổng tòa nhà OSRAM Opto Semiconductors) bỏ vì đã bỏ câu Kulim.
 - Không đặt ảnh: H2 1, H3 DURIS S 5 và OSLON Square (bảng có số), H3 chip không dùng, H2 So sánh (bảng), Cách kiểm, Lỗi hay gặp, Mua chip rời, FAQ (outline mục 10 không có chỗ ảnh).
 
@@ -236,7 +237,7 @@ Là thông tin nội bộ HLB. Nếu trả lời "không cấp được hồ sơ
 **7. Chênh lệch giữa các nguồn**
 - Trang sản phẩm ams OSRAM ghi OSCONIQ P 3030 "153 lm, 1,0 W" (giá trị tham số trang) còn datasheet ghi "typ. 160 lm và 160,4 lm/W ở 5000K, 85 độ C"; bài dùng datasheet, đối chiếu V x A cho cùng 160,4 lm/W (outline ghi 153 lm/W do tính từ số trang). E 3030 trang ghi "148 lm" và tính 159 lm/W, datasheet ghi 154 lm và 166 lm/W; bài dùng datasheet. Số lm/W trong bài là số hãng ghi, đã tự tính lại khớp.
 - OSCONIQ S 3030: tên "3030" nhưng kích thước trang ghi 3,25 x 3,25 mm; bài ghi "khung 3030" theo tên dòng.
-- Trang BUFO4-50 có lỗi gõ "130/lm" (bài không nêu) và ghi "Hãng sản xuất: Đèn led nhà xưởng cao cấp" (không dùng); mô tả "50 chip LED SMD siêu sáng" không dùng.
+- Trang BUFO2-150, BUFO3-100, B2-100 có các câu quảng cáo (tiết kiệm điện 70%, tản nhiệt độc quyền, "siêu sáng") và ghi "Hãng sản xuất: Đèn led nhà xưởng cao cấp": không dùng.
 - Search ghi DURIS S 5 có LM-80 và Digikey ghi một biến thể P 3030 là Obsolete: chưa đọc được nguồn gốc nên bài không nêu LM-80 theo từng mã, không nêu tình trạng vòng đời của P 3030 (chỉ nêu DURIS S 5 "không dùng cho thiết kế mới" vì datasheet đóng dấu).
 
 **8. Điểm cần người dùng quyết định**
@@ -269,7 +270,7 @@ Là thông tin nội bộ HLB. Nếu trả lời "không cấp được hồ sơ
 | Nhiệt trở cao thì cần mạch nhôm dẫn nhiệt tốt | nhiệt trở mối nối | Các dòng chip LED Osram dùng cho đèn nhà xưởng |
 | Số mắt chip cho đèn 100W theo từng dòng; P 3030 đẩy dòng cao thì giảm mắt | hơn 500 chip S 3030 | Các dòng chip LED Osram dùng cho đèn nhà xưởng |
 | So lm/W giữa các hãng chỉ so cùng dòng, nhiệt độ, Ra | cùng dòng chạy, cùng nhiệt độ mối nối | Chip Osram so với chip Cree, Samsung, Nichia, Bridgelux, Epistar, Philips |
-| BUFO4-50, BUFO1-100, B5-100 cho khách yêu cầu hãng chip, có Osram | BUFO1-100 và B5-100 | Chọn đèn nhà xưởng dùng chip Osram cùng HLB |
+| BUFO2-150, BUFO3-100, B2-100 cho khách yêu cầu hãng chip, có Osram | BUFO3-100 và B2-100 | Chọn đèn nhà xưởng dùng chip Osram cùng HLB |
 | DURIS S 5 đã đánh dấu không dùng cho thiết kế mới | không dùng cho thiết kế mới | Các dòng chip LED Osram dùng cho đèn nhà xưởng |
 | Hiệu suất chip khác hiệu suất bộ đèn (hao ở driver, quang học) | sau driver 90%; sau quang học 90% | Từ lm/W của chip đến lm/W của bộ đèn |
 | Lấy lm/W chip làm lm/W đèn thì thiếu 3 đèn | thiếu 30 lux | Từ lm/W của chip đến lm/W của bộ đèn |

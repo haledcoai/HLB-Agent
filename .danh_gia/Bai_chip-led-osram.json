@@ -1,13 +1,14 @@
 {
   "file": "Bai_chip-led-osram.md",
-  "sha256": "984ff70a0bca8c81c835842fd032afb97facfa6d20e872f9a5b1d98e2469a6b6",
+  "sha256": "fc9f205effb167f9b3525186da6d4e0172b21e48ba11880a0bc6db983944d19e",
   "diem": 99,
   "diem_cho_nguoi_dung": 0,
   "diem_tinh": 99,
   "loi_bat_buoc": 0,
   "nguong": 95,
   "ket_luan": "DAT",
-  "vong": 2,
+  "vong": 3,
   "che_do": "kiem-lai",
-  "thoi_gian": "2026-12-22T10:34:15+07:00"
+  "thoi_gian": "2026-12-22T14:07:44+07:00",
+  "bao_cao": ".danh_gia/bao_cao/Bai_chip-led-osram_202612221407_vong3.md"
 }
