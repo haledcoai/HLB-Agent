@@ -380,7 +380,11 @@ def test_phieu_lech_tong_diem_khong_ghi():
             a.diem += 1
             with contextlib.redirect_stdout(io.StringIO()):
                 p.ghi(a)
-            assert tien_ich.doc_json(p.phieu_path(bai))["ket_luan"] == "DAT"
+            phieu = tien_ich.doc_json(p.phieu_path(bai))
+            assert phieu["ket_luan"] == "DAT"
+            ten = phieu["bao_cao"].rsplit("/", 1)[-1]
+            assert phieu["bao_cao"].startswith(".danh_gia/bao_cao/Bai_thu_") and ten.endswith("_vong1.md"), ten
+            assert os.path.isdir(os.path.join(d, "bao_cao"))
         finally:
             p.da_kiem_co_hoc, p.PHIEU_DIR, p.BAN_CHAM, p.NHAT_KY = goc
 

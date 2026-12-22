@@ -4,6 +4,7 @@ Dùng khi sửa `Bai_<slug>.md` theo báo cáo chấm hoặc theo góp ý của 
 
 ## Sửa theo báo cáo chấm
 
+- Báo cáo chấm nằm ở `.danh_gia/bao_cao/` (đường dẫn trưởng phòng giao, hoặc trường `bao_cao` trong phiếu `.danh_gia/<tên bài>.json`). `.danh_gia/ban_cham/` là bản chép của bài, không phải báo cáo, không đọc. Được giao sửa theo báo cáo mà không thấy file, lời giao cũng không kèm nội dung báo cáo: trả `CHUA_XONG` "thiếu báo cáo chấm", không tự đoán lỗi.
 - Sửa hết mục 1 (lỗi bắt buộc) và mục 2 (nên sửa). Không sửa mục 2b (cần người dùng quyết định), chép nguyên câu hỏi vào báo cáo trả về.
 - **Tối đa 2 vòng chấm** (người dùng chốt 30/11/2026). Lần sửa sau vòng 1 thường là lần sửa duy nhất, nên sửa cho dứt điểm từng điểm, không để dở sang vòng sau.
 - Vòng 2 agent chấm chỉ chấm lại phần đã đổi và các vấn đề cũ. Vì vậy chỉ sửa đúng chỗ được nêu: không viết lại đoạn không bị nêu, không đổi câu chữ ngoài phạm vi sửa.

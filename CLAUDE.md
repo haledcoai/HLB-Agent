@@ -39,7 +39,7 @@ Mỗi khi viết xong một bài mới hoặc sửa một file bài (`Bai_*.md`)
 2. **Đọc kết luận** ở đầu báo cáo:
    - **ĐẠT** (điểm tính ngưỡng từ 95, không còn lỗi bắt buộc): dừng vòng, gọi agent `tao-anh` (`quy_trinh/anh.md`), rồi báo người dùng.
    - **CẦN SỬA** hoặc **KHÔNG ĐẠT**: sang bước 3.
-3. **Tự sửa** file bài theo báo cáo (phiên Agent điều phối giao bước này cho `agent-blog` hoặc `agent-danh-muc` chế độ `sua`, người dùng chốt 28/10/2026, truyền đường dẫn báo cáo; trưởng phòng không đọc lại bài hay báo cáo, chỉ ghi `bac-bo` theo mục "Bác bỏ" Agent con trả về và chạy lại `kiem_tra_bai.py` để kiểm, người dùng chốt 30/11/2026):
+3. **Tự sửa** file bài theo báo cáo (phiên Agent điều phối giao bước này cho `agent-blog` hoặc `agent-danh-muc` chế độ `sua`, người dùng chốt 28/10/2026, truyền đường dẫn báo cáo `.danh_gia/bao_cao/...` agent chấm trả về, không phải `ban_cham/`; trưởng phòng không đọc lại bài hay báo cáo, chỉ ghi `bac-bo` theo mục "Bác bỏ" Agent con trả về và chạy lại `kiem_tra_bai.py` để kiểm, người dùng chốt 30/11/2026):
    - Sửa hết mục 1 (lỗi bắt buộc) và mục 2 (nên sửa).
    - Không tự sửa mục 2b (cần người dùng quyết định). Gom lại để hỏi ở bước 5.
    - Mỗi điểm sửa phải đúng nguồn: số liệu mới thì kiểm tra lại CSV hoặc trang sản phẩm, phép tính mới thì tính lại bằng Python. Không bịa để lấy điểm.

@@ -19,7 +19,8 @@ Cach dung:
 Phieu luu o .danh_gia/<ten_file>.json, kem ma SHA-256 cua file bai luc cham.
 Sua bai sau khi cham thi ma khong khop, phieu het hieu luc, phai cham lai.
 "ghi" chi chay khi tools/kiem_tra_bai.py da chay tren dung noi dung bai trong 2 gio gan nhat, va luu
-mot ban bai o .danh_gia/ban_cham/ de vong sau dung "khac" xem phan da sua (che do kiem lai).
+mot ban bai o .danh_gia/ban_cham/ de vong sau dung "khac" xem phan da sua (che do kiem lai). ban_cham la ban
+chep cua BAI, khong phai bao cao: "ghi" in duong dan bao cao (.danh_gia/bao_cao/), ghi ca vao phieu (truong bao_cao).
 Bai DAT khi: khong con loi bat buoc va (diem + diem tru vi cho nguoi dung quyet) >= NGUONG.
 Hook chan "wp_draft.py ... --post" khi chua co phieu DAT khop noi dung hoac script kiem tra con LOI.
 Hook chan "phieu_duyet.py ghi" khi lenh khong do sub agent danh gia (danh-gia-noi-dung-blog, danh-gia-danh-muc) chay (xem chi_agent_danh_gia_ghi).
@@ -212,6 +213,9 @@ def ghi(args):
         "che_do": args.che_do,
         "thoi_gian": gio_vn(),
     }
+    bao_cao = bao_cao_path(args.article, args.vong, phieu["thoi_gian"])
+    os.makedirs(os.path.dirname(bao_cao), exist_ok=True)
+    phieu["bao_cao"] = ".danh_gia/bao_cao/" + os.path.basename(bao_cao)
     os.makedirs(BAN_CHAM, exist_ok=True)
     shutil.copyfile(args.article, ban_cham_path(args.article))
     tien_ich.ghi_json(phieu_path(args.article), phieu)
@@ -221,8 +225,15 @@ def ghi(args):
     print("Đã ghi phiếu: %s (và một dòng nhật ký)" % phieu_path(args.article))
     print("Kết luận: %s (điểm %d/100, điểm tính ngưỡng %d/100, cần từ %d; lỗi bắt buộc %d; vòng %d)"
           % (phieu["ket_luan"], args.diem, diem_tinh, NGUONG, args.loi_bat_buoc, args.vong))
+    print("Lưu báo cáo đầy đủ vào: %s" % phieu["bao_cao"])
     if not tieu_chi:
         print("Cảnh báo: thiếu --tieu-chi, trang theo dõi sẽ không có điểm từng tiêu chí cho lần chấm này")
+
+
+def bao_cao_path(article, vong, luc):
+    """Noi agent danh gia luu bao cao day du. Co ngay gio nen khong de len bao cao cu."""
+    ten = "%s_%s_vong%s.md" % (os.path.splitext(os.path.basename(article))[0], re.sub(r"\D", "", luc)[:12], vong)
+    return os.path.join(PHIEU_DIR, "bao_cao", ten)
 
 
 def ban_cham_path(article):

@@ -48,7 +48,7 @@ Viết file `danh_muc/DM_<slug>.md` (nội dung danh mục nằm trong thư mụ
 
 ## Chế độ `sua` (trạng thái `sua_bai`, hoặc vòng sửa trong vòng duyệt)
 
-Đầu vào: tên file, số vòng, báo cáo chấm hoặc góp ý người dùng.
+Đầu vào: tên file, số vòng, đường dẫn báo cáo chấm hoặc góp ý người dùng. Báo cáo chấm nằm ở `.danh_gia/bao_cao/` (đường dẫn trưởng phòng giao, hoặc trường `bao_cao` trong phiếu `.danh_gia/<tên bài>.json`). `.danh_gia/ban_cham/` là bản chép của bài, không phải báo cáo, không đọc. Được giao sửa theo báo cáo mà không thấy file, lời giao cũng không kèm nội dung báo cáo: trả `CHUA_XONG` "thiếu báo cáo chấm", không tự đoán lỗi.
 
 1. Sửa hết mục 1 và mục 2 của báo cáo chấm. Không sửa mục 2b, chép nguyên câu hỏi vào báo cáo trả về.
 2. Góp ý người dùng: sửa đúng phạm vi góp ý.
