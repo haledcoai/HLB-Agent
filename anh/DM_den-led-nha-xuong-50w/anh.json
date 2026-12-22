@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn LED công nghiệp B7-50 công suất 50W",
       "url_website": null,
-      "media_id": 4970,
+      "media_id": 9181,
       "dai_dien": true,
       "ghi_chu": "Ảnh ghép bố cục 2 ảnh sản phẩm thật website HLB media 4970 và 4971 (B7-50)",
       "prompt": "",
@@ -20,7 +20,10 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói đèn 50W treo 3-5 m; ảnh cho thấy dáng thật của B7-50",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-led-cong-nghiep-b7-50-cho-xuong-tran-thap.jpg",
+      "sha_da_tai": "5b6b76c1a296210f71bdfb87886f6ed30f25ba48862b313a6c14c1aa36c07b53"
     },
     {
       "ten": "den-dien-quang-bdq-ledbu10-50-so-sanh-dong-den.jpg",
@@ -32,7 +35,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn Điện Quang BĐQ LEDBU10-50 công suất 50W",
       "url_website": null,
-      "media_id": 7969,
+      "media_id": 9182,
       "dai_dien": false,
       "ghi_chu": "Ảnh ghép bố cục 2 ảnh sản phẩm thật website HLB media 7969 và 7970 (BĐQ LEDBU10-50)",
       "prompt": "",
@@ -41,7 +44,10 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục so sánh các dòng 50w, bảng có model Điện Quang; ảnh cho thấy dáng thật đèn",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-dien-quang-bdq-ledbu10-50-so-sanh-dong-den.jpg",
+      "sha_da_tai": "036492a7707bb02cab713bc59fa038b07017846edaddb1b1a01265afc79102b8"
     },
     {
       "ten": "den-led-nha-xuong-b3-50-bao-gia-theo-so-luong.jpg",
@@ -53,7 +59,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn LED nhà xưởng B3-50 công suất 50W",
       "url_website": null,
-      "media_id": 842,
+      "media_id": 9183,
       "dai_dien": false,
       "ghi_chu": "Ảnh ghép bố cục 2 ảnh sản phẩm thật website HLB media 842 và 841 (B3-50)",
       "prompt": "",
@@ -62,7 +68,10 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục giá 50w, nói giá theo model, báo giá theo số lượng; ảnh cho thấy đèn B3-50 thật",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-led-nha-xuong-b3-50-bao-gia-theo-so-luong.jpg",
+      "sha_da_tai": "7f7406ec7773619031156f598867d2796c274a1bac148724b8b9c2147e0b4055"
     },
     {
       "ten": "den-led-nha-xuong-bufo1-50-ip54-khu-vuc-bui.jpg",
@@ -74,7 +83,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn LED nhà xưởng BUFO1-50 công suất 50W cấp IP54",
       "url_website": null,
-      "media_id": 4993,
+      "media_id": 9184,
       "dai_dien": false,
       "ghi_chu": "Ảnh ghép bố cục 2 ảnh sản phẩm thật website HLB media 4993 và 4992 (BUFO1-50)",
       "prompt": "",
@@ -83,7 +92,10 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục IP54 cho khu vực bụi, ẩm; ảnh cho thấy thân đèn kín dạng UFO của BUFO1-50 (không chứng minh cấp IP)",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-led-nha-xuong-bufo1-50-ip54-khu-vuc-bui.jpg",
+      "sha_da_tai": "4ce366dcc752295d2dfafb17c32598aeb838fff5a9f1e4bd07aa4ee1c7920559"
     }
   ]
 }
