@@ -97,7 +97,9 @@ UNVERIFIED = {
     r"làm mát.{0,20}30\s*%": "\"tăng hiệu quả làm mát 30%\" không có nguồn",
     r"chiếu sáng liên tục quá 10": "câu \"không nên chiếu sáng quá 10 tiếng\" mâu thuẫn thực tế",
     r"trong vòng tuần": "\"đổi trả trong vòng tuần\" thiếu số ngày",
-    r"graphene|tcplus": "công nghệ tản nhiệt chưa có tài liệu, chỉ nêu dạng \"theo công bố trên trang sản phẩm\"",
+    # Hang OEM mang ten model rieng (nguoi dung chot 22/12/2026): khong ghi "theo cong bo cua HALEDCO"
+    r"^(?!.*theo dây chuyền sản xuất của haledco).*(graphene|tcplus)|(graphene|tcplus).*theo công bố của haledco|theo công bố của haledco.*(graphene|tcplus)":
+        "Graphene, TCPlus 5s phải ghi \"theo dây chuyền sản xuất của HALEDCO\", không ghi \"theo công bố của HALEDCO\"",
 }
 
 # Vai tro thuong hieu (Knowledge muc 1)
@@ -993,7 +995,8 @@ def check_placeholders(rep, body, notes):
 # Ma model: chu hoa dau, chu hoa/so, gach, so, "w"/"W" tuy y (B1-100, B11-200w, BUFO1-200w, BY218P-200w, HLEP1-80w);
 # den Rang Dong "HB02L 430/100W"; Philips "BY239P" (CSV ghi "BY239P LED180 PSU GM G2", khong co gach).
 # Truoc 21/12/2026 regex doi 2 chu cai dau va chi nhan "W" hoa nen bo sot 73/113 dong CSV (ca dong B1..B11).
-MODEL = re.compile(r"\b(?:[A-Z][A-Z0-9]*-\d+[Ww]?|HB0\dL \d+/\d+W|BY\d{3}P(?![\w-]))\b")
+# Ma tieu chuan viet co gach (ISO-9001, LM-80, IP-65) khong phai model (22/12/2026).
+MODEL = re.compile(r"\b(?!(?:ISO|IEC|TCVN|QCVN|EN|CIE|LM|TM|IP|IK|CRI|RA)-)(?:[A-Z][A-Z0-9]*-\d+[Ww]?|HB0\dL \d+/\d+W|BY\d{3}P(?![\w-]))\b")
 
 
 def chuan_model(code):
@@ -1022,7 +1025,7 @@ PRICE = re.compile(r"(\d{1,3}(?:\.\d{3})+)\s*(đồng|đ\b|vnđ)(\s*/\s*(m²|m2|
 CERTS = ["UL", "cUL", "DLC", "ENEC", "TÜV", "TUV", "SASO", "ETL", "CB", "GS", "SAA", "PSE", "KC", "BIS",
          "ISO", "CE", "RoHS", "FCC", "ERP", "LM-80", "TM-21"]
 # Ma tieu chuan da kiem tra nguon (Knowledge muc 6). Ma khac phai ghi nguon o phan C hoac dat trong [CAN KIEM TRA]
-STANDARD = re.compile(r"\b(TCVN|QCVN|IEC|EN|ISO|CIE)\s?\d[\d.\-]*(?:-\d+)?(?::\d{4})?")
+STANDARD = re.compile(r"\b(TCVN|QCVN|IEC|EN|ISO|CIE)[\s-]?\d[\d.\-]*(?:-\d+)?(?::\d{4})?")
 TIEU_CHUAN = os.path.join(ROOT, "tieu_chuan_da_kiem.csv")
 
 
@@ -1061,6 +1064,28 @@ def so_csv(val):
 
 def nums(pattern, text):
     return [to_int(x) for x in re.findall(pattern, text)]
+
+
+def ghep_model_so(text, so):
+    """Ghep moi so voi model di kem trong dong. so: [(vi tri, gia tri)]. Tra [(gia tri, [model co the la chu cua so])].
+    Cum model roi cum so cung so luong ("A va B lan luot x va y") thi ghep theo thu tu; khac so luong thi so thuoc
+    mot trong cac model cua cum. So dung truoc moi model thi bo qua."""
+    moc = sorted([(m.start(), 0, chuan_model(m.group(0))) for m in MODEL.finditer(text)] + [(vt, 1, v) for vt, v in so])
+    out, ms, vs = [], [], []
+
+    def chot():
+        if ms:
+            out.extend((v, [ms[i]] if len(ms) == len(vs) else list(ms)) for i, v in enumerate(vs))
+    for _, la_so, x in moc:
+        if la_so:
+            vs.append(x)
+            continue
+        if vs:
+            chot()
+            ms, vs = [], []
+        ms.append(x)
+    chot()
+    return out
 
 
 def check_against_csv(rep, body, models, csv_name, notes_text=""):
@@ -1114,7 +1139,7 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
                                   "chưa có nguồn thì để [CẦN KIỂM TRA]" % (c, csv_name))
         # Ma tieu chuan chua co nguon
         for m in STANDARD.finditer(text):
-            check_standard(rep, no, re.sub(r"\s+", " ", m.group(0)), verified, notes_text)
+            check_standard(rep, no, re.sub(r"^([A-Z]+)-", r"\1 ", re.sub(r"\s+", " ", m.group(0))), verified, notes_text)
         # Ten du an, khach hang (Knowledge muc 1: chi dung khi nguoi dung cung cap)
         if re.search(r"(dự án|công trình|nhà máy|khách hàng|tập đoàn|công ty)\s+(của\s+)?[A-ZĐ][\wÀ-ỹ]*\s+[A-ZĐ]", text) \
                 or re.search(r"\bđã (lắp|cung cấp|thi công|lắp đặt)( đặt)? (cho|tại)\b", text, re.I):
@@ -1165,7 +1190,7 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
         cmp("PF", [x.replace(",", ".") for x in re.findall(r"PF\D{0,10}(\d[,.]\d+)", text)],
             {r["pf"] for r in known.values()})
         cmp("Ra", re.findall(r"\bRa\D{0,10}(\d{2})\b", text), {r["ra"] for r in known.values()})
-        cmp("cấp bảo vệ", re.findall(r"\bIP\s?(\d{2})\b", text),
+        cmp("cấp bảo vệ", re.findall(r"\bIP[\s-]?(\d{2})\b", text),
             {x for r in known.values() for x in re.findall(r"IP(\d{2})", r["ip"])}, fmt=lambda x: "IP" + x)
         if line_prices:
             listed = {to_int(r["price"]) for r in known.values() if r["price"].strip("0 ")}
@@ -1175,6 +1200,20 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
                 rep.warn(no, "%s: website ghi giá Liên hệ, giá trong bài phải là khoảng giá thị trường có nguồn ở phần C" % names)
             else:
                 cmp("giá (đồng)", line_prices, listed, fmt=lambda x: "{:,}".format(x).replace(",", "."))
+        # Dong nhieu model: cmp() chi can mot so khop mot model, nen so bi trao giua hai model van qua (22/12/2026)
+        if len(known) > 1:
+            lm_vt = [(m.start(), to_int(m.group(1))) for m in re.finditer(r"(\d{1,3}(?:\.\d{3})+|\d{4,})\s*lm\b", text)]
+            gia_vt = [(m.start(), to_int(m.group(1))) for m in PRICE.finditer(text)
+                      if not m.group(3) and not text[:m.start()].rstrip().endswith("=")]
+            for nhan, so, lay in (
+                    ("quang thông (lm)", lm_vt, lambda r: {so_csv(x) for x in r["lm"].split("/") if x.strip()}),
+                    ("giá (đồng)", gia_vt, lambda r: {to_int(r["price"])} if r["price"].strip("0 ") else set())):
+                for v, chu in ghep_model_so(text, so):
+                    dung = [lay(known[c]) if c in known else set() for c in chu]
+                    if all(dung) and not any(khop(v, x) for d in dung for x in d):
+                        rep.warn(no, "%s %s ghi cho %s, CSV ghi %s: kiểm tra có tráo số giữa các model không" % (
+                            nhan, "{:,}".format(v).replace(",", "."), ", ".join(chu),
+                            ", ".join(str(x) for x in sorted(set().union(*dung), key=str))))
         # Cong suat, tuoi tho: dong co the nhac den den cu (cao ap 250W, 10.000 gio) nen chi canh bao
         no_codes = MODEL.sub(" ", text)
         cmp("công suất (W)", [int(x) for x in re.findall(r"(?<![\d.,/])(\d{2,3})\s?W\b(?!/)", no_codes)],

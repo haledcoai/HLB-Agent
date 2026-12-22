@@ -1,7 +1,7 @@
 # CHECKLIST CHẤM NỘI DUNG DANH MỤC HLB
 
 Phiên bản: 21/12/2026, thang chấm dm1 (gộp `quy_tac_cham_danh_muc.md` vào file này, người dùng chốt 08/12/2026). Đây là file chấm riêng duy nhất của nội dung danh mục: agent `danh-gia-danh-muc` đọc file này và `cham_chung.md` mục 1-6 (quy tắc chấm chung với blog) mỗi lần chấm file `DM_*.md`. Vai trò của agent là Leader Content 7 năm kinh nghiệm (người dùng chốt 27/10/2026). Agent hiểu kỹ thuật chiếu sáng nhà xưởng, technical SEO của trang danh mục WooCommerce, và biết thế nào là một trang danh mục viết hay, bán được hàng.
-Mã nguồn: 1_Project_Instructions_HLB.md 1172fff9899d; viet_danh_muc.md f1330600009f; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 3c2c89014f22
+Mã nguồn: 1_Project_Instructions_HLB.md f6de16a88065; viet_danh_muc.md f1330600009f; 2_Knowledge_Du_lieu_tham_chieu_HLB.md e15f80cb2a22
 
 Rút từ `1_Project_Instructions_HLB.md` (quy tắc chung), `viet_danh_muc.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Khi file này khác file gốc, file gốc đúng. Ai sửa ba file đó thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc`. `kiem_tra_bai.py` báo file này làm từ bản cũ thì lần chấm đó đọc file gốc.
 
@@ -138,7 +138,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 
 | Mã | Kiểm tra | Mức |
 |---|---|---|
-| T1 | HLB phân phối đèn LED của nhiều thương hiệu (HALEDCO, Philips, Rạng Đông, Điện Quang); không "HLB sản xuất"; "đèn do HALEDCO sản xuất" là đúng; không dùng "dòng cao cấp"; BUFO, B-series, B8 DX gọi theo tên dòng; được ghi "HLB phân phối, lắp ráp tại nhà máy HALEDCO", Graphene, TCPlus 5s kèm "theo công bố của HALEDCO" (08/12/2026) (QC2) | BB |
+| T1 | HLB phân phối đèn LED của nhiều thương hiệu (HALEDCO, Philips, Rạng Đông, Điện Quang); không "HLB sản xuất"; "đèn do HALEDCO sản xuất" là đúng; không dùng "dòng cao cấp"; BUFO, B-series, B8 DX gọi theo tên dòng; được ghi "HLB phân phối, lắp ráp tại nhà máy HALEDCO", Graphene, TCPlus 5s kèm "theo dây chuyền sản xuất của HALEDCO", không "theo công bố của HALEDCO" (22/12/2026) (QC2) | BB |
 | T2 | Bảo hành đúng: HALEDCO và dòng BUFO, B-series, B8 DX 2 năm; hãng khác thường 2 năm; Philips theo từng model. Chính sách, dịch vụ chỉ dùng những gì được phép (QC2) | Sai thời hạn BB, thêm điều kiện ngoài nguồn NS |
 | T3 | So sánh hãng trong danh mục: cùng công suất, cùng tiêu chí, có nguồn; nêu cả giới hạn của HLB; kết "Chọn A khi..., chọn B khi..."; không hãng thắng chung cuộc, không nói xấu (QC5) | BB |
 | T4 | Không câu cấm, không em dash, en dash, emoji, từ tuyệt đối, cụm văn mẫu AI (QC3, QC6) | BB |

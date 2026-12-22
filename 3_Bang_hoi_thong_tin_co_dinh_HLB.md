@@ -82,7 +82,7 @@ Các thông tin dưới đây được chọn vì ít thay đổi và lặp lạ
 | 5.2 | ISO 9001:2015 là chứng nhận của HLB, HALEDCO hay nhà máy? | Trang BUFO4-50 ghi chung với TCVN 7722-1:2009 | |
 | 5.3 | Đèn đã thử nghiệm theo TCVN 7722-1:2009 (IEC 60598-1) chưa? Ở đâu? | Trang BUFO4-50 có nhắc | |
 | 5.4 | Có báo cáo đo quang thông thực tế, file IES cho DIALux không? | Chưa thấy | |
-| 5.5 | Được nêu "công nghệ tản nhiệt Graphene, TCPlus 5s" không? Nếu có, mô tả ngắn công nghệ này là gì | Trang BUFO có ghi "độc quyền của HALEDCO" | 08/12/2026: được nêu cho dòng BUFO, B-series, B8 DX, kèm "theo công bố của HALEDCO". Mô tả lấy từ trang Công nghệ của haledco.com, ghi ở Knowledge mục 5 |
+| 5.5 | Được nêu "công nghệ tản nhiệt Graphene, TCPlus 5s" không? Nếu có, mô tả ngắn công nghệ này là gì | Trang BUFO có ghi "độc quyền của HALEDCO" | 08/12/2026: được nêu cho dòng BUFO, B-series, B8 DX, kèm "theo dây chuyền sản xuất của HALEDCO" (22/12/2026, thay "theo công bố của HALEDCO" vì là hàng OEM mang tên model riêng). Mô tả lấy từ trang Công nghệ của haledco.com, ghi ở Knowledge mục 5 |
 | 5.6 | Câu "tiết kiệm 70% điện năng" so với loại đèn nào? Có số liệu đo không? Nếu không, Agent sẽ không dùng câu này | Nhiều trang có câu này | 08/12/2026: được ghi, kèm "so với đèn cao áp, huỳnh quang cùng độ sáng" |
 
 ## 6. Thương hiệu khác đang bán

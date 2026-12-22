@@ -266,6 +266,39 @@ def test_link_da_mo_khong_mo_lai():
             k.LINK_DA_MO, urllib.request.urlopen = goc_nho, goc_mo
 
 
+def _kiem(cau):
+    rep = k.Report()
+    k.check_text(rep, [(1, cau)])
+    k.check_against_csv(rep, [(1, cau)], k.load_csv(k.tim_csv(ROOT)), "csv")
+    return rep.items
+
+
+def test_graphene_theo_day_chuyen():
+    """Nguoi dung chot 22/12/2026: ghi theo day chuyen san xuat, khong ghi theo cong bo cua HALEDCO."""
+    cau = "Model B1-100 dùng tản nhiệt Graphene, TCPlus 5s %s."
+    assert not _kiem(cau % "theo dây chuyền sản xuất của HALEDCO")["LỖI"]
+    for sai in ("", "theo công bố của HALEDCO", "theo công bố trên trang sản phẩm",
+                "theo dây chuyền sản xuất của HALEDCO, theo công bố của HALEDCO"):
+        assert any("Graphene" in m for _, m in _kiem(cau % sai)["LỖI"]), sai
+
+
+def test_ma_tieu_chuan_khong_la_model():
+    assert k.tim_model("ISO-9001, LM-80, TM-21, IP-65, IEC-60598, B1-100") == ["B1-100"]
+    assert any("ISO 9001" in m for _, m in _kiem("Nhà máy đạt ISO-9001.")["CẢNH BÁO"])
+    assert any("LM-80" in m for _, m in _kiem("Chip thử nghiệm LM-80.")["LỖI"])
+    assert any("cấp bảo vệ" in m for _, m in _kiem("B1-100 đạt IP-65.")["LỖI"])
+
+
+def test_trao_so_giua_hai_model():
+    trao = lambda cau: [m for _, m in _kiem(cau)["CẢNH BÁO"] if "tráo số" in m]
+    assert len(trao("B1-100 đạt 19.500 lm và B1-150 đạt 13.000 lm.")) == 2
+    assert len(trao("B1-100 và B1-150 lần lượt đạt 19.500 lm và 13.000 lm.")) == 2
+    assert len(trao("B1-100 giá 3.829.500 đồng, B1-150 giá 2.297.700 đồng.")) == 2
+    assert not trao("B1-100 đạt 13.000 lm và B1-150 đạt 19.500 lm.")
+    assert not trao("B1-100 và B1-150 lần lượt đạt 13.000 lm và 19.500 lm.")
+    assert not trao("B1-150 sáng hơn B1-100 (13.000 lm).")
+
+
 def load_tests(_loader, _tests, _pattern):
     """De python -m unittest discover -s tests chay duoc cac ham test_ o tren."""
     return unittest.TestSuite(unittest.FunctionTestCase(v) for n, v in sorted(globals().items()) if n.startswith("test_"))
