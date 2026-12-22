@@ -12,7 +12,7 @@
       "mo_ta": "Chip COB vuông có chữ PHILIPS LUMILEDS in trên đế, nhãn thời còn Philips Lumileds",
       "url_website": "https://denlednhaxuongcaocap.com/wp-content/uploads/2019/12/Chip-led-Philips-duoc-danh-gia-la-loai-chip-cao-cap-hang-dau-the-gioi.jpg",
       "media_id": 2022,
-      "dai_dien": false,
+      "dai_dien": true,
       "ghi_chu": "Ảnh bài cũ media 2022, người dùng chọn ở outline; gốc 600 px, đệm nền trắng lên 820 px, không phóng to",
       "prompt": "",
       "tac_gia": "",
@@ -21,7 +21,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói Lumileds tách khỏi Philips, chip mang tên cũ Philips Lumileds; ảnh cho thấy chip COB có chữ PHILIPS LUMILEDS",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "mo-dun-dang-thanh-va-driver-philips.jpg",
@@ -43,7 +44,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục Fortimo High Bay của Signify; ảnh là mô-đun dạng thanh kèm driver, chưa chắc đúng dòng High Bay",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "mo-dun-cob-vuong-nhan-philips.jpg",
@@ -65,7 +67,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục Fortimo SLM, nguồn nhỏ cho đèn rọi; ảnh cho thấy mô-đun COB vuông có chữ Philips",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "mo-dun-7x7-mat-nhan-philips-7s7p.jpg",
@@ -87,7 +90,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục dấu hiệu chip Philips thật và chip OEM mang tên Philips; ảnh cho thấy mô-đun 49 mắt có chữ PHILIPS-7S7P",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-philips-by239p-led180-150w-nha-xuong.jpg",
@@ -109,7 +113,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục chọn đèn Philips cùng HLB; ảnh sản phẩm BY239P trên website",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "so-do-lm-w-tu-chip-luxeon-den-bo-den-150w.jpg",
@@ -121,7 +126,7 @@
       "ghi_chu_duoi_anh": "Số 104 và 78 là ước tính theo hệ số bảo trì 0,8 và 0,6",
       "mo_ta": "Sơ đồ lm/W giảm từ chip LUXEON 214 lm/W xuống đèn Philips 150W 130 lm/W và 104-78 lm/W sau khi bám bụi",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9169,
       "dai_dien": false,
       "ghi_chu": "Số: Knowledge và bài (214, 130, 104, 78)",
       "prompt": "",
@@ -130,7 +135,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn tính 19.500/150=130 lm/W so với chip 214 và bảng hệ số bảo trì 0,8 và 0,6",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-lm-w-tu-chip-luxeon-den-bo-den-150w.jpg",
+      "sha_da_tai": "0626821779a176092f7051984973cf83ed78e7ee9770378ad7b5c15ac708d61f",
+      "chu_thich_da_ghi": "Biểu đồ cột lm/W: chip LUXEON 3030 HE Plus 214, bộ đèn 150W 130, đèn sạch 104, bụi nhiều 78"
     }
   ]
 }
