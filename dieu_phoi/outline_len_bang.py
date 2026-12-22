@@ -23,6 +23,7 @@ import unicodedata
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "tools"))
 import duong_dan  # noqa: E402
+import tieu_de  # noqa: E402
 
 GOC = pathlib.Path(duong_dan.ROOT)
 
@@ -178,7 +179,15 @@ if kiem_outline and outline:
     else:
         if 3 in muc:
             kiem_do_dai(muc[3], "H1", 55, 65, True)
-            kiem_do_dai(muc[3], "SEO title", 55, 65, True)
+            # 3 phương án SEO title, không trùng khuôn bài đã có (người dùng chốt 22/12/2026, Knowledge 9.4)
+            pa = [l for l in muc[3].splitlines() if re.match(r"^\s*(?:[-*+]\s+)?\**SEO title\b", l)]
+            if len(pa) < 3:
+                loi.append("Outline có %d phương án SEO title, cần 3 (dạng '- SEO title 1: ...')" % len(pa))
+            for l in pa:
+                kiem_do_dai(l, "SEO title", 55, 65, True)
+                chu = lay_chuoi(l, "SEO title")[0]
+                for ten, t in tieu_de.trung_khuon(chu, p.stem):
+                    loi.append("SEO title trùng khuôn với %s (\"%s\"): %s" % (ten, t, chu))
             # Mỗi heading một dòng ghi chú khoảng 20 từ (người dùng chốt 21/12/2026)
             for l in muc[3].splitlines()[1:]:
                 if re.search(r"^\s*(?:[-*+]\s+)?\**(H[1-4]|SEO title)\b", l):

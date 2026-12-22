@@ -24,7 +24,7 @@ Dữ liệu sản phẩm: file `du_lieu_san_pham_HLB_*.csv` mới nhất. Không
 
 ## Quy trình
 
-1. **Chạy kiểm tra cơ học:** `python tools/kiem_tra_bai.py <file_bai.md> --gon`. Script bắt các lỗi máy kiểm tra được: dấu gạch, emoji, từ tuyệt đối, cụm văn mẫu, link, độ dài SEO, định dạng số, và thông số model so với file CSV. Với mỗi dòng LỖI, mở đúng dòng trong bài xác nhận lại. Nếu là dương tính giả (ví dụ "100%" nằm trong câu trích chính sách đã được xác nhận), ghi rõ "bỏ qua, dương tính giả" kèm lý do. Không chép lại các mục THÔNG TIN.
+1. **Chạy kiểm tra cơ học:** `python tools/kiem_tra_bai.py <file_bai.md> --gon`. Script bắt các lỗi máy kiểm tra được: dấu gạch, emoji, từ tuyệt đối, cụm văn mẫu, link, độ dài SEO, định dạng số, và thông số model so với file CSV. Với mỗi dòng LỖI, mở đúng dòng trong bài xác nhận lại. Script chỉ bắt các cụm hay gặp: title (S13), sapo (I6), câu lộ hậu trường (G10) phải tự đọc và đánh giá, ghi kết quả từng mục kể cả khi Đạt (người dùng chốt 22/12/2026). Nếu là dương tính giả (ví dụ "100%" nằm trong câu trích chính sách đã được xác nhận), ghi rõ "bỏ qua, dương tính giả" kèm lý do. Không chép lại các mục THÔNG TIN.
 2. **Đọc toàn bài** một lượt như người đọc thật (chủ xưởng, nhà thầu), rồi rà từng mục của `cham_blog.md`, ghi Đạt, Chưa đạt, Không áp dụng hoặc Chưa kiểm tra. Mỗi mục Chưa đạt thành một vấn đề trong báo cáo, kèm mã mục.
 3. **Đối chiếu dữ liệu:** mọi thông số, giá, bảo hành nêu trong bài phải khớp file CSV hoặc nguồn ghi ở phần C. Khi CSV không có hoặc có nghi vấn, mở trang sản phẩm hay API `https://denlednhaxuongcaocap.com/wp-json/wc/store/v1/products?slug=<slug>` (trường `prices.price`) để kiểm tra. Giá chỉ lấy ở khối đầu trang của chính sản phẩm, không lấy ở khối "Sản phẩm liên quan". Không đọc được nguồn thì ghi "chưa kiểm tra được", không đoán.
 4. **Tính lại mọi ví dụ tính toán** bằng Python (công thức N = (E x S) / (Φ x UF x MF), tổng công suất, W/m², phần trăm chênh lệch). Kiểm tra số đèn được làm tròn lên.
@@ -51,12 +51,12 @@ Người dùng chốt 30/11/2026: tối đa 2 vòng chấm; vòng 1 chấm đủ
 
 | Tiêu chí | Điểm | Mục checklist |
 |---|---|---|
-| Đáp ứng search intent | 15 | I1-I5 |
-| Chính xác dữ liệu và nguồn | 25 | D1-D11 |
+| Đáp ứng search intent | 15 | I1-I7 |
+| Chính xác dữ liệu và nguồn | 25 | D1-D12 |
 | Chuyên môn và EEAT | 15 | E1-E4 |
 | Thương hiệu và tuân thủ | 15 | T1-T7 |
-| Giọng văn | 15 | G1-G10 |
-| Cấu trúc và SEO | 15 | S1-S12 |
+| Giọng văn | 15 | G1-G11 |
+| Cấu trúc và SEO | 15 | S1-S13 |
 
 Nội dung từng mục ở `cham_blog.md`. Heading: `kiem_tra_bai.py` tự so với `nghien_cuu/<bài>/outline.md` khi có file; không có file thì so với outline được truyền.
 

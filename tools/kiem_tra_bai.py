@@ -34,6 +34,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import duong_dan  # noqa: E402
 import tien_ich  # noqa: E402
 import nghien_cuu  # noqa: E402
+import tieu_de  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUY_TAC = os.path.join(ROOT, "cham_chung.md")
@@ -233,6 +234,35 @@ def strip_markup(text):
 
 # Tieu de viet nhu bao cao gui nguoi duyet (nguoi dung chot 15/12/2026, file 1 muc 7.1)
 TIEU_DE_BAO_CAO = re.compile(r"lên Google|đã gặp nhưng|chưa đưa vào danh sách|các mẫu đã kiểm", re.I)
+
+# Lo hau truong nghien cuu (nguoi dung chot 22/12/2026, file 1 muc 7.1). Chi bat cum chac chan, agent cham doc phan con lai
+_NGAY = r"(?:ngày )?\d{1,2}/\d{1,2}"
+HAU_TRUONG = {
+    "nói về chính bài viết": re.compile(
+        r"(?:^|[.!?:;,] |\bnên |\bvà )(?:qua )?bài(?: viết)?(?: này)?(?: sẽ)? (?:nêu|so|gom|gồm|chia|chỉ|giải thích|phân biệt|"
+        r"tổng hợp|đặt|hướng dẫn|giúp|theo|là|giới thiệu|phân tích|liệt kê|trình bày|cung cấp|tập trung|đi)\b"
+        r"|\bqua bài\b|\bdùng bài (?:này )?để\b|\btheo góc (?:người|nhà)\b|\bsố thứ tự (?:không|chỉ)\b|\bkhông phải (?:bảng )?xếp hạng\b"
+        r"|\bkhông xếp hạng\b|\bchúng tôi nêu\b"),
+    "kể việc tra cứu": re.compile(
+        r"\bchúng tôi (?:đã )?(?:rà|tra|quét|đọc|tìm thấy|không tìm thấy)\b|(?<!kiểm )\b(?:đọc|rà|tra|quét|truy cập)(?: lại)? " + _NGAY +
+        r"|\btại ngày viết\b|\bđúng tại ngày\b|\bwebsite (?:của )?hlb (?:hiện )?(?:chưa|không) có\b|\bô tìm kiếm\b"),
+    "đáp lại trang khác": re.compile(
+        r"\b(?:nhiều|một số|các|vài) (?:trang|website|bài viết)(?: bán hàng| khác| web)?\b(?! sản phẩm| trại)"
+        r"|\bnhiều nguồn (?:mô tả|ghi|cho|nói|nêu)\b|\b(?:các|những|nhiều|mà) bài top\b|\bbài top (?:chưa|không|khác|đang|trên)\b|\bđối thủ\b"),
+    "nói về từ khóa, việc tìm kiếm": re.compile(
+        r"\bnhiều người tìm\b|\bngười tìm (?:kiếm|bằng)\b|\btừ khóa\b|\bserp\b|\b(?:trên|lên|top) google\b|\bcâu trả lời cho \""),
+}
+
+
+def check_hau_truong(rep, body):
+    for no, line in body:
+        text = norm(strip_markup(IMAGE.sub("", line)))
+        text = re.sub(r"^(?:[-+]|\d+\.) ", "", text)
+        for loai, mau in HAU_TRUONG.items():
+            m = mau.search(text)
+            if m:
+                rep.error(no, "Lộ hậu trường nghiên cứu, %s \"%s\": bỏ hoặc viết lại thành điều người mua cần biết "
+                              "(file 1 mục 7.1): %s" % (loai, m.group(0).strip(" .,:;!?"), short(line)))
 
 
 def check_text(rep, lines):
@@ -448,6 +478,12 @@ def check_trinh_bay(rep, body, kw, muc_anh=None):
         n = len(norm(strip_markup(text)).split())
         if not SAPO[0] <= n <= SAPO[1]:
             rep.warn(no, "Đoạn mở đầu (sapo) có %d từ, tốt nhất 2,5-3 dòng (khoảng %d-%d từ)" % (n, SAPO[0], SAPO[1]))
+    # Truoc H2 dau chi co sapo va doan tra loi nhanh (nguoi dung chot 22/12/2026, viet.md muc 2.1, 2.2)
+    if not DM:
+        for no, text in doan:
+            if re.search(r"\bhlb (?:là|phân phối|cung cấp|chuyên)\b|chưa rõ khái niệm|cần khái niệm nền", norm(strip_markup(text))):
+                rep.error(no, "Phần mở đầu có đoạn giới thiệu HLB hoặc dẫn link kiến thức nền, chuyển vào thân bài "
+                              "(viet.md mục 2.1): %s" % short(text))
     # Cau, doan
     dai = []
     for no, text in doan_van(body):
@@ -1434,6 +1470,13 @@ def main():
         check_khoi(rep, b)
         check_san_pham_dm(rep, args.article, b)
     check_text(rep, a + b)
+    check_hau_truong(rep, b)
+    if not DM:
+        no_title, title = seo.get("SEO title", (None, ""))
+        for ten, t in tieu_de.trung_khuon(title, os.path.splitext(os.path.basename(args.article))[0]):
+            rep.warn(no_title, "SEO title trùng khuôn với %s (\"%s\"), Knowledge 9.4" % (ten, t))
+        for ten, t in tieu_de.sapo_giong(goc, os.path.splitext(os.path.basename(args.article))[0]):
+            rep.warn(None, "Câu đầu sapo giống %s (\"%s\"), viet.md mục 2.1" % (ten, short(t)))
     check_connectors(rep, b)
     check_numbers(rep, b)
     check_structure(rep, b)

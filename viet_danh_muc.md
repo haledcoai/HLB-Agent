@@ -83,6 +83,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 4. **Số liệu:** model, thông số, giá (kèm ngày), số đếm khớp `san_pham.json` và trang sản phẩm; ý cũ sai không còn sót.
 5. **Khối trên** một đoạn quá 80 từ, hoặc nêu nơi dùng mà thiếu điều kiện.
 6. **Phần C** thiếu bài blog trùng intent và cách phân vai; SEO title dùng cụm từ đã giao cho bài blog.
+7. **Lộ hậu trường nghiên cứu** (22/12/2026): câu nói về chính trang, việc tra cứu, trang khác hay từ khóa, theo phép thử ở file 1 mục 7.1. SEO title theo Knowledge 9.4, có chi tiết riêng của danh mục.
 
 Rồi chạy `python tools/kiem_tra_bai.py DM_<slug>.md --truoc-cham` (tự chạy chế độ danh mục) tới khi 0 LỖI và hết dòng `[SỬA TRƯỚC KHI CHẤM]`. Sau đó là vòng duyệt CLAUDE.md: agent `danh-gia-danh-muc` (Leader Content duyệt riêng nội dung danh mục) chấm theo thang danh mục (`cham_danh_muc.md`), ngưỡng 95, tối đa 2 vòng (người dùng chốt 30/11/2026).
 

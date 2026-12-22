@@ -14,6 +14,7 @@ Phiên bản: 22/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trư
 - Câu hỏi ở Bước 2 mục 4 nào chưa được trả lời: nếu là dữ liệu công khai thì tự tra rồi viết (quy tắc "Tự tra trước, hỏi sau" dưới đây); chỉ thông tin nội bộ HLB mới chèn `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp, không hỏi lại.
 - **Quét dữ liệu trước khi viết** (người dùng chốt 07/12/2026): với từng heading của outline đã duyệt, quét đủ nguồn ở file 1 mục 4 (trang sản phẩm HLB, website hãng, văn bản tiêu chuẩn, trang bán hàng công khai) để bài có nhiều thông tin nhất có thể. Thông số, chỉ số nào không quét được, hoặc các nguồn ghi khác nhau mà trang hãng không nói rõ, thì **bỏ hẳn**: không nhắc trong bài, không để placeholder, không ghi chú cho người dùng, không viết câu kiểu "trang chưa công bố", "thông số chưa đồng nhất".
 - **Lập bảng ý trước khi viết** (chốt 07/12/2026, chống lặp ý): mỗi ý chính thuộc heading nào, mỗi ý một chỗ. Từ 08/12/2026 bảng ý ghi vào phần C theo Knowledge mục 10 (cột Ý chính, Cụm nhận diện, Heading giữ ý), không chỉ ghi nháp. Ý an toàn quan trọng cũng chỉ giải thích một lần; chỗ khác cần thì dẫn ngắn bằng link neo hoặc nửa câu, không giải thích lại. Sapo, đoạn trả lời nhanh và kết bài là chỗ tóm tắt, được nhắc ý chính nhưng không chép câu của thân bài.
+- **Đổi ghi chú thành lời cho người đọc** (người dùng chốt 22/12/2026): `serp_bao_cao.md`, outline mục 1 và `ghi_chu_viet.md` viết cho nội bộ. Góc khác biệt ("bài top chưa có", "bài top trộn chung") chỉ để biết cần viết gì, không đưa cách nói đó vào bài. Lấy sự thật trong ghi chú, viết lại thành điều người mua cần biết (file 1 mục 7.1).
 
 - **Không mở nguyên bài khác làm mẫu** (người dùng chốt 22/12/2026): bố cục phần A, B, C theo khung ở mục 4. Bài cùng loạt (ví dụ các bài chip LED) chỉ tìm bằng Grep đúng đoạn cần để số liệu thống nhất, không trùng ý; không đọc cả file. Bài cũ của chính từ khóa này (`bai_cu.txt`) vẫn đọc như trên.
 
@@ -36,25 +37,58 @@ Phiên bản: 22/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trư
 
 ### 1.2 Bước 4: Tự kiểm tra trước khi trả bài
 
-Đọc lại toàn bài, rà 4 lỗi hay bị chấm nhất (người dùng chốt 22/12/2026, thay việc rà cả `cham_blog.md`), sửa xong mới trả:
+Đọc lại toàn bài, rà 6 lỗi (người dùng chốt 22/12/2026, thay việc rà cả `cham_blog.md`), sửa xong mới trả:
 1. **Lặp ý:** mỗi ý chính còn giải thích ở heading khác, mục "Lỗi hay gặp" hay FAQ thì xóa bản thừa, giữ bản ở heading đúng phạm vi.
 2. **Câu kết H2 rỗng:** câu kết phải chốt một ý cụ thể của phần đó rồi mới gợi sang H2 sau (file 1 mục 7).
 3. **Khẳng định chưa có nguồn:** mỗi con số, khẳng định về hãng, về HLB phải có nguồn và đúng phạm vi cột "Đúng cho" của `ghi_chu_viet.md`; không so hoặc trừ hai số khác phạm vi. Không có nguồn thì bỏ.
 4. **Diễn đạt kỹ thuật chưa chặt:** đúng tên đại lượng, điều kiện đo, chiều tăng giảm; hai mục không nói trái nhau.
+5. **Lộ hậu trường nghiên cứu:** đọc từng câu phần B theo phép thử ở file 1 mục 7.1; câu nói về bài viết, việc tra cứu, trang khác hay từ khóa thì bỏ hoặc viết lại.
+6. **Title và sapo yếu:** đọc riêng SEO title và sapo như người vừa tìm trên Google. Title theo Knowledge 9.4, sapo theo mục 2.1. Sapo còn dùng được nguyên cho sản phẩm khác khi thay từ khóa, hoặc bỏ đi không mất gì, thì viết lại.
 
 Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md --truoc-cham` tới khi 0 LỖI và hết dòng `[SỬA TRƯỚC KHI CHẤM]` (câu từ 35 từ, đoạn quá 80 từ, đoạn trả lời nhanh ngoài 40-60 từ, CTA quá 2 câu, ý lặp theo bảng ý; 22/12/2026). Cảnh báo bảng ý ("Ý ... nằm ở N H2") phải xử lý hết như lỗi: xóa bản thừa hoặc rút thành nửa câu dẫn không chứa cụm nhận diện (chốt 08/12/2026). Không in checklist ra, chỉ báo ở phần C những điểm còn cần người dùng xử lý.
 
 ## 2. Phần riêng của bài blog
 
 ### 2.1 Đoạn mở đầu (sapo)
-- **Từ khóa chính xuất hiện ở câu đầu tiên** (dòng đầu tiên) của bài. Thiếu là LỖI.
-- Nhấn đúng ý của tiêu đề, mạch lạc, xúc tích, nêu khái quát nội dung cả bài. Đây là đoạn quan trọng nhất, viết chỉn chu nhất.
-- Độ dài tốt nhất 2,5-3 dòng (khoảng 40-80 từ), 2-4 câu.
-- Vào thẳng vấn đề người đọc đang gặp hoặc trả lời ngay câu hỏi chính. Không giới thiệu chung về đèn LED, không giới thiệu công ty, không mở bằng định nghĩa sách giáo khoa nếu người tìm không hỏi định nghĩa.
-- Mở bằng một trong hai cách (01/12/2026): câu hỏi nhu cầu của người đọc, hoặc câu trả lời ngắn cho từ khóa. Có ít nhất một thông tin cụ thể (con số, tiêu chuẩn, vật liệu, nơi ứng dụng). Câu cuối nói bài giúp người đọc được gì bằng nội dung cụ thể ("... cách chọn công suất theo chiều cao lắp"), không dùng câu mẫu "Bài viết dưới đây sẽ giúp bạn" (Knowledge 8.4).
+
+Người dùng chốt 22/12/2026, thay bản cũ. Sapo có một việc: làm người vừa bấm vào thấy đúng chuyện của mình và nhận được ngay một điều dùng được. Sapo không phải mục lục, định nghĩa hay bảng thông số.
+
+**Cấu trúc**, 2-4 câu, 40-80 từ:
+1. **Câu đầu, có từ khóa chính** (thiếu là LỖI): vào thẳng quyết định, rủi ro hoặc câu trả lời, theo bảng dưới.
+2. **Câu giữa:** điều quan trọng nhất của bài, có con số hoặc tiêu chí kèm điều kiện, để người chỉ đọc sapo vẫn làm được một việc đúng.
+3. **Câu cuối:** điều còn phải quyết hoặc dễ sai tiếp theo, tự nhiên kéo người đọc xuống dưới. Chủ ngữ là người đọc, cái đèn hoặc cái xưởng, **không phải "Bài"**.
+
+| Từ khóa | Câu đầu mở bằng |
+|---|---|
+| "... là gì" | Định nghĩa bằng lời thường, kèm ngay lúc nào cần dùng |
+| Cách chọn, công suất | Lỗi chọn sai hay gặp và hậu quả ở xưởng, hoặc tiêu chí quyết định |
+| Hãng, linh kiện (chip, nguồn) | Điều người mua hay nhầm, hoặc trường hợp nên chọn |
+| Toplist, so sánh | Điểm khiến các mẫu cùng công suất khác hẳn nhau khi dùng |
+| Giá | Khoảng giá và yếu tố làm giá chênh |
+
+Title là câu hỏi thì sapo phải trả lời hoặc nêu tiêu chí để trả lời. Câu đầu chỉ nêu công dụng chung ("hợp kho, xưởng...") không tính là đúng kiểu trong bảng.
+
+**Không viết:**
+- "Bài nêu/so/gom/chia/hướng dẫn...", "Qua bài, bạn sẽ..." (script báo LỖI).
+- Câu đầu kiểu "X là chip của hãng Y" khi người tìm không hỏi "là gì" hay "của nước nào".
+- Chuỗi mã model, thông số dồn liền nhau. Chỉ giữ con số giúp người đọc quyết định.
+- Giới thiệu chung về đèn LED, giới thiệu HLB, câu "Nếu chưa rõ khái niệm nền, bạn xem trước..." ở phần mở đầu. Link kiến thức nền đặt trong thân bài, đúng chỗ nhắc khái niệm.
+- Tình huống phổ thông đúng với mọi sản phẩm cùng loại ("báo giá chỉ ghi tên hãng, không có mã"). Bài hãng nào thì mở bằng điều chỉ đúng với hãng đó.
+- Tình huống dọa quá mức hoặc số liệu, trải nghiệm không có nguồn.
+
+**Thuật ngữ:** sapo chỉ dùng thuật ngữ bắt buộc phải có. Thuật ngữ là trọng tâm của bài (nhãn Ex) thì giải thích vài chữ ngay tại đó; thuật ngữ phổ biến (IP, lm/W, W, lux) được giải thích ở lần đầu trong thân bài, không tính lỗi. Title không cần giải thích.
+
+**Cách làm:** viết sapo **sau cùng**, khi thân bài đã xong. Viết nháp 3 câu đầu khác kiểu (tình huống, câu trả lời thẳng, điều hay nhầm), chọn câu cụ thể nhất rồi viết tiếp; không chép bản nháp vào file. Bài cùng loạt đã có thì Grep sapo của các bài đó, không mở giống nhau.
+
+**Ví dụ sai:** "Chip LED Luxeon là chip của hãng Lumileds. Với đèn nhà xưởng, bốn dòng đáng biết là 5050 HE Plus, HL2X, HL4X... Bài so các dòng đó, tính số mắt chip theo công suất đèn và chỉ cách kiểm chip thật." (định nghĩa không ai hỏi, dồn mã, kết bằng mục lục)
+
+**Ví dụ đúng** (học cách nghĩ, không chép khuôn câu; script cảnh báo khi câu đầu sapo giống bài khác):
+- "Đèn highbay là đèn LED công suất lớn, thường từ 100W, treo ở trần cao từ khoảng 6 m trong nhà xưởng, nhà kho. Trần thấp hơn mức đó mà vẫn dùng highbay thì dễ chói. Vì vậy hãy đo chiều cao lắp trước, rồi mới chọn công suất và góc chiếu." (từ khóa "là gì")
+- "Chọn nguồn Meanwell vừa khít công suất đèn thì nguồn phải chạy đầy tải giữa xưởng mái tôn nóng. Đèn 100W nên đi với nguồn từ 125W, đèn 150W nên lên loại 240W. Chọn đúng công suất rồi, bạn còn phải tránh hàng nhái, vì chính hãng cũng cảnh báo có nguồn giả trên thị trường."
 
 ### 2.2 Đoạn trả lời nhanh, ví dụ tính toán
 - Đoạn trả lời nhanh (Knowledge 8.1) đặt ngay sau sapo, hoặc gộp với sapo khi sapo đã trả lời thẳng câu hỏi chính.
+- Phần trước H2 đầu tiên chỉ có sapo, đoạn trả lời nhanh và ảnh đầu bài, không thêm đoạn dẫn link hay giới thiệu HLB (22/12/2026).
 - Ví dụ tính toán theo Knowledge 8.2 (MF theo môi trường, làm tròn số đèn lên).
 
 ### 2.3 Kết bài và FAQ
@@ -63,7 +97,7 @@ Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md --truoc-cham` tới khi
 
 ## 3. Chuẩn SEO on-page
 
-Áp dụng đầy đủ Knowledge mục 9 (từ khóa, heading, link, SEO title, meta, slug, ảnh, FAQ, schema) và CTA theo Knowledge 8.6. H1, SEO title ngoài 55-65 ký tự thì `kiem_tra_bai.py` báo LỖI.
+SEO title lấy phương án người dùng chọn ở outline mục 3, không chọn thì lấy phương án 1; bài viết xong mà không còn khớp title thì sửa bài cho đúng lời hứa, không tự đổi title. Áp dụng đầy đủ Knowledge mục 9 (từ khóa, heading, link, SEO title, meta, slug, ảnh, FAQ, schema) và CTA theo Knowledge 8.6. H1, SEO title ngoài 55-65 ký tự thì `kiem_tra_bai.py` báo LỖI.
 
 ## 4. Đầu ra
 
@@ -75,7 +109,7 @@ Trả bài theo 3 phần: **A. Thông tin SEO**, **B. Nội dung bài viết** (
 | Trường | Nội dung |
 |---|---|
 | Focus keyword | <từ khóa chính> |
-| SEO title | <55-65 ký tự, ngăn cách bằng hyphen, không dùng dấu gạch đứng> |
+| SEO title | <phương án đã chốt, 55-65 ký tự, không dùng dấu gạch đứng> |
 | Meta description | <150-155 ký tự> |
 | Slug | <slug> |
 | Category | Tư vấn |

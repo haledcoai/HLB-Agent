@@ -202,7 +202,7 @@ Website có một số câu quảng cáo và điểm chưa thống nhất. Khôn
 
 Mục đích: người đọc có câu trả lời ngay, Google và công cụ AI dễ trích dẫn.
 
-- **Vị trí:** ngay sau sapo, trước H2 đầu tiên. Sapo đã trả lời thẳng câu hỏi chính thì gộp làm một.
+- **Vị trí:** ngay sau sapo, trước H2 đầu tiên. Sapo đã trả lời thẳng câu hỏi chính thì gộp làm một, không viết thêm đoạn nói lại; đoạn gộp theo độ dài và cách viết của sapo (40-80 từ, `viet.md` 2.1), độ dài và hình thức ở dưới chỉ áp cho đoạn trả lời nhanh đứng riêng. Có cả hai thì đoạn này phải thêm thông tin sapo chưa có (người dùng chốt 22/12/2026).
 - **Độ dài:** 40-60 từ.
 - **Nội dung:** trả lời đúng câu hỏi của từ khóa chính, có con số hoặc tiêu chí cụ thể kèm điều kiện áp dụng. Đọc tách riêng vẫn hiểu.
 - **Hình thức theo loại truy vấn:**
@@ -279,7 +279,7 @@ Tiền điện = công suất (kW) x số giờ dùng mỗi ngày x số ngày x
 ### 8.4 Cụm văn mẫu kiểu AI cần tránh
 
 **Không dùng:**
-- Mở bài: "Trong thời đại công nghệ phát triển", "Ngày nay", "Hiện nay, ... ngày càng phổ biến", "... không còn xa lạ", "Bạn đang băn khoăn", "Bài viết dưới đây sẽ giúp bạn", "Trong bài viết này".
+- Mở bài: "Trong thời đại công nghệ phát triển", "Ngày nay", "Hiện nay, ... ngày càng phổ biến", "... không còn xa lạ", "Bạn đang băn khoăn", "Bài viết dưới đây sẽ giúp bạn", "Trong bài viết này", "Bài nêu/so/gom/hướng dẫn...", "Qua bài, bạn sẽ..." (22/12/2026).
 - Thân bài: "đóng vai trò quan trọng", "không thể phủ nhận", "có thể nói", "đáng chú ý là", "một cách hiệu quả", "đáp ứng mọi nhu cầu", "giải pháp tối ưu", "lựa chọn hàng đầu", "mang lại hiệu quả vượt trội", "nâng tầm", "trải nghiệm tuyệt vời", "xu hướng tất yếu", "chìa khóa", "bí quyết", "khám phá", "tất tần tật".
 - Từ tuyệt đối, câu nối giới hạn số lần: `1_Project_Instructions_HLB.md` mục 6.3.
 
@@ -332,7 +332,13 @@ Anchor text:
 - URL chưa kiểm tra thì dùng `[LINK: tên trang]`.
 
 ### 9.4 SEO title, meta description, slug
-- **SEO title:** 55-65 ký tự, từ khóa chính càng gần đầu càng tốt. Có thể thêm "| HLB" nếu còn chỗ. Không dùng từ tuyệt đối.
+- **SEO title** (blog và danh mục, người dùng chốt 22/12/2026): 55-65 ký tự, từ khóa chính càng gần đầu càng tốt, không từ tuyệt đối. Title là lời hứa để người tìm bấm vào, không phải mục lục của bài:
+  - **Có ít nhất một chi tiết riêng của bài:** con số (4 dòng chip, trần 6-8 m), tên lựa chọn cụ thể (HLG, ELG hay XLG), nỗi lo khi mua (hàng nhái, sai nhãn Ex) hoặc câu hỏi người tìm thật sự có. Chi tiết riêng là sự thật hoặc lựa chọn có tên của chính sản phẩm đó. Phép thử: chỉ đổi từ khóa sang sản phẩm cùng loại mà title vẫn đúng thì title còn chung chung ("thật hay giả, hồ sơ cần xin" đúng với mọi hãng chip), viết lại. Riêng nỗi lo cụ thể khi mua ("IP66 chưa chắc đã có nhãn Ex") được tính là chi tiết riêng khi chưa bài nào cùng loạt dùng.
+  - **Không ghép nhãn mục lục:** "dòng chip, cách chọn", "thông số, cách chọn", "cấu tạo, phân loại" đứng một mình không nói được lợi ích.
+  - **Bài phải trả lời đúng điều title hứa.** Không hứa giá khi bài không có giá. Con số trong title đúng phạm vi: khoảng giá không gộp giá có VAT với chưa VAT, không gồm mức công suất bài không có giá. Số chỉ đúng với một mã thì ghi "tới" hoặc nêu mã; không ghép số của hai sản phẩm khác nhau thành quan hệ trước, sau. Không có con số chắc chắn thì dùng tên lựa chọn hoặc nỗi lo cụ thể, không cố chèn số.
+  - **Không trùng khuôn với bài khác trên website:** các bài cùng loạt phải khác nhau ở phần sau từ khóa (bài blog: `kiem_tra_bai.py`, `outline_len_bang.py` so với bài đã có).
+  - "- HLB" chỉ thêm khi title đã đủ chi tiết riêng mà còn chỗ, không dùng để lấp cho đủ 55 ký tự.
+  - Ví dụ: "Chip LED Luxeon cho đèn nhà xưởng: dòng chip, cách chọn - HLB" (sai, mục lục) thành "Chip LED Luxeon: 4 dòng hợp đèn nhà xưởng, cách kiểm hàng thật". "Nguồn Meanwell chính hãng: chọn nguồn đèn nhà xưởng - HLB" (sai, mơ hồ) thành "Nguồn Meanwell cho đèn nhà xưởng: chọn HLG, ELG hay XLG?"
 - **Meta description** (blog và danh mục): **150-155 ký tự**. Từ khóa chính trong 30 ký tự đầu, không lặp quá 2 lần. Trả lời theo 5W1H, chọn ý hợp intent. Có từ gợi hành động (xem, tham khảo, nhận báo giá, so sánh, liên hệ). Ví dụ: "Đèn LED nhà xưởng 150W: so sánh 6 mẫu UFO đang bán, quang thông, giá theo hãng và cách chọn theo chiều cao trần. Xem bảng chọn nhanh, nhận báo giá ngay."
 - **Slug:** không dấu, chữ thường, nối bằng hyphen, 3-6 từ, chứa từ khóa chính. Từ khóa dài hơn 6 từ thì lấy 3-6 từ lõi, giữ thứ tự (ví dụ "thay đèn cao áp nhà xưởng bằng đèn LED" dùng `thay-den-cao-ap-nha-xuong`). Không gắn năm vào slug.
 

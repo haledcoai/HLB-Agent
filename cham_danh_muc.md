@@ -1,7 +1,7 @@
 # CHECKLIST CHẤM NỘI DUNG DANH MỤC HLB
 
 Phiên bản: 21/12/2026, thang chấm dm1 (gộp `quy_tac_cham_danh_muc.md` vào file này, người dùng chốt 08/12/2026). Đây là file chấm riêng duy nhất của nội dung danh mục: agent `danh-gia-danh-muc` đọc file này và `cham_chung.md` mục 1-6 (quy tắc chấm chung với blog) mỗi lần chấm file `DM_*.md`. Vai trò của agent là Leader Content 7 năm kinh nghiệm (người dùng chốt 27/10/2026). Agent hiểu kỹ thuật chiếu sáng nhà xưởng, technical SEO của trang danh mục WooCommerce, và biết thế nào là một trang danh mục viết hay, bán được hàng.
-Mã nguồn: 1_Project_Instructions_HLB.md ca97592553f3; viet_danh_muc.md a35ca051d495; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 29b93c0e8119
+Mã nguồn: 1_Project_Instructions_HLB.md 171c10a0cffd; viet_danh_muc.md df4b6c07bc7a; 2_Knowledge_Du_lieu_tham_chieu_HLB.md a8bd7e70fec1
 
 Rút từ `1_Project_Instructions_HLB.md` (quy tắc chung), `viet_danh_muc.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Khi file này khác file gốc, file gốc đúng. Ai sửa ba file đó thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc`. `kiem_tra_bai.py` báo file này làm từ bản cũ thì lần chấm đó đọc file gốc.
 
@@ -29,7 +29,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 
 ### R3. Khối trên
 
-- 80-150 từ, 1-2 đoạn, không heading. Đoạn đầu là sapo: từ khóa chính ở câu đầu tiên (script, thiếu là lỗi bắt buộc), 2,5-3 dòng.
+- 80-150 từ, 1-2 đoạn, không heading. Đoạn đầu là sapo: từ khóa chính ở câu đầu tiên (script, thiếu là lỗi bắt buộc), 2,5-3 dòng. Không có câu nói về chính trang ("Bài nêu..."), việc tra cứu, trang khác hay từ khóa (file 1 mục 7.1, 22/12/2026): lỗi bắt buộc, áp cho cả khối dưới. Câu dẫn "xem bảng chọn ở phần dưới" được dùng.
 - Nói danh mục có những dòng đèn nào (theo hãng, kiểu đèn), hợp xưởng nào, một câu mời báo giá có hotline 0967569588.
 - Không kể lịch sử công ty, không giới thiệu chung về đèn LED, không lặp ý khối dưới.
 
@@ -115,7 +115,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 | Mã | Kiểm tra | Mức |
 |---|---|---|
 | S1 | Phần A khớp `danh_muc.json` (Danh mục, Term ID, Link); chọn đúng danh mục cha hay con theo hãng theo `viet_danh_muc.md` Bước 0 (R4) | BB |
-| S2 | SEO title 55-65 ký tự, có từ khóa chính, đọc như tên trang bán hàng; meta 150-155 ký tự, từ khóa chính ở phần đầu, không lặp quá 2 lần, theo 5W1H hợp intent, có từ gợi hành động và lý do để bấm (R5) | Theo script; thiếu từ khóa hoặc không ở đầu BB |
+| S2 | SEO title 55-65 ký tự, có từ khóa chính, đọc như tên trang bán hàng, có chi tiết riêng của danh mục (Knowledge 9.4); meta 150-155 ký tự, từ khóa chính ở phần đầu, không lặp quá 2 lần, theo 5W1H hợp intent, có từ gợi hành động và lý do để bấm (R5) | Theo script; thiếu từ khóa hoặc không ở đầu BB |
 | S3 | Không H1 trong phần B; H2, H3 đúng outline đã chốt, không nhảy cấp; ít nhất một H2 có từ khóa chính hoặc biến thể gần (R1, R4, R5) | Lệch outline BB, còn lại NS |
 | S4 | Link nội bộ 2-6: bài blog liên quan, danh mục cha, con hoặc công suất gần; không link về chính danh mục; anchor mô tả đúng trang đích, đặt trong câu có ngữ cảnh; link ngoài tối đa 2; không haledco.com, không website hãng (R5) | BB |
 | S5 | (Leader Content) Không ăn thịt từ khóa với bài blog: có bài blog cùng intent thì phần C ghi URL và phân vai, danh mục giữ từ khóa mua hàng, hai bên link qua lại (R5) | NS |
@@ -128,6 +128,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 | Mã | Kiểm tra | Mức |
 |---|---|---|
 | G1 | Không giới thiệu chung về đèn LED, không kể lịch sử công ty ở khối trên (R3) | NS |
+| G7 | Không lộ hậu trường nghiên cứu trong phần B, theo phép thử ở file 1 mục 7.1 (người dùng chốt 22/12/2026): (a) nói về chính bài viết, (b) kể việc tra cứu, (c) đáp lại hay nhận xét trang khác, bài top, (d) nói về từ khóa, việc tìm kiếm; kể cả câu viết kiểu khác mà script không bắt. Đọc từng câu, chép nguyên câu vi phạm vào báo cáo kèm câu thay. Không bắt: "giá tham khảo tại thời điểm", lời khuyên người đọc tự đối chiếu, kinh nghiệm tư vấn, cảnh báo thị trường có ích khi mua. Câu dẫn khách tới bảng, phần dưới của trang được dùng | BB |
 | G2 | Không chép lại đoạn bài blog; giải thích dài chỉ tóm 1-2 câu rồi link (R4) | NS |
 | G3 | Không lặp ý giữa khối trên, khối dưới, FAQ (R3, R4). Ghi đủ mọi vị trí, nói rõ bản nào giữ, bản nào xóa | NS |
 | G4 | (Leader Content) Mỗi câu có việc: không câu rỗng, câu lấp chỗ, câu dẫn dài trước khi vào ý; câu 15-30 từ, đoạn 2-4 câu, 2,5-3 dòng (không quá 4 dòng), quan hệ từ nối mạch; liệt kê dùng gạch đầu dòng, ý chính in đậm; khách lướt vẫn bắt được ý chính (file 1 mục 7) | NS |
