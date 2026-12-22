@@ -32,7 +32,7 @@ CUOI = THU_MUC / "luot_cuoi.json"
 NHAT_KY = THU_MUC / "nhat_ky"
 HAN_GIO = 4  # lượt chạy quá 4 giờ thì dừng và coi khóa là cũ
 LENH = ("chạy lượt điều phối. Đây là lượt chạy ngầm trên máy: phiên không có ArtifactData, đọc và ghi Bảng điều phối "
-        "bằng `python tools/bang.py` (get, list, update, set, delete; --neu-cap-nhat thay if_version), "
+        "bằng `python tools/bang.py` (tom-tat, get, list --out-dir, update, set, delete; --neu-cap-nhat thay if_version), "
         "xem DIEU_PHOI.md mục 'Lượt chạy ngầm trên máy'. Không bảo người dùng chuyển sang cloud.")
 
 CONG_CU = [

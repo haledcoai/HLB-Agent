@@ -13,6 +13,6 @@ Từ 02/12/2026 (người dùng chốt) bảng không còn nút "Đã duyệt �
 
 ## Ảnh bị yêu cầu làm lại (người dùng chốt 23/10/2026)
 
-`list` collection `anh` và `yeu_cau`.
+`python tools/bang.py tom-tat anh yeu_cau` (`DIEU_PHOI.md` mục 2).
 - Ảnh `loai_bo` không phải việc riêng: chỉ chép về `anh.json` khi bài tới lượt hoàn thiện, không gọi `tao-anh`.
 - Ảnh `lam_lai` hoặc yêu cầu `moi` thì làm ngay trong lượt này, dù từ khóa đang ở `cho_duyet_anh` hay trạng thái nào (trừ khi từ khóa đang tạm dừng), không chờ duyệt xong các ảnh khác. Gọi `tao-anh` cho đúng ảnh đó kèm `ghi_chu` của người dùng, rồi đưa lên bảng như `quy_trinh/anh.md` mục "Đưa ảnh lên trang" (ảnh làm lại). Nút "Làm lại" trên bảng gọi Agent chạy ngay; gọi không được thì người dùng bấm "Gọi lại Agent".

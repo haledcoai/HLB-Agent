@@ -53,6 +53,17 @@
             "onFailure": "block"
           }
         ]
+      },
+      {
+        "matcher": "mcp__.*__db_(list|query|get|write)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/tools/bang.py\" hook",
+            "timeout": 30,
+            "statusMessage": "Kiểm tra lệnh đọc, ghi bảng có làm phình phiên không"
+          }
+        ]
       }
     ],
     "PostToolUse": [

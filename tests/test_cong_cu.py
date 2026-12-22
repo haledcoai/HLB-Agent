@@ -576,6 +576,33 @@ def test_thieu_anh_theo_outline():
     assert thieu(None) == [2, 4, 6]  # outline cu khong co muc Anh
 
 
+def _hook_bang(ten, **ti):
+    r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "bang.py"), "hook"],
+                       input=json.dumps({"tool_name": "mcp__claude-artifacts__" + ten, "tool_input": ti}).encode("utf-8"),
+                       capture_output=True)
+    return r.returncode
+
+
+def test_hook_chan_doc_ca_bang():
+    assert _hook_bang("db_list", collection="tu_khoa", limit=200) == 2
+    assert _hook_bang("db_query", collection="tu_khoa", where={"trang_thai": "moi"}) == 2
+    assert _hook_bang("db_get", path="bai_viet/x") == 2
+    assert _hook_bang("db_write", writes=[{"op": "set", "path": "bai_viet/x", "data": {"noi_dung": "a" * 9000}}]) == 2
+    assert _hook_bang("db_list", collection="tu_khoa", as_file=True) == 0
+    assert _hook_bang("db_get", path="cau_hinh/chung") == 0
+    assert _hook_bang("db_list", collection="yeu_cau") == 0
+    assert _hook_bang("db_write", writes=[{"op": "update", "path": "tu_khoa/x", "data": {"trang_thai": "moi"}}]) == 0
+
+
+def test_get_rut_gon_giu_loi_nguoi_dung():
+    """Truong dai cua Agent bi rut, loi nguoi dung in du; ban rut gon khong duoc ghi nguoc len bang."""
+    d = {"outline": "a" * 5000, "gop_y_bai": "b" * 5000, "ghi_chu": "c" * 5000, "trang_thai": "sua_bai"}
+    r = bang.rut_gon("tu_khoa", d)
+    assert r["outline"].startswith(bang.DAU_BO_BOT) and len(r["outline"]) < 200
+    assert r["gop_y_bai"] == d["gop_y_bai"] and r["ghi_chu"] == d["ghi_chu"]
+    assert bang.con_bo_bot(r) and not bang.con_bo_bot(d)
+
+
 def load_tests(_loader, _tests, _pattern):
     """De python -m unittest discover -s tests chay duoc cac ham test_ o tren."""
     return unittest.TestSuite(unittest.FunctionTestCase(v) for n, v in sorted(globals().items()) if n.startswith("test_"))

@@ -9,10 +9,13 @@ Bảng điều phối trên máy (đang mở, chế độ Máy) làm cầu nối
 
 Cách dùng (thay cho ArtifactData trong phiên chạy ngầm):
   python tools/bang.py song                              # ứng dụng bảng còn chép dữ liệu không
-  python tools/bang.py list tu_khoa [--ra <file>]        # cả collection
+  python tools/bang.py tom-tat [tu_khoa anh yeu_cau da_xoa] [--trang-thai moi,cho_viet]   # mỗi tài liệu một dòng ngắn;
+                                                         # đọc bảng thì dùng lệnh này, không in cả collection
+  python tools/bang.py list tu_khoa --ra <file>          # cả collection ra file
   python tools/bang.py list tu_khoa bai_viet da_xoa --out-dir <thư mục>  # mỗi tài liệu một file <thư mục>/<coll>/<id>.json,
                                                          # đúng dạng out_dir của ArtifactData (doi_chieu_bang.py, anh_len_bang.py)
-  python tools/bang.py get tu_khoa/<id> [--ra <file>]    # một tài liệu (in JSON; --ra ghi ra file)
+  python tools/bang.py get tu_khoa/<id> [--truong a,b] [--ra <file>]   # một tài liệu; in ra thì trường dài (serp, outline,
+                                                         # bao_cao, noi_dung...) rút thành một dòng, cần thì --truong hoặc --ra (đủ)
   python tools/bang.py update tu_khoa/<id> --json '{"trang_thai": "dang_viet"}' [--neu-cap-nhat <cap_nhat đã đọc>]
   python tools/bang.py update tu_khoa/<id> --tu <file JSON>   # vd. file của outline_len_bang.py --ra
   python tools/bang.py set bai_viet/<id> --tu <file JSON>
@@ -20,6 +23,13 @@ Cách dùng (thay cho ArtifactData trong phiên chạy ngầm):
   python tools/bang.py tai-anh anh/Bai_<slug>/<tên>.jpg [...]   # tải ảnh lên bảng, in {file, url, asset_id} (thay Artifact asset)
   python tools/bang.py tai-anh <file> ... --ra <file JSON>     # ghi {tên file: {url, asset_id}} cho anh_len_bang.py --tai-san
   python tools/bang.py xoa-anh <asset_id>
+
+Phiên chat có công cụ db_* của artifact (không cần ứng dụng bảng): gọi db_list, db_query, db_get với `as_file: true`,
+rồi đọc file nhận được bằng `--tu-file`:
+  python tools/bang.py tom-tat tu_khoa --tu-file <file> [--out-dir <thư mục>]   # --out-dir tách file cho doi_chieu_bang.py
+  python tools/bang.py get tu_khoa/<id> --tu-file <file> [--truong a,b] [--ra <file>]
+Hook PreToolUse `bang.py hook` chặn đọc nguyên bảng và chép nguyên bài vào phiên (người dùng chốt 22/12/2026: mỗi lần
+đọc cả bảng phiên phình khoảng 150.000 token).
 
 `--neu-cap-nhat` thay cho if_version: ứng dụng bảng chỉ ghi khi trường `cap_nhat` hiện tại của tài liệu
 còn bằng giá trị đã đọc, khác thì trả `xung_dot` (thường do người dùng vừa bấm nút): đọc lại rồi làm tiếp.
@@ -82,6 +92,116 @@ def in_ra(obj, ra):
         print("Đã ghi %s" % ra)
     else:
         print(s)
+
+
+# Trường dài do Agent ghi: không in vào phiên. Trường người dùng ghi (góp ý, ghi chú, trả lời) luôn in đủ.
+TRUONG_DAI = ("serp", "outline", "bao_cao", "noi_dung", "thay_doi", "lich_su")
+DAU_BO_BOT = "<<BỎ BỚT"
+DAI_TOI_DA = 1000  # ký tự: trường ngắn hơn thì in luôn
+IN_TOI_DA = 8000  # ký tự: list dài hơn thì phải ghi ra file
+COT = {
+    "tu_khoa": ("trang_thai", "loai", "file_bai", "draft_id", "khoa_luc", "goi_agent_luc", "agent_nhan_luc",
+                "chuyen_cloud_luc", "cap_nhat", "tien_do"),
+    "bai_viet": ("file_bai", "vong", "diem", "ket_luan", "cap_nhat"),
+    "anh": ("trang_thai", "vong", "ghi_chu", "cap_nhat"),
+    "da_xoa": ("trang_thai", "file_bai", "draft_id", "cap_nhat"),
+}
+
+
+def rut_gon(coll, d):
+    """Bản để in: thay trường dài bằng một dòng ghi độ dài."""
+    kq = {}
+    for k, v in d.items():
+        n = len(v if isinstance(v, str) else json.dumps(v, ensure_ascii=False))
+        if (k in TRUONG_DAI or (coll == "bai_viet" and k == "ghi_chu")) and n > DAI_TOI_DA:
+            v = "%s %d ký tự: lấy đủ bằng --truong %s hoặc --ra <file>>>" % (DAU_BO_BOT, n, k)
+        kq[k] = v
+    return kq
+
+
+def con_bo_bot(v):
+    """Dữ liệu sắp ghi có chứa dòng rút gọn không (chép từ get rồi ghi lại sẽ mất nội dung thật)."""
+    if isinstance(v, dict):
+        return any(con_bo_bot(x) for x in v.values())
+    if isinstance(v, list):
+        return any(con_bo_bot(x) for x in v)
+    return isinstance(v, str) and v.startswith(DAU_BO_BOT)
+
+
+def doc_file_db(path):
+    """File db_list, db_query, db_get (as_file) lưu ra: mỗi dòng một tài liệu {id, data, version}. Trả {id: (data, version)}."""
+    kq = {}
+    try:
+        for i, dong in enumerate(Path(path).read_text(encoding="utf-8").splitlines()):
+            if not dong.strip():
+                continue
+            x = json.loads(dong)
+            if isinstance(x, dict) and isinstance(x.get("data"), dict):
+                kq[x.get("id") or "dong%d" % (i + 1)] = (x["data"], x.get("version"))
+            elif isinstance(x, dict) and x.get("tooLarge"):
+                loi("Tài liệu %s quá lớn, file không có dữ liệu: đọc riêng bằng db_get as_file" % x.get("id"))
+    except (OSError, ValueError) as e:
+        loi("Không đọc được %s (cần file do db_* as_file: true lưu ra): %s" % (path, e))
+    if not kq:
+        loi("Không thấy tài liệu nào trong %s" % path)
+    return kq
+
+
+def tom_tat(coll, docs, trang_thai):
+    """docs: {id: (data, version)}. Mỗi tài liệu một dòng; ảnh đã duyệt, đã loại chỉ đếm theo bài."""
+    dem = {}
+    for d, _ in docs.values():
+        dem[d.get("trang_thai") or "-"] = dem.get(d.get("trang_thai") or "-", 0) + 1
+    print("## %s: %d tài liệu%s" % (coll, len(docs), "" if set(dem) <= {"-"} else
+                                   " (" + ", ".join("%s %d" % x for x in sorted(dem.items())) + ")"))
+    an = 0
+    for id_, (d, ver) in sorted(docs.items()):
+        tt = d.get("trang_thai")
+        if trang_thai and tt not in trang_thai:
+            continue
+        if coll == "anh" and not trang_thai and tt in ("duyet", "loai_bo"):
+            an += 1
+            continue
+        o = ["v%s" % ver] if ver is not None else []
+        for k in COT.get(coll) or [k for k, v in d.items() if not isinstance(v, (dict, list))]:
+            v = d.get(k)
+            if v in (None, "", [], {}):
+                continue
+            v = " ".join(str(v).split())
+            o.append("%s=%s" % (k, v if len(v) <= 100 else v[:100] + "..."))
+        print("- %s | %s" % (id_, " | ".join(o)))
+    if an:
+        print("(không in %d ảnh duyet, loai_bo; xem bằng --trang-thai)" % an)
+
+
+BANG_NANG = ("tu_khoa", "bai_viet", "anh", "cham_bai")
+
+
+def hook():
+    """PreToolUse cho công cụ db_* của artifact: chặn đưa nguyên bảng, nguyên bài vào phiên. Thoát 2 là chặn."""
+    try:
+        vao = json.loads(sys.stdin.buffer.read().decode("utf-8") or "{}")
+    except ValueError:
+        return
+    ten = str(vao.get("tool_name") or "").rsplit("__", 1)[-1]
+    ti = vao.get("tool_input") or {}
+    if ten == "db_write":
+        n = len(json.dumps(ti, ensure_ascii=False))
+        if n > IN_TOI_DA:
+            print("Chặn: lệnh ghi dài %d ký tự làm phình phiên. Để dữ liệu ở file JSON (bai_len_bang.py, outline_len_bang.py --ra, "
+                  "cham_len_bang.py ghi sẵn) trong .chay_ngam/, rồi gọi db_write_files với file_path và ifVersion, "
+                  "hoặc `python tools/bang.py update|set <collection>/<id> --tu <file>` khi ứng dụng bảng đang mở." % n, file=sys.stderr)
+            sys.exit(2)
+        return
+    if ten not in ("db_list", "db_query", "db_get") or ti.get("as_file"):
+        return
+    coll = str(ti.get("collection") or ti.get("path") or "").strip("/").split("/")[0]
+    if coll in BANG_NANG:
+        print("Chặn: đọc `%s` thẳng vào phiên làm phình ngữ cảnh (cả bảng khoảng 150.000 token). Gọi lại đúng lệnh này thêm "
+              "`as_file: true`, rồi chạy `python tools/bang.py %s --tu-file <file vừa lưu>`. Ứng dụng bảng đang mở thì chạy "
+              "thẳng `python tools/bang.py tom-tat`, không cần --tu-file."
+              % (coll, "get " + str(ti.get("path")) if ten == "db_get" else "tom-tat " + coll), file=sys.stderr)
+        sys.exit(2)
 
 
 def xuat(out_dir, coll, docs):
@@ -153,6 +273,10 @@ def main():
     sub.add_parser("song")
     p = sub.add_parser("list"); p.add_argument("coll", nargs="+"); p.add_argument("--ra"); p.add_argument("--out-dir")
     p = sub.add_parser("get"); p.add_argument("duong"); p.add_argument("--ra"); p.add_argument("--out-dir")
+    p.add_argument("--truong"); p.add_argument("--tu-file")
+    p = sub.add_parser("tom-tat"); p.add_argument("coll", nargs="*"); p.add_argument("--trang-thai")
+    p.add_argument("--tu-file"); p.add_argument("--out-dir")
+    sub.add_parser("hook")
     for ten in ("update", "set"):
         p = sub.add_parser(ten); p.add_argument("duong")
         p.add_argument("--json"); p.add_argument("--tu")
@@ -162,6 +286,23 @@ def main():
     p = sub.add_parser("xoa-anh"); p.add_argument("asset_id"); p.add_argument("--cho", type=int, default=90)
     a = ap.parse_args()
 
+    if a.lenh == "hook":
+        sys.stderr.reconfigure(encoding="utf-8")
+        hook()
+        return
+    if a.lenh == "tom-tat":
+        tt = [x.strip() for x in (a.trang_thai or "").split(",") if x.strip()]
+        colls = a.coll or ["tu_khoa", "anh", "yeu_cau", "da_xoa"]
+        if a.tu_file and len(a.coll) != 1:
+            loi("--tu-file cần đúng một tên collection")
+        if not a.tu_file:
+            can_song()
+        for c in colls:
+            docs = doc_file_db(a.tu_file) if a.tu_file else {i: (d, None) for i, d in doc_coll(c).items()}
+            tom_tat(c, docs, tt)
+            if a.out_dir:
+                xuat(a.out_dir, c, {i: d for i, (d, _) in docs.items()})
+        return
     if a.lenh == "xoa-anh":
         ghi("xoa_anh", None, None, None, a.cho, {"asset_id": a.asset_id})
     if a.lenh == "tai-anh":
@@ -196,12 +337,23 @@ def main():
             for c in a.coll:
                 xuat(a.out_dir, c, doc_coll(c))
             return
-        in_ra(doc_coll(a.coll[0]) if len(a.coll) == 1 else {c: doc_coll(c) for c in a.coll}, a.ra)
+        kq = doc_coll(a.coll[0]) if len(a.coll) == 1 else {c: doc_coll(c) for c in a.coll}
+        n = len(json.dumps(kq, ensure_ascii=False))
+        if not a.ra and n > IN_TOI_DA:
+            loi("Dữ liệu dài %d ký tự, in ra làm phình phiên. Dùng `tom-tat %s`, hoặc thêm --ra <file>, --out-dir <thư mục>"
+                % (n, " ".join(a.coll)))
+        in_ra(kq, a.ra)
         return
     if a.lenh == "get":
-        can_song()
         coll, id_ = tach(a.duong)
-        d = doc_coll(coll).get(id_)
+        if a.tu_file:
+            docs = doc_file_db(a.tu_file)
+            d, ver = docs.get(id_) or (next(iter(docs.values())) if list(docs) == ["dong1"] else (None, None))
+            if d is not None and ver is not None:
+                print("version: %s" % ver)
+        else:
+            can_song()
+            d = doc_coll(coll).get(id_)
         if d is None:
             loi("Không có tài liệu %s" % a.duong, 2)
         if a.out_dir:
@@ -210,6 +362,10 @@ def main():
             (p_ / (id_ + ".json")).write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
             print("Đã ghi %s" % (p_ / (id_ + ".json")))
             return
+        if a.truong:
+            d = {k: d.get(k) for k in (x.strip() for x in a.truong.split(",")) if k}
+        elif not a.ra:
+            d = rut_gon(coll, d)
         in_ra(d, a.ra)
         return
     if a.lenh == "delete":
@@ -222,6 +378,8 @@ def main():
         loi("JSON không đọc được: %s" % e)
     if not isinstance(data, dict):
         loi("Dữ liệu ghi phải là object JSON")
+    if con_bo_bot(data):
+        loi("Dữ liệu ghi còn dòng '%s ...' của lệnh get rút gọn: bỏ trường đó, hoặc lấy đủ bằng get --ra" % DAU_BO_BOT)
     ghi(a.lenh, a.duong, data, a.neu_cap_nhat, a.cho)
 
 
