@@ -558,7 +558,7 @@ def sao_luu(c, auth):
     tren, _ = tach_khoi_trang(trang, desc)
     ban = {"term_id": c["id"], "slug": c["slug"], "link": c["link"], "luc": gio_vn(), "description": desc,
            "khoi_tren_html": tren, "seo_title": trang["title"], "meta_description": trang["meta"]}
-    path = os.path.join(SAO_LUU, "%s_%s.json" % (c["slug"], datetime.datetime.now().strftime("%Y%m%d-%H%M%S")))
+    path = os.path.join(SAO_LUU, "%s_%s.json" % (c["slug"], tien_ich.bay_gio().strftime("%Y%m%d-%H%M%S")))
     ghi_json(path, ban)
     return path, ban
 

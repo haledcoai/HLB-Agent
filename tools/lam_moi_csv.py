@@ -13,7 +13,6 @@ Chay dau moi luot dieu phoi (DIEU_PHOI.md muc 4) va truoc khi viet bai co gia.
 import argparse
 import concurrent.futures
 import csv
-import datetime
 import glob
 import html
 import json
@@ -21,6 +20,9 @@ import os
 import re
 import sys
 import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tien_ich  # noqa: E402
 
 SITE = "https://denlednhaxuongcaocap.com"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -144,6 +146,11 @@ def khac_biet(old_rows, new_rows):
     return out
 
 
+def doc_csv(path):
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(allow_abbrev=False)
@@ -155,7 +162,7 @@ def main():
         sys.exit("Website không trả về sản phẩm nào, giữ nguyên file cũ. Chạy lại sau.")
     loi = [r for r in rows if r.pop("_loi", None)]
     cu = csv_moi_nhat()
-    old_rows = list(csv.DictReader(open(cu, encoding="utf-8-sig"))) if cu else []
+    old_rows = doc_csv(cu) if cu else []
     diff = khac_biet(old_rows, rows)
     print("Đọc %d sản phẩm từ website%s." % (len(rows), ", %d trang không mở được" % len(loi) if loi else ""))
     print("So với %s: %d thay đổi" % (os.path.basename(cu) if cu else "(chưa có file)", len(diff)))
@@ -165,7 +172,7 @@ def main():
         return
     if loi:
         sys.exit("Có trang sản phẩm không mở được, giữ nguyên file cũ. Chạy lại sau.")
-    ten = "du_lieu_san_pham_HLB_%s.csv" % datetime.date.today().strftime("%d-%m-%Y")
+    ten = "du_lieu_san_pham_HLB_%s.csv" % tien_ich.bay_gio().strftime("%d-%m-%Y")
     path = os.path.join(ROOT, ten)
     with open(path + ".tmp", "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=COLS, quoting=csv.QUOTE_ALL)

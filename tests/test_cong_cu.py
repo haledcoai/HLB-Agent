@@ -4,7 +4,6 @@ hoac python -m unittest discover -s tests, hoac pytest.
 Chay lai moi khi sua kiem_tra_bai.py, phieu_duyet.py hoac doi file CSV san pham.
 """
 import contextlib
-import csv
 import io
 import json
 import os
@@ -30,7 +29,7 @@ import wp_draft  # noqa: E402
 def test_moi_dong_csv_deu_nhan_model():
     """Moi dong CSV moi nhat phai nhan ra dung mot ma model, khong hai dong trung ma (loi 1.1: sot 73/113 dong)."""
     path = k.tim_csv(ROOT)
-    rows = list(csv.DictReader(open(path, encoding="utf-8-sig")))
+    rows = k.doc_csv(path)
     thieu = [r["name"] for r in rows if not k.tim_model(r["name"])]
     assert not thieu, "Khong nhan ra model: %s" % thieu
     ma = [c for r in rows for c in k.tim_model(r["name"])]
@@ -144,7 +143,8 @@ def test_file_cham_khop_ma_nguon():
     python tools/kiem_tra_bai.py --cap-nhat-quy-tac (va --cap-nhat-quy-tac --danh-muc)."""
     import re
     for path, dm in ((k.QUY_TAC, False), (k.QUY_TAC_DM, True)):
-        text = open(path, encoding="utf-8").read()
+        with open(path, encoding="utf-8") as f:
+            text = f.read()
         m = re.search(r"^Mã nguồn: (.*)$", text, re.M)
         assert m and m.group(1).strip() == "; ".join(k.ma_nguon(dm)), \
             "%s lech ma nguon: file goc da doi tu lan cap nhat truoc" % os.path.basename(path)
@@ -333,7 +333,8 @@ def test_tai_anh_loi_giua_chung_khong_tai_trung():
     try:
         with tempfile.TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()):
             f = os.path.join(d, "a.jpg")
-            open(f, "wb").write(b"anh")
+            with open(f, "wb") as g:
+                g.write(b"anh")
             a = {"file": f, "alt": "đèn", "ten": "a.jpg", "mo_ta": "đèn", "nguon": "ve", "chu_thich_da_ghi": "cu"}
             kich_ban[:] = [loi429(), b'{"id": 7, "source_url": "https://x/a.jpg"}', TimeoutError("het gio")]
             try:
@@ -389,6 +390,10 @@ def test_chay_ngam_chi_xoa_khoa_cua_minh():
             assert chay_ngam.KHOA.exists()
             chay_ngam.bo_khoa({"pid": 2})
             assert not chay_ngam.KHOA.exists()
+            chay_ngam.KHOA.write_text("", encoding="utf-8")  # khoa hong: moi tao thi giu, cu thi bo
+            assert chay_ngam.khoa_hieu_luc() is None and chay_ngam.KHOA.exists()
+            os.utime(chay_ngam.KHOA, (0, 0))
+            assert chay_ngam.khoa_hieu_luc() is None and not chay_ngam.KHOA.exists()
         finally:
             chay_ngam.KHOA = goc
 
@@ -414,6 +419,10 @@ def test_bang_file_do_va_rut_lenh():
                     assert len(list(bang.HOP_THU.glob("*.json"))) == con, moc
         finally:
             bang.HOP_THU, bang.KET_QUA, bang.ROOT, bang.can_song, bang.CHO_SAU_RUT = goc
+
+
+def test_bay_gio_la_gio_viet_nam():
+    assert tien_ich.bay_gio().isoformat(timespec="minutes").endswith("+07:00")
 
 
 def test_csv_rong_giu_file_cu():

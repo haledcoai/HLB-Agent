@@ -553,6 +553,7 @@ def check_urls_live(rep, urls):
             with urllib.request.urlopen(req, timeout=5) as r:
                 return url, r.geturl(), None
         except urllib.error.HTTPError as e:
+            e.close()
             return url, None, e.code
         except (urllib.error.URLError, OSError):
             return url, None, 0
@@ -1031,10 +1032,15 @@ STANDARD = re.compile(r"\b(TCVN|QCVN|IEC|EN|ISO|CIE)[\s-]?\d[\d.\-]*(?:-\d+)?(?:
 TIEU_CHUAN = os.path.join(ROOT, "tieu_chuan_da_kiem.csv")
 
 
+def doc_csv(path):
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+
 def load_tieu_chuan():
     """Danh sach tieu chuan da tra nguon chinh thuc (tieu_chuan_da_kiem.csv): ma (bo hau to /BYT, /BXD) -> dong."""
     try:
-        rows = list(csv.DictReader(open(TIEU_CHUAN, encoding="utf-8-sig")))
+        rows = doc_csv(TIEU_CHUAN)
     except OSError:
         return {}
     return {re.sub(r"/\w+$", "", r["ma"].strip()): r for r in rows if r.get("ma")}
@@ -1302,7 +1308,7 @@ def tim_csv(base):
 
 def tra(value, csv_path):
     """Tim trong CSV theo ma model (mot phan ten) hoac so (quang thong, gia, cong suat). In cac dong khop va so dong."""
-    rows = list(csv.DictReader(open(csv_path, encoding="utf-8-sig")))
+    rows = doc_csv(csv_path)
     q = value.strip()
     digits = re.sub(r"[.,\s]", "", q)
     hits = []
@@ -1361,7 +1367,7 @@ def main():
         sys.exit(2)
     a, b, c = sections["A"], sections["B"], sections.get("C", [])
     global DM, LINK_DM
-    DM = os.path.basename(args.article).startswith("DM_")
+    DM, LINK_DM = os.path.basename(args.article).startswith("DM_"), None
 
     global LOAI_BO
     LOAI_BO = doc_loai_bo(args.article)

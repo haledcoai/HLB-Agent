@@ -226,7 +226,8 @@ def tai_thumbnail(info, out_dir):
         import io
         Image.open(io.BytesIO(data)).convert("RGB").save(path, "JPEG")
         return path
-    except Exception:
+    except Exception as e:
+        print("CẢNH BÁO: không tải được thumbnail video (%s), chưa so được ảnh cắt với thumbnail" % e)
         return None
 
 
@@ -376,8 +377,8 @@ def kiem_google(args):
         try:
             if khoang_cach(h, dhash(f)) <= 6:
                 loai.append("giống ảnh đã có: %s" % os.path.relpath(f, ROOT))
-        except Exception:
-            pass
+        except Exception as e:
+            print("CẢNH BÁO: không đọc được %s (%s), chưa so trùng với ảnh này" % (os.path.relpath(f, ROOT), e))
     # 2. Khong trung thumbnail video (thumbnail da bi Google thu thap)
     thu_muc = os.path.dirname(path)
     while os.path.basename(os.path.dirname(thu_muc)) != "anh" and os.path.dirname(thu_muc) != thu_muc:

@@ -16,7 +16,6 @@ Thu muc: nghien_cuu/<ten bai>/outline.md va nghien_cuu/<ten bai>/serp/NN-<ten mi
 Outline doc cac dong "H2: ..." (dang bullet cua bang dieu phoi) hoac "## ..." (markdown).
 """
 import argparse
-import datetime
 import difflib
 import glob
 import html
@@ -147,7 +146,7 @@ def luu_outline(args):
     path = os.path.join(folder, "outline.md")
     cu = doc_outline(args.bai)
     dau = "<!-- Lưu %s%s. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->\n\n" % (
-        datetime.datetime.now().isoformat(timespec="minutes"), "; lý do: " + args.ly_do if args.ly_do else "")
+        tien_ich.bay_gio().isoformat(timespec="minutes"), "; lý do: " + args.ly_do if args.ly_do else "")
     if cu and not args.ly_do and cu != heads:
         sys.exit("Đã có outline khác cho bài này. Lưu đè phải có --ly-do (ví dụ người dùng duyệt đổi heading ngày nào)")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
@@ -250,7 +249,7 @@ def luu_serp(args):
         if so_tu < 150:
             print("- %s: chỉ có %d từ, có thể trang chặn hoặc lấy sai phần thân bài" % (url, so_tu))
         with open(path, "w", encoding="utf-8", newline="\n") as f:
-            f.write("URL: %s\nLưu: %s\n\n%s\n" % (url, datetime.date.today().isoformat(), text.strip()))
+            f.write("URL: %s\nLưu: %s\n\n%s\n" % (url, tien_ich.bay_gio().date().isoformat(), text.strip()))
         print("- Đã lưu %s (%d từ)" % (os.path.relpath(path, ROOT), so_tu))
     if loi:
         sys.exit(1)
@@ -287,7 +286,7 @@ def serp(args):
         sys.exit("SerpApi báo lỗi: %s" % data["error"])
     folder = os.path.join(thu_muc_bai(args.bai), "serp")
     os.makedirs(folder, exist_ok=True)
-    kq = {"tu_khoa": args.tu_khoa, "luc": datetime.datetime.now().isoformat(timespec="minutes"),
+    kq = {"tu_khoa": args.tu_khoa, "luc": tien_ich.bay_gio().isoformat(timespec="minutes"),
           "top": [{k: r.get(k) for k in ("position", "title", "link", "snippet")} for r in data.get("organic_results", [])[:10]],
           "hoi": [r.get("question") for r in data.get("related_questions", [])],
           "lien_quan": [r.get("query") for r in data.get("related_searches", [])]}
@@ -388,7 +387,7 @@ def bai_cu(args):
     title = html.unescape(re.sub(r"<[^>]+>", "", d.get("title", {}).get("rendered", "")))
     path = os.path.join(folder, "bai_cu.txt")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write("ID: %s\nTiêu đề: %s\nLink: %s\nLưu: %s\n\n%s\n" % (args.id, title, d.get("link", ""), datetime.date.today().isoformat(), text))
+        f.write("ID: %s\nTiêu đề: %s\nLink: %s\nLưu: %s\n\n%s\n" % (args.id, title, d.get("link", ""), tien_ich.bay_gio().date().isoformat(), text))
     print("- Đã lưu %s (%d ký tự chữ, HTML gốc %d ký tự)" % (os.path.relpath(path, ROOT), len(text), len(raw)))
 
 

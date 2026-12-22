@@ -22,6 +22,7 @@ import os
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -83,6 +84,13 @@ def doc_json(p):
 def khoa_hieu_luc():
     k = doc_json(KHOA)
     if not k:
+        # File khoa rong hoac hong (mat dien luc dang ghi): khong bo thi moi luot sau deu bao "dang co luot chay".
+        # Cho 60 giay de khong xoa khoa luot khac vua tao, chua kip ghi noi dung
+        try:
+            if time.time() - KHOA.stat().st_mtime > 60:
+                KHOA.unlink()
+        except OSError:
+            pass
         return None
     try:
         bat_dau = datetime.datetime.fromisoformat(k["luc"])

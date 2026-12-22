@@ -205,6 +205,7 @@ def gui(req, body, method, path, timeout=60):
                 raise RuntimeError("%s %s -> HTTP %s: %s" % (method, path, e.code, detail))
             doi = (e.headers.get("Retry-After") if e.headers else None) or ""
             giay = int(doi) if doi.isdigit() and int(doi) <= 60 else cho[lan]
+            e.close()
         except OSError as e:  # URLError, va het gio hay dut ket noi luc doc tra loi (TimeoutError, ConnectionError)
             if method != "GET" or lan == len(cho):
                 raise RuntimeError("%s %s -> lỗi mạng: %s" % (method, path, getattr(e, "reason", e)))
@@ -486,12 +487,11 @@ def main():
         if len(loi) < 5:
             sys.exit("--bo-qua-phieu can --nguoi-dung-cho-phep \"<nguyen van loi nguoi dung bao dang tam nhap>\"")
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-        import datetime
         import phieu_duyet
         chua_dat = phieu_duyet.kiem(os.path.abspath(args.article))
         os.makedirs(os.path.join(ROOT, ".danh_gia"), exist_ok=True)
         with open(os.path.join(ROOT, ".danh_gia", "dang_tam.jsonl"), "a", encoding="utf-8", newline="\n") as f:
-            f.write(json.dumps({"bai": os.path.basename(args.article), "luc": datetime.datetime.now().isoformat(timespec="seconds"),
+            f.write(json.dumps({"bai": os.path.basename(args.article), "luc": tien_ich.bay_gio().isoformat(timespec="seconds"),
                                 "nguoi_dung_cho_phep": loi, "ly_do_chua_dat": chua_dat}, ensure_ascii=False) + "\n")
         print("DANG TAM NHAP theo loi nguoi dung: %s" % loi)
         for r in chua_dat:

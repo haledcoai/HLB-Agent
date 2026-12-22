@@ -1,5 +1,6 @@
 """Ham dung chung cho cac script: sua file JSON trang thai an toan khi chay song song, doc bien moi truong tren Windows."""
 import contextlib
+import datetime
 import json
 import os
 import sys
@@ -20,6 +21,11 @@ def bien_moi_truong(ten):
             return winreg.QueryValueEx(k, ten)[0] or None
     except OSError:
         return None
+
+
+def bay_gio():
+    """Gio Viet Nam co mui gio (+07:00), giong nhau tren may va tren cloud (cloud chay gio UTC)."""
+    return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7)))
 
 
 def doc_json(path):
