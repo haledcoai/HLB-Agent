@@ -64,7 +64,8 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nhắc BUFO4-100 là mẫu tham khảo thông số; ảnh là đúng model",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "so-do-chuoi-hieu-suat-tu-chip-193-lm-w-xuong-bo-den-157-lm-w.jpg",
@@ -85,6 +86,28 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn ví dụ chuỗi hao hụt 193 x 0,9 x 0,9; biểu đồ ba cột đúng số",
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
+    },
+    {
+      "ten": "chip-led-luxeon-5050-dang-smd.jpg",
+      "file": "anh/Bai_chip-led-luxeon/chip-led-luxeon-5050-dang-smd.jpg",
+      "nguon": "nha-san-xuat",
+      "alt": "Chip LED Luxeon 5050 dạng SMD vuông, mặt phát sáng vàng, gắn trên bo mạch trắng",
+      "chu_thich": "Chip LED Luxeon 5050 dạng SMD vuông, mặt phát sáng màu vàng, gắn trên bo mạch màu trắng.",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "",
+      "mo_ta": "Chip LED Luxeon 5050 dạng SMD vuông",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh từ trang hãng Lumileds, đã cắt bỏ logo, chữ của bên trung gian. Ảnh từ trang hãng Lumileds, nhóm sản phẩm LUXEON 5050 HE; đã cắt bỏ logo hãng. Trang không ghi rõ đây là bản HE Plus; ảnh có thể là ảnh dựng của hãng",
+      "prompt": "",
+      "tac_gia": "Lumileds",
+      "url_nguon": "https://lumileds.com/products/high-power-leds/luxeon5050/",
+      "kieu": "",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Đoạn nói về họ chip Luxeon 5050 gói SMD cho highbay; ảnh hãng đặt tên 5050HE cho thấy chip 5050 vuông gắn trên bo mạch",
       "trang_thai": "cho_duyet"
     }
   ]
