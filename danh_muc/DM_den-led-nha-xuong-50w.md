@@ -13,9 +13,9 @@
 
 [KHỐI TRÊN]
 
-Đèn LED nhà xưởng 50w hợp với xưởng nhỏ, kho và khu lắp ráp có trần thấp, treo ở độ cao khoảng 3-5 m, nơi cần đủ sáng mà không phải đầu tư công suất lớn. Danh mục gồm đèn highbay, lowbay và đèn công nghiệp 50w của Philips, Rạng Đông, Điện Quang cùng 14 model HLB phân phối, trong đó có dòng IP54 cho khu vực nhiều bụi.
+Đèn LED nhà xưởng 50w hợp với xưởng nhỏ, kho và khu lắp ráp có trần thấp, treo ở độ cao khoảng 3-5 m. Đây là mức công suất đủ sáng mà không phải đầu tư công suất lớn. Danh mục gồm đèn highbay, lowbay và đèn công nghiệp 50w của Philips, Rạng Đông, Điện Quang cùng 14 model HLB phân phối, trong đó có dòng IP54 cho khu vực nhiều bụi.
 
-Mỗi mẫu đều có giá và thông số ngay trên trang sản phẩm. Gửi diện tích, chiều cao trần và số lượng qua hotline 0967569588 (có Zalo), chúng tôi tư vấn model phù hợp và báo giá theo số lượng.
+Mỗi mẫu đều có giá niêm yết và thông số riêng. Gửi diện tích, chiều cao trần và số lượng qua hotline 0967569588 (có Zalo), chúng tôi tư vấn model phù hợp và báo giá theo số lượng.
 
 [KHỐI DƯỚI]
 
@@ -34,9 +34,11 @@ Lowbay là đèn lắp ở trần thấp, highbay là đèn lắp cao hơn, cả
 | 5-6 m | 60 độ hoặc 90 độ | - | 60 độ chỉ có ở dòng BUFO; cần sáng sàn thì xem công suất lớn hơn |
 | Trên 6 m | - | - | 50W thường không đủ, nên chuyển sang công suất lớn hơn |
 
-Góc chiếu là góc mở của chùm sáng: treo thấp dùng góc rộng để phủ đều, treo cao dùng góc hẹp để ánh sáng không tản trước khi tới sàn. Xưởng có trần trên 6 m, diện tích mỗi đèn phải phủ lớn hơn 25 m², hoặc công việc cần độ rọi cao như lắp ráp linh kiện nhỏ thì 50W không đủ, bạn nên xem [đèn LED nhà xưởng 80w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/).
+Góc chiếu là độ rộng của chùm sáng: treo thấp dùng góc rộng để phủ đều, treo cao dùng góc hẹp để ánh sáng không tản trước khi tới sàn. 50W không đủ khi trần trên 6 m, khi mỗi đèn phải phủ hơn 25 m², hoặc khi công việc cần độ rọi cao như lắp ráp linh kiện nhỏ. Lúc đó bạn nên xem [đèn LED nhà xưởng 80w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/).
 
-Về màu ánh sáng, dòng HLB có hai dải là 2700-3500K (vàng) và 5500-6700K (trắng). Philips BNX-50 có 6500K và 3200K, Điện Quang LEDBU10-50 có 6500K và 2700K, Rạng Đông HB02L có 6500K, 4000K và 3000K. Xưởng cần phân biệt màu nên chọn chỉ số hoàn màu Ra (thang 100, càng cao màu càng đúng) từ 80 trở lên: Philips và Rạng Đông đạt 80, Điện Quang trên 80. Ra của dòng HLB trên 70, hợp kho và xưởng cơ khí thô. Đèn lowbay còn được giải thích kỹ hơn ở bài [đèn LED lowbay là gì](https://denlednhaxuongcaocap.com/tu-van/den-led-lowbay/).
+Về màu ánh sáng, dòng HLB có hai dải là 2700-3500K (vàng) và 5500-6700K (trắng). Philips BNX-50 có 6500K và 3200K, Điện Quang LEDBU10-50 có 6500K và 2700K, Rạng Đông HB02L có 6500K, 4000K và 3000K. 
+
+Xưởng cần phân biệt màu nên chọn chỉ số hoàn màu Ra (thang 100, càng cao màu càng đúng) từ 80 trở lên: Philips và Rạng Đông đạt 80, Điện Quang trên 80. Ra của dòng HLB trên 70, hợp kho và xưởng cơ khí thô. Đèn lowbay còn được giải thích kỹ hơn ở bài [đèn LED lowbay là gì](https://denlednhaxuongcaocap.com/tu-van/den-led-lowbay/).
 
 Chọn xong chiều cao và góc chiếu, bạn cần so sánh các dòng đang bán để biết giá và cấu hình của từng dòng.
 
@@ -66,7 +68,7 @@ Toàn bộ 17 mẫu trong danh mục có giá từ 289.000 đến 3.740.000 đ�
 
 [ẢNH: Đèn LED nhà xưởng B3-50 công suất 50W | alt: Đèn LED nhà xưởng B3-50 50W, giá đèn led nhà xưởng 50w | tên file: den-led-nha-xuong-b3-50-bao-gia-theo-so-luong.jpg]
 
-Giá trên trang sản phẩm là giá cho một bộ. Đơn số lượng lớn, dự án và đại lý có chính sách chiết khấu, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu. Khi hỏi giá, bạn chỉ cần ghi model đang quan tâm và số bộ cần mua, chúng tôi gửi bảng giá theo đúng số lượng đó.
+Giá niêm yết là giá cho một bộ. Đơn số lượng lớn, dự án và đại lý có chính sách chiết khấu, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu. Khi hỏi giá, bạn chỉ cần ghi model đang quan tâm và số bộ cần mua, chúng tôi gửi bảng giá theo đúng số lượng đó.
 
 Giá còn phụ thuộc môi trường lắp, nên bạn cần biết khi nào phải chọn dòng IP54.
 
@@ -96,7 +98,7 @@ Biết đủ giá, cấu hình và chính sách, bạn có thể chốt lựa ch
 
 Xưởng khô, sạch, trần 3-5 m nên chọn model IP40, góc 120 độ cho xưởng trần thấp và 90 độ khi treo gần 5 m. Xưởng bụi vừa hoặc có nước bắn nên chọn BUFO IP54. Ngân sách hạn chế thì Điện Quang LEDBU10-50 là mức giá thấp nhất trong danh mục, còn cần đèn của hãng thì chọn Philips BNX-50 hoặc Rạng Đông HB02L. Trần trên 6 m thì chuyển sang công suất lớn hơn.
 
-Gửi cho HLB diện tích xưởng, chiều cao trần, môi trường (khô, bụi, ẩm) và số lượng, bạn nhận lại đề xuất model, báo giá theo số lượng và bố trí đèn tính bằng DIALux miễn phí. Liên hệ hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc qua trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Dự án và đại lý được tư vấn chính sách chiết khấu theo số lượng.
+Bạn gửi cho HLB diện tích xưởng, chiều cao trần, môi trường (khô, bụi, ẩm) và số lượng. HLB gửi lại đề xuất model, báo giá theo số lượng và bố trí đèn tính bằng DIALux miễn phí. Liên hệ hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc qua trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Dự án và đại lý được tư vấn chính sách chiết khấu theo số lượng.
 
 ## Câu hỏi thường gặp
 
@@ -110,7 +112,7 @@ Có, với dòng HLB (BUFO, B-series, B8 DX). Đơn đặt theo yêu cầu cho p
 
 ### Đặt nhầm công suất có đổi sang model khác được không?
 
-Có, trong vòng 15 ngày, với điều kiện sản phẩm còn mới 100% và chưa qua sử dụng. Khách đổi công suất, model hoặc linh kiện chịu phí 10% giá trị hàng hóa. Trường hợp đèn lỗi thì áp dụng bảo hành đổi mới, không tính phí này. Chưa chắc 50W có đủ cho xưởng, bạn gửi diện tích và chiều cao trần để được tư vấn trước khi đặt.
+Có, trong vòng 15 ngày, với điều kiện sản phẩm còn mới nguyên và chưa qua sử dụng. Khách đổi công suất, model hoặc linh kiện chịu phí 10% giá trị hàng hóa. Trường hợp đèn lỗi thì áp dụng bảo hành đổi mới, không tính phí này. Chưa chắc 50W có đủ cho xưởng, bạn gửi diện tích và chiều cao trần để được tư vấn trước khi đặt.
 
 # C. Ghi chú cho người duyệt
 
