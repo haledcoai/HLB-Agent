@@ -22,19 +22,19 @@ Mean Well là thương hiệu nguồn điện của Đài Loan, thành lập nă
 
 Driver (bộ nguồn của đèn, xem [LED driver](https://denlednhaxuongcaocap.com/tu-van/led-driver-la-gi/)) đổi điện lưới xoay chiều thành dòng một chiều ổn định cho chip LED. Trong đèn nhà xưởng, nguồn nằm trong thân đèn hoặc trong hộp riêng gắn cạnh đèn, nên chịu trực tiếp nhiệt của xưởng và điện áp lưới. Vì vậy khi so hai bộ đèn cùng công suất, hãng nguồn và dòng nguồn là thông tin nên hỏi trước.
 
-Biết hãng là chuyện đầu tiên, còn dòng nào dùng được cho đèn nhà xưởng là phần tiếp theo.
+Meanwell có nhiều nhóm nguồn, nhưng chỉ nhóm LED driver có vỏ kín và dải điện áp vào hợp với xưởng, nên phần sau chỉ xét nhóm này.
 
 ## Các dòng nguồn Meanwell dùng cho đèn LED nhà xưởng
 
 Meanwell có nguồn cho nhiều ngành, nhưng đèn nhà xưởng chỉ dùng nhóm LED driver. Bốn dòng hay gặp là HLG (40-600W), ELG (75-300W), XLG (20-320W) và HBG (60-240W). HBG có thân tròn, thiết kế cho đèn highbay và lowbay, các bản 100W, 160W, 240W dùng vỏ kim loại IP65 hoặc IP67.
 
-HLG, ELG và XLG nhận điện vào từ khoảng 90-100VAC đến 305VAC. Dải này đủ rộng cho lưới 220V ở xưởng khi điện áp lúc cao lúc thấp.
+Dải điện áp vào của ba dòng HLG, ELG, XLG (có trong bảng bên dưới) đủ rộng cho lưới 220V ở xưởng khi điện áp lúc cao lúc thấp.
 
 ### Nguồn LED driver và nguồn tổ ong khác nhau thế nào
 
 Driver và nguồn tổ ong cùng đổi điện xoay chiều 220V thành một chiều, nhưng thiết kế cho hai chỗ lắp khác nhau. Bảng dưới so sánh driver HLG, ELG, XLG với LRS-350, loại nguồn tổ ong 350W hay xuất hiện trong các bảng giá nguồn.
 
-[ẢNH: Các kiểu nguồn Meanwell: driver LED vỏ nhôm có dây, nguồn gắn thanh ray DIN và nguồn tổ ong vỏ lưới | alt: Các kiểu nguồn Meanwell gồm driver LED vỏ nhôm có dây, nguồn gắn ray DIN và nguồn tổ ong | tên file: cac-kieu-dang-nguon-meanwell-driver-led-ray-din-to-ong.jpg]
+[ẢNH: Các kiểu nguồn Meanwell: driver LED thân dài có dây ra hai đầu, nguồn gắn thanh ray DIN và nguồn tổ ong vỏ lưới | alt: Các kiểu nguồn Meanwell gồm driver LED thân dài có dây ra hai đầu, nguồn gắn ray DIN và nguồn tổ ong | tên file: cac-kieu-dang-nguon-meanwell-driver-led-ray-din-to-ong.jpg]
 
 | Tiêu chí | Driver HLG, ELG, XLG | Nguồn tổ ong LRS-350 |
 |---|---|---|
@@ -43,6 +43,8 @@ Driver và nguồn tổ ong cùng đổi điện xoay chiều 220V thành một 
 | Điện áp vào | 90-305VAC (HLG), 100-305VAC (ELG, XLG) | 180-264VAC khi gạt công tắc về 230V |
 | Nhiệt độ làm việc | HLG-240H: nhiệt độ vỏ từ -40 đến +90 độ C | Nhiệt độ môi trường từ -25 đến +70 độ C |
 | Chế độ ra | Điện áp không đổi kèm dòng không đổi (HLG, ELG) hoặc công suất không đổi (XLG) | Điện áp không đổi |
+
+Mức 90 độ C của HLG-240H là nhiệt độ đo trên vỏ nguồn, không phải nhiệt độ không khí trong xưởng. Khi chạy tải, vỏ nguồn luôn nóng hơn không khí xung quanh.
 
 IP là cấp bảo vệ: số đầu chỉ mức chống bụi, số sau chỉ mức chống nước. Xưởng bụi nhiều, ẩm hoặc rửa nước nên chọn driver kín từ IP65 trở lên và đặt gần đèn. Nguồn tổ ong chỉ hợp khi nằm trong tủ điện hoặc hộp có cấp IP đúng với xưởng: IP40 cho xưởng khô, sạch, mái kín; IP54 khi có bụi vừa và nước bắn.
 
@@ -54,9 +56,9 @@ Quạt của nguồn tổ ong hút không khí có bụi vào bo mạch, nên x�
 
 Nguồn Meanwell 24V hợp module hoặc thanh LED điện áp thấp mắc song song, loại này cần điện áp không đổi. Nguồn Meanwell 48V cùng kiểu điện áp không đổi, hợp tải cần dòng nhỏ hoặc đường dây dài. Điện áp không đổi giữ điện áp ra cố định, dòng thay đổi theo tải. Dòng không đổi thì ngược lại, giữ dòng cố định và điện áp tự đổi theo số chip đấu nối.
 
-Đèn dùng chip COB hoặc dãy SMD mắc nối tiếp thường cần nguồn dòng không đổi với điện áp ra cao hơn. XLG-240 chia ba nhóm theo dòng ra mặc định: nhóm H dải 27-56V, 4,9A; nhóm M dải 90-171V, 1,4A; nhóm L dải 178-342V, 700mA. HLG-C cũng là dòng không đổi với điện áp ra trên 60V.
+Đèn dùng chip COB hoặc dãy SMD mắc nối tiếp thường cần nguồn có điện áp ra cao hơn. HLG-C là dòng không đổi với điện áp ra trên 60V. XLG thì khác: đây là dòng công suất không đổi, giữ công suất gần định mức trong một dải điện áp ra. XLG-240 chia ba nhóm theo dòng ra mặc định: nhóm H dải 27-56V, 4,9A; nhóm M dải 90-171V, 1,4A; nhóm L dải 178-342V, 700mA.
 
-Biết điện áp ra cần dùng mới tính được công suất nguồn phải mua.
+Công suất ra của nguồn bằng điện áp ra nhân dòng ra, nên chốt điện áp ra xong mới đối chiếu được công suất đèn với từng model ở phần sau.
 
 ## Cách chọn công suất nguồn Meanwell theo đèn nhà xưởng
 
@@ -80,7 +82,7 @@ Ví dụ với [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/d
 
 Với đèn 150W, HLG-185H (187,2W) tải 80,1%, vượt quy ước một chút, nên chuyển lên HLG-240H.
 
-Đèn cần chỉnh độ sáng thì chọn bản có dimming. Với HLG, hậu tố A chỉnh dòng bằng biến trở trên nguồn, B có dimming 3 trong 1 (tín hiệu 1-10V, PWM hoặc điện trở ngoài), AB có cả hai. Có công suất rồi, phần giá cho biết ngân sách cần cho từng model.
+Đèn cần chỉnh độ sáng thì chọn bản có dimming. Với HLG, hậu tố A chỉnh dòng bằng biến trở trên nguồn, B có dimming 3 trong 1 (tín hiệu 1-10V, PWM hoặc điện trở ngoài), AB có cả hai. Các model trong bảng trên chênh giá theo dòng và theo công suất, nên phần sau đặt giá cạnh từng mức công suất đèn.
 
 ## Giá nguồn Meanwell tham khảo cho đèn nhà xưởng
 
@@ -98,9 +100,11 @@ Bảng dưới là giá tham khảo tại thời điểm 22/12/2026, niêm yết
 | ELG-300-24A | 1.700.000 | 200-240W | 300W, 24V, 12,5A |
 | HLG-320H-24 | 1.845.000 | 200-240W | 320,16W, 24V, 13,34A |
 
-Cùng công suất, ELG và XLG có giá thấp hơn HLG. Ở mức 240W, ELG-240-24 rẻ hơn HLG-240H-24 khoảng 0,4 triệu đồng. Chọn ELG hoặc XLG khi cần giữ ngân sách cho số lượng lớn. Chọn HLG khi ưu tiên hiệu suất, vì HLG-240H đạt tối đa 93,5% còn XLG tới 90%. Ở 240W, chênh lệch đó là khoảng 10W nhiệt nguồn phải tỏa ra (ước tính khoảng 17W so với 27W).
+Cùng công suất, ELG và XLG có giá thấp hơn HLG. Ở mức 240W, ELG-240-24 rẻ hơn HLG-240H-24 khoảng 0,4 triệu đồng. Chọn ELG hoặc XLG khi cần giữ ngân sách cho số lượng lớn và lưới điện xưởng ổn định.
 
-Giá cùng một model cũng khác nhau theo nơi bán. Nguồn tổ ong LRS-350-24 có nơi niêm yết 536.000 đồng, nơi khác 800.000 đồng. Hãy hỏi nơi bán giá đã gồm VAT chưa và giá theo số lượng. Giá thấp hơn mặt bằng này nhiều là lý do để kiểm tra hàng kỹ hơn, phần tiếp theo nói cách làm.
+Chọn HLG khi điện áp lưới hay tụt thấp, vì HLG nhận điện vào từ 90VAC còn ELG, XLG từ 100VAC. Hiệu suất không phải lý do để chọn: ở 240W, HLG-240H-24 đạt 92,5% và ELG-240-24 đạt 92%, chênh nhiệt tỏa ra chỉ khoảng 1,4W.
+
+Giá cùng một model cũng khác nhau theo nơi bán. Nguồn tổ ong LRS-350-24 có nơi niêm yết khoảng 0,5 triệu đồng, nơi khác khoảng 0,8 triệu đồng. Hãy hỏi nơi bán giá đã gồm VAT chưa và giá theo số lượng. Giá thấp hơn mặt bằng này nhiều là lý do để kiểm tra hàng kỹ hơn, phần tiếp theo nói cách làm.
 
 ## Cách nhận biết nguồn Meanwell chính hãng
 
@@ -134,8 +138,7 @@ Với dự án nhiều đèn, hãy ghi yêu cầu hồ sơ vào hợp đồng g�
 
 [ẢNH: Đèn LED công nghiệp BUFO4-50 kiểu đĩa bay UFO | alt: Đèn LED công nghiệp BUFO4-50 kiểu đĩa bay UFO | tên file: den-led-cong-nghiep-bufo4-50-kieu-dia-bay-ufo.jpg]
 
-Khi hỏi giá, bạn nên nêu rõ hãng nguồn mong muốn để báo giá ghi đúng cấu hình. Chênh lệch giá giữa hai cấu hình HLB báo theo từng dự án. HLB phân phối đèn thành phẩm, không bán nguồn rời.
-
+Khi hỏi giá, bạn nên nêu rõ hãng nguồn mong muốn để báo giá ghi đúng cấu hình. Chênh lệch giá giữa hai cấu hình HLB báo theo từng dự án.
 ## Nhận tư vấn chọn đèn nhà xưởng và nguồn Meanwell cùng HLB
 
 Tóm lại, nguồn Meanwell cho đèn nhà xưởng nên chọn theo công suất đèn chia 0,8 và theo môi trường xưởng, rồi mua qua kênh truy được về nhà phân phối. Theo từng trường hợp:
@@ -162,7 +165,7 @@ Có, khi đấu một pha 220V lấy giữa pha và trung tính của lưới ba
 
 # C. Ghi chú cho người duyệt
 
-**1. Placeholder:** phần B có 0 chỗ `[CẦN BỔ SUNG]` và 0 chỗ `[CẦN KIỂM TRA]`. Ba câu hỏi mục 4 của outline chưa có trả lời nên dùng mặc định: (a) chỉ nêu BUFO4-50 là model cho chọn nguồn Meanwell hoặc Done (theo trang sản phẩm), không nêu dòng khác; (b) không viết HLB bán hay cung cấp nguồn Meanwell thay thế, bài chỉ viết "HLB phân phối đèn thành phẩm, không bán nguồn rời" như outline; (c) đã đổi bài từ báo giá 12 mức điện áp sang bài chọn và nhận biết hàng thật, bỏ bảng giá 3V đến 54V.
+**1. Placeholder:** phần B có 0 chỗ `[CẦN BỔ SUNG]` và 0 chỗ `[CẦN KIỂM TRA]`. Ba câu hỏi mục 4 của outline chưa có trả lời nên dùng mặc định: (a) chỉ nêu BUFO4-50 là model cho chọn nguồn Meanwell hoặc Done (theo trang sản phẩm), không nêu dòng khác; (b) không viết HLB có bán hay không bán nguồn rời vì chưa có nguồn (đã bỏ câu "không bán nguồn rời" sau vòng chấm 1); (c) đã đổi bài từ báo giá 12 mức điện áp sang bài chọn và nhận biết hàng thật, bỏ bảng giá 3V đến 54V.
 
 **2. Nguồn đã dùng (truy cập 22/12/2026)**
 - Brand Story của hãng (meanwell.com/aboutStory.aspx): thành lập 1982 bởi Jerry Lin, tên MEAN WELL ENTERPRISES, ban đầu làm nguồn xung cho máy tương thích Apple và IBM; năm 1986 bỏ OEM/ODM, phát triển nguồn tiêu chuẩn; giải "Taiwan Superior Brands 2010" của Cục Thương mại Đối ngoại Đài Loan. Trang không ghi thẳng trụ sở, nước Đài Loan suy từ giải thưởng và bối cảnh "Taiwan's OEM/ODM orders"; chữ "Đài Loan" trong bài dựa vào các câu đó.
@@ -174,7 +177,7 @@ Có, khi đấu một pha 220V lấy giữa pha và trung tính của lưới ba
 - Giá (website Gia Lực, gialuctech.com, tìm theo model ngày 22/12/2026): ELG-75-24 587.000; XLG-75-24 680.000; HLG-80H-24 805.000; XLG-150-24 845.000; HLG-150H-24 1.035.000; ELG-240-24 930.000; HLG-240H-24 1.305.000; ELG-300-24A 1.700.000; HLG-320H-24 1.845.000; LRS-350-24 536.000 (giá gốc 561.000). LRS-350-24 800.000 đồng ở tudonghoatoancau.com (đọc 21/12/2026). Chưa rõ giá đã gồm VAT; bài dặn khách hỏi nơi bán. Không nêu tên cửa hàng trong bài.
 - Trang sản phẩm HLB BUFO4-50 (https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/cao-cap-50w/bufo4-50/, mở 22/12/2026): 50W, 6.500 lm, mục "1.2 Nguồn LED" nêu hãng Meanwell và hãng Done, "Khách hàng có thể yêu cầu loại hãng nguồn phù hợp với mức tài chính dự án đầu tư", hệ số công suất nguồn 0,98. Không nêu giá BUFO4-50.
 - Chính sách và bảo hành tại HLB: Knowledge 1.1 (BUFO, B-series, B8 DX 2 năm; phạm vi driver và chip LED), hotline 0967569588 (bán hàng) và 02437 918 122 (kỹ thuật, bảo hành).
-- Phép tính (Python, 22/12/2026): nguồn tối thiểu = công suất đèn / 0,8: 62,5; 125; 187,5; 250; 300W. Tải 100/120 = 83,3%; 100/151,2 = 66,1%; 150/187,2 = 80,1%; 150/240 = 62,5%; 240/300 = 80,0%. Hao nhiệt 240 x (1/0,935 - 1) = 16,7W; 240 x (1/0,9 - 1) = 26,7W, chênh khoảng 10W (hiệu suất tối đa theo datasheet, nên bài ghi "ước tính"). ELG-240-24 rẻ hơn HLG-240H-24: 1.305.000 - 930.000 = 375.000 đồng (khoảng 0,4 triệu). LRS-350-24 800.000 / 536.000 = 1,49 lần.
+- Phép tính (Python, 22/12/2026): nguồn tối thiểu = công suất đèn / 0,8: 62,5; 125; 187,5; 250; 300W. Tải 100/120 = 83,3%; 100/151,2 = 66,1%; 150/187,2 = 80,1%; 150/240 = 62,5%; 240/300 = 80,0%. Hao nhiệt ở 240W theo datasheet bản 24V: HLG-240H-24 92,5% (240 x (1/0,925 - 1) = 19,5W), ELG-240-24 92% (240 x (1/0,92 - 1) = 20,9W), chênh khoảng 1,4W; XLG-240 91-93% tùy nhóm. Bản 93,5% của HLG-240H là hiệu suất tối đa ở bản điện áp khác, không dùng trong bài. ELG-240-24 rẻ hơn HLG-240H-24: 1.305.000 - 930.000 = 375.000 đồng (khoảng 0,4 triệu). LRS-350-24 800.000 / 536.000 = 1,49 lần.
 - Biên tải 80% là quy ước thiết kế, đã ghi rõ trong bài, không phải số liệu của hãng.
 
 **3. Link chưa xác minh:** không có. Link nội bộ đã mở HTTP 200 ngày 22/12/2026 (5 link: led-driver-la-gi, dai-ly-nguon-meanwell, den-led-nha-xuong-100w, den-led-nha-xuong-150w, bufo4-50). Link ngoài: 0.
@@ -224,12 +227,11 @@ Có, khi đấu một pha 220V lấy giữa pha và trung tính của lưới ba
 | Biên tải 80% là quy ước thiết kế, không phải số của hãng | quy ước thiết kế; quy ước của người thiết kế | Cách chọn công suất nguồn Meanwell theo đèn nhà xưởng |
 | Nhiệt độ xưởng làm nguồn giảm công suất ra | đường cong nhiệt độ | Cách chọn công suất nguồn Meanwell theo đèn nhà xưởng |
 | Dimming hậu tố A, B, AB của HLG | hậu tố A; dimming 3 trong 1 | Cách chọn công suất nguồn Meanwell theo đèn nhà xưởng |
-| ELG, XLG rẻ hơn HLG, HLG hiệu suất cao hơn | hiệu suất tối đa; rẻ hơn HLG | Giá nguồn Meanwell tham khảo cho đèn nhà xưởng |
+| ELG, XLG rẻ hơn HLG; HLG nhận điện vào thấp hơn, hiệu suất ba dòng gần nhau | từ 90VAC; rẻ hơn HLG | Giá nguồn Meanwell tham khảo cho đèn nhà xưởng |
 | Giá cùng model khác nhau theo nơi bán, hỏi VAT | giá đã gồm VAT | Giá nguồn Meanwell tham khảo cho đèn nhà xưởng |
 | Trang serial chỉ tra thời hạn bảo hành, không xác thực hàng thật | không phải công cụ xác thực | Tra số serial và chọn nơi mua |
 | Đơn vị ngoài danh sách phân phối chưa chắc bán hàng giả, cần chứng từ nhập hàng | chứng từ nhập hàng | Tra số serial và chọn nơi mua |
 | Model không có trong dòng thật (LPV-200-12) | LPV-200-12 | Dấu hiệu nguồn nhái thường gặp |
-| HLB phân phối đèn thành phẩm, không bán nguồn rời | không bán nguồn rời | Đèn nhà xưởng HLB dùng nguồn Meanwell |
 | Điều kiện thay nguồn: điện áp ra, dòng ra, kiểu điều khiển | ba điều kiện | Thay nguồn hãng khác bằng nguồn Meanwell cho đèn đang dùng được không? |
 | Bảo hành nguồn theo dòng (7 năm HLG, 5 năm ELG, XLG, HBG) và theo đèn HLB (2 năm) | văn bản bảo hành của hãng | Nguồn Meanwell bảo hành bao lâu? |
 | Dải điện áp vào và đấu một pha 220V từ lưới 380V | giữa pha và trung tính | Nguồn Meanwell có dùng được cho điện lưới 380V ba pha không? |

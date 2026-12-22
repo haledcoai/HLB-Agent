@@ -1,13 +1,13 @@
 {
   "file": "Bai_nguon-meanwell.md",
-  "sha256": "5418123944df204fc771e27b749cb044a9f62df0eda0d1bac70a681fd9e4d262",
-  "diem": 88,
+  "sha256": "d54efb8170aa3a5ddbd2bfa21cfe34611c08047ac7687b262fe925300ac58e8d",
+  "diem": 97,
   "diem_cho_nguoi_dung": 1,
-  "diem_tinh": 89,
-  "loi_bat_buoc": 2,
+  "diem_tinh": 98,
+  "loi_bat_buoc": 0,
   "nguong": 95,
-  "ket_luan": "CAN_SUA",
-  "vong": 1,
-  "che_do": "du",
-  "thoi_gian": "2026-12-22T08:59:35+07:00"
+  "ket_luan": "DAT",
+  "vong": 2,
+  "che_do": "kiem-lai",
+  "thoi_gian": "2026-12-22T09:03:20+07:00"
 }
