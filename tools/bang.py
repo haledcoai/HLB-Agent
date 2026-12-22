@@ -28,6 +28,7 @@ Phiên chat có công cụ db_* của artifact (không cần ứng dụng bảng
 rồi đọc file nhận được bằng `--tu-file`:
   python tools/bang.py tom-tat tu_khoa --tu-file <file> [--out-dir <thư mục>]   # --out-dir tách file cho doi_chieu_bang.py
   python tools/bang.py get tu_khoa/<id> --tu-file <file> [--truong a,b] [--ra <file>]
+--tu-file cũng nhận thư mục <out_dir>/<collection> do ArtifactData list ghi ra.
 Hook PreToolUse `bang.py hook` chặn đọc nguyên bảng và chép nguyên bài vào phiên (người dùng chốt 22/12/2026: mỗi lần
 đọc cả bảng phiên phình khoảng 150.000 token).
 
@@ -131,6 +132,16 @@ def con_bo_bot(v):
 def doc_file_db(path):
     """File db_list, db_query, db_get (as_file) lưu ra: mỗi dòng một tài liệu {id, data, version}. Trả {id: (data, version)}."""
     kq = {}
+    if Path(path).is_dir():  # out_dir của ArtifactData list: mỗi tài liệu một file <id>.json
+        for f in sorted(Path(path).glob("*.json")):
+            try:
+                x = json.loads(f.read_text(encoding="utf-8"))
+            except (OSError, ValueError) as e:
+                loi("Không đọc được %s: %s" % (f, e))
+            kq[f.stem] = (x["data"], x.get("version")) if isinstance(x.get("data"), dict) else (x, None)
+        if not kq:
+            loi("Không thấy file .json nào trong %s" % path)
+        return kq
     try:
         for i, dong in enumerate(Path(path).read_text(encoding="utf-8").splitlines()):
             if not dong.strip():

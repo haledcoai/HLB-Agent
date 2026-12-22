@@ -594,6 +594,22 @@ def test_hook_chan_doc_ca_bang():
     assert _hook_bang("db_write", writes=[{"op": "update", "path": "tu_khoa/x", "data": {"trang_thai": "moi"}}]) == 0
 
 
+def test_tom_tat_doc_file_va_thu_muc():
+    with tempfile.TemporaryDirectory() as t:
+        with open(os.path.join(t, "a.json"), "w", encoding="utf-8") as f:
+            json.dump({"trang_thai": "moi", "outline": "x" * 9000}, f)
+        assert bang.doc_file_db(t)["a"][0]["trang_thai"] == "moi"
+        dong = os.path.join(t, "db.txt")
+        with open(dong, "w", encoding="utf-8") as f:
+            f.write(json.dumps({"id": "b", "data": {"trang_thai": "cho_viet", "outline": "x" * 9000}, "version": 7}) + "\n")
+        docs = bang.doc_file_db(dong)
+        assert docs["b"][1] == 7
+        ra = io.StringIO()
+        with contextlib.redirect_stdout(ra):
+            bang.tom_tat("tu_khoa", docs, [])
+        assert "cho_viet" in ra.getvalue() and len(ra.getvalue()) < 300
+
+
 def test_get_rut_gon_giu_loi_nguoi_dung():
     """Truong dai cua Agent bi rut, loi nguoi dung in du; ban rut gon khong duoc ghi nguoc len bang."""
     d = {"outline": "a" * 5000, "gop_y_bai": "b" * 5000, "ghi_chu": "c" * 5000, "trang_thai": "sua_bai"}
