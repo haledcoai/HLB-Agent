@@ -29,16 +29,16 @@ Lowbay là đèn lắp ở trần thấp, highbay là đèn lắp cao hơn, cả
 
 | Chiều cao lắp | Góc chiếu nên chọn | Diện tích mỗi đèn (ước tính) | Ghi chú |
 |---|---|---|---|
-| 3-4 m | 120 độ | 16-25 m² | Kho, hầm xe, xưởng lắp ráp nhẹ |
+| 3-4 m | 120 độ | 16-25 m² | Kho, hầm xe, lối đi |
 | 4-5 m | 90 độ, hoặc 120 độ khi cần phủ rộng | 16-25 m² | Lối đi giữa kệ cao chọn 90 độ để ánh sáng xuống tới sàn |
 | 5-6 m | 60 độ hoặc 90 độ | - | 60 độ chỉ có ở dòng BUFO; cần sáng sàn thì xem công suất lớn hơn |
 | Trên 6 m | - | - | 50W thường không đủ, nên chuyển sang công suất lớn hơn |
 
-Góc chiếu là độ rộng của chùm sáng: treo thấp dùng góc rộng để phủ đều, treo cao dùng góc hẹp để ánh sáng không tản trước khi tới sàn. 50W không đủ khi trần trên 6 m, khi mỗi đèn phải phủ hơn 25 m², hoặc khi công việc cần độ rọi cao như lắp ráp linh kiện nhỏ. Lúc đó bạn nên xem [đèn LED nhà xưởng 80w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/).
+Góc chiếu là độ rộng của chùm sáng: treo thấp dùng góc rộng để phủ đều, treo cao dùng góc hẹp để ánh sáng không tản trước khi tới sàn. **50W không đủ khi trần trên 6 m** hoặc khi mỗi đèn phải phủ hơn 25 m². Xưởng lắp ráp cần sáng hơn kho nên phải đặt đèn 50W dày hơn lưới 4-5 m hoặc chọn công suất lớn hơn, lúc đó bạn nên xem [đèn LED nhà xưởng 80w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/).
 
-Về màu ánh sáng, dòng HLB có hai dải là 2700-3500K (vàng) và 5500-6700K (trắng). Philips BNX-50 có 6500K và 3200K, Điện Quang LEDBU10-50 có 6500K và 2700K, Rạng Đông HB02L có 6500K, 4000K và 3000K. 
+Xưởng sản xuất và kho thường chọn ánh sáng trắng 5500-6700K để nhìn rõ chi tiết, mẫu nào trong danh mục cũng có mức này. Cần ánh sáng trung tính 4000K thì có Rạng Đông HB02L. Khu cần ánh sáng dịu như văn phòng trong xưởng chọn ánh sáng vàng 2700-3500K (dòng BUFO, B-series, B8 DX), 3200K (Philips BNX-50) hoặc 3000K (Rạng Đông HB02L).
 
-Xưởng cần phân biệt màu nên chọn chỉ số hoàn màu Ra (thang 100, càng cao màu càng đúng) từ 80 trở lên: Philips và Rạng Đông đạt 80, Điện Quang trên 80. Ra của dòng HLB trên 70, hợp kho và xưởng cơ khí thô. Đèn lowbay còn được giải thích kỹ hơn ở bài [đèn LED lowbay là gì](https://denlednhaxuongcaocap.com/tu-van/den-led-lowbay/).
+Xưởng cần phân biệt màu nên chọn chỉ số hoàn màu Ra (thang 100, càng cao màu càng đúng) từ 80 trở lên. Philips và Rạng Đông đạt 80, Điện Quang trên 80. Ra của dòng HLB trên 70, hợp kho và xưởng cơ khí thô. Đèn lowbay còn được giải thích kỹ hơn ở bài [đèn LED lowbay là gì](https://denlednhaxuongcaocap.com/tu-van/den-led-lowbay/).
 
 Chọn xong chiều cao và góc chiếu, bạn cần so sánh các dòng đang bán để biết giá và cấu hình của từng dòng.
 
@@ -58,13 +58,15 @@ Bảng dưới đặt cạnh nhau ba model của hãng và hai nhóm HLB theo c�
 
 Tuổi thọ là số giờ đèn chạy cho tới khi quang thông giảm xuống mức quy định, không phải lúc đèn tắt hẳn. Bật 12 giờ mỗi ngày, 20.000 giờ tương đương khoảng 4,6 năm và 50.000 giờ khoảng 11,4 năm.
 
-Chọn Điện Quang khi cần giá thấp cho kho, hầm xe có trần thấp. Chọn Philips hoặc Rạng Đông khi muốn đèn của hãng với Ra từ 80 và tuổi thọ công bố 25.000-30.000 giờ. Chọn dòng HLB khi cần nhiều lựa chọn về kiểu chóa, góc chiếu hoặc cần IP54. Bạn xem riêng từng nhóm tại danh mục [đèn LED nhà xưởng 50w HLB](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/cao-cap-50w/) và [đèn LED nhà xưởng Rạng Đông 50w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/rang-dong-50w/).
+Chọn Điện Quang khi cần giá thấp cho kho, hầm xe có trần thấp. Chọn Philips BNX-50 hoặc Rạng Đông HB02L khi muốn mua theo thương hiệu Philips, Rạng Đông, cần Ra 80 và thêm màu 3200K, 4000K hoặc 3000K. Chọn dòng BUFO, B-series, B8 DX khi cần nhiều kiểu chóa, góc chiếu, IP54 hoặc tuổi thọ công bố 50.000-65.000 giờ, đổi lại Ra trên 70.
+
+Bạn xem riêng từng nhóm tại danh mục [đèn LED nhà xưởng 50w HLB](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/cao-cap-50w/) và [đèn LED nhà xưởng Rạng Đông 50w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/rang-dong-50w/).
 
 Giá giữa các dòng chênh nhiều, phần tiếp theo giải thích vì sao và cách nhận báo giá theo số lượng.
 
 ## Giá đèn LED nhà xưởng 50w và cách nhận báo giá theo số lượng
 
-Toàn bộ 17 mẫu trong danh mục có giá từ 289.000 đến 3.740.000 đồng mỗi bộ (giá tham khảo tại thời điểm 22/12/2026). Mức giá lệch nhau vì mỗi dòng khác cấp IP, kiểu chóa, góc chiếu, tuổi thọ công bố và cấu hình chip, driver (bộ nguồn) chọn kèm. Muốn tra giá theo hãng ở nhiều mức công suất, xem bài [bảng giá đèn LED nhà xưởng 50W các thương hiệu](https://denlednhaxuongcaocap.com/tu-van/bao-gia-den-led-nha-xuong-50w/).
+Toàn bộ 17 mẫu trong danh mục có giá từ khoảng 0,3 đến 3,7 triệu đồng mỗi bộ (giá tham khảo tại thời điểm 22/12/2026). Mức giá lệch nhau vì mỗi dòng khác cấp IP, kiểu chóa, góc chiếu, tuổi thọ công bố và cấu hình chip, driver (bộ nguồn) chọn kèm. Muốn xem bảng giá đèn 50W xếp theo từng thương hiệu, bạn đọc bài [bảng giá đèn LED nhà xưởng 50W các thương hiệu](https://denlednhaxuongcaocap.com/tu-van/bao-gia-den-led-nha-xuong-50w/).
 
 [ẢNH: Đèn LED nhà xưởng B3-50 công suất 50W | alt: Đèn LED nhà xưởng B3-50 50W, giá đèn led nhà xưởng 50w | tên file: den-led-nha-xuong-b3-50-bao-gia-theo-so-luong.jpg]
 
@@ -74,18 +76,18 @@ Giá còn phụ thuộc môi trường lắp, nên bạn cần biết khi nào p
 
 ## Đèn nhà xưởng 50w cho khu vực bụi, ẩm: khi nào chọn IP54
 
-Cấp bảo vệ IP gồm hai số: số thứ nhất chống bụi, số thứ hai chống nước. IP40 chưa chống nước và chỉ chắn vật thể lớn hơn 1 mm, hợp xưởng và kho khô, sạch, mái kín. IP54 chống bụi một phần và chịu nước bắn tóe, hợp xưởng có bụi vừa hoặc có nước bắn khi vệ sinh, nhưng không dùng ngoài trời.
+Cấp bảo vệ IP gồm hai số: số thứ nhất chống bụi, số thứ hai chống nước. IP40 chưa chống nước và chỉ chắn vật thể lớn hơn 1 mm, hợp xưởng và kho khô, sạch, mái kín. IP54 chống bụi một phần và chịu nước bắn tóe, **hợp xưởng có bụi vừa hoặc có nước bắn khi vệ sinh**, nhưng không dùng ngoài trời.
 
-[ẢNH: Đèn LED nhà xưởng BUFO1-50 công suất 50W cấp IP54 | alt: Đèn LED nhà xưởng BUFO1-50 IP54, đèn nhà xưởng 50w cho khu vực bụi | tên file: den-led-nha-xuong-bufo1-50-ip54-khu-vuc-bui.jpg]
+[ẢNH: Đèn LED nhà xưởng BUFO1-50 công suất 50W cấp IP54 | alt: Đèn LED nhà xưởng BUFO1-50 công suất 50W, cấp IP54 | tên file: den-led-nha-xuong-bufo1-50-ip54-khu-vuc-bui.jpg]
 
-Trong danh mục, 4 model BUFO1-50, BUFO2-50, BUFO3-50 và BUFO4-50 đạt IP54, 13 model còn lại là IP40. Dòng IP40 không hợp chỗ ẩm ướt hay nhiều bụi, vì bụi bám làm đèn nóng hơn và giảm tuổi thọ. Xưởng gỗ, dệt, xi măng, bột hoặc xưởng rửa bằng vòi áp lực cần IP65 trở lên, mức này không có trong danh mục 50W.
+Trong danh mục, 4 model BUFO1-50, BUFO2-50, BUFO3-50 và BUFO4-50 đạt IP54, 13 model còn lại là IP40. Dòng IP40 không hợp chỗ ẩm ướt hay nhiều bụi, vì bụi bám làm đèn nóng hơn và giảm tuổi thọ. Xưởng gỗ, dệt, xi măng, bột hoặc xưởng rửa bằng vòi áp lực **cần IP65 trở lên**, mức này không có trong danh mục 50W.
 
 Chọn đúng dòng xong, bạn cần biết đèn được bảo hành và giao đến xưởng thế nào.
 
 ## Bảo hành, đổi trả và giao hàng đèn nhà xưởng 50w
 
 - **Thời hạn bảo hành:** dòng HLB 24 tháng, Rạng Đông 24 tháng, Điện Quang 24 tháng. Philips bảo hành theo từng model, bạn liên hệ để biết hạn của BNX-50.
-- **Phạm vi:** linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành.
+- **Phạm vi (dòng BUFO, B-series, B8 DX):** linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành. Đèn Philips, Rạng Đông, Điện Quang bảo hành theo chính sách của từng hãng.
 - **Đổi mới:** sản phẩm lỗi trong 15 ngày đầu, còn nguyên tem nhãn thì được đổi mới. Hàng lỗi do nhà sản xuất đổi trả miễn phí.
 - **Sau 15 ngày:** sửa chữa hoặc thay linh kiện lỗi trong thời hạn bảo hành, xử lý khoảng 10-15 ngày. HLB chịu chi phí tháo lắp và vận chuyển khi bảo hành.
 - **Giao hàng:** toàn quốc, hàng đi trực tiếp từ kho Hà Nội. Đơn trên 5 triệu đồng và trong bán kính 10 km tính từ văn phòng Xuân Đỉnh được miễn phí giao hàng.
@@ -96,15 +98,15 @@ Biết đủ giá, cấu hình và chính sách, bạn có thể chốt lựa ch
 
 ## Chọn đèn LED nhà xưởng 50w nào cho xưởng của bạn
 
-Xưởng khô, sạch, trần 3-5 m nên chọn model IP40, góc 120 độ cho xưởng trần thấp và 90 độ khi treo gần 5 m. Xưởng bụi vừa hoặc có nước bắn nên chọn BUFO IP54. Ngân sách hạn chế thì Điện Quang LEDBU10-50 là mức giá thấp nhất trong danh mục, còn cần đèn của hãng thì chọn Philips BNX-50 hoặc Rạng Đông HB02L. Trần trên 6 m thì chuyển sang công suất lớn hơn.
+Xưởng khô, sạch, trần 3-5 m nên chọn model IP40, góc 120 độ cho xưởng trần thấp và 90 độ khi treo gần 5 m. Xưởng bụi vừa hoặc có nước bắn nên chọn BUFO IP54. Ngân sách hạn chế thì Điện Quang LEDBU10-50 là mức giá thấp nhất trong danh mục, còn muốn mua theo thương hiệu Philips hoặc Rạng Đông thì chọn BNX-50 hoặc HB02L. Trần trên 6 m thì chuyển sang công suất lớn hơn.
 
-Bạn gửi cho HLB diện tích xưởng, chiều cao trần, môi trường (khô, bụi, ẩm) và số lượng. HLB gửi lại đề xuất model, báo giá theo số lượng và bố trí đèn tính bằng DIALux miễn phí. Liên hệ hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc qua trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Dự án và đại lý được tư vấn chính sách chiết khấu theo số lượng.
+Bạn gửi cho HLB kích thước xưởng (dài x rộng), chiều cao trần, môi trường (khô, bụi, ẩm), số lượng và mức độ rọi mong muốn nếu có. HLB gửi lại đề xuất model, báo giá theo số lượng và bố trí đèn tính bằng DIALux miễn phí. Liên hệ hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc qua trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Dự án và đại lý được tư vấn chính sách chiết khấu theo số lượng.
 
 ## Câu hỏi thường gặp
 
 ### Đèn nhà xưởng 50w tiêu thụ bao nhiêu điện mỗi tháng?
 
-Một bộ đèn 50W bật 12 giờ mỗi ngày, 30 ngày dùng khoảng 18 kWh mỗi tháng (0,05 kW x 12 giờ x 30 ngày), chưa tính phần hao nhỏ của driver. Xưởng lắp 10 bộ thì khoảng 180 kWh. Xưởng chạy 2-3 ca có số giờ bật lớn hơn nên nhân theo số giờ thực tế, rồi nhân với đơn giá điện trong hợp đồng của xưởng bạn để ra tiền điện.
+Một bộ đèn 50W bật 12 giờ mỗi ngày, 30 ngày dùng khoảng 18 kWh mỗi tháng (0,05 kW x 12 giờ x 30 ngày, ước tính theo công suất ghi trên đèn). Xưởng lắp 10 bộ thì khoảng 180 kWh. Xưởng chạy 2-3 ca thì nhân theo số giờ bật thực tế. Sau đó nhân với đơn giá điện trong hợp đồng của xưởng để ra tiền điện.
 
 ### Có đặt màu ánh sáng hoặc cấu hình theo dự án không?
 

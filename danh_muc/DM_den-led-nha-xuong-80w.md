@@ -53,7 +53,9 @@ Các mốc trên là kinh nghiệm phổ biến, không phải tiêu chuẩn. V�
 | B4-80 | 80 chip SMD | Ø420 x H460 mm, 1,8 kg | 1.205.400 |
 | B5-80 | Chip SMD | -, 2,8 kg | 1.068.121 |
 
-Cả 6 model cùng 80W, 10.400 lm, IP40; khác nhau ở kiểu chip, chiều cao thân đèn và cân nặng. Trần thấp nên ưu tiên thân thấp như B11-80, B4-80. Chọn COB (B1-80, B11-80) khi cần chùm sáng tập trung, ví dụ lối đi giữa hai dãy kệ. Chọn SMD (B2-80, B3-80, B4-80, B5-80) khi cần ánh sáng phân tán đều trên mặt sàn rộng. Hai nhóm chip cùng 10.400 lm, chênh nhau ở cách tỏa sáng và giá, phần sau nêu khoảng giá cụ thể.
+Cả 6 model cùng 80W, 10.400 lm, IP40; khác nhau ở kiểu chip, chiều cao thân đèn và cân nặng. Trần thấp nên ưu tiên thân thấp như B11-80, B4-80.
+
+Chọn COB (B1-80, B11-80) khi cần chùm sáng tập trung, ví dụ lối đi giữa hai dãy kệ. Chọn SMD (B2-80, B3-80, B4-80, B5-80) khi cần ánh sáng phân tán đều trên mặt sàn rộng. Hai nhóm chip cùng 10.400 lm, chênh nhau ở cách tỏa sáng và giá, phần sau nêu khoảng giá cụ thể.
 
 ## Giá đèn LED nhà xưởng 80w và cách nhận báo giá theo số lượng
 
@@ -93,11 +95,15 @@ IP40 không hợp với chỗ có nước bắn khi vệ sinh, hơi nước, đ�
 
 Cả 6 model được bảo hành 24 tháng cho driver và chip LED, cần giấy tờ bảo hành. Sản phẩm lỗi trong 15 ngày đầu, còn nguyên tem nhãn, được đổi mới, kể cả đã lắp. Sau 15 ngày, trong thời hạn bảo hành, HLB sửa chữa hoặc thay linh kiện lỗi. HLB chịu chi phí tháo lắp và vận chuyển khi bảo hành, thời gian xử lý khoảng 10-15 ngày. Hotline kỹ thuật và bảo hành: 02437 918 122.
 
-Nếu sản phẩm không lỗi mà bạn muốn đổi công suất, model hay linh kiện trong 15 ngày, hàng phải còn mới 100%, chưa qua sử dụng. Trường hợp này khách hàng chịu phí 10% giá trị hàng hóa. Hàng lỗi do nhà sản xuất đổi trả miễn phí. HLB giao toàn quốc từ kho Hà Nội, thời gian tùy khu vực. Đơn trên 5 triệu đồng trong bán kính 10 km tính từ văn phòng Xuân Đỉnh được miễn phí giao hàng.
+Nếu sản phẩm không lỗi mà bạn muốn đổi công suất, model hay linh kiện trong 15 ngày, hàng phải còn mới nguyên, chưa qua sử dụng. Trường hợp này khách hàng chịu phí 10% giá trị hàng hóa. Hàng lỗi do nhà sản xuất đổi trả miễn phí.
+
+HLB giao toàn quốc từ kho Hà Nội, thời gian tùy khu vực. Đơn trên 5 triệu đồng trong bán kính 10 km tính từ văn phòng Xuân Đỉnh được miễn phí giao hàng.
 
 ## Chọn đèn LED nhà xưởng 80w nào cho xưởng của bạn
 
-Nhìn chung, đèn LED nhà xưởng 80w hợp xưởng khô, kho nhỏ đến vừa, trần 4-8 m. Xưởng trần 4-6 m cần phủ đều nên chọn chóa 120 độ, SMD như B3-80 hay B4-80. Trần 6-8 m hoặc lối đi hẹp nên chọn chóa 90 độ, model nào trong danh mục cũng có chóa này; cần chùm sáng gọn hơn thì xét B11-80, chip COB đặt trong thấu kính lồi. Cần giá thấp nhất thì B5-80. Xưởng ẩm, nhiều bụi hoặc trần trên 8 m nên hỏi dòng khác trước khi đặt.
+Nhìn chung, đèn LED nhà xưởng 80w hợp xưởng khô, kho nhỏ đến vừa, trần 4-8 m. Xưởng trần 4-6 m cần phủ đều nên chọn chóa 120 độ, SMD như B3-80 hay B4-80. Trần 6-8 m hoặc lối đi hẹp nên chọn chóa 90 độ, model nào cũng có. Cần chùm sáng gọn hơn thì xét B11-80, chip COB đặt trong thấu kính lồi.
+
+Cần giá thấp nhất thì B5-80. Xưởng ẩm, nhiều bụi hoặc trần trên 8 m nên hỏi dòng khác trước khi đặt.
 
 Gửi kích thước xưởng, chiều cao trần, độ rọi mong muốn, môi trường và số lượng qua hotline hoặc Zalo 0967569588, email denlednhaxuongcaocap@gmail.com, hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). HLB phản hồi bằng báo giá theo số lượng kèm bố trí đèn tính bằng DIALux, miễn phí. Dự án và đại lý có chính sách riêng.
 

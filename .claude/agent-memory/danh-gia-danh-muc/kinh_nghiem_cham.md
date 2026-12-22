@@ -18,6 +18,7 @@ metadata:
 - Hay sót: "rửa vòi áp lực cần IP65" (IP65 chỉ tia nước, tia mạnh cần IP66); giá trong câu phải viết triệu đồng 1 số lẻ.
 - Trang sản phẩm B-series: phần mô tả ghi "hệ số công suất nguồn 0.98" nhưng bảng thông số và CSV ghi ">0,95"; bắt khi bài ghi 0,98 (DM 80w, 22/12/2026).
 - Trang sản phẩm có mục "Lưu ý" (vd B1-80 khuyên chóa nông 120 độ): so với gợi ý chọn model của bài. Kích thước, cân nặng nằm ở dòng 181-184 khi tách text trang.
+- Vòng 2 hay sót: agent sửa thân bài nhưng quên câu tương ứng ở H2 kết (mốc trần, lý do chọn hãng); luôn đọc lại kết dù `khac` không báo đổi.
 - Python -I bỏ qua PYTHONIOENCODING; in tiếng Việt dùng `python -X utf8`.
 - Kiểm HTML thật khi nghi lỗi định dạng: python -c "import sys;sys.path.insert(0,'tools');import danh_muc;print(danh_muc.noi_dung('<file>')[2][:400])".
 - Bảng chọn theo trần: kiểm thêm mỗi dòng có model IP65 không (xưởng bụi ở tầm trần "đúng tầm" hay bị bỏ trống).
