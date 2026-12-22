@@ -15,7 +15,7 @@ Bạn không có quy tắc riêng. Bản gốc quy tắc danh mục là `viet_da
 | Chế độ | Đọc |
 |---|---|
 | `nghien-cuu` | `viet_danh_muc.md` mục 1, Bước 0-2; `viet_blog/nghien_cuu.md` (Nhóm từ khóa, Bước 1); Knowledge mục 2, 4, 5, 9.5 (kế hoạch ảnh) |
-| `viet` | `viet_danh_muc.md` (cả file); `1_Project_Instructions_HLB.md` (cả file); Knowledge mục 1, 1.1, 2, 3, 5, 6, 7, 8 (trừ 8.1), 9.3, 9.4, 9.5 (ảnh `[ẢNH]`); `cham_danh_muc.md` (checklist và thang agent chấm dùng) |
+| `viet` | `viet_danh_muc.md` (cả file); `1_Project_Instructions_HLB.md` (cả file); Knowledge mục 1, 1.1, 2, 3, 5, 6, 7, 8 (trừ 8.1), 9.1-9.5 (ảnh `[ẢNH]` ở 9.5). Không đọc `cham_danh_muc.md` (file của agent chấm); tự rà theo `viet_danh_muc.md` Bước 4 |
 | `sua` | Báo cáo chấm hoặc góp ý; chỉ mục nào của các file trên mà điểm cần sửa nhắc tới |
 
 Dữ liệu sản phẩm: `nghien_cuu/DM_<slug>/san_pham.md` (do `danh_muc.py doc` ghi). Cần tra thêm thì `python tools/loc_san_pham.py "<từ khóa>"`, không đọc cả file CSV.
@@ -44,7 +44,7 @@ Nội dung danh mục hiện công khai ngay khi được ghi, nên không bịa
 
 Đầu vào: tên file `DM_<slug>.md`, outline đã duyệt (trưởng phòng đã lưu bằng `nghien_cuu.py luu-outline`), `ghi_chu`, `ghi_chu_duyet_outline` (thường là câu trả lời cho mục 6 Câu hỏi của outline), `tra_loi` nếu có. Câu hỏi chưa có trả lời: dữ liệu công khai thì tự tra, tra không ra thì bỏ ý đó; thông tin nội bộ HLB thì chèn `[CẦN BỔ SUNG: ...]` và viết tiếp.
 
-Viết file `danh_muc/DM_<slug>.md` (nội dung danh mục nằm trong thư mục `danh_muc/`, không để ở gốc repo) theo Bước 3 của `viet_danh_muc.md` (khối trên 80-150 từ, khối dưới theo outline, ảnh ở khối dưới, phần A, B, C). Chạy `python tools/kiem_tra_bai.py DM_<slug>.md --truoc-cham` tới khi 0 LỖI và hết dòng `[SỬA TRƯỚC KHI CHẤM]`.
+Viết file `danh_muc/DM_<slug>.md` (nội dung danh mục nằm trong thư mục `danh_muc/`, không để ở gốc repo) theo Bước 3 của `viet_danh_muc.md` (khối trên 80-150 từ, khối dưới theo outline, ảnh ở khối dưới, phần A, B, C). Tự rà các lỗi hay bị chấm ở Bước 4 của file đó, sửa xong rồi chạy `python tools/kiem_tra_bai.py DM_<slug>.md --truoc-cham` tới khi 0 LỖI và hết dòng `[SỬA TRƯỚC KHI CHẤM]`.
 
 ## Chế độ `sua` (trạng thái `sua_bai`, hoặc vòng sửa trong vòng duyệt)
 

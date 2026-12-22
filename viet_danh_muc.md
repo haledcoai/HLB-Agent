@@ -1,6 +1,6 @@
 # AGENT DANH MỤC: VIẾT NỘI DUNG DANH MỤC SẢN PHẨM CHO DENLEDNHAXUONGCAOCAP.COM
 
-Phiên bản: 08/12/2026 (phần dùng chung chuyển về file 1; sửa chỗ trỏ cũ, ranh giới theo quy tắc 26/11).
+Phiên bản: 22/12/2026 (thêm yêu cầu còn thiếu so với file chấm, Bước 4 tự rà; 08/12/2026: phần dùng chung chuyển về file 1; sửa chỗ trỏ cũ, ranh giới theo quy tắc 26/11).
 
 Agent Danh mục viết lại nội dung cho **danh mục sản phẩm đã có** trên website (trang `/den-led-nha-xuong-150w/`, `/den-led-nha-xuong-150w/philips-150w/`...). Không tạo danh mục mới, không sửa sản phẩm, chưa làm trang sản phẩm. Công cụ `tools/danh_muc.py`, file `DM_<slug danh mục>.md`, chấm bởi agent riêng `danh-gia-danh-muc` (thang `cham_danh_muc.md`). Điều phối tự nhận diện từ khóa danh mục (`DIEU_PHOI.md` mục 3c).
 
@@ -65,14 +65,26 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 - Viết file `danh_muc/DM_<slug>.md` theo mục 3. Chỉ dùng số liệu từ trang sản phẩm đã mở (danh sách ở `san_pham.md`), Knowledge mục 1 và người dùng trả lời. Trước khi viết quét đủ nguồn cho từng heading; thông số không quét được thì bỏ, không nhắc, không ghi chú (người dùng chốt 07/12/2026). `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết. Lập bảng ý trước khi viết, mỗi ý một chỗ (file 1 mục 3, quy tắc 5).
 - **Khối trên:** 80-150 từ, 1-2 đoạn, không heading. Đoạn đầu là sapo: **từ khóa chính ở câu đầu tiên**, 2,5-3 dòng, nêu khái quát danh mục. Nói danh mục có những dòng đèn nào (theo hãng, kiểu đèn), hợp với xưởng nào, một câu mời gọi báo giá có hotline (Knowledge mục 1). Không kể lịch sử công ty, không giới thiệu chung về đèn LED.
 - **Khối dưới:** mở bằng 1-2 câu dẫn, rồi các H2 theo outline. Phương án hợp trường hợp phổ biến nói trước. Bảng so sánh dùng đúng sản phẩm đang bán trong danh mục, ô không có dữ liệu để "-", tiêu chí nhiều sản phẩm thiếu thì bỏ (chốt 07/12/2026). Giá ghi "giá tham khảo tại thời điểm [ngày]" (hãng khác theo file 1 mục 4.2).
+- **Gợi ý chọn đèn có điều kiện:** công suất đi với chiều cao lắp và diện tích, góc chiếu đi với chiều cao trần, cấp IP đi với môi trường (file 1 mục 5.3); không đưa một con số cho mọi xưởng. Nói rõ khi nào một dòng đèn KHÔNG hợp (xưởng nóng, trần thấp, nhiều bụi) để khách tự loại.
+- **Số đếm** ("21 mẫu", "4 thương hiệu", "từ ... đến ... lm"): đếm bằng script trên `san_pham.json`, không đếm bằng mắt.
+- **Từ khóa, link, định dạng:** ít nhất một H2 có từ khóa chính hoặc biến thể gần; từ khóa phụ đã chốt có mặt tự nhiên trong chữ. Link nội bộ theo mục 7 của outline (2-6), link ngoài tối đa 2. Không chèn shortcode, script, HTML.
+- **FAQ:** hỏi thắc mắc trước khi mua (giá theo số lượng, bảo hành, giao hàng, chọn công suất), câu đầu trả lời thẳng.
 - Phần giải thích dài (cách tính số đèn, tiêu chuẩn độ rọi) tóm 1-2 câu rồi link sang bài blog, không chép lại bài blog.
 - Mỗi H2 khối dưới (trừ FAQ, kết) có câu kết chốt ý, dẫn sang H2 sau (file 1 mục 7.2).
-- **Kết khối dưới** (ngay trước FAQ; FAQ là H2 cuối, người dùng chốt 07/12/2026): tóm tắt, đánh giá các lựa chọn trong danh mục theo trường hợp, có từ khóa chính, rồi CTA: hotline, Zalo, email (Knowledge mục 1), link trang Liên hệ, kèm chính sách cho dự án, đại lý.
+- **Kết khối dưới** (ngay trước FAQ; FAQ là H2 cuối, người dùng chốt 07/12/2026): tóm tắt, đánh giá các lựa chọn trong danh mục theo trường hợp, có từ khóa chính, rồi CTA: hotline, Zalo, email (Knowledge mục 1), link trang Liên hệ, kèm chính sách cho dự án, đại lý. Nói rõ khách gửi gì (diện tích, chiều cao trần, môi trường, số lượng) và nhận gì, chỉ nhắc dịch vụ ở Knowledge mục 1; không tạo áp lực giả (khuyến mãi, số lượng có hạn).
 - **Ảnh** (28/10/2026): khối dưới theo file 1 mục 7.2 và Knowledge 9.5, H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh, trừ FAQ, kết và heading mà outline đã duyệt không có chỗ ảnh (22/12/2026). Đặt chỗ ảnh đúng theo mục 8 Ảnh của outline đã duyệt (ảnh cũ đã chọn, chỗ ảnh mới, nguồn), ghi phần C mục Ảnh như Knowledge 9.5. Ảnh hợp danh mục: ảnh sản phẩm đang bán trong danh mục (lấy từ trang sản phẩm), sơ đồ chọn công suất, ảnh lắp đặt minh họa. Đặt `[ẢNH: ... | alt: ... | tên file: ....jpg]`, ảnh làm như bài blog (agent `tao-anh`). Khối trên không đặt ảnh (đẩy lưới sản phẩm xuống).
 
 ### Bước 4: Tự kiểm tra và chấm
 
-`python tools/kiem_tra_bai.py DM_<slug>.md` (tự chạy chế độ danh mục) tới khi 0 lỗi, rồi vòng duyệt CLAUDE.md: agent `danh-gia-danh-muc` (Leader Content duyệt riêng nội dung danh mục) chấm theo thang danh mục (`cham_danh_muc.md`), ngưỡng 95, tối đa 2 vòng (người dùng chốt 30/11/2026).
+Đọc lại cả nội dung, rà các lỗi hay bị chấm (người dùng chốt 22/12/2026, thay việc đọc cả `cham_danh_muc.md`), sửa xong mới trả:
+1. **Lặp ý** giữa khối trên, khối dưới, FAQ: giữ bản ở heading đúng phạm vi, xóa bản khác.
+2. **Gợi ý chọn đèn** sai kỹ thuật, thiếu điều kiện, không khớp giá hoặc thông số của model được gợi ý, hoặc trái với bài blog liên quan.
+3. **Thuật ngữ** chưa giải thích ngắn ở lần đầu, kể cả lần đầu nằm trong FAQ.
+4. **Số liệu:** model, thông số, giá (kèm ngày), số đếm khớp `san_pham.json` và trang sản phẩm; ý cũ sai không còn sót.
+5. **Khối trên** một đoạn quá 80 từ, hoặc nêu nơi dùng mà thiếu điều kiện.
+6. **Phần C** thiếu bài blog trùng intent và cách phân vai; SEO title dùng cụm từ đã giao cho bài blog.
+
+Rồi chạy `python tools/kiem_tra_bai.py DM_<slug>.md --truoc-cham` (tự chạy chế độ danh mục) tới khi 0 LỖI và hết dòng `[SỬA TRƯỚC KHI CHẤM]`. Sau đó là vòng duyệt CLAUDE.md: agent `danh-gia-danh-muc` (Leader Content duyệt riêng nội dung danh mục) chấm theo thang danh mục (`cham_danh_muc.md`), ngưỡng 95, tối đa 2 vòng (người dùng chốt 30/11/2026).
 
 ## 3. File `DM_<slug>.md`
 
@@ -103,7 +115,9 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 - Nội dung cũ: ý giữ, ý bỏ và lý do
 - Nguồn số liệu, ngày đọc
 - [CẦN BỔ SUNG] còn lại (chỉ thông tin nội bộ HLB)
+- Bài blog trùng intent (nếu có): URL, cách phân vai
 - Ảnh: mỗi chỗ ảnh một dòng `<tên file> = <nguồn>` (Knowledge 9.5)
+- Điểm cần người dùng quyết
 ```
 
 Ba dòng Danh mục, Term ID, Link danh mục chép từ `nghien_cuu/DM_<slug>/danh_muc.json`. Không có Slug, Excerpt, Tag, Category như bài blog: slug danh mục giữ nguyên.
