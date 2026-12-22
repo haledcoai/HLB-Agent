@@ -502,10 +502,12 @@ def test_chua_co_phieu_khong_dang_nhap():
         bai = os.path.join(d, "Bai_chua-cham-bao-gio.md")
         _ghi(bai, "# A. SEO\n\n# B. Bài\n\n# Tiêu đề\n\nNội dung.\n\n# C. Ghi chú\n")
         try:
-            ma, _ = _chay(wp_draft.main, ["x", bai, "--post"])
+            with contextlib.redirect_stderr(io.StringIO()):
+                ma, _ = _chay(wp_draft.main, ["x", bai, "--new", "--post"])
         finally:
             wp_draft.call, wp_draft.gui, wp_draft.credentials = goc
-    assert ma not in (0, None), ma
+    # Phai dung vi thieu phieu, khong phai vi sai tham so (argparse thoat ma 2)
+    assert "Lam theo vong duyet" in str(ma), ma
 
 
 def test_khong_ghi_len_danh_muc():
