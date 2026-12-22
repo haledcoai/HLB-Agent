@@ -67,8 +67,8 @@ Các thông tin dưới đây được chọn vì ít thay đổi và lặp lạ
 | 4.2.1 | Bảng 4.1 có đúng không? Sửa dòng nào sai | 12/12/2026: chốt mức chuẩn chung ở 4.1, B6, B7 giữ PF 0,8 |
 | 4.2.2 | Website không có model HLB nào từ IP65 trở lên. Đúng là HLB chưa có dòng IP65/IP66 cho xưởng bụi, ẩm? Có nhận làm IP65 theo đơn không? | |
 | 4.2.3 | Nhiệt độ môi trường làm việc cho phép (ví dụ -20 đến 50 độ C) của từng dòng | |
-| 4.2.4 | Chip LED: dòng nào cho khách chọn hãng chip? Danh sách hãng (trang BUFO4-50 ghi Philips, Samsung, Cree, Bridgelux, Osram, Nichia, Epistar) | |
-| 4.2.5 | Driver: dòng nào cho chọn hãng driver? Hãng mặc định là gì (trang BUFO4-50 ghi Meanwell, Done)? | |
+| 4.2.4 | Chip LED: dòng nào cho khách chọn hãng chip? Danh sách hãng (trang BUFO4-50 ghi Philips, Samsung, Cree, Bridgelux, Osram, Nichia, Epistar) | Đã trả lời 22/12/2026, xem Knowledge mục 1 |
+| 4.2.5 | Driver: dòng nào cho chọn hãng driver? Hãng mặc định là gì (trang BUFO4-50 ghi Meanwell, Done)? | Đã trả lời 22/12/2026 (danh sách hãng), xem Knowledge mục 1; hãng mặc định chưa có |
 | 4.2.6 | Mỗi dòng (B1 đến B11, BUFO1 đến BUFO4, DX) khác nhau ở đâu: kiểu dáng, chip SMD hay COB, phân khúc giá, hợp với loại xưởng nào | |
 | 4.2.7 | Có đèn nhà xưởng dạng dài (linear) không? | |
 | 4.2.8 | Có tời nâng hạ, chóa phản quang, phụ kiện treo không? | |

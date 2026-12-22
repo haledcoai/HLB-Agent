@@ -29,7 +29,11 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
   - Hàng mẫu miễn phí cho dự án: tối đa 2 sản phẩm, khách hoàn lại hàng mẫu.
   - Đặt hàng theo yêu cầu (công suất, nhiệt độ màu, góc chiếu, IP, logo), số lượng tối thiểu 100 sản phẩm.
   - Không viết "kiểm định chất lượng tại nhà máy" cho HLB: HLB chủ yếu phân phối trung gian, chất lượng được kiểm tra tại nhà máy của hãng sản xuất (HALEDCO, Rạng Đông...).
-- Dòng BUFO, B-series: khách có thể chọn hãng chip LED và hãng driver theo dự án. Chỉ áp dụng cho model có ghi trên trang sản phẩm của model đó.
+- **Chọn hãng chip, hãng nguồn (người dùng xác nhận 22/12/2026):** mọi model dòng BUFO, B-series, B8 DX đều cho khách chọn theo dự án, không cần trang sản phẩm của model đó có ghi.
+  - Chip LED: Cree, Bridgelux, Osram, Philips, Samsung.
+  - Nguồn (driver): Inventronics, Philips, Meanwell, Done.
+  - Hãng ngoài danh sách (ví dụ chip Nichia, Epistar): chỉ nêu cho model có ghi hãng đó trên trang sản phẩm. Không áp cho đèn mang tên hãng khác (đèn Philips, Rạng Đông, Điện Quang).
+  - Đây là tùy chọn khi đặt, không viết thành "model này dùng chip Cree" khi trang sản phẩm không ghi.
 
 **Chỉ dùng khi người dùng cung cấp hoặc đã kiểm tra lại trên website:**
 - Số dự án, tên công trình, tên khách hàng. Trang Dự án hiện có rất ít bài, không tự suy ra quy mô.
@@ -290,7 +294,7 @@ Tiền điện = công suất (kW) x số giờ dùng mỗi ngày x số ngày x
 Quy tắc so sánh thương hiệu (nguồn, cùng điều kiện, công bằng, "Chọn A khi ..., chọn B khi ...", tối đa 5 cột): `1_Project_Instructions_HLB.md` mục 5. Riêng theo loại bài:
 
 - **Toplist:** mỗi mục cùng cấu trúc (thông số chính, giá tham khảo, hợp loại nhà xưởng nào, lưu ý khi chọn). Không chấm điểm, không xếp hạng kiểu "tốt nhất", "đứng đầu"; số thứ tự chỉ để đánh mục. Vị trí các dòng BUFO, B-series trong danh sách: hỏi người dùng ở Bước 2. Cuối bài hướng dẫn chọn theo nhu cầu.
-- **Báo giá:** giá lấy từ trang sản phẩm, ghi ngày kiểm tra ngay trong bài ("giá tham khảo tháng 12/2026"); nói rõ giá đổi theo số lượng, thời điểm và cấu hình (hãng chip, driver với model có tùy chọn này); bảng giá nhóm theo công suất hoặc thương hiệu.
+- **Báo giá:** giá lấy từ trang sản phẩm, ghi ngày kiểm tra ngay trong bài ("giá tham khảo tháng 12/2026"); nói rõ giá đổi theo số lượng, thời điểm và cấu hình (hãng chip, driver với dòng BUFO, B-series, B8 DX, mục 1); bảng giá nhóm theo công suất hoặc thương hiệu.
 - **So sánh công nghệ** (LED và đèn cao áp, COB và SMD, UFO và highbay chuông): nêu công bằng ưu, nhược của từng phương án, kể cả phương án website không bán.
 
 ### 8.6 CTA
