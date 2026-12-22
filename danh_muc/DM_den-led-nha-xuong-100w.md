@@ -53,7 +53,7 @@ Bảng so sánh gom các dòng cùng công suất 100W theo giá tham khảo t�
 | B-series (10 model) | 1,3-4,0 triệu đồng | 13.000 lm | IP40 | 90 hoặc 120 độ |
 | BUFO (4 model) | 2,8-4,1 triệu đồng | 13.000 lm | IP54 | BUFO1, BUFO2, BUFO3: 60, 90, 120 độ; BUFO4: 90 độ |
 
-Xem đầy đủ từng hãng ở trang [đèn LED nhà xưởng HLB 100w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/), [Rạng Đông 100w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/rang-dong-100w/) và [Philips 100w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/philips-100w/). Chọn B-series khi xưởng khô, sạch và cần quang thông cao với giá thấp. Chọn BUFO khi có bụi vừa hoặc nước bắn. Chọn Philips hoặc Rạng Đông khi muốn thông số của hãng theo từng mã.
+Xem đầy đủ từng hãng ở trang [đèn LED nhà xưởng HLB 100w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/), [Rạng Đông 100w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/rang-dong-100w/) và [Philips 100w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/philips-100w/). Chọn B-series khi xưởng khô, sạch và cần quang thông cao với giá thấp. Nhóm BUFO có IP54 cho xưởng có bụi, phần IP bên dưới nói rõ hơn. Chọn Philips hoặc Rạng Đông khi muốn thông số của hãng theo từng mã.
 
 Giá chênh nhau nhiều như vậy là do đâu, và nhận báo giá theo số lượng thế nào, phần tiếp theo trả lời.
 
@@ -89,21 +89,21 @@ Nắm chính sách rồi, bước cuối là gom các lựa chọn lại theo t�
 
 ## Chọn đèn LED nhà xưởng 100w nào cho xưởng của bạn
 
-Tóm lại, **đèn LED nhà xưởng 100w hợp trần khoảng 5-8 m**. Xưởng khô, sạch thì B-series IP40 cân đối giữa quang thông và giá. Xưởng có bụi vừa hoặc nước bắn nên chọn BUFO IP54. Xưởng nhiều bụi, ẩm cao nên xem HB03L 290/100W IP65. Muốn thông số theo hãng thì chọn Philips BNX-100 hoặc đèn Rạng Đông. Trần từ 8 m trở lên nên cân nhắc công suất lớn hơn.
+Tóm lại, **đèn LED nhà xưởng 100w hợp trần khoảng 5-8 m**. Xưởng khô, sạch thì B-series IP40 cân đối giữa quang thông và giá. Xưởng bụi hoặc ẩm thì chọn mẫu IP54 hoặc IP65 như phần cấp IP ở trên. Muốn thông số theo hãng thì chọn Philips BNX-100 hoặc đèn Rạng Đông. Trần từ 8 m trở lên nên cân nhắc công suất lớn hơn.
 
 Gửi diện tích, chiều cao trần, môi trường và số lượng qua hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Kỹ sư HLB tư vấn model, tính bố trí đèn bằng DIALux miễn phí và gửi báo giá kèm chính sách cho dự án, đại lý.
 
 ## Câu hỏi thường gặp
 
-**Đèn 100w tiêu thụ bao nhiêu điện mỗi tháng?**
+### Đèn 100w tiêu thụ bao nhiêu điện mỗi tháng?
 
 Khoảng 26 kWh nếu bật 10 giờ mỗi ngày, 26 ngày mỗi tháng (100W x 10 giờ x 26 ngày = 26.000 Wh, tức 26 kWh, 1 kWh là 1 số điện). Xưởng chạy hai ca, 20 giờ mỗi ngày, thì khoảng 52 kWh. Nhân với đơn giá điện của xưởng để ra tiền điện mỗi bộ đèn; đây là ước tính từ công suất 100W, không tính hao hụt nhỏ của driver.
 
-**Có đặt màu ánh sáng hoặc cấu hình theo dự án được không?**
+### Có đặt màu ánh sáng hoặc cấu hình theo dự án được không?
 
 Có, với dòng BUFO và B-series. Dự án đặt theo yêu cầu về công suất, nhiệt độ màu, góc chiếu, cấp IP và logo, số lượng tối thiểu 100 sản phẩm. Khách cũng chọn được hãng chip LED (Cree, Bridgelux, Osram, Philips, Samsung, Nichia, Epistar) và hãng driver (Inventronics, Philips, Meanwell, Done). Đèn Philips và Rạng Đông theo cấu hình hãng đã ghi ở trang sản phẩm.
 
-**Có nhận hàng mẫu để thử trước khi mua số lượng lớn không?**
+### Có nhận hàng mẫu để thử trước khi mua số lượng lớn không?
 
 Có, với dự án. HLB cho mượn hàng mẫu miễn phí tối đa 2 sản phẩm, khách hoàn lại hàng mẫu sau khi thử. Bạn liên hệ hotline 0967569588 và cho biết loại xưởng, chiều cao trần, số lượng dự kiến để HLB chọn model mẫu phù hợp.
 
