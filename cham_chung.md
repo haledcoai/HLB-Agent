@@ -1,7 +1,7 @@
 # QUY TẮC CHẤM HLB (BẢN RÚT GỌN, DÙNG CHUNG CHO BLOG VÀ DANH MỤC)
 
 Phiên bản: 21/12/2026. Agent chấm blog `danh-gia-noi-dung-blog` đọc cả file, cùng `cham_blog.md`. Agent chấm danh mục `danh-gia-danh-muc` đọc mục 1-6, cùng `cham_danh_muc.md`; phần riêng của blog (đoạn trả lời nhanh, H1, slug, excerpt, tag, mục 7) không áp cho danh mục. Rút từ `1_Project_Instructions_HLB.md` (file 1, quy tắc chung), `viet_blog/nghien_cuu.md`, `viet.md` (phần riêng của blog) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
-Mã nguồn: 1_Project_Instructions_HLB.md ca97592553f3; viet_blog/nghien_cuu.md 8e5da01a573a; viet_blog/viet.md dcaf6fa0a9ef; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 33fc3233f92b
+Mã nguồn: 1_Project_Instructions_HLB.md ca97592553f3; viet_blog/nghien_cuu.md 8e5da01a573a; viet_blog/viet.md dcaf6fa0a9ef; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 29b93c0e8119
 
 Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "cham_chung.md làm từ bản quy tắc cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
@@ -27,7 +27,7 @@ Ai sửa file 1, `viet_blog/` hoặc Knowledge thì sửa luôn file này nếu 
 - HLB có nhận lắp đặt (08/12/2026, thay quy tắc 11/11/2026). Khảo sát công trình thực tế trên toàn quốc; khách gửi file thiết kế để được tư vấn, báo giá.
 - Giao hàng toàn quốc, không nêu số ngày. Miễn phí khi đơn trên 5 triệu đồng trong bán kính 10 km tính từ văn phòng Xuân Đỉnh.
 - Chiết khấu: chỉ nói "có chính sách chiết khấu cho dự án, đại lý, đơn số lượng lớn", không nêu mức.
-- Dịch vụ đã công bố trên trang sản phẩm dòng BUFO, B-series: hàng mẫu miễn phí cho dự án (tối đa 2 sản phẩm, khách hoàn lại), đặt hàng theo yêu cầu (công suất, nhiệt độ màu, góc chiếu, IP, logo; tối thiểu 100 sản phẩm), giao toàn quốc, tính bố trí đèn bằng DIALux miễn phí, kết quả gửi kèm báo giá. Viết "HLB kiểm định chất lượng tại nhà máy" là lỗi bắt buộc: chất lượng kiểm tra tại nhà máy của hãng sản xuất (08/12/2026). Chọn hãng chip (Cree, Bridgelux, Osram, Philips, Samsung), hãng nguồn (Inventronics, Philips, Meanwell, Done) đúng cho mọi model BUFO, B-series, B8 DX, không bắt lỗi khi trang sản phẩm không ghi (người dùng xác nhận 22/12/2026); hãng ngoài danh sách chỉ với model có ghi trên trang; không áp cho đèn mang tên hãng khác.
+- Dịch vụ đã công bố trên trang sản phẩm dòng BUFO, B-series: hàng mẫu miễn phí cho dự án (tối đa 2 sản phẩm, khách hoàn lại), đặt hàng theo yêu cầu (công suất, nhiệt độ màu, góc chiếu, IP, logo; tối thiểu 100 sản phẩm), giao toàn quốc, tính bố trí đèn bằng DIALux miễn phí, kết quả gửi kèm báo giá. Viết "HLB kiểm định chất lượng tại nhà máy" là lỗi bắt buộc: chất lượng kiểm tra tại nhà máy của hãng sản xuất (08/12/2026). Chọn hãng chip (Cree, Bridgelux, Osram, Philips, Samsung, Nichia, Epistar), hãng nguồn (Inventronics, Philips, Meanwell, Done) đúng cho mọi model BUFO, B-series, B8 DX và mọi model thương hiệu HALEDCO, không bắt lỗi khi trang sản phẩm không ghi (người dùng xác nhận 22/12/2026); hãng ngoài danh sách chỉ với model có ghi trên trang; không áp cho đèn mang tên hãng khác.
 - Chỉ dùng khi người dùng cung cấp: số dự án, tên công trình, khách hàng, chứng nhận từng model, giá đại lý, năng lực sản xuất, thời gian giao cụ thể. Không dùng nhận xét khách hàng ở trang chủ.
 
 ## 3. Câu cấm chép từ website (Knowledge mục 5)
