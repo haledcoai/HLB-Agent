@@ -23,4 +23,4 @@ Giữ nguyên dòng `[ẢNH]` của ảnh người dùng đã loại bỏ (`tran
 
 ## Kết thúc
 
-Chạy `python tools/kiem_tra_bai.py Bai_<slug>.md` tới khi 0 LỖI (trừ LỖI lệch heading ở trên). Báo cáo liệt kê từng điểm đã sửa theo nhãn trong báo cáo chấm, để agent chấm vòng 2 đối chiếu nhanh.
+Chạy `python tools/kiem_tra_bai.py Bai_<slug>.md --truoc-cham` tới khi 0 LỖI (trừ LỖI lệch heading ở trên) và hết dòng `[SỬA TRƯỚC KHI CHẤM]`; sửa theo góp ý người dùng thì chỉ xử lý dòng này ở mục được góp ý, chỗ khác ghi vào báo cáo. Báo cáo liệt kê từng điểm đã sửa theo nhãn trong báo cáo chấm, để agent chấm vòng 2 đối chiếu nhanh.

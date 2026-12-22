@@ -4,6 +4,7 @@ Cach dung:
   python tools/kiem_tra_bai.py <file_bai.md>
   python tools/kiem_tra_bai.py <file_bai.md> --gon      # chi in LOI, CANH BAO va mot dong tom tat (agent danh gia dung)
   python tools/kiem_tra_bai.py <file_bai.md> --csv du_lieu_san_pham_HLB_26-10-2026.csv
+  python tools/kiem_tra_bai.py <file_bai.md> --truoc-cham   # nhu --gon, va thoat ma 1 khi con cho PHAI SUA TRUOC KHI CHAM
   python tools/kiem_tra_bai.py --tra 16.500             # tra CSV: model, quang thong, gia, cong suat; dem so dong khop
   python tools/kiem_tra_bai.py --cap-nhat-quy-tac       # ghi lai ma file goc vao cham_chung.md sau khi da cap nhat file nay
   python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc   # tuong tu cho cham_danh_muc.md
@@ -152,6 +153,9 @@ NUMBER_RULES = [
 ]
 
 
+TRUOC_CHAM = "[SỬA TRƯỚC KHI CHẤM] "
+
+
 class Report:
     def __init__(self):
         self.items = {"LỖI": [], "CẢNH BÁO": [], "THÔNG TIN": []}
@@ -164,6 +168,11 @@ class Report:
 
     def warn(self, line, msg):
         self.add("CẢNH BÁO", line, msg)
+
+    def truoc_cham(self, line, msg):
+        """Canh bao may do chac chan (cau, doan, tra loi nhanh, CTA, bang y): Agent viet phai sua truoc khi goi agent
+        cham (Opus), 22/12/2026. Van la canh bao: khong doi muc loi khi cham, khong chan dang nhap."""
+        self.warn(line, TRUOC_CHAM + msg)
 
     def info(self, line, msg):
         self.add("THÔNG TIN", line, msg)
@@ -389,6 +398,19 @@ def muc_h2(body):
     return out
 
 
+def cta_qua_dai(lines):
+    """Doan ket bai co hotline hoac link Lien he: dem tu cau moi goi dau tien toi het doan, tra [(dong, so cau)] khi > 2."""
+    out = []
+    for no, text in doan_van(lines):
+        if not re.search(r"0967\s?569\s?588|/lien-he/", text):
+            continue
+        ds = cau(text)
+        dau = next((i for i, c in enumerate(ds) if re.search(r"\bgửi\b|liên hệ|0967", c, re.I)), 0)
+        if len(ds) - dau > 2:
+            out.append((no, len(ds) - dau))
+    return out
+
+
 def doc_loai_bo(article):
     """Anh trang_thai loai_bo trong anh/<ten bai>/anh.json: {ten file: muc chua anh}."""
     p = os.path.join(ROOT, "anh", os.path.splitext(os.path.basename(article))[0], "anh.json")
@@ -422,12 +444,12 @@ def check_trinh_bay(rep, body, kw):
     for no, text in doan_van(body):
         n = len(norm(strip_markup(text)).split())
         if n > DOAN_TOI_DA:
-            rep.warn(no, "Đoạn văn %d từ (quá 4 dòng), ngắt thành đoạn 2,5-3 dòng: %s" % (n, short(text)))
+            rep.truoc_cham(no, "Đoạn văn %d từ (quá 4 dòng), ngắt thành đoạn 2,5-3 dòng: %s" % (n, short(text)))
         dai += [(no, c) for c in cau(text) if len(c.split()) >= CAU_DAI]
     for no, c in dai[:8]:
-        rep.warn(no, "Câu %d từ, nên 15-30 từ, ngắt câu: %s" % (len(c.split()), short(c)))
+        rep.truoc_cham(no, "Câu %d từ, nên 15-30 từ, ngắt câu: %s" % (len(c.split()), short(c)))
     if len(dai) > 8:
-        rep.warn(None, "Còn %d câu dài từ %d từ khác" % (len(dai) - 8, CAU_DAI))
+        rep.truoc_cham(None, "Còn %d câu dài từ %d từ khác" % (len(dai) - 8, CAU_DAI))
     # In dam y chinh
     if not any(re.search(r"\*\*[^*\[]+\*\*", l) for _, l in body):
         rep.warn(None, "Bài không có chỗ in đậm: in đậm ý chính, từ khóa cần nhấn khi liệt kê, nhấn mạnh")
@@ -471,6 +493,8 @@ def check_trinh_bay(rep, body, kw):
                 rep.warn(no, "Kết bài chưa có từ khóa chính \"%s\"" % kw)
             if not re.search(r"0967\s?569\s?588|/lien-he/", text):
                 rep.warn(no, "Kết bài chưa có lời kêu gọi hành động (hotline 0967569588 hoặc link trang Liên hệ)")
+            for no_cta, n in ([] if DM else cta_qua_dai(lines)):
+                rep.truoc_cham(no_cta, "Lời kêu gọi hành động %d câu, cần 1-2 câu (Knowledge 8.6)" % n)
 
 
 def check_links(rep, body):
@@ -934,7 +958,7 @@ def check_bang_y(rep, body, notes):
             if dong:
                 gap.append((ten, dong))
         if len(gap) > BANG_Y_TOI_DA:
-            rep.warn(no_y, "Ý \"%s\" (cụm %s) nằm ở %d H2: %s. Giữ ở \"%s\", chỗ khác xóa hoặc dẫn ngắn nửa câu"
+            rep.truoc_cham(no_y, "Ý \"%s\" (cụm %s) nằm ở %d H2: %s. Giữ ở \"%s\", chỗ khác xóa hoặc dẫn ngắn nửa câu"
                      % (short(y, 50), ", ".join("\"%s\"" % c for c in cum), len(gap),
                         "; ".join("%s (dòng %s)" % (short(t, 35), ", ".join(map(str, d))) for t, d in gap),
                         short(giu, 50)))
@@ -962,7 +986,7 @@ def check_quick_answer(rep, body):
     n = len(norm(strip_markup(" ".join(s for _, s in qa))).split())
     gop = " (gộp với mở bài)" if len(blocks) == 1 else ""
     if not 40 <= n <= 60:
-        rep.warn(qa[0][0], "Đoạn trả lời nhanh%s có %d từ, cần 40-60 (Knowledge 8.1)" % (gop, n))
+        rep.truoc_cham(qa[0][0], "Đoạn trả lời nhanh%s có %d từ, cần 40-60 (Knowledge 8.1)" % (gop, n))
     else:
         rep.info(qa[0][0], "Đoạn trả lời nhanh%s %d từ" % (gop, n))
 
@@ -1266,6 +1290,11 @@ def check_chep_bai(rep, article, body):
 
 # ---------- File quy tac cham rut gon ----------
 
+# Ban chep quy tac khong co dong "Ma nguon": nhac nguoi sua doi chieu bang tay
+BAN_CHEP = ("cham_blog.md", ".claude/agents/agent-blog.md", "UNVERIFIED và các mẫu trong tools/kiem_tra_bai.py")
+BAN_CHEP_DM = ("viet_danh_muc.md", ".claude/agents/agent-danh-muc.md")
+
+
 def ma_nguon(dm=False):
     out = []
     for name in (NGUON_QUY_TAC_DM if dm else NGUON_QUY_TAC):
@@ -1298,6 +1327,7 @@ def cap_nhat_quy_tac(dm=False):
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
     print("Đã ghi: " + line)
+    print("Nhớ đối chiếu cả các bản chép khác: " + ", ".join(BAN_CHEP_DM if dm else BAN_CHEP))
 
 
 def tim_csv(base):
@@ -1342,6 +1372,8 @@ def main():
     ap.add_argument("article", nargs="?")
     ap.add_argument("--csv", help="file CSV san pham (mac dinh: file du_lieu_san_pham_*.csv moi nhat)")
     ap.add_argument("--gon", action="store_true", help="chi in LOI, CANH BAO va dong tom tat")
+    ap.add_argument("--truoc-cham", action="store_true",
+                    help="in gon, thoat ma 1 khi con LOI hoac con cho phai sua truoc khi goi agent cham")
     ap.add_argument("--tra", help="tra CSV theo ma model hoac so")
     ap.add_argument("--cap-nhat-quy-tac", action="store_true")
     ap.add_argument("--danh-muc", action="store_true", help="voi --cap-nhat-quy-tac: cap nhat cham_danh_muc.md")
@@ -1356,6 +1388,7 @@ def main():
         return tra(args.tra, csv_path)
     if not args.article:
         ap.error("cần file bài")
+    args.gon = args.gon or args.truoc_cham
     args.article = duong_dan.tim_bai(args.article)
     global MANG
     MANG = not args.khong_mang
@@ -1424,7 +1457,10 @@ def main():
             print("- %s%s" % ("[dòng %d] " % line if line else "", msg))
     print("\nTổng: %d lỗi, %d cảnh báo. %s" % (
         n_err, n_warn, "Sửa hết LỖI trước khi đăng bản nháp." if n_err else "Không có lỗi cơ học."))
-    sys.exit(1 if n_err else 0)
+    n_truoc = sum(m.startswith(TRUOC_CHAM) for _, m in rep.items["CẢNH BÁO"])
+    if n_truoc:
+        print("Còn %d chỗ PHẢI SỬA TRƯỚC KHI CHẤM." % n_truoc)
+    sys.exit(1 if n_err or (args.truoc_cham and n_truoc) else 0)
 
 
 if __name__ == "__main__":

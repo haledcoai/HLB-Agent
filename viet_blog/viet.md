@@ -34,7 +34,7 @@ Phiên bản: 21/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trư
 
 ### 1.2 Bước 4: Tự kiểm tra trước khi trả bài
 
-Rà toàn bài theo `cham_blog.md` (đúng checklist agent chấm sẽ dùng, người dùng chốt 30/11/2026: Agent viết tự rà trước để bớt vòng chấm), sửa xong mới trả. Rà riêng lặp ý (lỗi hay gặp nhất): với mỗi ý chính, tìm xem còn giải thích ở heading nào khác, ở mục "Lỗi hay gặp" và ở FAQ không; còn thì xóa bản thừa, giữ bản ở heading đúng phạm vi. Khi sửa bài cũng vậy: thêm câu mới thì xóa câu cũ cùng ý. Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md` tới khi 0 LỖI. Cảnh báo bảng ý ("Ý ... nằm ở N H2") phải xử lý hết như lỗi: xóa bản thừa hoặc rút thành nửa câu dẫn không chứa cụm nhận diện (chốt 08/12/2026). Không in checklist ra, chỉ báo ở phần C những điểm còn cần người dùng xử lý.
+Rà toàn bài theo `cham_blog.md` (đúng checklist agent chấm sẽ dùng, người dùng chốt 30/11/2026: Agent viết tự rà trước để bớt vòng chấm), sửa xong mới trả. Rà riêng lặp ý (lỗi hay gặp nhất): với mỗi ý chính, tìm xem còn giải thích ở heading nào khác, ở mục "Lỗi hay gặp" và ở FAQ không; còn thì xóa bản thừa, giữ bản ở heading đúng phạm vi. Khi sửa bài cũng vậy: thêm câu mới thì xóa câu cũ cùng ý. Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md --truoc-cham` tới khi 0 LỖI và hết dòng `[SỬA TRƯỚC KHI CHẤM]` (câu từ 35 từ, đoạn quá 80 từ, đoạn trả lời nhanh ngoài 40-60 từ, CTA quá 2 câu, ý lặp theo bảng ý; 22/12/2026). Cảnh báo bảng ý ("Ý ... nằm ở N H2") phải xử lý hết như lỗi: xóa bản thừa hoặc rút thành nửa câu dẫn không chứa cụm nhận diện (chốt 08/12/2026). Không in checklist ra, chỉ báo ở phần C những điểm còn cần người dùng xử lý.
 
 ## 2. Phần riêng của bài blog
 

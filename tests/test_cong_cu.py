@@ -7,6 +7,7 @@ import contextlib
 import io
 import json
 import os
+import runpy
 import subprocess
 import sys
 import tempfile
@@ -15,11 +16,15 @@ import urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
+sys.path.insert(0, os.path.join(ROOT, "dieu_phoi"))
 sys.stdout.reconfigure(encoding="utf-8")
 
 import kiem_tra_bai as k  # noqa: E402
 import bang  # noqa: E402
 import chay_ngam  # noqa: E402
+import danh_muc  # noqa: E402
+import doi_chieu_bang  # noqa: E402
+import duong_dan  # noqa: E402
 import lam_moi_csv  # noqa: E402
 import phieu_duyet as p  # noqa: E402
 import tien_ich  # noqa: E402
@@ -438,6 +443,121 @@ def test_csv_rong_giu_file_cu():
             assert "giữ nguyên" in str(e) and os.listdir(d) == [os.path.basename(cu)]
         finally:
             lam_moi_csv.lay_san_pham, lam_moi_csv.ROOT, sys.argv = goc
+
+
+def _chay(ham, argv):
+    """Goi ham main cua script voi argv, tra (ma thoat hoac loi nhan sys.exit, chu in ra)."""
+    goc, out, ma = sys.argv, io.StringIO(), 0
+    out.reconfigure = lambda **_: None
+    sys.argv = argv
+    try:
+        with contextlib.redirect_stdout(out):
+            ham()
+    except SystemExit as e:
+        ma = e.code
+    finally:
+        sys.argv = goc
+    return ma, out.getvalue()
+
+
+def _ghi(path, chu):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(chu)
+
+
+def _cam_mang(*_a, **_k):
+    raise AssertionError("khong duoc goi website")
+
+
+def test_cta_qua_dai():
+    gui = "Gửi diện tích và chiều cao lắp cho HLB."
+    assert k.cta_qua_dai([(5, gui + " Chúng tôi tính số đèn. Liên hệ hotline 0967569588 để được tư vấn.")]) == [(5, 3)]
+    # Cau khuyen dung truoc loi keu goi trong cung doan khong tinh
+    assert not k.cta_qua_dai([(5, "Tên chip chưa đủ để chọn đèn. " + gui + " HLB báo giá qua Zalo 0967569588.")])
+    assert not k.cta_qua_dai([(5, "Đoạn một. Đoạn hai. Đoạn ba. Không có số điện thoại.")])
+
+
+def test_truoc_cham_thoat_ma_1():
+    """--truoc-cham chan khi con cau qua dai; khong co co nay thi van la canh bao, ma thoat 0."""
+    goc = k.ghi_da_kiem, k.Report.error, k.MANG
+    k.ghi_da_kiem = k.Report.error = lambda *_: None  # chi xet nhom sua truoc khi cham
+    with tempfile.TemporaryDirectory() as d:
+        bai = os.path.join(d, "Bai_thu.md")
+        _ghi(bai, "# A. SEO\n\n# B. Bài\n\n## Mục\n\n" + "chữ " * 40 + "hết.\n\n# C. Ghi chú\n")
+        try:
+            ma, chu = _chay(k.main, ["x", bai, "--khong-mang", "--truoc-cham"])
+            ma_thuong, _ = _chay(k.main, ["x", bai, "--khong-mang", "--gon"])
+        finally:
+            k.ghi_da_kiem, k.Report.error, k.MANG = goc
+    assert ma == 1 and "[SỬA TRƯỚC KHI CHẤM] Câu 41 từ" in chu and ma_thuong == 0, (ma, ma_thuong, chu)
+
+
+def test_chua_co_phieu_khong_dang_nhap():
+    """Bai chua cham thi wp_draft dung truoc khi goi WordPress (website gia lap)."""
+    goc = wp_draft.call, wp_draft.gui, wp_draft.credentials
+    wp_draft.call = wp_draft.gui = _cam_mang
+    wp_draft.credentials = lambda: "x"
+    with tempfile.TemporaryDirectory() as d:
+        bai = os.path.join(d, "Bai_chua-cham-bao-gio.md")
+        _ghi(bai, "# A. SEO\n\n# B. Bài\n\n# Tiêu đề\n\nNội dung.\n\n# C. Ghi chú\n")
+        try:
+            ma, _ = _chay(wp_draft.main, ["x", bai, "--post"])
+        finally:
+            wp_draft.call, wp_draft.gui, wp_draft.credentials = goc
+    assert ma not in (0, None), ma
+
+
+def test_khong_ghi_len_danh_muc():
+    goc = danh_muc.get, wp_draft.call, wp_draft.gui
+    danh_muc.get = wp_draft.call = wp_draft.gui = _cam_mang
+    try:
+        ma, _ = _chay(danh_muc.main, ["x", "ap-dung", "DM_den-led-nha-xuong-150w.md", "--post"])
+    finally:
+        danh_muc.get, wp_draft.call, wp_draft.gui = goc
+    assert "Không ghi lên danh mục" in str(ma), ma
+
+
+def test_outline_len_bang():
+    """Outline du 6 muc duoc chep nguyen van vao JSON; thieu muc thi thoat ma 1, khong ghi file."""
+    script = os.path.join(ROOT, "dieu_phoi", "outline_len_bang.py")
+    muc = ["**1. Loại bài:** hướng dẫn chọn đèn cho nhà xưởng", "**2. Từ khóa phụ:** đèn led, đèn xưởng, highbay",
+           "**3. Outline**\n- H1: %s\n- SEO title: %s" % ("H" * 60, "S" * 60),
+           "**4. Câu hỏi:** không có câu hỏi nào cho người dùng", "**5. CTA:** gửi diện tích, nhận báo giá",
+           "**6. Ảnh:** bài mới, không có ảnh cũ"]
+    goc = duong_dan.ROOT
+    with tempfile.TemporaryDirectory() as d:
+        tm, ra = os.path.join(d, "nghien_cuu", "Bai_thu"), os.path.join(d, "ra.json")
+        _ghi(os.path.join(tm, "serp_bao_cao.md"), "\n".join("## %d. Mục\nNội dung." % i for i in range(1, 6)))
+        _ghi(os.path.join(tm, "ghi_chu_viet.md"), "## Link\n- /tu-van/a/\n- /tu-van/b/\n- /den-led/\n")
+        duong_dan.ROOT = d
+        try:
+            for so_muc, ma_can in ((5, 1), (6, 0)):
+                _ghi(os.path.join(tm, "outline_de_xuat.md"), "\n\n".join(muc[:so_muc]))
+                ma, chu = _chay(lambda: runpy.run_path(script), [script, "Bai_thu.md", "--ra", ra])
+                assert ma == ma_can and os.path.exists(ra) == (ma_can == 0), (so_muc, ma, chu)
+        finally:
+            duong_dan.ROOT = goc
+        with open(ra, encoding="utf-8") as f:
+            assert json.load(f)["outline"] == "\n\n".join(muc)
+
+
+def test_doi_chieu_bang():
+    """Bang xuat loi (thu muc rong) thi dung, khong bao nap lai moi bai; bai sua sau khi cham thi bao cham lai."""
+    goc = doi_chieu_bang.ROOT, duong_dan.tim_bai, duong_dan.tat_ca_bai
+    with tempfile.TemporaryDirectory() as d:
+        ma, _ = _chay(doi_chieu_bang.main, ["x", d])
+        assert "Không thấy dữ liệu bảng" in str(ma), ma
+        bai = os.path.join(d, "Bai_thu.md")
+        _ghi(bai, "noi dung moi")
+        _ghi(os.path.join(d, ".danh_gia", "Bai_thu.json"), json.dumps({"sha256": "cu", "ket_luan": "DAT"}))
+        _ghi(os.path.join(d, "tu_khoa", "a.json"), json.dumps({"file_bai": "Bai_thu.md", "trang_thai": "cho_duyet_bai"}))
+        doi_chieu_bang.ROOT, duong_dan.tim_bai, duong_dan.tat_ca_bai = d, lambda _p: bai, lambda: [bai]
+        try:
+            ma, chu = _chay(doi_chieu_bang.main, ["x", d])
+        finally:
+            doi_chieu_bang.ROOT, duong_dan.tim_bai, duong_dan.tat_ca_bai = goc
+    assert ma == 1 and "chấm lại" in chu and "không có dòng tu_khoa" not in chu, chu
 
 
 def load_tests(_loader, _tests, _pattern):
