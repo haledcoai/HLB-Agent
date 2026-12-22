@@ -75,7 +75,7 @@ Trả bài theo 3 phần: **A. Thông tin SEO**, **B. Nội dung bài viết** (
 | Trường | Nội dung |
 |---|---|
 | Focus keyword | <từ khóa chính> |
-| SEO title | <55-65 ký tự, không dùng dấu "|"> |
+| SEO title | <55-65 ký tự, ngăn cách bằng hyphen, không dùng dấu gạch đứng> |
 | Meta description | <150-155 ký tự> |
 | Slug | <slug> |
 | Category | Tư vấn |
