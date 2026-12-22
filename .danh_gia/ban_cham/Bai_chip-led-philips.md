@@ -16,7 +16,7 @@
 
 Chip LED Philips gồm hai nhóm khác nhau: mô-đun Fortimo, CertaFlux của Signify (đơn vị dùng thương hiệu Philips) và chip LUXEON của Lumileds, công ty đã tách khỏi Philips. Với đèn nhà xưởng, dòng Signify làm riêng cho highbay là Fortimo High Bay. Bài giải thích từng nhóm, tính số mắt chip theo công suất đèn và hướng dẫn kiểm đèn ghi "chip Philips".
 
-Trả lời nhanh: chip Philips trong đèn nhà xưởng là mô-đun Fortimo của Signify hoặc chip LUXEON của Lumileds. Chip chỉ là nguồn sáng: LUXEON 3030 HE Plus đạt 214 lm/W (lumen trên mỗi watt) ở 25°C, còn một đèn Philips 150W của HLB đạt 130 lm/W cả bộ. Khi mua, hãy xin mã chip và datasheet thay vì chỉ nghe chữ Philips.
+Trả lời nhanh: chip Philips trong đèn nhà xưởng là mô-đun Fortimo của Signify hoặc chip LUXEON của Lumileds. Chip chỉ là nguồn sáng: LUXEON 3030 HE Plus đạt 214 lm/W (lumen trên mỗi watt) ở 25°C, còn một bộ đèn Philips 150W, 19.500 lm, tính ra 130 lm/W cả bộ. Khi mua, hãy xin mã chip và datasheet thay vì chỉ nghe chữ Philips.
 
 HLB phân phối đèn nhiều thương hiệu và các dòng BUFO, B-series, nên bài viết theo góc người chọn đèn chứ không theo góc người mua chip rời. Nếu cần khái niệm nền, bạn xem trước bài [chip LED là gì](https://denlednhaxuongcaocap.com/tu-van/chip-led-la-gi/).
 
@@ -82,7 +82,7 @@ Giả định driver hiệu suất 90% và chip chạy ở dòng thử 65 mA, đ
 | 150W | 135W | 770 |
 | 200W | 180W | 1.026 |
 
-Đèn thật chạy dòng cao hơn mức thử, nên số mắt ít hơn bảng nhưng hiệu suất mỗi mắt thấp hơn. Bảng chỉ để so sánh các cấu hình, không phải bản thiết kế mạch. "Chip 50W 32V 1500mA" bán rời trên thị trường là mô-đun ghép nhiều mắt, không phải tên dòng trong catalogue của Signify hay Lumileds.
+Đèn thật có thể chạy dòng khác mức thử: dòng cao thì số mắt ít hơn bảng nhưng hiệu suất mỗi mắt thường thấp hơn, dòng thấp thì ngược lại. Bảng chỉ để so sánh các cấu hình, không phải bản thiết kế mạch. "Chip 50W 32V 1500mA" bán rời trên thị trường là mô-đun ghép nhiều mắt, không phải tên dòng trong catalogue của Signify hay Lumileds.
 
 Đã có số mắt và dòng chip, bước tiếp theo là xem chip Philips đứng ở đâu so với các hãng chip khác.
 
@@ -136,7 +136,7 @@ Cùng một bộ đèn, lm/W duy trì chênh 26 lm/W giữa xưởng sạch và 
 
 - **Mã chip đầy đủ:** ghi cả dòng, cỡ chip và nhóm màu, không chấp nhận mô tả chung.
 - **Datasheet bản hiện hành:** tải từ Lumileds hoặc Signify theo đúng mã, đối chiếu với mã trong báo giá.
-- **Báo cáo LM80 nếu có:** số liệu suy giảm quang thông của chip theo thời gian, làm cơ sở ước tính tuổi thọ.
+- **Báo cáo suy giảm quang thông của chip, nếu có:** số liệu theo thời gian, làm cơ sở ước tính tuổi thọ.
 - **Xác nhận của nhà sản xuất đèn:** văn bản nêu model đèn dùng đúng mã chip đã chốt trong hợp đồng.
 
 Chứng nhận của cả bộ đèn không thay cho hồ sơ chip, vì hai loại giấy tờ do hai đơn vị khác nhau cấp. Hồ sơ cho biết đèn khai báo chip gì. Phần sau nói cách nhận dấu hiệu trên chính chip.
@@ -145,11 +145,11 @@ Chứng nhận của cả bộ đèn không thay cho hồ sơ chip, vì hai lo�
 
 [ẢNH: Mô-đun 7x7 mắt trên đế nhôm, chữ PHILIPS-7S7P in bên cạnh | alt: Mô-đun 7x7 mắt trên đế nhôm có nhãn PHILIPS-7S7P do người bán đặt | tên file: mo-dun-7x7-mat-nhan-philips-7s7p.jpg]
 
-- **Nhãn in trên đế hoặc cuộn:** chữ nhỏ, cần kính lúp. Chip của Lumileds có mã đặt hàng bắt đầu bằng L130, ví dụ L130-3080HA30000B1 cho LUXEON 3030 HE Plus 3000K Ra 80. Hàng Signify có mã 12NC gồm 12 chữ số.
+- **Nhãn in trên đế hoặc cuộn:** chữ nhỏ, cần kính lúp. Mã đặt hàng LUXEON 3030 HE Plus bắt đầu bằng L130, ví dụ L130-3080HA30000B1 cho bản 3000K Ra 80; dòng Lumileds khác có mã riêng, cần tra theo datasheet đúng dòng. Hàng Signify có mã 12NC gồm 12 chữ số.
 - **Nhãn kiểu "PHILIPS-7S7P":** đây là cách người bán ghi 7 mắt nối tiếp x 7 nhánh song song, không phải mã của hãng.
-- **Hàng "OEM Philips":** không phải bản của hãng. Dùng được hay không tùy hồ sơ và bảo hành mà người bán cấp, nên cần hỏi bằng văn bản.
+- **Hàng "OEM Philips":** vẫn là hàng bán hợp lệ trên thị trường. Điều cần xác định là mã chip, hồ sơ và bảo hành mà người bán cấp, nên hỏi bằng văn bản.
 
-Mã đúng định dạng chỉ là dấu hiệu ban đầu. Xác nhận cuối cùng vẫn là hồ sơ lô hàng và nhà cung cấp đèn.
+Mã đúng định dạng chỉ là dấu hiệu ban đầu. Xác nhận cuối cùng vẫn là hồ sơ lô hàng và nhà cung cấp đèn. Ngay cả khi hồ sơ đủ, người mua vẫn hay vấp bốn lỗi dưới đây.
 
 ## Lỗi hay gặp khi mua đèn ghi "chip Philips"
 
@@ -169,15 +169,13 @@ Có bốn đường mua:
 - **Từ nhà sản xuất đèn:** mua đèn thành phẩm kèm hồ sơ.
 - **Từ sàn thương mại điện tử:** rủi ro lớn nhất, vì nhiều tin ghi "chip Philips" không kèm mã và không truy nguyên được lô hàng.
 
-Hàng giả khó phát hiện bằng mắt thường nên mức rủi ro này nặng hơn ba đường còn lại.
-
 Xưởng lắp ráp đèn mua chip rời theo lô từ nhà phân phối có hồ sơ, vì họ có kỹ thuật lắp ráp và thiết bị đo. Nhà thầu và chủ xưởng nên mua đèn nguyên bộ có hồ sơ chip đi kèm, vì chip rời còn cần mạch, driver và tản nhiệt đồng bộ. HLB phân phối đèn thành phẩm và không bán chip rời.
 
 ## Chọn đèn nhà xưởng dùng chip Philips cùng HLB
 
 [ẢNH: Đèn LED nhà xưởng Philips BY239P LED180 PSU GM G2 | alt: Đèn LED nhà xưởng 150W Philips BY239P LED180 PSU GM G2 | tên file: den-philips-by239p-led180-150w-nha-xuong.jpg]
 
-Tóm lại, chip LED Philips là một dòng trong hồ sơ đèn, không phải lý do để chốt mua. Xưởng lắp ráp nên xin mã mô-đun Fortimo High Bay hoặc chip LUXEON theo lô. Nhà thầu và chủ xưởng nên chọn đèn theo công suất, chiều cao lắp và môi trường trước, rồi mới hỏi hãng chip và hồ sơ đi kèm. Đại lý cần bản hồ sơ chip đi cùng từng lô hàng.
+Mã chip Philips chỉ là một mục trong hồ sơ đèn, chưa đủ để quyết định mua. Xưởng lắp ráp nên xin mã mô-đun Fortimo High Bay hoặc chip LUXEON theo lô. Nhà thầu và chủ xưởng nên chọn đèn theo công suất, chiều cao lắp và môi trường trước, rồi mới hỏi hãng chip và hồ sơ đi kèm. Đại lý cần bản hồ sơ chip đi cùng từng lô hàng.
 
 Gửi HLB diện tích xưởng, chiều cao lắp và hãng chip mong muốn qua hotline 0967569588 để nhận báo giá, dòng đèn Philips, BUFO, B-series hợp xưởng, kèm [CẦN BỔ SUNG: model Philips nào HLB cấp được mã chip và datasheet theo dự án]. Các mẫu cùng mức công suất xem ở nhóm [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/).
 
@@ -193,7 +191,7 @@ Thời hạn bảo hành tính theo từng model Philips, không có một mức
 
 ### Chip Philips có dùng được cho đèn IP65 ngoài trời không?
 
-Có, nhưng IP do thân đèn quyết định. Chip nằm trong thân đèn nên không có cấp IP riêng. Cấp IP thuộc thân đèn, gioăng và đầu dây: IP65-IP66 cho nơi rửa bằng vòi áp lực hoặc ngoài trời. Mô-đun Fortimo High Bay là trường hợp riêng vì đã có vỏ IP65 tích hợp.
+Có, nếu cả bộ đèn đạt IP65 trở lên. Chip nằm trong thân đèn nên không có cấp IP riêng; gioăng và đầu dây quyết định cấp này: IP65-IP66 cho nơi rửa bằng vòi áp lực hoặc ngoài trời. Mô-đun Fortimo High Bay có vỏ IP65 tích hợp.
 
 # C. Ghi chú cho người duyệt
 
@@ -259,8 +257,8 @@ Có, nhưng IP do thân đèn quyết định. Chip nằm trong thân đèn nên
 | Điều kiện đo giữa các hãng khác nhau | không dùng để xếp hạng | So sánh chip Philips với Cree, Samsung, Nichia, Bridgelux, Epistar |
 | lm/W chip và lm/W bộ đèn, ví dụ 130 lm/W | 130 / 214; bộ đèn giữ khoảng 61% | Từ lm/W của chip đến lm/W của bộ đèn |
 | MF theo môi trường | Hệ số bảo trì; lm/W duy trì chênh 26 lm/W | Tản nhiệt, môi trường xưởng và hệ số bảo trì |
-| Hồ sơ cần xin: mã chip, datasheet, LM80 | Mã chip đầy đủ; Báo cáo LM80 | Hồ sơ cần xin trước khi đặt hàng |
-| Nhãn 7S7P, OEM Philips, mã L130 | PHILIPS-7S7P; L130 | Dấu hiệu chip Philips thật và chip OEM mang tên Philips |
-| Bốn đường mua chip, rủi ro sàn | Có bốn đường mua; hàng giả khó phát hiện | Mua chip Philips rời hay mua đèn dùng chip Philips |
+| Hồ sơ cần xin: mã chip, datasheet, báo cáo suy giảm quang thông | Mã chip đầy đủ; Báo cáo suy giảm quang thông | Hồ sơ cần xin trước khi đặt hàng |
+| Nhãn 7S7P, hàng OEM Philips, mã L130 | PHILIPS-7S7P; vẫn là hàng bán hợp lệ; L130 | Dấu hiệu chip Philips thật và chip OEM mang tên Philips |
+| Bốn đường mua chip, rủi ro sàn | Có bốn đường mua; không truy nguyên được lô hàng | Mua chip Philips rời hay mua đèn dùng chip Philips |
 | Thay chip hỏng cần đúng mã, dòng chạy, hàn lại | đúng mã, đúng dòng chạy | Câu hỏi thường gặp về chip LED Philips |
 | Chip không có cấp IP | không có cấp IP riêng | Câu hỏi thường gặp về chip LED Philips |
