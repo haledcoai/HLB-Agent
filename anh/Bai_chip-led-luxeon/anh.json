@@ -21,7 +21,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói chip Luxeon thuộc Lumileds độc lập, không phải Philips; ảnh cho thấy chip nhiều mắt có chữ LUXEON trên đế",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "chip-luxeon-3030-2d-vuong-mat-phat-sang-vang.jpg",
@@ -43,7 +44,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói chip 3030 công suất trung bình ghép nhiều mắt; ảnh cho thấy chip 3030 2D vuông",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-led-nha-xuong-bufo4-100-kieu-dia-bay-than-den.jpg",
@@ -65,7 +67,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nhắc BUFO4-100 là mẫu tham khảo thông số; ảnh là đúng model",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "so-do-chuoi-hieu-suat-tu-chip-193-lm-w-xuong-bo-den-157-lm-w.jpg",
@@ -77,7 +80,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ chuỗi từ 193 lm/W của chip xuống 174 lm/W sau driver và 157 lm/W sau quang học",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9174,
       "dai_dien": false,
       "ghi_chu": "Số từ bài mục Từ lm/W của chip đến bộ đèn",
       "prompt": "",
@@ -87,7 +90,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn ví dụ chuỗi hao hụt 193 x 0,9 x 0,9; biểu đồ ba cột đúng số",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-chuoi-hieu-suat-tu-chip-193-lm-w-xuong-bo-den-157-lm-w.jpg",
+      "sha_da_tai": "3e9db793502f9cd43fb5b40709c985af65efa68a855c3fe6346b7547d8550c54",
+      "chu_thich_da_ghi": "Hiệu suất ví dụ giảm từ 193 lm/W ở chip xuống 174 lm/W sau driver và 157 lm/W sau quang học"
     },
     {
       "ten": "chip-led-luxeon-5050-dang-smd.jpg",
@@ -99,7 +105,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Chip LED Luxeon 5050 dạng SMD vuông",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9175,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Lumileds, đã cắt bỏ logo, chữ của bên trung gian. Ảnh từ trang hãng Lumileds, nhóm sản phẩm LUXEON 5050 HE; đã cắt bỏ logo hãng. Trang không ghi rõ đây là bản HE Plus; ảnh có thể là ảnh dựng của hãng",
       "prompt": "",
@@ -108,7 +114,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói về họ chip Luxeon 5050 gói SMD cho highbay; ảnh hãng đặt tên 5050HE cho thấy chip 5050 vuông gắn trên bo mạch",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/chip-led-luxeon-5050-dang-smd.jpg",
+      "sha_da_tai": "bed12cfc8b5ba99d23e0904164499814692e214ddeed7e45af6dd981230dc7a8",
+      "chu_thich_da_ghi": "Chip LED Luxeon 5050 dạng SMD vuông, mặt phát sáng màu vàng, gắn trên bo mạch màu trắng"
     }
   ]
 }
