@@ -39,8 +39,8 @@ Dữ liệu sản phẩm: file `du_lieu_san_pham_HLB_*.csv` mới nhất. Không
 
 ## Vòng 2: chỉ chấm phần đã sửa
 
-Người dùng chốt 30/11/2026: tối đa 2 vòng chấm; vòng 1 chấm đủ cả bài theo bước 1-6, vòng 2 chỉ chấm phần đã sửa để bớt thời gian và token. Lần chấm đầu sau góp ý người dùng (bài đã có phiếu ĐẠT rồi sửa theo góp ý) cũng chỉ chấm phần đã sửa. Ở vòng 2:
-1. `python tools/phieu_duyet.py lan-truoc <bài>`: điểm 6 tiêu chí và vấn đề lần trước. `python tools/phieu_duyet.py khac <bài>`: các mục đã sửa. `khac` báo "heading đã đổi, phải chấm đủ" thì chấm đủ cả bài như vòng 1.
+Người dùng chốt 30/11/2026: tối đa 2 vòng chấm; vòng 1 chấm đủ cả bài theo bước 1-6, vòng 2 chỉ chấm phần đã sửa để bớt thời gian và token. Lần chấm đầu sau góp ý người dùng (bài đã có phiếu rồi sửa theo góp ý) cũng chỉ chấm phần đã sửa. Ở vòng 2 và lần chấm này:
+1. `python tools/phieu_duyet.py lan-truoc <bài>`: điểm 6 tiêu chí và vấn đề lần trước. `python tools/phieu_duyet.py khac <bài>`: các mục đã sửa. `khac` báo "heading đã đổi, phải chấm đủ" hoặc "Chưa có bản lúc chấm" thì chấm đủ cả bài như vòng 1.
 2. Vẫn chạy bước 1 (`kiem_tra_bai.py` cả bài, máy chạy nhanh). Bước 2-4 chỉ làm trên các mục `khac` báo đã đổi: đọc lại mục đó, rà các mã checklist liên quan, đối chiếu số liệu và tính lại phép tính mới.
 3. Với từng vấn đề lần trước: ghi đã sửa, sửa chưa đủ, hay chưa sửa. Vấn đề agent chính đã bác bỏ (xem nhật ký) thì không chấm lại.
 4. Điểm: tiêu chí không liên quan tới phần đã sửa giữ nguyên điểm vòng trước; chỉ chỉnh tiêu chí có vấn đề được sửa hoặc có vấn đề mới trong phần đã sửa. Không soi lại phần không đổi.
