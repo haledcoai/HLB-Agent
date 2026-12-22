@@ -1,0 +1,902 @@
+ID: 2063
+Tiêu đề: 99+ chip LED Luxeon bán chạy nhất – 3 điểm khác biệt
+Link: https://denlednhaxuongcaocap.com/tu-van/chip-led-luxeon-chinh-hang/
+Lưu: 2026-12-22
+
+Trong rất nhiều loại chip LED Philips, chip LED Luxeon được đánh giá là một trong loại chip LED được ưa chuộng và bán chạy nhất. Vậy, chip LED Luxeon có những điểm nổi bật nào? Người dùng có thể tham khảo ngay top 9 loại chip LED Luxeon được ưa chuộng nhất hiện nay.
+
+Nội dung chính
+
+Toggle
+
+1. Tổng quan về chip LED Luxeon1.1 Chip LED Luxeon là gì?
+1.2 Các loại chip Luxeon
+1.3 Điểm nổi bật của chip LED Luxeon
+
+2. 99+ Chip LED Luxeon chất lượng cao được sử dụng thịnh hành2.1 Chip LED Luxeon màn hình LCD
+2.2 LED Flash
+2.3 LED Luxeon IR – chuyên dùng cho đèn LED chiếu sáng
+2.4 LED Luxeon U
+2.5 LED Luxeon gói CSP
+2.6 Chip LED COB Luxeon
+2.7 Chip LED Luxeon ma trận
+2.8 Chip LED Luxeon SunPlus Series for Horticulture
+2.9 Chip LED Luxeon Fusion mới
+2.10 Chip LED Luxeon Zes
+2.11 LED Luxeon RGB
+2.12 LED Luxeon 10000K
+2.13 Đèn LED Luxeon thủy sinh
+
+3. Các công suất chip LED Luxeon phổ biến nhất3.1 Chip LED Luxeon 1w
+3.2 Chip LED luxeon 3w
+3.3 Chip LED Luxeon 5w
+
+4. So sánh chip LED Luxeon với LED Cree, Bridgelux, Epistar
+5. Mua chip LED Luxeon ở đâu?5.1 Nhập khẩu trực tiếp từ hãng
+5.2 Mua chip LED Luxeon ở các đơn vị chuyên sản xuất đèn LED
+5.3 Đặt hàng chip LED Luxeon trực tuyến trên trang thương mại điện tử
+5.4 Giá chip LED Luxeon
+
+## 1. Tổng quan về chip LED Luxeon
+
+### 1.1 Chip LED Luxeon là gì?
+
+Chip LED Luxeon là loại chip thuộc hãng Philips với đa dạng mẫu mã, kích thước và công suất.
+
+Chip được sử dụng để gắn vào những bộ đèn LED nhỏ gọn nên thiết kế đang dần trở nên mỏng hơn, nhẹ hơn.
+
+[ảnh: Chip led Luxeon nằm trong các loại chip chất lượng của hãng Philips] Chip LED Luxeon nằm trong các loại chip chất lượng của hãng Philips
+
+Philips sản xuất LED Luxeon công nghệ cao gắn trực tiếp bảng mạch PCB để giảm chi phí.
+
+Chip Luxeon có quang thông lớn, hiệu suất chiếu sáng ổn định. Chỉ số hoàn màu CRI cao ~ 85 Ra mang đến ánh sáng chân thực.
+
+### 1.2 Các loại chip Luxeon
+
+#### 1.2.1 Phân loại theo công nghệ LED
+
+Chip SMD Luxeon
+
+Chip SMD là loại chip LED sử dụng công nghệ gắn mắt chip trực tiếp trên mạch i
+
+n đèn LED.
+
+Quang thông có thể lên tới >70000 lm; Tuổi thọ cao khi chiếu sáng >50.000 giờ.
+
+Hiệu suất chiếu sáng đạt tới 120 lm/w, dải nhiệt độ màu đa dạng để đáp ứng yêu cầu chiếu sáng.
+
+Giá bán chip LED SMD thấp hơn so với loại chip LED COB Luxeon.
+
+LED SMD ứng dụng đa dạng cho đèn LED chiếu sáng: đèn LED âm trần, đèn pha LED, đèn LED nhà xưởng,…
+
+Chip COB Luxeon
+
+Chip LED COB là dòng LED công nghệ mới nhất và được sử dụng phổ biến hiện nay.
+
+Philips thiết kế chip với kiểu dáng nhỏ gọn, ứng dụng linh hoạt.
+
+[ảnh: Chip led Luxeon COB mang lại hiệu quả chiếu sáng tốt cho đèn led] Chip LED Luxeon COB mang lại hiệu quả chiếu sáng tốt cho đèn LED
+
+Đèn LED dùng chip Luxeon COB có hiệu suất chiếu sáng cao lên tới 150 lm/w. Chỉ số hoàn màu của ánh sáng đạt từ 80 – 90 Ra.
+
+Ứng dụng phổ biến cho các loại đèn LED dân dụng, đèn LED nhà xưởng, đèn đường LED,…
+
+LED COB Luxeon có 2 dòng chip chính là:
+
+LED Luxeon CoB Core Range
+
+Luxeon CoB Core Range – mật độ cao
+
+#### 1.2.2 Phân loại theo công suất
+
+Chip LED Luxeon công suất thấp
+LUXEON MultiColor 0,5W
+
+LUXEON MultiColor có khả năng đổi màu linh hoạt từ 3 màu: xanh dương, xanh lá cây, đỏ.
+
+Kích thước: 3,7mm x 3,5 mm x 2,8mm và có mức công suất 500mW.
+
+Chỉ số IP đạt IP68, chống chịu nước tốt.
+
+LED Luxeon 1w 10000k
+
+Nhiệt độ màu từ 10000K; Quang thông lên tới 90lm.
+
+Sử dụng điện áp 3.15-3.4V/350mA.
+
+LUXEON MultiColor 2.5W
+
+Điều chỉnh màu sắc dễ dàng; được sử dụng cho đèn LED dây, đèn LED đổi màu.
+
+Chip LED có độ bền cao, kích thước 1.6mm x 1mm.
+
+[ảnh: Chip LUXEON MultiColor 2.5W được dùng cho các loại đèn led dây] Chip LUXEON MultiColor 2.5W được dùng cho các loại đèn LED dây
+Chip LED Luxeon công suất trung bình
+LUXEON 2835
+
+Chip LED SMD 2835 có thiết kế nhỏ để lắp đặt dễ dàng..
+
+Công suất trung bình, hiệu suất chiếu sáng lên tới 160 lm/w; Sử dụng dòng điện áp 9V.
+
+Dải nhiệt độ màu khoảng từ 2200K – 6700K.
+
+LUXEON 3014
+
+LUXEON 3014 thiết kế với dạng chân cắm để kết nối trên bảng mạch dễ dàng. Kích thước 3.0mm x 1.4mm x 0.75mm.
+
+Hiệu suất chiếu sáng 150lm/w, dải nhiệt độ màu từ 2200K – 5000K.
+
+Luxeon 3014 được sử dụng cho đèn LED trong nhà.
+
+LUXEON 3020
+
+Luxeon 3030 có công suất trung bình với màu ánh sáng nóng.
+
+Kích thước 3x2mm mang đến hiệu quả sử dụng tốt nhất.
+
+Chip có khả năng hoạt động trong các điều kiện nhiệt độ -850C và tuân thủ màu ANSI.
+
+LUXEON 3030 2D
+
+LED Luxeon 2D mang công suất trung bình nhưng có ánh sáng với màu sắc nóng cao. Kích thước nhỏ 3.0mm x 3.0mm với dòng điện áp 6V.
+
+Dải nhiệt độ màu từ 2200K – 4000K, 5000K – 7000K.
+
+Hiệu suất chiếu sáng lên tới 150lm/w.
+
+[ảnh: Chip Luxeon 3030 2D là dòng chip phổ biến cho chiếu sáng trong nhà] Chip Luxeon 3030 2D là dòng chip phổ biến cho chiếu sáng trong nhà
+LUXEON 3030 HE Plus
+
+LUXEON 3030 HE Plus được phát triển từ LUXEON 3030.
+
+Hiệu suất chiếu sáng lên tới 210 lm/w; tuổi thọ lên tới 50.000 giờ.
+
+LUXEON 3030 HV
+
+Luxeon 3030 HV là loại chip LED phổ biến nhất, chip có điện áp đầu ra là  24V và 48V.
+
+Ứng dụng rộng rãi cho đèn LED chiếu sáng mọi không gian từ trong nhà, ngoài trời,…
+
+Nhiệt độ màu dao động từ 2200K – 6500K; Hiệu suất chiếu sáng từ 110 lm/w – 210 lm/w.
+
+Dòng LUXEON 3535L
+
+Luxeon 3535L có khả năng chống bụi, nước cao.
+
+Hiệu suất chiếu sáng lên tới 160 lm/w.
+
+Chip LED Luxeon công suất cao
+LUXEON 5050
+
+Luxoen 5050 chuyên dùng cho đèn LED siêu sáng.
+
+Kích thước 5.0mm x 5.0mm
+
+Hiệu suất chiếu sáng lên tới 210 lm/w.
+
+LUXEON Flip Chip trắng
+
+Đây là loại chíp được gắn trên bảng mạch in PCB với mật độ cao.
+
+Góc chiếu sáng và xa giúp chiếu sáng cho không gian rộng.
+
+Hiệu suất chiếu sáng lên tới 350 lm/w.
+
+[ảnh: Chip  Z, Z ES dùng cho các ứng dụng chiếu sáng chùm trong nhà, ngoài trời] Chip  Z, Z ES dùng cho các ứng dụng chiếu sáng chùm trong nhà, ngoài trời
+LUXEON M, MX, MZ
+
+Hiệu suất lên tới 157 lm/w.
+
+Ứng dụng cho đèn LED công nghiệp, đèn LED ngoài trời, đèn chiếu xa.
+
+LUXEON N
+
+Hiệu suất lên tới hơn 300 lm/w.
+
+Chip có ánh sáng chân thực, tự nhiên không ảnh hưởng đến thị giác của con người.
+
+LUXEON R
+
+Chip LUXEON R bộ LED nhỏ gọn có thể đổi màu linh hoạt.
+
+Chỉ số hoàn màu của từ 70Ra – 90Ra.
+
+Luxeon Rebel, Rebel ES, Rebel PLUS
+
+Hiệu suất chiếu sáng cao >210 lm/w.
+
+Chip LED được dùng cho chiếu sáng công nghiệp, ngoài trời.
+
+LUXEON T
+
+Hiệu suất chiếu sáng 140 lm/w với điện thế 350 mA. Chip có thể chiếu sáng ở môi trường 85°C với màu trắng trung tính.
+
+Nhiệt độ màu từ 5000K  – 7000K; chỉ số hoàn màu 80Ra.
+
+LUXEON TX
+
+LED LUXEON TX được lắp đặt cho nhiều loại đèn LED với ứng dụng chiếu sáng đa dạng.
+
+Chỉ số hoàn màu CRI = 80Ra cho ánh sáng chân thực..
+
+LUXEON V
+
+Thiết kế nhỏ gọn 4.0mm x 4.0mm.
+
+Chỉ số hoàn màu CRI 70; quang thông đạt gần 600lm.
+
+Thích hợp cho chiếu sáng hàng lang, không yêu cầu cao về chất lượng ánh sáng.
+
+LUXEON Z, Z ES
+
+Kích thước nhỏ 1.6mm x 2.0mm; hiệu suất 165lm/w mang đến giải pháp chiếu sáng tốt.
+
+Sử dụng cho các loại đèn LED chiếu sáng chùm trong nhà hoặc ngoài trời.
+
+[ảnh: Chip  Z, Z ES dùng cho các ứng dụng chiếu sáng chùm trong nhà, ngoài trời] Chip  Z, Z ES dùng cho các ứng dụng chiếu sáng chùm trong nhà, ngoài trời
+
+### 1.3 Điểm nổi bật của chip LED Luxeon
+
+#### Thiết kế nhỏ gọn linh hoạt
+
+Chip đều được thiết kế nhỏ gọn để thích hợp với đèn LED dễ dàng.
+
+Đầu ra của thông lượng đáp ứng tiêu chuẩn chiếu sáng trong nhà ở, văn phòng, nhà xưởng,..
+
+#### Hiệu quả tản nhiệt tối ưu
+
+Khả năng tản nhiệt tốt, ít tỏa nhiệt đảm bảo chip LED hoạt động bền, chống chập cháy.
+
+Chip có thể hoạt động tại nhiệt độ -20 độ C – 85 độ C.
+
+#### Tiết kiệm chi phí cho người dùng
+
+Chip LED chất lượng mang đến hiệu quả chiếu sáng cao, chuyển hóa điện năng thành quang năng lên tới 95%.
+
+Do vậy, đèn LED sử dụng chip Luxeon sẽ mang lại khả năng tiết kiệm điện năng cao, tiết kiệm chi phí đầu tư.
+
+[ảnh: Chip led Luxeon mang đến hiệu quả tiết kiệm chi phí tiền điện cao] Chip LED Luxeon mang đến hiệu quả tiết kiệm chi phí tiền điện cao
+
+#### Công nghệ chiếu sáng hàng đầu thế giới
+
+Philips LumiLEDs cung cấp các loại chip LED chất lượng sử dụng công nghệ hiện đại.
+
+Các loại chip cao cấp như chip COB Luxeon, chip SMD Luxeon,… sẽ đáp ứng yêu cầu chiếu sáng cho người dùng.
+
+## 2. 99+ Chip LED Luxeon chất lượng cao được sử dụng thịnh hành
+
+### 2.1 Chip LED Luxeon màn hình LCD
+
+Đây là ứng dụng hiển thị chiếu sáng trực tiếp  hoặc chiếu sáng cạnh cho màn hình.
+
+#### Bảng thông số kỹ thuật
+
+| Model
+| Chip LED Luxeon màn hình LCD
+
+| Góc mở sáng
+| 120° – 150°
+
+| Công suất
+| 20 – 160 lm
+
+| Chỉ số hoàn màu
+| 30 – 40 Ra
+
+| Kích thước
+| 2x2mm, 2.8×3.5mm, 3.5×3.5mm
+
+| Nhiệt độ hoạt động
+| -40°C – 85°C
+
+| Nhiệt độ lưu trữ
+| -40°C – 85°C
+
+| Điện áp
+| 3.2-3.4V
+
+#### Ứng dụng
+
+Chip LED Luxeon màn hình LCD được sử dụng phổ biến để chiếu sáng màn hình LCD tivi hoặc màn hình máy tính.
+
+Chip cũng được sử dụng cho các thiết bị màn hình bảng điều kiện cho các thiết bị máy móc, điện tử khác.
+
+### 2.2 LED Flash
+
+LED Flash được thiết kế nhỏ, công suất trung bình, có khả năng đổi màu ánh sáng.
+
+#### Bảng thông số kỹ thuật
+
+| Model
+| Chip LED Flash
+
+| Góc mở sáng
+| 120° – 150°
+
+| Quang thông
+| 20 – 90 lm
+
+| Chỉ số hoàn màu
+| 30 – 40 Ra
+
+| Kích thước
+| 6mm x 6mm
+
+| Nhiệt độ hoạt động
+| -40°C – 70°C
+
+| Nhiệt độ lưu trữ
+| -40°C – 70°C
+
+| Điện áp
+| 0.5-1V
+
+#### Ứng dụng
+
+Chip LED Flash được đưa vào ứng dụng cho đèn LED của các thiết bị điện tử có chức năng chụp ảnh như điện thoại, máy tính, máy ảnh.
+
+[ảnh: Ứng dụng led Flash trong sản xuất đèn flash cho điện thoại] Ứng dụng LED Flash trong sản xuất đèn flash cho điện thoại
+
+### 2.3 LED Luxeon IR – chuyên dùng cho đèn LED chiếu sáng
+
+LUXEON IR là loại LED cung cấp ánh sáng hồng ngoại với công suất cao.
+
+Hiệu suất chiếu sáng cao đạt từ khoảng 90 lm/w – 120 lm/w.
+
+Một số loại module của Luxeon IR
+
+LED LUXEON IR 2720
+
+LED LUXEON IR dòng nhỏ gọn
+
+Chip LED  LUXEON IR
+
+LUXEON IR Compact Line cho ô tô
+
+LUXEON IR vòm đường cho ô tô
+
+LUXEON IR ONYX
+
+Thông số kỹ thuật
+
+| Model
+| LUXEON IR
+
+| Kích thước
+| 1.9mm x 1.37mm
+
+| Quang thông
+| 100 lm – 2000lm
+
+| Hiệu suất
+| 120 lm/w – 170 lm/w
+
+| Ứng dụng
+|
+
+Giám sát và camera quan sát
+
+Thị giác máy
+
+Quét 3D
+
+Nhận dạng sinh trắc học
+
+Kiểm soát giao diện người dùng
+
+Ứng dụng trong thực tế ảo
+
+### 2.4 LED Luxeon U
+
+Luxeon UV có 3 dòng chip các loại với thông số kỹ thuật khác nhau: LED Luxeon UV FC; LED Luxeon UV U Line; LED UV Luxeon Z.
+
+Thông số kỹ thuật
+
+| Model
+| LED Luxeon UV
+
+| Kích thước
+| 1.0mm x 1.2mm, 2.2 mm x 3.6mm,
+
+| Quang thông
+| 100 lm – 900 lm
+
+| Công suất
+| 650 mA – 1450 mA
+
+| Ứng dụng
+|
+
+Thiết bị chiếu sáng phân tích
+
+Y học, chữa bệnh
+
+Thiết bị chiếu sáng bảo vệ
+
+### 2.5 LED Luxeon gói CSP
+
+Thiết kế với đa dạng kích thước, chiếu sáng tốt hiện nay.
+
+Chip CSP có khả năng điều khiển được dòng điện lưu thông để có mức quang thông lớn.
+
+Chip có khả năng đổi màu sắc với các bước sóng ánh sáng là  445nm – 460nm.
+
+Bảng thông số kỹ thuật
+
+| Model
+| LED Luxeon gói CSP
+
+| Công suất phóng xạ
+| 275-287 mw và 550-575 mw
+
+| Màu sắc
+| Ánh sáng xanh
+
+Bước sóng 45-460nm
+
+| Quang thông
+| 80 lm – 110 lm
+
+| Góc mở sáng
+| 134° – 139°
+
+| Chỉ số hoàn màu
+| 80 – 90 CRI
+
+| Dải nhiệt độ màu
+| 2200K – 4000K, 5000K – 6500K
+
+| Kích thước
+| 0.5mm2 / 1mm2
+
+| Chất lượng
+| Đạt tiêu chuẩn CE, Rohs
+
+Ứng dụng
+
+Sử dụng cho đèn LED của bảng điều khiển / Đèn mềm;
+
+Đèn LED cho máy nghiền tường;
+
+Đèn LED tuyến tính;
+
+Đèn cho các thiết bị rửa tường;
+
+Đèn LED chiếu sáng chiếu sáng dân dụng, nhà xưởng,…
+
+### 2.6 Chip LED COB Luxeon
+
+Chip Luxeon COB có hai loại chính là: LED Luxeon CoB Core Range và Luxeon CoB Core Range – mật độ cao.
+
+[ảnh: Chip led Luxeon COB chất lượng cao tạo hiệu quả chiếu sáng tốt nhất] Chip LED Luxeon COB chất lượng cao tạo hiệu quả chiếu sáng tốt nhất
+Bảng thông số kỹ thuật
+
+| Model
+| Luxeon CoB
+
+| Nhiệt độ màu
+| 2200K – 6500K
+
+| Góc mở sáng
+| 115°
+
+| Quang thông
+| 100 – 170lm/w
+
+| Chỉ số hoàn màu CRI
+| 80 – 90Ra
+
+| Kích thước
+| 12x15mm, 16x19mm, 20x24mm, 28x28mm, 38x38mm
+
+| Chất lượng
+| Đạt chuẩn CE, Rohs
+
+Ứng dụng
+
+Chip LED dùng cho đèn sân khấu;
+
+LED lắp đặt trong các loại thiết bị theo dõi;
+
+Chip LED lắp đặt cho đèn chiếu sáng;
+
+Chip dùng cho đèn LED trên đường cao tốc;
+
+Đèn LED chiếu sáng đường phố.
+
+### 2.7 Chip LED Luxeon ma trận
+
+Chip LED Luxeon ma trận chính là các loại chip được sản xuất từ nền tảng ma trận.
+
+Một số loại chip LED ma trận Luxeon như: Luxeon XR-3020, Luxeon XF-3535L, Luxeon XR-M, Luxeon S…
+
+Bảng thông số kỹ thuật
+
+| Model
+| Chip LED Luxeon ma trận
+
+| Dải nhiệt độ màu
+| 2200K – 5700K
+
+| Hiệu suất chiếu sáng
+| 140 – 160lm/w
+
+| Chỉ số CRI
+| 60-80Ra
+
+| Nhiệt độ hoạt động
+| -40°C – 85°C
+
+| Nhiệt độ lưu trữ
+| 30 ° C <65% cho  ≤1 năm
+
+| Chất lượng
+| Đạt chuẩn CE, Rohs
+
+Ứng dụng
+
+Đèn LED nhà xưởng;
+
+Đèn đường LED;
+
+Đèn LED âm trần.
+
+[ảnh: Chip led Luxeon ma trận được sử dụng phổ biến cho đèn led nhà xưởng] Chip LED Luxeon ma trận được sử dụng phổ biến cho đèn LED nhà xưởng
+
+### 2.8 Chip LED Luxeon SunPlus Series for Horticulture
+
+Chip LED SunPlus là loại chip LED có bước sóng ánh sáng quang phổ.
+
+Các loại chip phổ biến: Luxeon SunPlus CoB; Luxeon SunPlus 35 Line; Luxeon SunPlus 20 Line.
+
+Bảng thông số kỹ thuật
+
+| Model
+| Luxeon SunPlus
+
+| Góc mở sáng
+| 120° – 150°
+
+| Hiệu suất chiếu sáng
+| 100-150lm/w
+
+| Chỉ số hoàn màu CRI
+| 60 – 80Ra
+
+| Kích thước
+| 2x2mm, 2.8×3.5mm, 3.5×3.5mm
+
+| Chất lượng
+| Đạt tiêu chuẩn CE, Rohs
+
+Ứng dụng
+
+Chip LED cung cấp các bước sóng tương tự ánh sáng thích hợp cho cây trồng phát triển.
+
+Ứng dụng phổ biến cho các ứng dụng chiếu sáng trong nông nghiệp.
+
+### 2.9 Chip LED Luxeon Fusion mới
+
+LED Luxeon Fusion được thiết kế dựa trên nền tảng ma trận mang đến hiệu quả chiếu sáng cao.
+
+Bảng thông số kỹ thuật
+
+| Model
+| Luxeon Fusion
+
+| Góc mở sáng
+| 120° – 150°
+
+| Hiệu suất chiếu sáng
+| 170lm/w
+
+| Chỉ số hoàn màu CRI
+| >90 Ra
+
+| Kích thước
+| 2.8×3.5mm
+
+| Chất lượng
+| Đạt tiêu chuẩn CE, Rohs
+
+Ứng dụng
+
+Chip LED cho đèn LED nhà xưởng, đèn LED văn phòng, trường học, nhà ở.
+
+Ngoài ra, LED Fusion còn được dùng trong các lĩnh vực chữa bệnh của bệnh viện.
+
+Xem thêm: Chip LED Osram
+
+### 2.10 Chip LED Luxeon Zes
+
+Chip LED Luxeon Z ES là loại chip có công suất cao sử dụng cho các loại đèn LED.
+
+#### Thông số kỹ thuật
+
+| Loại chip
+| 2780 – 5790
+
+| Quang thông
+| 140lm – 250lm
+
+| Cường độ dòng điện
+| 350 – 700mA
+
+| Hiệu suất chiếu sáng
+| 92 – 156 lm/w
+
+| Chỉ số hoàn màu CRI
+| 70 – 90 Ra
+
+| Kích thước
+| 1.6 x 2.0mm
+
+| Nhiệt độ màu
+| 2700k – 6500k
+
+#### Ứng dụng
+
+LED Luxeon Z ES dùng cho đèn highbay, đèn LED treo tường, đèn pin, đèn trang trí,…
+
+#### Giá bán
+
+Dòng chip này có nhiều mức giá tùy nơi bán từ 18.200 – 71.000 đồng/ combo chip.
+
+### 2.11 LED Luxeon RGB
+
+#### Thông số kỹ thuật
+
+| Công suất
+|  0,5w, 1w, 3w, 9w
+
+| Điện áp
+| 2,0 – 3,4V
+
+| Quang thông
+| 20lm – 220lm
+
+| Cường độ dòng điện
+| 150 – 300 – 700mA
+
+| Màu ánh sáng
+| Đỏ/ đỏ hồng/ Xanh lá/ Xanh dương
+
+#### Ứng dụng
+
+Loại chip này chuyên sử dụng cho các loại đèn LED thủy sinh hoặc đèn LED quang hợp cho cây trồng.
+
+#### Giá bán
+
+Mỗi loại chip có giá bán khác nhau, giá bán khoảng 9.000 – 31.000 đồng/ Combo 3 chip.
+
+### 2.12 LED Luxeon 10000K
+
+#### Thông số kỹ thuật
+
+| Công suất
+| 1w
+
+| Điện áp
+| 12V
+
+| Nhiệt độ màu
+| 10000K
+
+| Màu ánh sáng
+| Trắng/ Vàng
+
+#### Ứng dụng
+
+Loại chip này chuyên dùng cho đèn thủy sinh trang trí bể cá.
+
+#### Giá bán
+
+Sản phẩm trên thị trường có giá bán khoảng 7.000 – 10.000 đồng/ chip.
+
+### 2.13 Đèn LED Luxeon thủy sinh
+
+#### Thông số kỹ thuật
+
+| Kích thước
+| 30cm – 120cm
+
+| Điện áp
+| 12V
+
+| Nhiệt độ màu
+| 10000K
+
+| Màu ánh sáng
+| Trắng/ Vàng
+
+#### Ứng dụng
+
+Sản phẩm chuyên sử dụng trang trí cho hồ cá, hồ thủy sinh, hồ nước,…
+
+#### Giá bán
+
+Sản phẩm có giá bán tham khảo khoảng 529.000 – 1.835.000 đồng/ bộ đèn.
+
+## 3. Các công suất chip LED Luxeon phổ biến nhất
+
+### 3.1 Chip LED Luxeon 1w
+
+#### Thông số kỹ thuật
+
+| Công suất
+| 1w
+
+| Hiệu suất phát quang
+| 100lm/w
+
+| Điện áp
+| 3V – 3.2V
+
+| Nhiệt độ màu
+| 3000k – 4500k – 6500k
+
+| Màu ánh sáng
+| Trắng/ đỏ/ xanh lá/ vàng
+
+| Thương hiệu
+| Luxeon
+
+#### Giá bán
+
+Sản phẩm có giá thành rẻ trên thị trường khoảng 4000 – 4.500 đồng/ chip. Giá sản phẩm có thể thay đổi tùy theo nơi bán, tình hình thị trường.
+
+### 3.2 Chip LED luxeon 3w
+
+#### Thông số kỹ thuật
+
+| Công suất
+| 3w
+
+| Quang thông
+| 5lm – 3000lm
+
+| Hiệu suất phát quang
+| 100lm/w
+
+| Điện áp
+| 2,2 – 3,4V
+
+| Dòng điện tiêu thụ
+| 350mA
+
+| Nhiệt độ màu
+| 6000k – 10000k
+
+| Màu ánh sáng
+| Trắng/ đỏ/ xanh lá/ vàng
+
+| Thương hiệu
+| Luxeon
+
+#### Giá bán
+
+Sản phẩm có giá bán tham khảo trên thị trường 14.500 – 52.600 đồng/ combo 5 chip.
+
+### 3.3 Chip LED Luxeon 5w
+
+#### Thông số kỹ thuật
+
+| Công suất
+| 5w
+
+| Dòng LED tiêu thụ
+| 700 – 850mA
+
+| Quang thông
+| 100lm/w
+
+| Điện áp
+| 3,5 ~ 4V
+
+| Màu ánh sáng
+| Vàng
+
+| Nhiệt độ hoạt động
+| -20 ~ 60 độ C
+
+| Thương hiệu
+| Luxeon
+
+#### Giá bán
+
+Dòng chip này có giá bán lẻ khoảng 27.000 – 31.000 đồng/ chip.
+
+## 4. So sánh chip LED Luxeon với LED Cree, Bridgelux, Epistar
+
+| Tiêu chí
+| Chip LED Luxeon
+| Chip LED Cree
+| Chip LED Bridgelux
+| Chip LED Epistar
+
+| Xuất xứ
+| Hà Lan
+| Mỹ
+| Mỹ
+| Đài Loan
+
+| Công suất
+| 1w – 200w
+| 5w đến 200w
+|
+| 1w – 100w
+
+| Chỉ số hoàn màu
+| 80 – 85w
+| 80 – 85 Ra
+| 75 – 85 Ra
+| 70 Ra
+
+| Hiệu suất phát quang
+| 90 – 160lm/w
+| 200lm/w
+| 100 – 180lm/w
+| 70 – 120lm/w
+
+| Nhiệt độ màu
+| 2650k – 3200k, 4500k – 6500k, 10000k
+| 2650k – 3200k, 4500k – 6500k, 10000k
+| 2650k – 3200k, 4500k – 6500k, 10000k
+| 2650k – 3200k, 4500k – 6500k, 10000k
+
+| Tuổi thọ
+| 50.000 – 100.000 giờ
+| 50.000 – 100.000 giờ
+| 50.000 – 100.000 giờ
+| 30.000 – 50.000 giờ
+
+| Giá thành
+| Trung bình
+| Giá cao
+| Giá cao
+| Giá rẻ
+
+## 5. Mua chip LED Luxeon ở đâu?
+
+### 5.1 Nhập khẩu trực tiếp từ hãng
+
+Người mua có thể chọn nhập khẩu trực tiếp từ hãng Philips Lumileds.
+
+Lựa chọn đặt mua thông qua website trực tuyến của hãng để đảm bảo được chất lượng, hàng chính hãng.
+
+Khi chọn mua trực tiếp từ hãng sản xuất, người mua cần chú ý đến chi phí vận chuyển từ nước ngoài về Việt Nam.
+
+Bên cạnh đó, quy trình giao hàng cũng như các thủ tục sẽ mất nhiều thời gian hơn so với mua tại trong nước.
+
+### 5.2 Mua chip LED Luxeon ở các đơn vị chuyên sản xuất đèn LED
+
+Tại Việt Nam có nhiều đơn vị đèn LED cũng phân phối chip LED Luxeon để cung cấp cho nhu cầu của thị trường trong nước.
+
+Mua LED Luxeon từ đơn vị sản xuất đèn LED sẽ giúp người tiêu dùng được hưởng các dịch vụ bảo hành uy tín, nhanh chóng.
+
+Các đơn vị chuyên sản xuất đèn LED chất lượng hiện nay như Denlednhaxuongcaocap.com, HaLEDco,… Đây là các đơn vị cung cấp chip LED Luxeon chính hãng, có đầy đủ chứng từ.
+
+[ảnh: Chọn mua led Luxeon từ nhà cung cấp Denlednhaxuongcaocap.com] Chọn mua LED Luxeon từ nhà cung cấp DenLEDnhaxuongcaocap.com
+Xem thêm thông tin linh kiện đèn LED: Nguồn Meanwell chính hãng
+
+### 5.3 Đặt hàng chip LED Luxeon trực tuyến trên trang thương mại điện tử
+
+Đặt hàng chip LED Luxeon qua các trang thương mại điện tử giúp người mua so sánh được mức giá chip LED.
+
+Đồng thời, đặt hàng trực tuyến cũng sẽ có được thời gian giao hàng nhanh chóng.
+
+Tìm hiểu chi tiết về thông tin sản phẩm và người bán để chọn mua được loại chip chính hãng, chất lượng cao.
+
+Các trang thương mại điện tử đang bán nhiều loại chip LED như: Amazon, Sendo, Lazada, Tiki, Shopee,…
+
+### 5.4 Giá chip LED Luxeon
+
+Chip LED Luxeon có mức giá đa dạng tại nhiều đơn vị cung cấp khác nhau.
+
+Người mua có thể tham khảo mức giá chip LED Luxeon dao động từ 163.496 đồng – 1.354.682 đồng.
+
+Tuy nhiên, giá của chip sẽ có thể thay đổi tùy thuộc vào từng thời gian mua hàng.
+
+Người mua có thể liên hệ trực tiếp với nơi bán như DenLEDnhaxuongcaocap.com để nhân tư vấn, báo giá chip LED chính hãng.
+
+Những thông tin trên đây về chip LED Luxeon chắc chắn sẽ mang đến thêm nhiều thông tin cho người tiêu dùng. Các khách hàng có thể tham khảo từng thông tin chi tiết để chọn mua được loại chip LED phù hợp. Công ty đèn LED HLB sẽ luôn mang đến các tư vấn chính xác về thiết bị đèn LED chiếu sáng đáp ứng yêu cầu sử dụng.
