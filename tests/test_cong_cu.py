@@ -638,6 +638,39 @@ def test_dem_dong_den_da_dung():
     assert kq == {"BUFO4": 2, "B1": 0, "B10": 0, "B11": 1, "B5": 0}, kq
 
 
+def test_hook_nhac_cham_bo_qua_bao_cao():
+    """Hook da-sua, stop: bao cao trong .danh_gia/ khong bi nhac, bai that chua cham van bi chan."""
+    from unittest import mock
+    with tempfile.TemporaryDirectory() as d:
+        phieu = os.path.join(d, ".danh_gia")
+        bao_cao = os.path.join(phieu, "bao_cao", "Bai_x_202612220000_vong1.md")
+        bai = os.path.join(d, "bai_viet", "Bai_x.md")
+        for f in (bao_cao, bai):
+            os.makedirs(os.path.dirname(f))
+            with open(f, "w", encoding="utf-8") as fh:
+                fh.write("# A. SEO\n")
+
+        def chay(ham, **data):
+            ra = io.StringIO()
+            with mock.patch.object(p, "doc_stdin", lambda: dict(data, session_id="s", cwd=d)), \
+                    contextlib.redirect_stdout(ra):
+                ham(None)
+            return ra.getvalue()
+
+        with mock.patch.object(p, "PHIEU_DIR", phieu), mock.patch.object(p, "dang_cham", lambda _s: False), \
+                mock.patch.object(p, "CAN_CHAM", os.path.join(phieu, "_can_cham.json")):
+            chay(p.da_sua, tool_input={"file_path": bao_cao})
+            assert chay(p.stop) == ""
+            # dong cu ghi truoc khi sua hook cung duoc bo
+            with open(p.CAN_CHAM, "w", encoding="utf-8") as fh:
+                json.dump({"s": {bao_cao: 0}}, fh)
+            assert chay(p.stop) == ""
+            for path in (bai, os.path.join("bai_viet", "Bai_x.md")):
+                chay(p.da_sua, tool_input={"file_path": path})
+                ra = chay(p.stop)
+                assert '"block"' in ra and "Bai_x.md" in ra, ra
+
+
 def load_tests(_loader, _tests, _pattern):
     """De python -m unittest discover -s tests chay duoc cac ham test_ o tren."""
     return unittest.TestSuite(unittest.FunctionTestCase(v) for n, v in sorted(globals().items()) if n.startswith("test_"))

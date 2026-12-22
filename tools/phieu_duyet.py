@@ -624,6 +624,12 @@ def phieu_khop(article):
         return False
 
 
+def trong_danh_gia(path):
+    """File trong .danh_gia/ (bao cao cham bao_cao/Bai_*.md, ban_cham/): khong phai bai viet, khong nhac cham lai."""
+    p = os.path.normcase(os.path.abspath(path))
+    return p.startswith(os.path.normcase(os.path.abspath(PHIEU_DIR)) + os.sep)
+
+
 def da_sua(_args):
     data = doc_stdin()
     path = (data.get("tool_input") or {}).get("file_path") or ""
@@ -631,6 +637,8 @@ def da_sua(_args):
         return
     if not os.path.isabs(path):
         path = os.path.join(data.get("cwd") or ROOT, path)
+    if trong_danh_gia(path):
+        return
     with tien_ich.sua_json(CAN_CHAM) as state:
         state.setdefault(data.get("session_id") or "khong-ro", {})[os.path.normpath(path)] = 0
 
@@ -646,7 +654,7 @@ def stop(_args):
     with tien_ich.sua_json(CAN_CHAM) as state:
         files = state.get(sid, {})
         for path in list(files):
-            if not os.path.isfile(path) or phieu_khop(path):
+            if not os.path.isfile(path) or trong_danh_gia(path) or phieu_khop(path):
                 del files[path]
             elif files[path] >= MAX_NHAC:
                 bo_qua.append(os.path.basename(path))
