@@ -16,7 +16,7 @@
 
 Chip LED Osram là chip LED của hãng Osram (Đức), nay thuộc tập đoàn ams OSRAM (Áo). Trong đèn nhà xưởng, chip hay gặp là loại SMD kiểu 3030 với công suất từ 0,18W đến 2W mỗi chip. Chip chỉ là nguồn sáng, nên bài này nêu các dòng chip, ví dụ tính từ hiệu suất của chip ra số đèn cần lắp và cách kiểm chip thật.
 
-Nếu chưa rõ khái niệm nền, bạn xem trước [chip LED là gì](https://denlednhaxuongcaocap.com/tu-van/chip-led-la-gi/). HLB phân phối đèn của nhiều thương hiệu và các dòng BUFO, B-series, vì vậy bài viết theo góc người chọn đèn nhà xưởng, không theo góc nhà sản xuất chip.
+Nếu chưa rõ khái niệm nền, bạn xem trước [chip LED là gì](https://denlednhaxuongcaocap.com/tu-van/chip-led-la-gi/). HLB phân phối đèn của nhiều thương hiệu và các dòng BUFO, B-series. Với đèn nhà xưởng, bạn chọn theo mã chip: OSCONIQ P 3030 hoặc OSLON Square cho đèn công suất lớn, OSCONIQ S 3030 cho đèn ghép nhiều mắt cần Ra 90.
 
 ## Chip LED Osram là gì và hiện thuộc về ai
 
@@ -34,11 +34,15 @@ Biết chip thuộc hãng nào chưa đủ để chọn đèn, vì mỗi dòng c
 
 ## Các dòng chip LED Osram dùng cho đèn nhà xưởng
 
-Trong đèn nhà xưởng, chip LED Osram 3030 là nhóm hay gặp: chip SMD vuông cỡ khoảng 3 mm, hàn lên mạch nhôm. Theo cách ghép trong đèn, nhóm này chia hai hướng. Chip khoảng 1-2W ghép ít mắt, còn chip 0,18W phải ghép rất nhiều mắt chạy nhẹ tải.
+Trong đèn nhà xưởng, chip LED Osram 3030 là nhóm hay gặp: chip SMD vuông cỡ khoảng 3 mm, hàn lên mạch nhôm. Theo cách ghép trong đèn, nhóm này chia hai hướng. Chip chịu dòng cao đẩy được công suất mỗi chip lên 1-2W để giảm số mắt, còn chip 0,18W phải ghép rất nhiều mắt chạy nhẹ tải.
 
 ### Chip OSCONIQ P 3030, E 3030 và S 3030 cho đèn công suất cao
 
-Ba thuật ngữ cần nắm trước khi đọc bảng. Hiệu suất phát quang (lm/W) là số lumen cho mỗi watt điện. Ra (còn gọi CRI) là chỉ số hoàn màu, thang tới 100. Nhiệt độ mối nối là nhiệt độ ở lõi bán dẫn. Chip nóng hơn thì sáng yếu hơn, nên số đo ở 85 độ C và số đo ở 25 độ C không so thẳng với nhau được.
+Ba thuật ngữ cần nắm trước khi đọc bảng:
+
+- **Hiệu suất phát quang (lm/W):** số lumen cho mỗi watt điện.
+- **Ra (còn gọi CRI):** chỉ số hoàn màu, thang tới 100.
+- **Nhiệt độ mối nối:** nhiệt độ ở lõi bán dẫn. Chip nóng hơn thì sáng yếu hơn, nên số đo ở 85 độ C và số đo ở 25 độ C không so thẳng với nhau được.
 
 | Chip | Điện áp x dòng (công suất) | Quang thông, hiệu suất | Ra tối thiểu | Điều kiện đo |
 |---|---|---|---|---|
@@ -46,9 +50,9 @@ Ba thuật ngữ cần nắm trước khi đọc bảng. Hiệu suất phát qua
 | OSCONIQ E 3030 (GW QSLPS1.EM) | 6,19V x 150 mA (0,93W) | 154 lm, 166 lm/W ở 4000K | 80 | mối nối 25 độ C |
 | OSCONIQ S 3030 (GW QSLMS1.KM) | 2,71V x 65 mA (0,18W) | 40 lm, 227 lm/W ở 4000K | 90 | mối nối 25 độ C |
 
-Dòng chạy tối đa cho thấy mỗi chip hợp kiểu đèn nào. P 3030 chịu tới 1.300 mA, thuộc nhóm ứng dụng highbay công nghiệp, nên hợp đèn ghép ít mắt chạy dòng cao. E 3030 và S 3030 chỉ chịu 200 mA, hợp đèn ghép nhiều mắt chạy nhẹ tải. S 3030 có Ra 90 và dành cho chiếu sáng trong nhà, hợp xưởng cần phân biệt màu.
+Dòng chạy tối đa cho thấy mỗi chip hợp kiểu đèn nào. P 3030 chịu tới 1.300 mA, thuộc nhóm ứng dụng highbay công nghiệp, nên đẩy dòng cao để giảm số mắt được. E 3030 và S 3030 chỉ chịu 200 mA, chạy nhẹ tải nên đèn phải ghép nhiều mắt. S 3030 có Ra 90 và dành cho chiếu sáng trong nhà, hợp xưởng cần phân biệt màu.
 
-Với đèn 100W, driver hiệu suất 90%, mỗi chip chạy đúng dòng đo, số mắt ước tính là khoảng 91 chip P 3030, 97 chip E 3030 hoặc hơn 500 chip S 3030. Đây là số để so giữa các dòng chip, thiết kế thật còn phải chia chuỗi chip theo điện áp driver.
+Với đèn 100W, driver hiệu suất 90%, mỗi chip chạy đúng dòng đo, số mắt ước tính là khoảng 91 chip P 3030, 97 chip E 3030 hoặc hơn 500 chip S 3030. Đây là số để so giữa các dòng chip ở dòng đo; P 3030 chạy trên 350 mA thì cần ít mắt hơn 91. Thiết kế thật còn phải chia chuỗi chip theo điện áp driver.
 
 Nhiệt trở mối nối - điểm hàn là mức tăng nhiệt độ của mối nối trên mỗi watt nhiệt. P 3030 là 4,9 K/W, S 3030 là 5,8 K/W, còn E 3030 là 13 K/W, cao gấp khoảng 2,7 lần P 3030. Chip 3030 nào cũng cần mạch nhôm dẫn nhiệt tốt, và E 3030 cần nhiều hơn khi cùng công suất.
 
@@ -65,7 +69,7 @@ Hai dòng này cùng khung 3030 nhưng thuộc hai nhóm công suất khác nhau
 
 DURIS S 5 cùng nhóm công suất vừa với E 3030 (6V, 150 mA), nhưng datasheet bản 15/11/2024 đã đánh dấu không dùng cho thiết kế mới. Gặp đèn ghi DURIS S 5, bạn hỏi nhà sản xuất đèn về nguồn chip còn hàng cho lô tiếp theo.
 
-OSLON Square có vỏ gốm cao 2,02 mm, dày hơn nhiều so với 0,6-0,75 mm của chip OSCONIQ. Nhiệt trở 1,8 K/W là thấp nhất trong các chip nêu ở bài này và dòng tối đa 1.800 mA, nên hợp đèn công suất lớn cần ít mắt ở xưởng cao. Đổi lại mỗi chip gần 2W, mạch nhôm phải tản nhiệt nhanh.
+OSLON Square có vỏ gốm cao 2,02 mm, dày hơn nhiều so với 0,6-0,75 mm của chip OSCONIQ. Nhiệt trở 1,8 K/W là thấp nhất trong các chip nêu ở bài này và dòng tối đa 1.800 mA, nên hợp đèn công suất lớn cần giảm số mắt. Đổi lại mỗi chip gần 2W, mạch nhôm phải tản nhiệt nhanh.
 
 ### Chip Osram không dùng cho đèn nhà xưởng
 
@@ -75,7 +79,7 @@ Hiểu từng dòng chip rồi, câu hỏi tiếp theo là chip Osram khác chip
 
 ## Chip Osram so với chip Cree, Samsung, Nichia, Bridgelux, Epistar, Philips
 
-Bảng dưới đặt chip Osram cạnh sáu hãng chip hay gặp trong đèn nhà xưởng. Cột dòng chip là nhóm thường thấy trong đèn nhà xưởng, không phải toàn bộ danh mục của hãng.
+Bảng dưới đặt chip Osram cạnh sáu hãng chip hay gặp trong đèn nhà xưởng.
 
 | Hãng chip | Nước | Dòng hay gặp trong đèn nhà xưởng | Điểm cần biết |
 |---|---|---|---|
@@ -87,13 +91,13 @@ Bảng dưới đặt chip Osram cạnh sáu hãng chip hay gặp trong đèn nh
 | Bridgelux | Mỹ | COB Vero | Dạng COB |
 | Epistar | Đài Loan | SMD 2835, COB | Thông số tùy nhà đóng gói |
 
-Bảng không có cột lm/W, vì mỗi hãng đo hiệu suất ở dòng, nhiệt độ và Ra riêng. Cách chọn theo yêu cầu của dự án:
+Khi so lm/W giữa các hãng, chỉ so số đo cùng dòng chạy, cùng nhiệt độ mối nối và cùng Ra, vì mỗi hãng đo ở điều kiện riêng. Cách chọn theo yêu cầu của dự án:
 
-- **Chọn Osram khi** dự án cần datasheet có dải quang thông theo mã, hoặc đèn ghép nhiều mắt 3030 và cần cỡ chip phổ biến để đổi hãng khi cần.
+- **Chọn Osram khi** đèn dùng chip SMD 3030 với công suất từ 0,18W đến 2W mỗi chip, hoặc cần dòng Ra 90 cho xưởng phân biệt màu.
 - **Chọn Cree khi** thiết kế dùng chip công suất lớn ghép ít mắt, xem thêm bài [chip LED Cree](https://denlednhaxuongcaocap.com/tu-van/7-chip-led-cree/).
-- **Chọn Samsung khi** nhà cung cấp xác nhận được nguồn hàng của lô, xem thêm bài [chip LED Samsung](https://denlednhaxuongcaocap.com/tu-van/chip-led-samsung/).
-- **Chọn Nichia hoặc Philips Lumileds khi** cần chỉ định mã chip cụ thể để đối chiếu với catalogue hãng, nhất là xưởng kiểm màu cần Ra từ 90.
-- **Chọn Bridgelux khi** thiết kế dùng COB, **chọn Epistar khi** ngân sách ưu tiên và hãng đèn đưa được datasheet đúng mã.
+- **Chọn Samsung khi** nhà cung cấp xác nhận được nguồn hàng của lô, vì hãng đã thông báo ngừng dòng LED chiếu sáng thông dụng; xem thêm bài [chip LED Samsung](https://denlednhaxuongcaocap.com/tu-van/chip-led-samsung/).
+- **Chọn Nichia khi** cần SMD 3030 dòng 757 có Ra từ 90, **chọn Philips Lumileds khi** cần SMD 3030 trung bình 6V như LUXEON 3030 2D.
+- **Chọn Bridgelux khi** thiết kế dùng COB, **chọn Epistar khi** hãng đèn nêu rõ nhà đóng gói và mã chip, vì thông số Epistar tùy nhà đóng gói.
 
 Giá và thời gian giao hàng của mọi hãng đều tùy mã chip và số lượng, nên hỏi nhà sản xuất đèn theo từng dự án. Còn số lumen trên datasheet có thành ánh sáng trên sàn hay không thì phụ thuộc phần còn lại của bộ đèn.
 
@@ -108,7 +112,7 @@ Ví dụ với chip OSCONIQ P 3030 ở 5000K: 160 lm tại 2,85V x 350 mA, tức
 3. Sau quang học 90%: 144,4 x 0,9 = 129,9 lm/W, làm tròn 130 lm/W.
 4. Đèn 100W cho khoảng 13.000 lm.
 
-Khoảng 19% hiệu suất của chip mất trước khi ánh sáng ra khỏi đèn, và con số này còn thấp hơn nếu chip nóng quá 85 độ C.
+Khoảng 19% hiệu suất của chip mất trước khi ánh sáng ra khỏi đèn, và phần hao hụt còn lớn hơn nếu mối nối nóng quá 85 độ C.
 
 [ẢNH: Sơ đồ chuỗi từ 160,4 lm/W của chip xuống 144,4 lm/W sau driver và 129,9 lm/W sau quang học | alt: Sơ đồ hiệu suất từ chip 160,4 lm/W xuống bộ đèn 129,9 lm/W | tên file: so-do-chuoi-hieu-suat-chip-osram-160-lm-w-xuong-bo-den-130-lm-w.jpg]
 
@@ -170,11 +174,11 @@ Nhà thầu, đại lý cần đèn thành phẩm thì đi đường thứ hai. 
 
 Chip LED Osram chỉ phát huy khi tản nhiệt và driver của bộ đèn phù hợp, nên chọn theo mã chip và hồ sơ trước, so giá sau. Theo từng trường hợp:
 
-- **Trần cao, đèn công suất lớn như [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/):** hỏi bộ đèn dùng chip 1-2W như OSCONIQ P 3030 hoặc OSLON Square và kiểm tản nhiệt.
-- **Xưởng thấp tới vừa, cần sáng đều hoặc Ra 90:** hỏi bộ đèn ghép nhiều mắt chạy nhẹ tải như OSCONIQ S 3030.
+- **Đèn công suất lớn như [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/):** hỏi bộ đèn dùng chip chịu dòng cao như OSCONIQ P 3030 hoặc OSLON Square để giảm số mắt, và kiểm tản nhiệt.
+- **Xưởng cần sáng đều hoặc phân biệt màu với Ra 90:** hỏi bộ đèn ghép nhiều mắt chạy nhẹ tải như OSCONIQ S 3030.
 - **Dự án cần hồ sơ:** xin đủ bộ hồ sơ ở phần kiểm chip trước khi đặt. [CẦN BỔ SUNG: HLB có cấp được hồ sơ chip (datasheet, báo cáo duy trì quang thông, xác nhận của HALEDCO) cho dự án chọn chip Osram hay không]
 
-Một số model BUFO, B-series như BUFO4-50 (50W, 6.500 lm) cho khách yêu cầu hãng chip theo dự án, trong đó có Osram. [CẦN BỔ SUNG: dòng BUFO, B-series nào lắp được chip Osram và mã chip Osram cụ thể (OSCONIQ, DURIS hay OSLON)]
+Các model BUFO4-50 (50W, 6.500 lm), BUFO1-100 và B5-100 (100W, 13.000 lm) cho khách yêu cầu hãng chip theo từng dự án, trong đó có Osram. Khi đặt, bạn nêu mã chip mong muốn theo bảng ở trên.
 
 [ẢNH: Đèn LED nhà xưởng BUFO4-50 kiểu đĩa bay UFO | alt: Đèn LED nhà xưởng BUFO4-50 kiểu đĩa bay UFO | tên file: den-led-ufo-bufo4-50-kieu-dia-bay.jpg]
 
@@ -196,10 +200,9 @@ Có, khi thân đèn đạt IP65 trở lên. Chip LED không có cấp IP; cấp
 
 # C. Ghi chú cho người duyệt
 
-**1. Placeholder (2 chỗ `[CẦN BỔ SUNG]`, 0 chỗ `[CẦN KIỂM TRA]`), đều ở H2 "Chọn đèn nhà xưởng dùng chip Osram cùng HLB":**
+**1. Placeholder (1 chỗ `[CẦN BỔ SUNG]`, 0 chỗ `[CẦN KIỂM TRA]`), ở H2 "Chọn đèn nhà xưởng dùng chip Osram cùng HLB":**
 - Gạch đầu dòng "Dự án cần hồ sơ": HLB có cấp được hồ sơ chip (datasheet, báo cáo duy trì quang thông, xác nhận của HALEDCO) cho dự án chọn chip Osram không.
-- Đoạn BUFO4-50: dòng BUFO, B-series nào lắp được chip Osram và mã chip Osram cụ thể (OSCONIQ, DURIS hay OSLON).
-Cả hai là thông tin nội bộ HLB. Người dùng chưa trả lời mục Câu hỏi của outline nên để placeholder; nếu trả lời "không cấp được hồ sơ", bỏ gạch đầu dòng đó và sửa câu CTA "đề xuất dòng đèn" cho khớp.
+Là thông tin nội bộ HLB. Nếu trả lời "không cấp được hồ sơ", bỏ gạch đầu dòng đó và sửa câu CTA "đề xuất dòng đèn" cho khớp. Placeholder mã chip Osram cụ thể (OSCONIQ, DURIS, OSLON) đã bỏ ở vòng sửa 1: bài chỉ nói khách nêu mã chip khi đặt.
 
 **2. Nguồn đã dùng (truy cập 22/12/2026)**
 - Datasheet ams OSRAM tải từ look.ams-osram.com, đọc bằng pypdf: GW QSSPA1.PM (OSCONIQ P 3030, v1.4, 17/12/2021: điện áp điển hình 2,85V ở 350 mA, dòng tối đa 1.300 mA, Tj tối đa 135 độ C, Rth 4,9 K/W, CRI tối thiểu 70, "typ. 160 lm và 160,4 lm/W ở 5000K, 85 độ C", dải nhóm độ sáng LD-LN, bảng mã đặt hàng LGLN-XX51 đến XX58 và mã Q65112A7472 cho 5000K, ví dụ nhãn LD-38-K2); GW QSLPS1.EM (OSCONIQ E 3030, v1.2, 03/04/2026: 6,19V ở 150 mA, dòng tối đa 200 mA, Tj tối đa 125 độ C, Rth 13 K/W, CRI tối thiểu 80, typ. 154 lm và 166 lm/W ở 4000K); GW QSLMS1.KM (OSCONIQ S 3030, v1.2, 20/11/2026: 2,71V ở 65 mA, dòng tối đa 200 mA, Tj tối đa 110 độ C, Rth 5,8 K/W, CRI tối thiểu 90, typ. 40 lm và 227 lm/W ở 4000K); GW PSLR31.PM (DURIS S 5, v1.6, 15/11/2024, đóng dấu "Not for new design": 6,2V ở 150 mA, Rth 12 K/W, CRI tối thiểu 70, typ. 154 lm và 165 lm/W ở 4000K); GW CSSRM3.PM (OSLON Square, v1.13, 20/06/2025: 2,80V ở 700 mA, dòng tối đa 1.800 mA, Rth 1,8 K/W, CRI tối thiểu 70, typ. 357 lm và 182 lm/W ở 4000K, 85 độ C). Điều kiện đo: P 3030 và OSLON Square ở mối nối 85 độ C, E 3030, S 3030 và DURIS S 5 ở 25 độ C.
@@ -208,6 +211,7 @@ Cả hai là thông tin nội bộ HLB. Người dùng chưa trả lời mục C
 - Nhà máy Kulim (Malaysia): ngày khánh thành các nguồn không thống nhất (optics.org không mở được, kết quả tìm kiếm ghi 27/11/2017 và 23/10, bài cũ ghi 23/11/2017) nên bỏ khỏi bài theo outline ("chỉ giữ nếu kiểm lại còn đúng"), kéo theo bỏ ảnh 2088.
 - Bảng hãng chip (H2 3): lấy từ các bài đã có trên website: chip LED Cree (cree-led.com, 16/12/2026), Samsung (EOL LIGT-EOL 2024-002), Nichia, Bridgelux, Epistar (Hsinchu, Đài Loan), Philips Lumileds (Schiphol, Hà Lan; LUXEON 3030 2D). Không mở lại nguồn gốc của các hãng này trong lượt viết này; bảng không có cột lm/W.
 - Trang sản phẩm HLB BUFO4-50: https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/cao-cap-50w/bufo4-50/ (mở 22/12/2026): 50W, 6.500 lm, IP54, bảo hành 24 tháng, 50 chip LED SMD, danh sách hãng chip khách có thể yêu cầu (Philips, Samsung, Cree, Bridgelux, Osram, Nichia, Epistar). Không nêu giá.
+- Trang sản phẩm HLB BUFO1-100: https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/bufo1-100/ (mở 22/12/2026): 100W, 13.000 lm, IP54, 100 chip SMD, liệt kê Samsung, Osram, Philips, Nichia, Cree, Bridgelux, Epistar, câu "Khách hàng có thể yêu cầu loại chip LED ... theo đặc thù của từng dự án". Trang B5-100: https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/b5-100/ (mở 22/12/2026): 100W, 13.000 lm, IP40, cùng câu và danh sách hãng chip gồm Osram.
 - Bảo hành, đổi trả: Knowledge 1.1 (BUFO, B-series, B8 DX 2 năm; 15 ngày đầu đổi mới; xử lý 10-15 ngày; HLB chịu tháo lắp, vận chuyển); hotline 02437 918 122 và 0967569588.
 - Phép tính (Python, 22/12/2026): công suất chip = V x A: P 0,9975W, E 0,9285W, S 0,17615W, DURIS 0,93W, OSLON 1,96W; lm/W tính lại 160,4 / 165,9 / 227,1 / 165,6 / 182,1 (khớp số datasheet 160,4 / 166 / 227 / 165 / 182). Số mắt đèn 100W với driver 90%: 90 / 0,9975 = 90,2 (91), 90 / 0,9285 = 96,9 (97), 90 / 0,17615 = 510,9 (511). Nhiệt trở 13 / 4,9 = 2,65. Chuỗi hiệu suất: 160,4 x 0,9 = 144,36; x 0,9 = 129,92; 1 - 129,92 / 160,4 = 19%; 129,92 x 100 = 12.992 lm (làm tròn 13.000). N = 120.000 / (13.000 x 0,8 x 0,7) = 16,48 (17); với MF 0,6: 19,23 (20); với 16.040 lm: 13,36 (14); độ rọi thực 14 đèn: 14 x 13.000 x 0,56 / 600 = 169,9 lux. Dải nhóm độ sáng 180 / 140 = 1,286.
 - Giả định MF theo Knowledge 8.2 (bụi trung bình 0,7, bụi nhiều 0,6), UF 0,8, độ rọi 200 lux là giả định.
@@ -236,7 +240,7 @@ Cả hai là thông tin nội bộ HLB. Người dùng chưa trả lời mục C
 - Search ghi DURIS S 5 có LM-80 và Digikey ghi một biến thể P 3030 là Obsolete: chưa đọc được nguồn gốc nên bài không nêu LM-80 theo từng mã, không nêu tình trạng vòng đời của P 3030 (chỉ nêu DURIS S 5 "không dùng cho thiết kế mới" vì datasheet đóng dấu).
 
 **8. Điểm cần người dùng quyết định**
-1. Hai placeholder ở mục 1 (dòng đèn và mã chip Osram; hồ sơ chip cấp được không).
+1. Placeholder ở mục 1 (hồ sơ chip cấp được không).
 2. Giữ hay bỏ ảnh chip SMD 3030 (media 2084): ảnh không có mã in, không nêu hãng Osram trong alt; ảnh chip ams OSRAM chính hãng chưa dùng vì là hãng khác chưa được duyệt.
 3. FAQ chỉ 3 câu: bỏ câu "Chip Osram thuộc nước nào hiện nay?" vì H2 1 đã trả lời (theo ghi chú outline).
 4. Bài đã bỏ câu "Đèn LED Nhà Xưởng Cao Cấp đều sử dụng chip Osram", số hotline trong thân bài cũ và giá chip rời, theo mục 6 outline (chưa có câu trả lời, dùng mặc định).
@@ -263,7 +267,9 @@ Cả hai là thông tin nội bộ HLB. Người dùng chưa trả lời mục C
 | Đèn mang tên OSRAM do LEDVANCE khai thác, khác đèn dùng chip Osram | LEDVANCE; đèn mang tên OSRAM | Chip LED Osram là gì và hiện thuộc về ai |
 | Số đo ở 85 độ C và 25 độ C không so thẳng với nhau | 85 độ C và số đo ở 25 độ C | Các dòng chip LED Osram dùng cho đèn nhà xưởng |
 | Nhiệt trở cao thì cần mạch nhôm dẫn nhiệt tốt | nhiệt trở mối nối | Các dòng chip LED Osram dùng cho đèn nhà xưởng |
-| Số mắt chip cho đèn 100W theo từng dòng | hơn 500 chip S 3030 | Các dòng chip LED Osram dùng cho đèn nhà xưởng |
+| Số mắt chip cho đèn 100W theo từng dòng; P 3030 đẩy dòng cao thì giảm mắt | hơn 500 chip S 3030 | Các dòng chip LED Osram dùng cho đèn nhà xưởng |
+| So lm/W giữa các hãng chỉ so cùng dòng, nhiệt độ, Ra | cùng dòng chạy, cùng nhiệt độ mối nối | Chip Osram so với chip Cree, Samsung, Nichia, Bridgelux, Epistar, Philips |
+| BUFO4-50, BUFO1-100, B5-100 cho khách yêu cầu hãng chip, có Osram | BUFO1-100 và B5-100 | Chọn đèn nhà xưởng dùng chip Osram cùng HLB |
 | DURIS S 5 đã đánh dấu không dùng cho thiết kế mới | không dùng cho thiết kế mới | Các dòng chip LED Osram dùng cho đèn nhà xưởng |
 | Hiệu suất chip khác hiệu suất bộ đèn (hao ở driver, quang học) | sau driver 90%; sau quang học 90% | Từ lm/W của chip đến lm/W của bộ đèn |
 | Lấy lm/W chip làm lm/W đèn thì thiếu 3 đèn | thiếu 30 lux | Từ lm/W của chip đến lm/W của bộ đèn |
