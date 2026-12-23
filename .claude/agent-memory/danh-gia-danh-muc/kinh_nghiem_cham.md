@@ -27,6 +27,8 @@ metadata:
 - Vòng 2: agent sửa thêm câu vào đoạn (quy số bộ, tách câu dài) hay làm đoạn thành 5 câu; đếm câu mỗi đoạn đã đổi (DM 80w, 22/12).
 - Script báo "BNX-50: IP54/65000" ở câu "Chọn A khi..., chọn dòng HLB khi cần IP54..." là dương tính giả (gán nhầm model trong cùng dòng).
 - Hay sót (DM 50w, 22/12): khối trên gán IP54 cho "nhiều bụi" (đúng là bụi vừa); giá trong câu chưa viết triệu đồng; CTA DIALux thiếu kích thước, độ rọi.
+- Hay sót (DM 150w, 23/12): câu "Chọn A khi..." so giá IP54 với IP65 sai (Philips IP65 rẻ hơn BUFO); luôn so từng lý do chọn hãng với giá thật của hãng kia.
+- Khối trên câu "mỗi model ghi giá, IP... để bạn lọc": trang danh mục chỉ có ô sắp xếp, không bộ lọc; kiểm HTML (curl -A Mozilla, tìm orderby/widget_layered).
 
 **Why:** rút từ lần chấm DM_den-chong-chay-no-0-6m vòng 1 (25/11/2026).
 **How to apply:** dùng ở bước kiểm tra cơ học và đối chiếu dữ liệu của mỗi lần chấm danh mục.

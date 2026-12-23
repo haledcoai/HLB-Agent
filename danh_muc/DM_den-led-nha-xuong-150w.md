@@ -13,9 +13,9 @@
 
 [KHỐI TRÊN]
 
-Đèn LED nhà xưởng 150w trong danh mục này gồm 21 model highbay (đèn treo trần cao) của Philips, Rạng Đông và HLB. Các model hợp xưởng sản xuất, nhà kho có trần cao, giá từ 1,51 triệu đồng, quang thông (lượng ánh sáng đèn phát ra) 12.000-19.500 lm.
+Đèn LED nhà xưởng 150w trong danh mục này gồm 21 model highbay (đèn treo trần cao) của Philips, Rạng Đông và HLB. Các model hợp xưởng sản xuất, nhà kho có trần cao khoảng 6-10 m, giá từ 1,5 triệu đồng, quang thông (lượng ánh sáng đèn phát ra) 12.000-19.500 lm.
 
-Mỗi model ghi riêng giá, cấp bảo vệ IP (chống bụi, chống nước) và góc chiếu, để bạn lọc theo chiều cao trần và môi trường xưởng. Cần báo giá theo số lượng hoặc tư vấn chọn model, gọi hotline 0967569588 (có Zalo).
+Xưởng khô, sạch dùng được các model IP40, còn xưởng nhiều bụi hoặc ẩm nên chọn model IP54, IP65 (cấp bảo vệ chống bụi, chống nước) theo bảng chọn ở phần dưới. Cần báo giá theo số lượng hoặc tư vấn chọn model, gọi hotline 0967569588 (có Zalo).
 
 [KHỐI DƯỚI]
 
@@ -23,14 +23,14 @@ Chọn đúng model 150W gồm ba việc: góc chiếu theo chiều cao lắp, d
 
 ## Cách chọn đèn LED nhà xưởng 150w theo chiều cao trần và diện tích
 
-Đa số model 150W trong danh mục có quang thông 19.500 lm. Với mức sáng này, 150W thường hợp xưởng có trần cao khoảng 6-10 m. Bảng dưới là kinh nghiệm phổ biến để chọn góc chiếu (độ mở của chùm sáng), không phải tiêu chuẩn. Treo cao thì chọn góc hẹp để ánh sáng xuống tới sàn, treo thấp thì chọn góc rộng để phủ đều.
+Đa số model 150W trong danh mục có quang thông 19.500 lm. Với mức sáng này, 150W thường hợp xưởng có trần cao khoảng 6-10 m, tới 12 m khi chọn góc 60 độ. Bảng dưới là kinh nghiệm phổ biến để chọn góc chiếu (độ mở của chùm sáng), không phải tiêu chuẩn. Treo cao thì chọn góc hẹp để ánh sáng xuống tới sàn, treo thấp thì chọn góc rộng để phủ đều.
 
 | Chiều cao lắp | Góc chiếu thường chọn | Nhận xét |
 |---|---|---|
-| Dưới 6 m | 120 độ | 150W thường dư, sàn dễ chói. Nên xem mức công suất thấp hơn |
+| Dưới 6 m | 120 độ | 150W thường dư, sàn dễ chói. Nên xem [đèn LED nhà xưởng 120w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-120w/) |
 | 6-8 m | 90-120 độ | Tầm chiều cao phổ biến của 150W. 120 độ phủ rộng, 90 độ khi cần độ rọi cao hơn |
 | 8-10 m | 90 độ | Góc 120 độ dễ để chỗ giữa hai đèn tối hơn |
-| 10-12 m | 60 độ | Chọn model có góc 60 độ để ánh sáng xuống tới sàn |
+| 10-12 m | 60 độ | Mức cận trên của 150W: chọn model góc 60 độ và nên tính độ rọi trước khi đặt, cần sáng hơn thì xem 200W |
 | Trên 12 m | 45-60 độ | 150W thường không đủ, nên xem [đèn LED nhà xưởng 200W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/) trở lên |
 
 [ẢNH: Bốn cảnh trần cao gồm nhà xưởng, nhà máy, nhà kho và nhà thi đấu | alt: Bốn cảnh trần cao cần chiếu sáng, nhà xưởng, nhà máy, nhà kho và nhà thi đấu | tên file: anh-ghep-4-canh-tran-cao-chon-den-nha-xuong-150w.jpg]
@@ -42,7 +42,7 @@ Góc chiếu có sẵn tùy model:
 - **Ba góc:** BUFO1-150 đến BUFO4-150 của HLB (60, 90 hoặc 120 độ).
 - **Bốn góc:** Philips BPLCE-150 và BY239P LED180 PSU GM G2 (45, 60, 90 hoặc 120 độ).
 
-Màu ánh sáng và độ hoàn màu cũng đáng chọn trước khi đặt. Dòng B-series và BUFO có ánh sáng trắng 5500-6700K và ánh sáng vàng 2700-3500K, còn Philips và Rạng Đông có từ 3000K đến 6500K tùy model.
+Trước khi đặt hàng, bạn chốt thêm màu ánh sáng. Ánh sáng trắng hợp xưởng sản xuất, kho cần nhìn rõ chi tiết, ánh sáng vàng hợp chỗ cần ánh sáng dịu mắt. Dòng B-series và BUFO có ánh sáng trắng 5500-6700K và ánh sáng vàng 2700-3500K, còn Philips và Rạng Đông có từ 3000K đến 6500K tùy model.
 
 Chỉ số hoàn màu Ra (khả năng hiển thị đúng màu vật thể, thang tới 100) của dòng HLB là trên 70, đủ cho kho và xưởng cơ khí thô. Xưởng cần phân biệt màu như may mặc, kiểm hàng nên chọn Ra từ 80 trở lên, gồm các model Philips và Rạng Đông (BY239P trên 80).
 
@@ -67,13 +67,15 @@ Chênh lệch lớn nhất nằm ở quang thông. Tính từ số công bố, 1
 
 Về hãng, danh mục có 3 model [Philips 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/), 4 model [Rạng Đông 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/) và 14 model dòng [B-series, BUFO 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/) do HLB phân phối, lắp ráp tại nhà máy HALEDCO.
 
-Chọn Philips khi cần góc chiếu hẹp 45 độ hoặc model IP65 giá thấp hơn nhóm Rạng Đông IP65. Chọn Rạng Đông khi ưu tiên thương hiệu nội địa hoặc cần quang thông đến 19.500 lm kèm IP65. Chọn dòng HLB khi cần nhiều lựa chọn giá trong cùng quang thông 19.500 lm, hoặc IP54 ở mức giá thấp hơn model IP65.
+Chọn Philips khi cần góc chiếu hẹp 45 độ, Ra từ 80, hoặc model IP65 giá thấp nhất danh mục (BY239P, khoảng 3,3 triệu đồng). Chọn Rạng Đông khi ưu tiên thương hiệu nội địa, cần Ra 80 và đa số model có góc 120 độ phủ rộng.
+
+Chọn dòng HLB khi cần 19.500 lm ở nhiều mức giá từ 1,5 triệu đồng, hoặc IP54 với ba góc 60, 90, 120 độ. Giới hạn của dòng HLB là Ra trên 70 và chưa có model IP65 ở mức 150W.
 
 Chọn xong dòng đèn, câu hỏi tiếp theo là giá và cách nhận báo giá theo số lượng.
 
 ## Giá đèn LED nhà xưởng 150w và cách nhận báo giá theo số lượng
 
-Giá tham khảo tại thời điểm 23/12/2026: B5-150 là model có giá thấp nhất, 1.510.277 đồng, và BUFO3-150 là model có giá cao nhất, 4.998.000 đồng. Hai đầu khoảng giá cách nhau gần 3,3 lần, vì mỗi model khác nhau về cấp IP, kiểu thân đèn và hãng. B6-150 thuộc B-series có giá 2.091.000 đồng, còn BUFO4-150 (IP54) có giá 3.570.000 đồng.
+Giá tham khảo tại thời điểm 23/12/2026: thấp nhất là B5-150, khoảng 1,5 triệu đồng, cao nhất là BUFO3-150, khoảng 5,0 triệu đồng. Hai đầu khoảng giá cách nhau khoảng 3,3 lần, và ngay trong B-series cùng IP40, cùng 19.500 lm, giá đã chênh từ 1,5 đến 4,9 triệu đồng. B6-150 có giá khoảng 2,1 triệu đồng, còn BUFO4-150 (IP54) khoảng 3,6 triệu đồng.
 
 [ẢNH: Đèn LED nhà xưởng B6-150 dòng B-series 150W | alt: Đèn LED nhà xưởng B6-150 150W, model B-series của HLB | tên file: den-led-nha-xuong-b6-150-gia-tham-khao.jpg]
 
@@ -92,12 +94,12 @@ HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lư�
 Cấp bảo vệ IP gồm hai chữ số: số đầu là mức chống bụi, số sau là mức chống nước. Chọn theo môi trường lắp, không chọn theo hãng:
 
 - **Xưởng, kho khô, sạch, mái kín: IP40 là đủ.** Đây là cấp của 15 model: Philips BPLCE-150 và BNX-150, Rạng Đông BD HB01L, HB02L và HB03L 310, cùng 10 model B-series.
-- **Bụi vừa, nước bắn khi vệ sinh: IP54.** Có 4 model BUFO1-150 đến BUFO4-150, giá từ 3.570.000 đồng.
-- **Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng, bột), rửa bằng vòi, ẩm cao: IP65.** Có 2 model là Philips BY239P LED180 PSU GM G2 (3.299.000 đồng) và Rạng Đông BD HB03L 350/150W (3.819.000 đồng).
+- **Bụi vừa, nước bắn khi vệ sinh: IP54.** Có 4 model BUFO1-150 đến BUFO4-150, giá từ khoảng 3,6 triệu đồng.
+- **Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng, bột), rửa bằng vòi, ẩm cao: IP65.** Có 2 model là Philips BY239P LED180 PSU GM G2 (khoảng 3,3 triệu đồng) và Rạng Đông BD HB03L 350/150W (khoảng 3,8 triệu đồng).
 
 [ẢNH: Đèn LED nhà xưởng BUFO1-150, model IP54 dòng BUFO | alt: Đèn LED nhà xưởng Highbay BUFO1-150 IP54 150W cho xưởng có bụi vừa | tên file: den-led-nha-xuong-bufo1-150-ip54.jpg]
 
-Dùng model IP40 ở chỗ nhiều bụi hoặc ẩm ướt thường gặp hai việc: bụi lọt vào thân đèn, và bụi bám ngoài vỏ làm đèn nóng hơn, giảm tuổi thọ. Với xưởng gỗ, xi măng hay xưởng phải rửa nền bằng vòi, nên bỏ qua 15 model IP40. Xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ, loại này không thuộc danh mục.
+Dùng model IP40 ở chỗ nhiều bụi hoặc ẩm ướt, bụi mịn và hơi nước dễ lọt vào thân đèn. Bụi và ẩm bám lên chip LED, driver làm đèn giảm sáng và nhanh hỏng hơn. Với xưởng gỗ, xi măng hay xưởng phải rửa nền bằng vòi, nên bỏ qua 15 model IP40. Xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ, loại này không thuộc danh mục.
 
 Chọn đúng cấp IP xong, bạn còn cần biết đèn được bảo hành và đổi trả thế nào.
 
@@ -121,9 +123,10 @@ Tóm lại, chọn đèn LED nhà xưởng 150w theo thứ tự: chiều cao l�
 - **Xưởng khô, sạch, trần 6-8 m, cần chi phí thấp:** model IP40 như B-series (giá từ 1,5 triệu đồng) hoặc Philips BNX-150.
 - **Xưởng có bụi vừa:** BUFO1-150 đến BUFO4-150 (IP54).
 - **Xưởng bụi nhiều hoặc phải rửa nền bằng vòi:** Philips BY239P hoặc Rạng Đông BD HB03L 350/150W (IP65).
-- **Trần 10-12 m, cần góc chiếu hẹp:** model có góc 60 độ như dòng BUFO, Philips BPLCE-150 hoặc BY239P.
+- **Xưởng khô, trần 8-10 m:** model góc 90 độ như B-series, Philips BNX-150 hoặc Rạng Đông BD HB02L 430/150W.
+- **Trần 10-12 m, cần góc chiếu hẹp:** model có góc 60 độ như dòng BUFO, Philips BPLCE-150 hoặc BY239P, nên tính độ rọi trước khi đặt.
 
-Gửi cho HLB diện tích, chiều cao trần, môi trường (khô, bụi, ẩm) và số lượng dự kiến. Kỹ sư sẽ gợi ý model và tính số đèn bằng DIALux miễn phí, kết quả gửi kèm báo giá. Bạn liên hệ qua hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Dự án, đại lý và nhà thầu được tư vấn chính sách chiết khấu theo số lượng.
+Gửi cho HLB kích thước nhà xưởng, chiều cao trần, độ rọi mong muốn, môi trường (khô, bụi, ẩm) và số lượng dự kiến. Kỹ sư sẽ gợi ý model và tính số đèn bằng DIALux miễn phí, kết quả gửi kèm báo giá. Bạn liên hệ qua hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Dự án, đại lý và nhà thầu được tư vấn chính sách chiết khấu theo số lượng.
 
 ## Câu hỏi thường gặp
 
@@ -139,7 +142,7 @@ Quang thông bóng cũ cũng giảm dần theo năm dùng. Gửi công suất đ
 
 ### Có đặt góc chiếu hoặc cấu hình theo dự án không
 
-Có, với dòng B-series và BUFO. Dự án được đặt theo yêu cầu về công suất, nhiệt độ màu, góc chiếu, cấp IP hoặc logo, số lượng tối thiểu 100 sản phẩm. Hãng chip LED và hãng driver cũng chọn theo ngân sách. Philips và Rạng Đông giữ cấu hình của hãng, góc chiếu và nhiệt độ màu theo từng model như bảng ở trên.
+Có, với dòng B-series và BUFO. Dự án được đặt theo yêu cầu về công suất, nhiệt độ màu, góc chiếu, cấp IP hoặc logo, số lượng tối thiểu 100 sản phẩm. Philips và Rạng Đông giữ cấu hình của hãng, góc chiếu và nhiệt độ màu theo từng model như bảng ở trên.
 
 # C. Ghi chú cho người duyệt
 
