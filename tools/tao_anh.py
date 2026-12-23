@@ -20,6 +20,7 @@ Cach dung:
   python tools/tao_anh.py thu-vien "<tu khoa tieng Viet>"           # anh da duyet, da tai len o bai khac, dung lai duoc
   python tools/tao_anh.py dung-lai <file_bai.md> --ten <ten> --tu <bai>--<ten file> --alt "..." --chu-thich "..." --khop-ngu-canh "..." [--dai-dien]
                                                                  # dung lai media co san, khong tai lai
+  python tools/tao_anh.py sua-chu <file_bai.md> --ten <ten> --alt "..." --chu-thich "..."   # chi sua chu, giu trang thai duyet
   python tools/tao_anh.py kiem <file_bai.md> [--khong-web]       # du anh, dung chuan, alt hop le, ten anh khong trung slug
   python tools/tao_anh.py duyet <file_bai.md> --ten <ten file> --trang-thai duyet|lam_lai|loai_bo|cho_duyet [--ghi-chu "..."]
                                                                  # chep quyet dinh tu trang Duyet anh HLB vao anh.json
@@ -70,6 +71,12 @@ MIN_CAO, MAX_CAO = 400, 800
 MAX_KB = 200  # nguoi dung chot 16/11/2026
 GACH = re.compile("[\u2013\u2014]")
 MAX_ALT = 125
+# Chu thich, alt (nguoi dung chot 23/12/2026, file 1 muc 7.3): chi CANH BAO, agent xem ngoai le trong quy_trinh/anh.md
+MAX_TU_CHU_THICH = 20
+TA_GOC_CHUP = re.compile(r"ô (?:bên )?(?:trái|phải)|bên (?:trái|phải) là|(?:nhìn|chụp) (?:nghiêng|thẳng|ngang|chéo|chếch|chính diện|"
+                         r"từ)|góc (?:nhìn|chụp)|nền (?:trắng|xám)|hình dáng", re.I)
+TU_TUYET_DOI = re.compile(r"100%|duy nhất|số 1(?![\d.,])|hoàn hảo|tốt nhất|rẻ nhất|hot nhất|hàng đầu|vượt trội|siêu sáng|"
+                          r"đứng đầu|an toàn tuyệt đối", re.I)
 # Goi y nguon theo mo ta, thu tu uu tien tu tren xuong
 GOI_Y = (("nguoi-dung", re.compile(r"công trình|dự án|thực tế|khách hàng|lắp đặt tại|đội thi công", re.I)),
          ("python", re.compile(r"sơ đồ|bảng|biểu đồ|cách đọc|minh họa (ý nghĩa|cách)|so sánh|các bước|quy trình|mặt cắt|"
@@ -470,6 +477,39 @@ def ghi(args):
     print("Đã ghi ảnh %s (%s) vào %s" % (args.ten, args.nguon, manifest_path(args.article)))
 
 
+def canh_bao_chu(alt, chu_thich):
+    """Cac canh bao ve cach viet alt, chu thich (file 1 muc 7.3). Khong chan."""
+    ra = []
+    so_tu = len(chu_thich.split())
+    if so_tu > MAX_TU_CHU_THICH:
+        ra.append("chú thích %d từ, nên tối đa %d" % (so_tu, MAX_TU_CHU_THICH))
+    for ten, chu in (("alt", alt), ("chú thích", chu_thich)):
+        for mau, ly_do in ((TA_GOC_CHUP, "tả góc chụp, hình dáng"), (TU_TUYET_DOI, "từ tuyệt đối")):
+            m = mau.search(chu)
+            if m:
+                ra.append("%s có \"%s\" (%s)" % (ten, m.group(0), ly_do))
+    return ra
+
+
+def in_canh_bao(ten, alt, chu_thich):
+    for x in canh_bao_chu(alt, chu_thich):
+        print("CẢNH BÁO %s: %s. Xem file 1 mục 7.3, sửa nếu không thuộc ngoại lệ" % (ten, x))
+
+
+def sua_chu(args):
+    """Sua alt, chu thich cua anh da ghi, giu file anh, media va trang thai duyet (nguoi dung chot 23/12/2026)."""
+    m = doc_manifest(args.article)
+    a = next((x for x in m["anh"] if x["ten"] == args.ten), None)
+    if not a or not a.get("file"):
+        sys.exit("Danh sách ảnh chưa có %s" % args.ten)
+    args.khop_ngu_canh = a.get("khop_ngu_canh") or "ảnh cũ"
+    kiem_chu(args)
+    a["alt"], a["chu_thich"] = args.alt.strip(), args.chu_thich.strip()
+    with open(manifest_path(args.article), "w", encoding="utf-8") as f:
+        json.dump(m, f, ensure_ascii=False, indent=2)
+    print("Đã sửa alt, chú thích của %s (trạng thái: %s)" % (args.ten, a.get("trang_thai")))
+
+
 def kiem_chu(args):
     """Alt, chu thich, mo ta Media do agent viet theo noi dung anh that va ngu canh doan van (chot 01/12/2026)."""
     for ten, gia_tri in (("--alt", args.alt), ("--chu-thich", args.chu_thich),
@@ -484,6 +524,7 @@ def kiem_chu(args):
     if not (getattr(args, "khop_ngu_canh", None) or "").strip():
         sys.exit("--khop-ngu-canh phải nói đoạn văn cần gì và ảnh thật cho thấy gì (người dùng chốt 08/12/2026: ảnh phải "
                  "đúng ngữ cảnh). Ảnh không đúng ý đoạn văn thì không ghi, để trống chỗ ảnh và báo người dùng")
+    in_canh_bao(args.ten, args.alt.strip(), args.chu_thich.strip())
 
 
 def duyet(args):
@@ -622,6 +663,9 @@ def kiem(args):
             loi.append("%s nguồn website nhưng thiếu url_website" % c["ten"])
     if sum(1 for a in m.values() if a.get("dai_dien")) > 1:
         loi.append("Có hơn một ảnh đại diện")
+    for t, a in m.items():  # anh da duyet giu nguyen, chi nhac anh con cho duyet
+        if a.get("trang_thai") != "duyet":
+            in_canh_bao(t, a.get("alt", ""), a.get("chu_thich", ""))
     chua = [t for t, a in m.items() if not a.get("khop_ngu_canh")]
     if chua:  # anh ghi truoc 08/12/2026: chi nhac, khong chan
         print("Chưa ghi đối chiếu ngữ cảnh (--khop-ngu-canh), xem lại ảnh có đúng ý đoạn văn: " + ", ".join(chua))
@@ -690,6 +734,8 @@ def main():
     p.add_argument("--chu-thich", required=True, help="chu thich theo ngu canh doan van cua bai nay")
     p.add_argument("--khop-ngu-canh", required=True, help="doan van bai nay noi gi, anh cho thay gi, vi sao khop")
     p.add_argument("--dai-dien", action="store_true", help="dat lam anh dai dien"); p.set_defaults(func=dung_lai)
+    p = sub.add_parser("sua-chu"); p.add_argument("article"); p.add_argument("--ten", required=True)
+    p.add_argument("--alt", required=True); p.add_argument("--chu-thich", required=True); p.set_defaults(func=sua_chu)
     p = sub.add_parser("kiem"); p.add_argument("article")
     p.add_argument("--khong-web", action="store_true", help="bo qua so ten anh voi slug tren website (khi khong co mang)")
     p.set_defaults(func=kiem)

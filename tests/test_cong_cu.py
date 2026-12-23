@@ -156,6 +156,16 @@ def test_file_cham_khop_ma_nguon():
             "%s lech ma nguon: file goc da doi tu lan cap nhat truoc" % os.path.basename(path)
 
 
+def test_canh_bao_chu_thich_anh():
+    """File 1 muc 7.3 (23/12/2026): canh bao chu thich dai, ta goc chup, tu tuyet doi; cho dung "chat luong", "gia re"."""
+    import tao_anh
+    assert tao_anh.canh_bao_chu("Đèn LED Highbay chiếu sáng nhà kho có trần cao",
+                                "Đèn LED Highbay chất lượng, giá rẻ, chiếu sáng không gian nhà kho trần cao") == []
+    xau = " ".join(tao_anh.canh_bao_chu("Đèn B6-100 nhìn nghiêng", "Đèn tốt nhất, ô trái là chóa " + "x " * 20))
+    for x in ("nhìn nghiêng", "ô trái", "tốt nhất", "nên tối đa 20"):
+        assert x in xau, (x, xau)
+
+
 def test_sua_json_song_song_khong_mat_du_lieu():
     """8 tien trinh cung ghi mot file trang thai: khong mat luot nao, khong con file khoa, file tam."""
     lenh = ("import sys; sys.path.insert(0, sys.argv[1]); import tien_ich\n"
