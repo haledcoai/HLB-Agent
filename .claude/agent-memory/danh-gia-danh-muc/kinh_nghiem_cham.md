@@ -29,7 +29,15 @@ metadata:
 - Hay sót (DM 50w, 22/12): khối trên gán IP54 cho "nhiều bụi" (đúng là bụi vừa); giá trong câu chưa viết triệu đồng; CTA DIALux thiếu kích thước, độ rọi.
 - Hay sót (DM 150w, 23/12): câu "Chọn A khi..." so giá IP54 với IP65 sai (Philips IP65 rẻ hơn BUFO); luôn so từng lý do chọn hãng với giá thật của hãng kia.
 - Câu khối trên viết sẵn để gợi ý: không gộp "nhiều bụi hoặc ẩm" vào "IP54, IP65"; tách bụi vừa IP54, bụi nhiều/ẩm IP65 (DM 150w vòng 2 tự bắt lỗi câu mình gợi ý).
+- Hay sót (DM 200w, 23/12): kết/bảng ở mốc trần "cận trên" gợi ý cả model lm thấp nhất; lý do "Chọn Rạng Đông" bị Philips rẻ hơn cùng Ra lấn át (tìm điểm riêng thật, vd 4000K).
+- Danh mục con trong danh_muc.json có thể rỗng (dien-quang-200w): curl tìm "Không tìm thấy sản phẩm" trước khi bắt lỗi thiếu hãng.
 - Khối trên câu "mỗi model ghi giá, IP... để bạn lọc": trang danh mục chỉ có ô sắp xếp, không bộ lọc; kiểm HTML (curl -A Mozilla, tìm orderby/widget_layered).
+- Hay sót (DM 240w, 23/12): bảng góc chiếu gán 120 độ cho trần 8-12 m, "120 độ làm tối giữa hai đèn" (ngược: góc hẹp mới tối giữa); so Bai_cach-chon dòng 73-91.
+- Câu gợi ý viết sẵn về bảo hành: không mở bằng "lắp đúng môi trường khô..." (thêm điều kiện ngoài file 2, T2); DM 240w vòng 2 tự bắt lỗi câu mình gợi ý.
+- Gợi ý "trên X m xem công suất lớn hơn": so lm của danh mục đích (250W chỉ hơn 240W 4%); kiểm "dưới X m" với danh mục công suất kế cận.
+- Hay sót (DM 180w, 23/12): dòng "dưới X m" trỏ sang DM công suất thấp hơn mà chính DM đó lại khuyên xuống nữa; grep bảng chọn DM anh em (danh_muc/DM_*.md).
+- B-series: mọi trang đều có chóa 90/120, "đúc nguyên khối" (B2, B3), kích thước Ø500 x H800 dùng chung; ghi chú bảng gán riêng một model là sai.
+- Hay sót: "COB tập trung, SMD rộng" rồi khuyên COB cho khu thao tác; góc chiếu do chóa, ghi K2 NS.
 
 **Why:** rút từ lần chấm DM_den-chong-chay-no-0-6m vòng 1 (25/11/2026).
 **How to apply:** dùng ở bước kiểm tra cơ học và đối chiếu dữ liệu của mỗi lần chấm danh mục.
