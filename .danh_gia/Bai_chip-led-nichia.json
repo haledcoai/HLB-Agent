@@ -1,13 +1,14 @@
 {
   "file": "Bai_chip-led-nichia.md",
-  "sha256": "d234faca1bc6d0c29cce32de752abec776af2d9c4bde18db9907258ff9f50ea4",
+  "sha256": "a285b93407d5c2a81b87773700d0505605924cc56b09aaa4d87c2ca608012a60",
   "diem": 95,
   "diem_cho_nguoi_dung": 0,
   "diem_tinh": 95,
   "loi_bat_buoc": 0,
   "nguong": 95,
   "ket_luan": "DAT",
-  "vong": 2,
+  "vong": 3,
   "che_do": "kiem-lai",
-  "thoi_gian": "2026-12-17T08:44:17+07:00"
+  "thoi_gian": "2026-12-23T09:42:44+07:00",
+  "bao_cao": ".danh_gia/bao_cao/Bai_chip-led-nichia_202612230942_vong3.md"
 }

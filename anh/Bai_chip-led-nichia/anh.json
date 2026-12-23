@@ -84,6 +84,14 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn giới thiệu Nichia và chip LED; ảnh cho thấy chip 757 3030 của hãng, nền trắng",
       "trang_thai": "cho_duyet"
+    },
+    {
+      "ten": "xuong-co-bui-am-lap-den-led-nha-xuong.jpg",
+      "nguon": "website",
+      "dai_dien": false,
+      "trang_thai": "loai_bo",
+      "ghi_chu_duyet": "Người dùng bỏ: trả lời Bỏ ảnh",
+      "muc": "Chọn đèn nhà xưởng dùng chip Nichia theo môi trường xưởng"
     }
   ]
 }

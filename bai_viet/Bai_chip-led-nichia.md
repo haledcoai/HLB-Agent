@@ -14,7 +14,7 @@
 
 # Chip LED Nichia là gì? Dòng chip và cách chọn đèn nhà xưởng
 
-Chip LED Nichia là chip do hãng Nichia (Nhật Bản) sản xuất, một trong các hãng chip khách có thể yêu cầu khi đặt đèn nhà xưởng. Nichia công bố hiệu suất 162-230 lm/W cho các mã dòng 757, nhưng đó là số của chip riêng lẻ, không phải của cả bộ đèn. Bài này giải thích các dòng chip, cách so với hãng khác và cách kiểm chip khi mua đèn.
+Chip LED Nichia là chip do hãng Nichia (Nhật Bản) sản xuất, một trong các hãng chip khách có thể yêu cầu khi đặt đèn nhà xưởng. Nichia công bố hiệu suất 162-230 lm/W cho các mã dòng 757, nhưng đó là số của chip riêng lẻ, không phải của cả bộ đèn. Trước khi chốt, cần biết các dòng Nichia khác nhau ra sao và kiểm chip trên đèn thật bằng cách nào.
 
 Trả lời nhanh: Nichia công bố rõ thông số từng mã chip, nhưng độ sáng và độ bền của đèn còn do driver, tản nhiệt và thiết kế quyết định. Khi mua, hãy xin mã chip kèm datasheet, rồi so hiệu suất của đèn hoàn chỉnh, không so số của chip.
 
@@ -154,7 +154,7 @@ HLB phân phối đèn của nhiều thương hiệu (HALEDCO, Philips, Rạng �
 | BUFO4-150 | 150W | 19.500 lm | IP54 | 3.570.000 đồng |
 | BUFO4-200 | 200W | 26.000 lm | IP54 | 4.590.000 đồng |
 
-Giá tham khảo tại thời điểm 16/12/2026, đổi theo số lượng, thời điểm và cấu hình (hãng chip, driver). Mọi model trong bảng bảo hành 2 năm.
+Giá tham khảo, đổi theo số lượng, thời điểm và cấu hình (hãng chip, driver). Mọi model trong bảng bảo hành 2 năm.
 
 [ẢNH: Đèn LED nhà xưởng Highbay B1-100 | alt: Đèn LED nhà xưởng Highbay B1-100 chip COB | tên file: b1-100-den-led-nha-xuong-anh-san-pham.jpg]
 
