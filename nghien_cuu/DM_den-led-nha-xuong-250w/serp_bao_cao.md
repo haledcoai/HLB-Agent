@@ -31,9 +31,11 @@ Thuộc chiếu sáng nhà xưởng, đúng phạm vi. Danh mục cha 250w có 1
 | Thông số chung 130lm/w, 85Ra, 25000-65000 giờ, IP40-IP65, 12-24 tháng | Bỏ | Không đúng từng model (Ra >70 hoặc 80, tuổi thọ 30000-65000 giờ, bảo hành 24 tháng), dùng theo trang sản phẩm |
 | Bảng so sánh với đèn cao áp 250w | Bỏ | Nội dung kiến thức, thuộc bài blog; số 50-70lm/w, 20000-30000 giờ không có nguồn |
 | Bảng so sánh "cao cấp, Rạng Đông, Philips" | Bỏ, viết lại bảng mới | Số trong bảng cũ không khớp trang sản phẩm |
-| "Sản phẩm của HLB được nhiều dự án tin dùng", ảnh đánh giá khách hàng, công nghệ Graphene | Bỏ | Không có nguồn, câu tuyệt đối |
+| "Sản phẩm của HLB được nhiều dự án tin dùng" | Giữ, viết lại | Người dùng chốt 23/12/2026. Không phải câu tuyệt đối; không kèm số dự án, tên công trình khi chưa có dữ liệu |
+| Công nghệ Graphene | Giữ, viết lại | Knowledge mục 5 cho nêu với B-series, BUFO, kèm "theo dây chuyền sản xuất của HALEDCO", không nêu số liệu hiệu quả |
+| Ảnh chụp đánh giá Google (media 6290, 6291) | Chưa dùng, chờ người dùng chọn | Đánh giá thật, nhưng ảnh chụp cũ (tải lên 11/2022, lúc đó 6 đánh giá), có tên khách |
 | Thiết kế chiếu sáng chung, cục bộ, khẩn cấp, bổ sung; quy trình đấu dây; màu dây | Bỏ | Phần thuộc bài blog; có chỗ nhầm "đèn nhà xưởng 50w" |
 | Hiệu quả kinh tế "tiết kiệm 75%", ứng dụng sân thể thao, hầm xe | Bỏ | Phần trăm không có nguồn so sánh; ứng dụng chung chung, không điều kiện |
 | Catalogue Drive, hotline 24/7, liệt kê danh mục công suất khác | Bỏ | Link Drive không rõ nguồn; hotline và link công suất theo Knowledge mục 1 và link nội bộ |
 
-Bỏ 11 nhóm ý: 6 nhóm sai hoặc lỗi thời (bảng giá, chiết khấu, thông số chung, bảng so sánh), 5 nhóm không hợp trang danh mục (cao áp, thiết kế chiếu sáng, đấu dây, hiệu quả kinh tế, đánh giá khách hàng).
+Bỏ 10 nhóm ý: 6 nhóm sai hoặc lỗi thời (bảng giá, chiết khấu, thông số chung, bảng so sánh), 4 nhóm không hợp trang danh mục (cao áp, thiết kế chiếu sáng, đấu dây, hiệu quả kinh tế).

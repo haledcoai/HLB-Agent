@@ -25,6 +25,7 @@ Không có H1. Câu dẫn 1-2 câu rồi các H2:
   - Bảng chọn nhanh: dòng đèn, độ cao lắp, góc chiếu; khi nào 250W thừa sáng (trần thấp) hoặc chưa đủ; trỏ sang bài cách chọn đèn.
 - **H2: So sánh các dòng đèn nhà xưởng 250w đang bán: Philips, Rạng Đông, B-series, BUFO2**
   - Bảng tối đa 5 cột: dòng đèn, số model, giá, IP, tuổi thọ; chênh lệch giữa các dòng.
+  - B-series, BUFO2: một câu về tản nhiệt Graphene theo dây chuyền sản xuất của HALEDCO, không nêu số liệu hiệu quả.
 - **H2: Giá đèn LED nhà xưởng 250w và cách nhận báo giá theo số lượng**
   - Giá niêm yết từng nhóm model, Philips liên hệ báo giá; khách gửi gì để nhận báo giá; chính sách chiết khấu dự án, đại lý.
 - **H2: Đèn nhà xưởng 250w cho xưởng bụi, ẩm: model nào chọn, model nào không**
@@ -32,7 +33,7 @@ Không có H1. Câu dẫn 1-2 câu rồi các H2:
 - **H2: Bảo hành, đổi trả và giao hàng đèn nhà xưởng 250w**
   - Chính sách Knowledge mục 1.1; bảo hành 24 tháng cả 10 model.
 - **H2: Chọn đèn chiếu sáng nhà xưởng 250w nào cho xưởng của bạn** (kết, CTA)
-  - Tóm tắt lựa chọn theo trường hợp; CTA hotline, Zalo, email; khách gửi diện tích, chiều cao, môi trường, số lượng.
+  - Tóm tắt lựa chọn theo trường hợp; một câu "đèn HLB được nhiều dự án tin dùng" (người dùng chốt 23/12/2026, không kèm số dự án, tên công trình); CTA hotline, Zalo, email; khách gửi diện tích, chiều cao, môi trường, số lượng.
 - **H2: Câu hỏi thường gặp**
   - Đèn 250w tiêu thụ bao nhiêu điện mỗi tháng (tính bằng Python).
   - Chip, nguồn, màu ánh sáng có đặt theo dự án được không (theo trang sản phẩm).
