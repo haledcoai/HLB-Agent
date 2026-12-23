@@ -7938,5 +7938,95 @@
   "bai": "DM_den-led-nha-xuong-240w",
   "vong": 7,
   "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "phan-c-con-ghi-chu-cu",
+  "muc": "nen_sua",
+  "tieu_chi": "seo",
+  "mo_ta": "Phan C con ghi SEO title dung de xuat outline, 58 ky tu, trong khi title da doi, 56 ky tu",
+  "ma": "L169",
+  "bai": "DM_den-led-nha-xuong-50w",
+  "vong": 6,
+  "ten_tieu_chi": "SEO và technical"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "FAQ dat theo yeu cau van 5 cau mot doan, chuan 2-4 cau",
+  "ma": "L169",
+  "bai": "DM_den-led-nha-xuong-50w",
+  "vong": 6,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "title-chua-hop-intent-mua",
+  "muc": "nen_sua",
+  "tieu_chi": "seo",
+  "mo_ta": "Title la cau hoi tinh so den, khong giong ten trang ban hang, dap an nam giua doan van",
+  "ma": "L170",
+  "bai": "DM_den-led-nha-xuong-80w",
+  "vong": 6,
+  "ten_tieu_chi": "SEO và technical"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "Doan tinh dien tich 200-500 m2 van 5 cau, chuan 2-4 cau",
+  "ma": "L170",
+  "bai": "DM_den-led-nha-xuong-80w",
+  "vong": 6,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "thuat-ngu-chua-giai-thich",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "He so su dung, he so duy tri chua giai thich o lan dau",
+  "ma": "L170",
+  "bai": "DM_den-led-nha-xuong-80w",
+  "vong": 6,
+  "ten_tieu_chi": "Thương hiệu và giọng văn"
+ },
+ {
+  "nhan": "title-bo-sot-dong-chinh",
+  "muc": "nen_sua",
+  "tieu_chi": "seo",
+  "mo_ta": "Title chi neu BUFO, bo B-series 10 tren 19 model, dong bai khuyen cho xuong kho",
+  "ma": "L171",
+  "bai": "DM_den-led-nha-xuong-100w",
+  "vong": 6,
+  "ten_tieu_chi": "SEO và technical"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "FAQ dat cau hinh theo du an van 5 cau mot doan, chuan 2-4 cau",
+  "ma": "L171",
+  "bai": "DM_den-led-nha-xuong-100w",
+  "vong": 6,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "FAQ dat theo yeu cau van 5 cau mot doan, chuan 2-4 cau (co y de nguyen)",
+  "ma": "L173",
+  "bai": "DM_den-led-nha-xuong-50w",
+  "vong": 7,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "FAQ dat cau hinh theo du an van 5 cau mot doan, chuan 2-4 cau (co y de nguyen)",
+  "ma": "L175",
+  "bai": "DM_den-led-nha-xuong-100w",
+  "vong": 7,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
  }
 ]
