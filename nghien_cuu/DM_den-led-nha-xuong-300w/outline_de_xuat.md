@@ -48,7 +48,13 @@ Không có H1. Câu dẫn 1-2 câu rồi các H2:
 
 ## 6. Câu hỏi cho người dùng
 
-Không có.
+Danh mục chỉ có 1 sản phẩm (B11-300). Quy tắc chỉ chuyển sang blog khi danh mục có 0 sản phẩm, nên đề xuất phương án A. Mời chọn một trong ba:
+
+1. **Phương án A (đề xuất): giữ outline này, viết nội dung danh mục cho 1 model.** Trang tập trung vào B11-300: thông số, chọn 300W theo chiều cao và góc chiếu, IP40 hợp xưởng nào, giá, bảo hành. Hạn chế: chỉ có một model nên không có phần so sánh nhiều mã, trang khó dài như đối thủ (nhiều mã); nếu sau này website bỏ B11-300 khỏi bán thì danh mục về 0 sản phẩm và nội dung phải chuyển sang blog; nội dung chỉ hợp lệ khi giữ đúng thông số B11-300 trên trang sản phẩm.
+2. **Phương án B: chuyển sang bài blog "đèn led nhà xưởng 300w" (CHUYEN_BLOG), danh mục chỉ để mô tả ngắn.** Bài blog có thể dài hơn, so sánh công suất 250w, 300w, 400w thoải mái. Hạn chế: trái ý định danh mục (từ khóa này là intent chọn mua, top SERP phần lớn là trang danh mục/sản phẩm), blog khó tranh thứ hạng bằng trang danh mục; danh mục vẫn trống nội dung, phải làm thêm việc; quy tắc hiện tại chưa cho chuyển khi có 1 sản phẩm.
+3. **Phương án C: chờ bổ sung thêm model 300W rồi mới viết danh mục.** Trang có nhiều mã để so sánh, đáp ứng đúng kiểu trang top. Hạn chế: chưa có hạn, danh mục tiếp tục dùng nội dung cũ chưa tối ưu trong thời gian chờ; không có đảm bảo sẽ có thêm sản phẩm.
+
+Nếu không có ý kiến khác, tôi làm theo phương án A.
 
 ## 7. Link nội bộ
 
