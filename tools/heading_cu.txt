@@ -1,0 +1,57 @@
+# Heading H2, H3 quá dài có trước 23/12/2026 (Knowledge 9.2). Không thêm heading mới vào đây.
+4. Paragon BZD130-80: Ex db IIC T5/T6 Gb và Ex tb IIIC T95°C Db, IP66
+Bước 3: Xem quang thông và hiệu suất phát quang thay vì chỉ nhìn số W
+Bước 5: Chọn cấp bảo vệ IP, nhiệt độ màu và Ra theo môi trường xưởng
+Bảng so sánh nhanh model đèn highbay chống cháy nổ theo công suất
+Bộ đèn chống nổ dùng bóng cao áp 250W và khi nào thay bằng LED
+Chip Luxeon 3030 HE và HE Plus công suất trung bình ghép nhiều mắt
+Chip Nichia khác Cree, Bridgelux, Samsung, Epistar ở điểm nào
+Chip Osram so với chip Cree, Samsung, Nichia, Bridgelux, Epistar, Philips
+Chip tốt chưa đủ: nguồn, tản nhiệt và quang học quyết định độ sáng thật
+Chọn công suất đèn highbay chống cháy nổ theo chiều cao lắp và khu vực
+Cree LED thuộc Penguin Solutions và thỏa thuận bán cho Transom Capital
+Các dạng đèn LED chống cháy nổ 250W: highbay, đèn pha và bộ đèn cao áp
+Cách chọn đèn LED nhà xưởng 100w theo chiều cao trần và góc chiếu
+Cách chọn đèn LED nhà xưởng 120w theo chiều cao trần và diện tích
+Cách chọn đèn LED nhà xưởng 150w theo chiều cao trần và diện tích
+Cách chọn đèn LED nhà xưởng 180w theo chiều cao trần và diện tích
+Cách chọn đèn LED nhà xưởng 200w theo chiều cao trần và góc chiếu
+Cách chọn đèn LED nhà xưởng 240w theo chiều cao trần và góc chiếu
+Cách chọn đèn LED nhà xưởng 50w theo chiều cao trần và môi trường
+Cách chọn đèn LED nhà xưởng 80w theo diện tích và chiều cao lắp
+Có nên mua chip Luxeon rời để thay chip hỏng trong đèn nhà xưởng không?
+Có nên mua chip Philips rời để thay chip hỏng trong đèn nhà xưởng không?
+Có thay bộ đèn cao áp chống nổ cũ bằng đèn highbay LED chống nổ được không?
+Fortimo SLM và CertaFlux: dòng cho đèn rọi, ít gặp trong đèn nhà xưởng
+Giá đèn LED nhà xưởng 100w và cách nhận báo giá theo số lượng
+Giá đèn LED nhà xưởng 120w và cách nhận báo giá theo số lượng
+Giá đèn LED nhà xưởng 150w và cách nhận báo giá theo số lượng
+Giá đèn LED nhà xưởng 180w và cách nhận báo giá theo số lượng
+Giá đèn LED nhà xưởng 200w và cách nhận báo giá theo số lượng
+Giá đèn LED nhà xưởng 240w và cách nhận báo giá theo số lượng
+Giá đèn chống cháy nổ 250W và những điều cần hỏi trước khi mua
+Ký hiệu chống nổ phải khớp vùng nguy hiểm, nhóm khí và cấp nhiệt độ
+Lắp đèn nhà xưởng 180w ở xưởng bụi, ẩm, nóng: chọn cấp IP nào
+Nhận báo giá, bảo hành, giao hàng và chốt mẫu đèn chiếu sáng nhà xưởng 250w
+Samsung ngừng dòng chip chiếu sáng: người mua đèn nhà xưởng cần biết gì
+So sánh chip Cree với Philips Lumileds, Samsung, Nichia, Bridgelux, Epistar
+So sánh chip Luxeon với Cree, Samsung, Nichia, Bridgelux, Epistar
+So sánh chip Philips với Cree, Samsung, Nichia, Bridgelux, Epistar
+So sánh các dòng đèn highbay 120w đang bán: Philips, Rạng Đông, HLB
+So sánh các dòng đèn highbay 150w đang bán: Philips, Rạng Đông, HLB
+So sánh các dòng đèn highbay 200w đang bán: Philips, Rạng Đông, HLB
+Sáu mẫu B-series B1, B2, B3, B4, B5, B11: cùng thông số chiếu sáng, khác thân đèn.
+Treo đèn 5,3 kg, đường kính 570 mm: kiểm gì trên mái trước khi đặt
+Đèn chống cháy nổ 0.6m 9W, 20W sáng cỡ nào, chiếu được bao nhiêu mét vuông?
+Đèn chống cháy nổ 100W chạy 10 giờ mỗi ngày tốn bao nhiêu điện một tháng?
+Đèn chống cháy nổ 20W IP54, IP65 và IP66 khác nhau thế nào khi dùng ngoài trời?
+Đèn chống cháy nổ 40W IP54 lắp ngoài trời hoặc nơi rửa bằng vòi được không?
+Đèn chống cháy nổ 40W chạy 10 giờ mỗi ngày tốn bao nhiêu điện một tháng?
+Đèn chống cháy nổ 80W chạy 10 giờ mỗi ngày tốn bao nhiêu điện một tháng?
+Đèn chống cháy nổ 80W lắp ở nơi nhiệt độ môi trường trên 50 độ C được không?
+Đèn highbay LED nhà xưởng thường có lắp được ở khu vực chống cháy nổ không?
+Đèn nhà xưởng 100w cho khu vực bụi, ẩm: khi nào chọn IP54, IP65
+Đèn nhà xưởng 120w cho xưởng bụi, ẩm: khi nào chọn IP54, IP65
+Đèn nhà xưởng 150w cho xưởng bụi, ẩm: khi nào chọn IP54 hoặc IP65
+Đèn nhà xưởng 200w cho xưởng bụi, ẩm: khi nào chọn IP54 hoặc IP65
+Đèn đang dùng chip Samsung có phải thay sớm vì Samsung ngừng sản xuất không?

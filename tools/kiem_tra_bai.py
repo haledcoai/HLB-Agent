@@ -1329,6 +1329,20 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
                 names, ", ".join("%g" % e for e in eff), ", ".join("%.0f" % c for c in calc)))
 
 
+def check_do_dai_heading(rep, body):
+    """H2, H3 toi da 60 ky tu, cau hoi FAQ 70 (nguoi dung chot 23/12/2026, Knowledge 9.2)."""
+    heads = [(no, len(m.group(1)), m.group(2)) for no, l in body for m in [re.match(r"^(#{1,4}) (.+?)\s*$", l)] if m]
+    cu, bo_qua = nghien_cuu.heading_cu(), 0
+    for j, n, toi_da in nghien_cuu.heading_qua_dai([(cap, chu) for _, cap, chu in heads]):
+        no, cap, chu = heads[j]
+        if chu.strip().rstrip(".") in cu:
+            bo_qua += 1
+        else:
+            rep.error(no, "H%d dài %d ký tự, tối đa %d: %s" % (cap, n, toi_da, chu))
+    if bo_qua:
+        rep.info(None, "%d heading dài có trước 23/12/2026 (không trừ điểm, rút khi viết lại bài)" % bo_qua)
+
+
 def check_outline(rep, article, body):
     """Heading bai phai dung outline da chot (viet.md buoc 3), luu o nghien_cuu/<bai>/outline.md."""
     outline = nghien_cuu.doc_outline(article)
@@ -1534,6 +1548,7 @@ def main():
         check_quick_answer(rep, b)
     check_price_note(rep, b)
     check_placeholders(rep, b, c)
+    check_do_dai_heading(rep, b)
     check_outline(rep, args.article, b)
     check_chep_bai(rep, args.article, b)
     check_trung_noi_bo(rep, args.article, b)

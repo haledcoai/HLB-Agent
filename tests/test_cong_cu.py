@@ -714,6 +714,15 @@ def test_trung_noi_bo():
             duong_dan.ROOT = goc
 
 
+def test_do_dai_heading():
+    """H2, H3 toi da 60 ky tu, cau hoi FAQ 70; H1 khong tinh (nguoi dung chot 23/12/2026)."""
+    heads = [(1, "a" * 65), (2, "a" * 60), (2, "b" * 61), (3, "c" * 61), (2, "Câu hỏi thường gặp"), (3, "d" * 70), (3, "e" * 71)]
+    assert k.nghien_cuu.heading_qua_dai(heads) == [(2, 61, 60), (3, 61, 60), (6, 71, 70)]
+    rep = k.Report()
+    k.check_do_dai_heading(rep, [(1, "## " + "b" * 61)] + [(i, "## " + h) for i, h in enumerate(sorted(k.nghien_cuu.heading_cu())[:2], 2)])
+    assert [no for no, _ in rep.items["LỖI"]] == [1]
+
+
 def load_tests(_loader, _tests, _pattern):
     """De python -m unittest discover -s tests chay duoc cac ham test_ o tren."""
     return unittest.TestSuite(unittest.FunctionTestCase(v) for n, v in sorted(globals().items()) if n.startswith("test_"))

@@ -96,6 +96,29 @@ def muc_anh_outline(article):
     return out
 
 
+# Do dai H2, H3 (nguoi dung chot 23/12/2026, Knowledge 9.2): toi da 60 ky tu, cau hoi trong FAQ 70
+HEADING_MAX, FAQ_MAX = 60, 70
+HEADING_CU = os.path.join(os.path.dirname(os.path.abspath(__file__)), "heading_cu.txt")
+
+
+def heading_qua_dai(heads):
+    """[(vi tri, so ky tu, toi da)] cac H2, H3 qua dai trong danh sach (cap, chu)."""
+    out = []
+    for j, ((cap, chu), faq) in enumerate(zip(heads, vung_faq(heads))):
+        n, toi_da = len(chu.strip()), FAQ_MAX if faq else HEADING_MAX
+        if cap in (2, 3) and n > toi_da:
+            out.append((j, n, toi_da))
+    return out
+
+
+def heading_cu():
+    """Heading dai co truoc 23/12/2026: khong bao LOI, rut khi viet lai bai."""
+    if not os.path.isfile(HEADING_CU):
+        return set()
+    with open(HEADING_CU, encoding="utf-8") as f:
+        return {l.strip().rstrip(".") for l in f if l.strip() and not l.startswith("#")}
+
+
 def vung_faq(heads):
     """Danh dau heading nam duoi H2 cau hoi thuong gap."""
     out, trong = [], False

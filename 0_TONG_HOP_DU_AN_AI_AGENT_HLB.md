@@ -83,6 +83,8 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **Giới hạn độ dài H2, H3 (23/12/2026, người dùng chốt trong chat):** trước đó chỉ ghi "heading ngắn" nên không ai bắt lỗi. H2, H3 nên dưới 50 ký tự, tối đa 60, câu hỏi FAQ tối đa 70; H1 giữ 55-65. Knowledge 9.2 (bản gốc), `viet_*`, `cham_*`, hai agent viết; `outline_len_bang.py`, `kiem_tra_bai.py` báo LỖI. Bài và outline có trước không phải sửa, heading dài cũ nằm ở `tools/heading_cu.txt`.
+
 - **Tên file, alt, chú thích ảnh (23/12/2026, người dùng chốt trong chat):** chú thích cũ chỉ tả hình dáng, góc chụp nên cứng. Từ nay chú thích nói công dụng, lợi ích, được dùng từ quảng cáo ở ảnh sản phẩm HLB; alt, tên file vẫn tả ảnh; thêm quy tắc từ khóa chính và tỷ lệ ảnh ưu tiên. File 1 mục 7.3 (bản gốc), `quy_trinh/anh.md` (16 loại ảnh), Knowledge 9.5, `tao-anh.md`, `cham_*`; `tao_anh.py` thêm cảnh báo và lệnh `sua-chu`. Viết thử lại bài chip LED Luxeon và danh mục 100w; các bài khác chờ người dùng xem bản thử.
 
 - **Nội dung độc nhất giữa các trang HLB (23/12/2026, người dùng chốt trong chat, kèm 3 tài liệu Google Search):** file 1 mục 7.1, `viet_blog/nghien_cuu.md`, `viet.md`, `viet_danh_muc.md`, `cham_blog.md` D13, `cham_danh_muc.md` G8, `cham_chung.md`, hai agent viết; thêm `tools/trung_noi_bo.py`, outline bắt buộc có dòng "Khác bài HLB cùng loạt". Bài viết trước ngày này chưa sửa: danh mục 150w và 200w trùng khoảng một nửa câu chữ, 240w trùng 19% với hai danh mục đó; blog chống cháy nổ (0,6m, 1m2, 20w, 40w, 50w, 80w, 100w, 250w, highbay) và chip Cree, Luxeon cũng vượt ngưỡng.

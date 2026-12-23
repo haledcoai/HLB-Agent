@@ -98,7 +98,7 @@ Title là câu hỏi thì sapo phải trả lời hoặc nêu tiêu chí để t
 
 ## 3. Chuẩn SEO on-page
 
-SEO title lấy phương án người dùng chọn ở outline mục 3, không chọn thì lấy phương án 1; bài viết xong mà không còn khớp title thì sửa bài cho đúng lời hứa, không tự đổi title. Áp dụng đầy đủ Knowledge mục 9 (từ khóa, heading, link, SEO title, meta, slug, ảnh, FAQ, schema) và CTA theo Knowledge 8.6. H1, SEO title ngoài 55-65 ký tự thì `kiem_tra_bai.py` báo LỖI.
+SEO title lấy phương án người dùng chọn ở outline mục 3, không chọn thì lấy phương án 1; bài viết xong mà không còn khớp title thì sửa bài cho đúng lời hứa, không tự đổi title. Áp dụng đầy đủ Knowledge mục 9 (từ khóa, heading, link, SEO title, meta, slug, ảnh, FAQ, schema) và CTA theo Knowledge 8.6. H1, SEO title ngoài 55-65 ký tự, H2, H3 quá 60 ký tự (câu hỏi FAQ quá 70) thì `kiem_tra_bai.py` báo LỖI.
 
 ## 4. Đầu ra
 

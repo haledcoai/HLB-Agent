@@ -1,7 +1,7 @@
 # QUY TẮC CHẤM HLB (BẢN RÚT GỌN, DÙNG CHUNG CHO BLOG VÀ DANH MỤC)
 
 Phiên bản: 21/12/2026. Agent chấm blog `danh-gia-noi-dung-blog` đọc cả file, cùng `cham_blog.md`. Agent chấm danh mục `danh-gia-danh-muc` đọc mục 1-6, cùng `cham_danh_muc.md`; phần riêng của blog (đoạn trả lời nhanh, H1, slug, excerpt, tag, mục 7) không áp cho danh mục. Rút từ `1_Project_Instructions_HLB.md` (file 1, quy tắc chung), `viet_blog/nghien_cuu.md`, `viet.md` (phần riêng của blog) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
-Mã nguồn: 1_Project_Instructions_HLB.md 1b30d848b2b4; viet_blog/nghien_cuu.md d72f2dba4337; viet_blog/viet.md a90a6a312f69; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 73d0a62b469a
+Mã nguồn: 1_Project_Instructions_HLB.md 1b30d848b2b4; viet_blog/nghien_cuu.md df5f2c8364cc; viet_blog/viet.md b544ad2c5ca4; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 33f365a6220f
 
 Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "cham_chung.md làm từ bản quy tắc cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
@@ -77,7 +77,7 @@ Ai sửa file 1, `viet_blog/` hoặc Knowledge thì sửa luôn file này nếu 
 ## 7. SEO và đầu ra (Knowledge mục 9, 10)
 
 - Từ khóa chính ở SEO title, H1, câu đầu sapo, 100 chữ đầu, ít nhất một H2, meta (phần đầu), slug, kết bài. Từ khóa phụ tối đa 5, đặt tự nhiên.
-- Một H1 dài 55-65 ký tự, không nhảy cấp, H4 chỉ khi H3 có từ 2 ý con, heading cụ thể.
+- Một H1 dài 55-65 ký tự. H2, H3 tối đa 60 ký tự, câu hỏi FAQ tối đa 70 (Knowledge 9.2, 23/12/2026; từ 51 tới mức tối đa không trừ điểm, heading cũ script ghi ở Thông tin không trừ điểm). Không nhảy cấp, H4 chỉ khi H3 có từ 2 ý con, heading cụ thể.
 - Bài blog: heading trong `Bai_*.md` không gõ số thứ tự (1., 1.1.); `wp_draft.py` tự đánh số H2, H3 khi đẩy bản nháp, trừ FAQ (file 1 mục 7.1, chốt 16/12/2026).
 - Link nội bộ 3-5 (1-3 về danh mục), link ngoài 0-3 tới nguồn có thẩm quyền. Anchor mô tả đúng trang đích, đặt trong câu có ngữ cảnh, một URL một lần. URL chưa kiểm tra dùng `[LINK: ...]`.
 - SEO title 55-65 ký tự, có ít nhất một chi tiết riêng của bài, không phải nhãn mục lục, không trùng khuôn bài cùng loạt, bài trả lời đúng điều title hứa, không ghi giá cụ thể (Knowledge 9.4, 23/12/2026); meta 150-155 ký tự, không ghi giá cụ thể, từ khóa chính trong 30 ký tự đầu, không lặp quá 2 lần, theo 5W1H hợp intent, có từ gợi hành động; slug không dấu, 3-6 từ, không năm (từ khóa chính trên 6 từ: slug lấy 3-6 từ lõi của từ khóa, đúng thứ tự); excerpt dưới 200 ký tự, không trùng meta; tag 3-5.

@@ -321,7 +321,8 @@ Nội dung chốt ở Bước 2 mục CTA (blog mục 5), cách viết ở `1_Pr
 - Một H1 duy nhất, chứa từ khóa chính, dài 55-65 ký tự.
 - H2, H3, H4 đúng như outline đã chốt. Không nhảy cấp.
 - H4 chỉ dùng khi một H3 có từ 2 ý con trở lên.
-- Heading ngắn, nói rõ nội dung, không dùng heading chung chung kiểu "Lưu ý", "Kết luận" nếu có thể cụ thể hơn.
+- **Độ dài H2, H3** (blog và danh mục, người dùng chốt 23/12/2026): nên dưới 50 ký tự, **tối đa 60**; câu hỏi trong FAQ tối đa 70. Tính cả dấu cách, không tính số thứ tự `wp_draft.py` tự thêm. Dài quá thì bỏ chữ thừa ("cách", "khi nào", vế phụ sau dấu hai chấm), giữ từ khóa và chi tiết riêng của bài, không rút thành câu chung chung hay trùng khuôn bài cùng loạt. Ví dụ: "Cách chọn đèn LED nhà xưởng 200w theo chiều cao trần và góc chiếu" (65) thành "Chọn đèn 200w theo chiều cao trần và góc chiếu" (46). `outline_len_bang.py` và `kiem_tra_bai.py` báo LỖI khi quá mức tối đa. Heading có trước ngày chốt (`tools/heading_cu.txt`) giữ nguyên, rút khi viết lại bài.
+- Heading nói rõ nội dung, không dùng heading chung chung kiểu "Lưu ý", "Kết luận" nếu có thể cụ thể hơn.
 
 ### 9.3 Link
 

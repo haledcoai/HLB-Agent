@@ -218,7 +218,11 @@ if kiem_outline and outline:
     if n_goc in muc and not re.search(r"Khác bài HLB cùng loạt\**\s*:\**\s*\S", muc[n_goc]):
         loi.append("Mục %d thiếu dòng 'Khác bài HLB cùng loạt: ...' (chạy trung_noi_bo.py --cung-loat)" % n_goc)
     if n_ol in muc:
-        h2 = [t for cap, t in nghien_cuu.heading_outline(muc[n_ol]) if cap == 2]
+        heads = nghien_cuu.heading_outline(muc[n_ol])
+        # Độ dài H2, H3 (người dùng chốt 23/12/2026, Knowledge 9.2)
+        for j, n, toi_da in nghien_cuu.heading_qua_dai(heads):
+            loi.append("H%d dài %d ký tự, tối đa %d: %s" % (heads[j][0], n, toi_da, heads[j][1]))
+        h2 = [t for cap, t in heads if cap == 2]
         for ten, n, tong, cap in trung_noi_bo.trung_dan_bai(h2, str(p)):
             loi.append("Dàn bài cùng khuôn với %s: %d/%d H2 chỉ khác từ khóa, con số (vd \"%s\" và \"%s\"). Đổi góc, thứ tự, câu hỏi mà H2 trả lời" % (
                 ten, n, tong, cap[0][0], cap[0][1]))

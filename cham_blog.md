@@ -102,7 +102,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 | Mã | Kiểm tra | Mức |
 |---|---|---|
 | S1 | Heading khớp outline đã chốt: đủ, đúng thứ tự, đúng cấp, đúng chữ (1) | BB (lệch ở FAQ: NS) |
-| S2 | Một H1 dài 55-65 ký tự, không nhảy cấp, không H5, H6, H4 chỉ khi H3 có từ 2 ý con, heading cụ thể (7) | Theo script |
+| S2 | Một H1 dài 55-65 ký tự, H2, H3 tối đa 60, câu hỏi FAQ tối đa 70 (`cham_chung.md` mục 7), không nhảy cấp, không H5, H6, H4 chỉ khi H3 có từ 2 ý con, heading cụ thể (7) | Theo script |
 | S3 | Từ khóa chính ở SEO title, H1, câu đầu sapo, 100 chữ đầu, ít nhất một H2, meta (phần đầu), slug, kết bài; từ khóa phụ tối đa 5, đặt tự nhiên (7) | Thiếu ở title, H1, câu đầu sapo, 100 chữ đầu, phần đầu meta BB; còn lại NS |
 | S4 | SEO title 55-65 ký tự; meta 150-155 ký tự, không ghi giá cụ thể (23/12/2026), từ khóa không lặp quá 2 lần, trả lời theo 5W1H hợp intent, có từ gợi hành động; slug không dấu, 3-6 từ, không năm; excerpt dưới 200, không trùng meta; tag 3-5 (7) | Theo script |
 | S13 | SEO title đáng bấm (Knowledge 9.4, người dùng chốt 22/12/2026), không ghi giá cụ thể (23/12/2026): có chi tiết riêng của bài (con số, tên lựa chọn, nỗi lo khi mua, câu hỏi thật); không phải nhãn mục lục ghép lại ("dòng chip, cách chọn"); chỉ đổi từ khóa sang sản phẩm cùng loại thì title không còn đúng (nỗi lo khi mua cụ thể được tính khi chưa bài cùng loạt nào dùng); con số đúng phạm vi, không ghép số của hai sản phẩm; bài trả lời đúng điều title hứa; không trùng khuôn bài cùng loạt (script cảnh báo) | Title là phương án người dùng đã duyệt trong outline: 2b, kèm 2 title đề xuất. Title khác outline: BB |
