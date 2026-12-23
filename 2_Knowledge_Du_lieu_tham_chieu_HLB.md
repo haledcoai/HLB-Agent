@@ -37,7 +37,7 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
   - Đây là tùy chọn khi đặt, không viết thành "model này dùng chip Cree" khi trang sản phẩm không ghi.
 
 **Chỉ dùng khi người dùng cung cấp hoặc đã kiểm tra lại trên website:**
-- Số dự án, tên công trình, tên khách hàng. Trang Dự án hiện có rất ít bài, không tự suy ra quy mô.
+- Số dự án, tên công trình, tên khách hàng. Trang Dự án hiện có rất ít bài, không tự suy ra quy mô. Câu chung "được nhiều dự án tin dùng" thì được dùng (file 1 mục 3).
 - Chứng nhận, kết quả thử nghiệm của từng model.
 - Giá đại lý, giá dự án.
 - Quy mô, năng lực sản xuất, thời gian giao hàng cụ thể.

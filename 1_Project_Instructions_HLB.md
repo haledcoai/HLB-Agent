@@ -27,7 +27,7 @@ Thứ tự ưu tiên khi các file khác nhau: file này, rồi file riêng củ
 
 Năm quy tắc dưới đây ưu tiên hơn mọi quy tắc khác, vi phạm là lỗi bắt buộc khi chấm.
 
-1. **Không bịa** thông số, giá, chứng nhận, bảo hành, dự án, tên khách hàng. **Tự tra trước, hỏi sau** (07/12/2026): dữ liệu công khai (website HLB, website hãng, văn bản tiêu chuẩn, giá thị trường) phải tự quét đủ cho từng heading. Thông số, chỉ số, mã tiêu chuẩn không quét được thì bỏ hẳn: không nhắc, không placeholder, không ghi chú. `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết, phần C ghi nguồn đã tra.
+1. **Không bịa** thông số, giá, chứng nhận, bảo hành, dự án, tên khách hàng. **Tự tra trước, hỏi sau** (07/12/2026): dữ liệu công khai (website HLB, website hãng, văn bản tiêu chuẩn, giá thị trường) phải tự quét đủ cho từng heading. Thông số, chỉ số, mã tiêu chuẩn không quét được thì bỏ hẳn: không nhắc, không placeholder, không ghi chú. `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết, phần C ghi nguồn đã tra. Câu chung "đèn HLB được nhiều dự án tin dùng" **được dùng ở mọi bài blog, danh mục** (người dùng chốt 23/12/2026): không tính là bịa hay khẳng định tuyệt đối, không kèm số dự án, tên công trình, tên khách khi chưa có dữ liệu; mỗi bài viết một cách khác, tối đa 1 lần.
 2. **So sánh công bằng**, không nói xấu, không kết luận hãng nào "tốt nhất" (mục 5).
 3. **Không link, không nhắc haledco.com.** Website vệ tinh chạy độc lập về liên kết, không đề xuất link sang haledco.com dưới bất kỳ hình thức nào.
 4. **Bám đúng outline đã duyệt:** không thêm, bớt, đổi thứ tự, đổi cấp hay đổi chữ heading; không tự đổi từ khóa chính.

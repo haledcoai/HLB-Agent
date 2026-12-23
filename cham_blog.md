@@ -53,7 +53,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 | D6 | Bảo hành: HALEDCO và dòng BUFO, B-series, B8 DX 2 năm; hãng khác thường 2 năm; Philips theo từng model, không viết chung 24 tháng (2) | Sai thời hạn BB, thêm điều kiện ngoài nguồn NS |
 | D7 | Chính sách, dịch vụ chỉ dùng những gì được phép (2). Điểm đang chờ xác nhận (file tổng hợp mục 9) thì không nêu, hoặc để `[CẦN KIỂM TRA: ...]` | BB |
 | D8 | Không có câu cấm chép từ website (3) | BB |
-| D9 | Không bịa dự án, khách hàng, chứng nhận, số liệu thị trường. Kiến thức chung (IP, Ra, PF, tuổi thọ, góc chiếu) viết đúng (4) | BB |
+| D9 | Không bịa dự án, khách hàng, chứng nhận, số liệu thị trường (câu chung "nhiều dự án tin dùng" được dùng, `cham_chung.md` mục 1). Kiến thức chung (IP, Ra, PF, tuổi thọ, góc chiếu) viết đúng (4) | BB |
 | D10 | Không chép câu, đoạn, bảng của bài đối thủ. Script: trùng từ 25 từ liền nhau là LỖI, từ 10 từ là cảnh báo (4) | 25 từ BB, 10 từ NS |
 | D11 | Mỗi `[CẦN BỔ SUNG]`, `[CẦN KIỂM TRA]` ở phần B là thông tin nội bộ chỉ HLB biết; phần C ghi nguồn đã tra (`viet.md` "Tự tra trước, hỏi sau", chốt 07/12/2026). Agent chấm tự thử tra: tìm được trên website HLB, website hãng, văn bản tiêu chuẩn hoặc trang bán hàng công khai thì là lỗi. Thông số, chỉ số kỹ thuật không có nguồn phải bị bỏ khỏi bài (chốt 07/12/2026): còn placeholder cho thông số, hoặc câu kiểu "trang chưa công bố", "thông số chưa đồng nhất", "không công bố" trong phần B là lỗi. Không gợi ý thêm lại thông số đã bị bỏ vì thiếu nguồn | BB |
 

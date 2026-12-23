@@ -82,6 +82,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **Cho dùng câu "được nhiều dự án tin dùng" ở mọi bài (23/12/2026, người dùng chốt qua bình luận trên bảng):** outline danh mục 250w đề xuất bỏ câu này với lý do "không có nguồn, câu tuyệt đối", là suy rộng sai quy tắc. Sửa file 1 mục 3, Knowledge mục 1, `cham_*`, `agent-blog.md`, `agent-danh-muc.md`. Vẫn không kèm số dự án, tên công trình, tên khách khi chưa có dữ liệu.
 - **Bỏ ô "Chạy thử" khi nạp từ khóa (23/12/2026, người dùng chốt):** ô này để thử công cụ thời gian đầu, không còn bài nào dùng. Xóa ô, nhãn và trường `thu_nghiem` khỏi `bang-dieu-phoi.html`, `DIEU_PHOI.md`, `dieu_phoi/xoa.md`, `prompt_lich_phien_rieng.md`.
 - **SEO title không ghi giá cụ thể (23/12/2026, người dùng chốt qua bình luận trên bảng):** sửa Knowledge 9.4, `cham_*`, `viet_*`, `kiem_tra_bai.py` báo LỖI; title các danh mục phải khác khuôn nhau (`tieu_de.py` so cả danh mục); đổi title danh mục 50w đến 200w.
 - **Gửi ảnh từ máy trên bảng (23/12/2026, người dùng chốt):** Agent báo thiếu ảnh và bảo "gửi ảnh thật" nhưng bảng chỉ nhận chữ. Nay khung "Agent dừng lại, cần bạn xử lý" và chỗ báo thiếu ảnh ở tab Kiểm duyệt hình ảnh có nút "Chọn ảnh từ máy", dán được bằng Ctrl+V. Bảng thu ảnh về tối đa 2400 px, ghi vào `tu_khoa.anh_gui`, chuyển từ khóa sang `cho_tao_anh`. Agent lấy ảnh bằng `bang.py lay-anh`, ảnh gốc chỉ ở `_goc/`, không lên GitHub. Quy trình: `quy_trinh/anh.md`.

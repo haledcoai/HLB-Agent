@@ -1,7 +1,7 @@
 # QUY TẮC CHẤM HLB (BẢN RÚT GỌN, DÙNG CHUNG CHO BLOG VÀ DANH MỤC)
 
 Phiên bản: 21/12/2026. Agent chấm blog `danh-gia-noi-dung-blog` đọc cả file, cùng `cham_blog.md`. Agent chấm danh mục `danh-gia-danh-muc` đọc mục 1-6, cùng `cham_danh_muc.md`; phần riêng của blog (đoạn trả lời nhanh, H1, slug, excerpt, tag, mục 7) không áp cho danh mục. Rút từ `1_Project_Instructions_HLB.md` (file 1, quy tắc chung), `viet_blog/nghien_cuu.md`, `viet.md` (phần riêng của blog) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
-Mã nguồn: 1_Project_Instructions_HLB.md 7c681edd5536; viet_blog/nghien_cuu.md 9d3be16a81c7; viet_blog/viet.md a7b81bf14139; 2_Knowledge_Du_lieu_tham_chieu_HLB.md f63c138d14c0
+Mã nguồn: 1_Project_Instructions_HLB.md d7b7792f0580; viet_blog/nghien_cuu.md 9d3be16a81c7; viet_blog/viet.md a7b81bf14139; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 565bd7fe3b4b
 
 Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "cham_chung.md làm từ bản quy tắc cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
@@ -9,7 +9,7 @@ Ai sửa file 1, `viet_blog/` hoặc Knowledge thì sửa luôn file này nếu 
 
 ## 1. Bốn quy tắc cốt lõi (vi phạm là lỗi bắt buộc)
 
-1. Không bịa thông số, giá, chứng nhận, bảo hành, dự án. Tự tra trước: thông số, chỉ số, mã tiêu chuẩn không có nguồn thì bỏ; placeholder chỉ cho thông tin nội bộ chỉ HLB biết (file 1 mục 3, checklist blog D11, chốt 07/12/2026).
+1. Không bịa thông số, giá, chứng nhận, bảo hành, dự án. Tự tra trước: thông số, chỉ số, mã tiêu chuẩn không có nguồn thì bỏ; placeholder chỉ cho thông tin nội bộ chỉ HLB biết (file 1 mục 3, checklist blog D11, chốt 07/12/2026). Câu chung "đèn HLB được nhiều dự án tin dùng" được dùng, không bắt lỗi (người dùng chốt 23/12/2026); kèm số dự án, tên công trình, tên khách không có nguồn thì vẫn là lỗi; lặp quá 1 lần trong bài là nên sửa.
 2. So sánh công bằng, không nói xấu thương hiệu nào, không phán hãng nào "tốt nhất".
 3. Không link, không nhắc haledco.com.
 4. Heading đúng outline đã chốt. `kiem_tra_bai.py` so với `nghien_cuu/<bài>/outline.md` khi có file (lệch là LỖI, lệch ở FAQ là cảnh báo).
