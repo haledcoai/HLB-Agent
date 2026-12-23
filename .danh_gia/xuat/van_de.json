@@ -8028,5 +8028,15 @@
   "bai": "DM_den-led-nha-xuong-100w",
   "vong": 7,
   "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "meta-dien-dat-cut",
+  "muc": "nen_sua",
+  "tieu_chi": "seo",
+  "mo_ta": "S2: meta ghi 'nhận báo giá số lượng' thiếu chữ theo, vế 'bảng chọn' nối rời",
+  "ma": "L177",
+  "bai": "DM_den-led-nha-xuong-120w",
+  "vong": 6,
+  "ten_tieu_chi": "SEO và technical"
  }
 ]
