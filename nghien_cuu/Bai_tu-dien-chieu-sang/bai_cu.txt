@@ -1,0 +1,575 @@
+ID: 2766
+Tiêu đề: TOP 7 loại tủ điều khiển chiếu sáng ngoài trời, trong nhà bán chạy
+Link: https://denlednhaxuongcaocap.com/tu-van/tu-dien-chieu-sang/
+Lưu: 2026-12-23
+
+Tủ điện chiếu sáng đang dần trở thành vật không thể thiếu hiện nay bởi nó giúp bảo vệ và điều chỉnh hệ thống chiếu sáng hiệu quả và tối ưu. Đây là thiết bị giúp tiết kiệm điện năng, thời gian và cả công sức khi quản lý. Cùng theo dõi bài viết để có thêm thông tin về thiết bị này ở bài viết dưới đây nhé.
+
+Nội dung chính
+
+Toggle
+
+Tủ điện chiếu sáng là gì?Khái niệm
+Tủ điện chiếu sáng gồm những gì?  Cấu tạo chung
+Kích thước tủ điện chiếu sáng
+
+1. Tủ điện chiếu sáng ngoài trời1.1 Thông số kỹ thuật
+1.2 Đặc điểm cấu tạo
+1.3 Ứng dụng
+1.4 Giá bán
+
+2. Tủ điện chiếu sáng Timer2.1 Thông số kỹ thuật
+2.2 Đặc điểm cấu tạo
+2.3 Ứng dụng
+2.4 Giá bán
+
+3. Tủ điện chiếu sáng công nghiệp3.1 Thông số kỹ thuật
+3.2 Đặc điểm cấu tạo
+3.3 Ứng dụng
+3.4 Giá bán
+
+4. Tủ điện chiếu sáng PLC4.1 Thông số kỹ thuật
+4.2 Đặc điểm chiếu sáng
+4.3 Ứng dụng
+4.4 Giá bán
+
+5. Tủ điều khiển tự động5.1 Thông số kỹ thuật
+5.2 Đặc điểm cấu tạo
+5.3 Ứng dụng
+5.4 Giá bán
+
+6. Tủ điều khiển chiếu sáng GPRS 50A6.1 Thông số kỹ thuật
+6.2 Đặc điểm cấu tạo
+6.3 Ứng dụng
+6.4 Giá tủ điện chiếu sáng GPRS 50A
+
+7. Tủ điện chiếu sáng công cộng7.1 Thông số kỹ thuật
+7.2 Đặc điểm cấu tạo
+7.3 Ứng dụng của tủ điện chiếu sáng
+7.4 Giá bán
+
+8. Báo giá tủ điện chiếu sáng ngoài trời8.1 Báo giá tủ điện điều khiển chiếu sáng
+8.2 Giá tủ điều khiển chiếu sáng đèn đường
+
+9. Phát biểu nào sau đây sai về tủ điện chiếu sáng?
+10. Sơ đồ nguyên lý tủ điều khiển chiếu sáng10.1 Bản vẽ tủ điện chiếu sáng
+10.2 Sơ đồ cách đấu nối tủ điện chiếu sáng
+10.3 Bản vẽ cad tủ điện chiếu sáng
+10.4 Đèn chiếu sáng trong tủ điện hoạt động như thế nào?
+
+11. Quy trình sản xuất, lắp đặt tủ điện chiếu sáng
+
+## Tủ điện chiếu sáng là gì?
+
+### Khái niệm
+
+Tủ điện chiếu sáng là tủ dùng để điều khiển hệ thống chiếu sáng đèn điện ở mọi khu vực.
+
+Trong thiết bị này có chứa các thiết bị đóng cắt và điều khiển. Chuyên dùng để điều khiển hệ thống đèn chiếu sáng đường phố; chiếu sáng khu vực công cộng; chiếu sáng siêu thị…
+
+### Tủ điện chiếu sáng gồm những gì?  Cấu tạo chung
+
+#### Vỏ tủ điện chiếu sáng
+
+Thông thường, thân vỏ được cấu tạo từ chất liệu cao cấp có khả năng chống gỉ sét; chống truyền điện; chống chịu lại các tác động từ bên ngoài môi trường.
+
+Bộ phận thân vỏ được ví như ngôi nhà của tất cả các bộ phận chứa linh kiện bên trong.
+
+Vừa giữ vai trò bảo vệ hệ thống điều khiển vừa đảm bảo an toàn cho người dùng.
+
+#### Thiết bị đóng ngắt MCCB
+
+Đây là bộ phận có vai trò đóng ngắn mạch tổng, bảo vệ các linh kiện khác.
+
+#### Timer
+
+Là bộ điều khiển thời gian để setup thời gian bật tắt các thiết bị.
+
+#### Thanh cái đồng
+
+Có vai trò kết nối các thiết bị điện với nhau tạo thành hệ thống chiếu sáng hoàn chỉnh.
+
+#### Đèn LED trong tủ điện
+
+Đây là loại đèn chuyên dùng chiếu sáng trong tủ điện có công tắc bật/ tắt.
+
+Ứng dụng cho nhiều loại tủ điện khác nhau: tủ điện ngoài trời, tủ điện công nghiệp.
+
+Đèn led chiếu sáng tủ điện giúp việc điều khiển hoạt động; sửa chửa hệ thống điện trong tủ diễn ra thuận tiện, nhanh chóng hơn.
+
+Xem thêm: Top 10 máng đèn led công nghiệp bán chạy nhất – Báo giá
+
+### Kích thước tủ điện chiếu sáng
+
+Mỗi loại tủ điện sẽ có kích thước khác nhau tùy vào cấu tạo, tính năng và mạch điện.
+
+Khi lựa chọn người dùng dựa vào bản vẽ thiết kế chiếu sáng để dùng tủ có kích thước phù hợp.
+
+Nên lựa chọn tủ có kiểu dáng nhỏ gọn, thiết kế đơn giản để dễ chọn vị trí lắp đặt.
+
+Xem thông tin chi tiết của 9 mẫu tủ điều khiển chiếu sáng bán chạy nhất sau đây:
+
+## 1. Tủ điện chiếu sáng ngoài trời
+
+### 1.1 Thông số kỹ thuật
+
+| Điện áp định mức
+| 1 pha 220VAC, 3 pha 380VAC
+
+| Dòng định mức
+| 10A ÷ 630A
+
+| Kích thước tủ
+| 1200 x 700 x 500mm
+
+| Cấp bảo vệ
+| IP54 (tủ điện ngoài trời ) / IP42 (tủ điện trong nhà)
+
+| Tiêu chuẩn lắp ráp
+| IEC 60439-1
+
+### 1.2 Đặc điểm cấu tạo
+
+Tủ ngoài trời sản xuất dưới dạng mái che, kính tủ lắp đặt ngoài trời chịu được nắng mưa do thời tiết, chịu được các va đập nhẹ.
+
+Cấu tạo từ chất liệu: Thép cán nguội, thép cán nóng, tráng kẽm, Inox, dày 2-3mm.
+
+Tủ điện có 2 lớp cửa.
+
+[ảnh: Tủ điện chiếu sáng ngoài trời] Tủ điện chiếu sáng ngoài trời
+
+### 1.3 Ứng dụng
+
+Thiết bị này thường được dùng để điều khiển hệ thống chiếu sáng lớn như các nơi công cộng, đường phố; các khu công nghiệp, khu chế xuất; khu đô thị, nhà máy; sân vận động …
+
+Sử dụng được ở điều kiện thời tiết khắc nghiệt ngoài trời không cần đến tấm bảo vệ.
+
+### 1.4 Giá bán
+
+Dòng tủ này có giá bán trên thị trường dao động từ 18.034.000 – 30.120.000 đồng/ tủ.
+
+## 2. Tủ điện chiếu sáng Timer
+
+### 2.1 Thông số kỹ thuật
+
+| Điện áp định mức
+| 1 pha 220VAC, 3 pha 380VAC
+
+| Dòng định mức
+| 10A ÷ 630A
+
+| Kích thước tủ
+| 1000 x 700 x 350mm
+
+| Cấp bảo vệ
+| IP54 (tủ ngoài trời ) / IP42 (tủ trong nhà)
+
+| Tiêu chuẩn lắp ráp
+| IEC 60439-1
+
+### 2.2 Đặc điểm cấu tạo
+
+Tủ điện Timer là hoạt động một cách đơn giản với mức chi phí đầu tư thấp.
+
+Đặc biệt có thêm chức năng giám sát và điều khiển từ xa.
+
+### 2.3 Ứng dụng
+
+Tủ Timer dùng trong các trường hợp để đặt thời gian bật hoặc tắt bóng đèn.
+
+Dùng cho các công trình chiếu sáng sân vườn hay chiếu sáng ngoài trời (tủ điều khiển đèn đường).
+
+### 2.4 Giá bán
+
+Trên thị trường, tủ Timer có giá dao động từ 17.201.000 – 18.506.000 đồng/ tủ.
+
+## 3. Tủ điện chiếu sáng công nghiệp
+
+### 3.1 Thông số kỹ thuật
+
+| Điện áp định mức
+| 1 pha 220VAC, 3 pha 380VAC
+
+| Dòng định mức
+| 200A ÷ 2500A
+
+| Cấp bảo vệ
+| IP43 – IP55
+
+| Tiêu chuẩn lắp ráp
+| IEC 60649 , IEC 62271, IEC 60265-1 , IEC 60255
+
+### 3.2 Đặc điểm cấu tạo
+
+Có chế độ điều khiển tự động bằng rơ le hoặc bằng tay.
+
+Có thể cài đặt chế độ hoạt động từ trạm điều khiển trung tâm vào ngày cả đêm.
+
+[ảnh: Tủ điện chiếu sáng công nghiệp] Tủ điện chiếu sáng công nghiệp
+
+### 3.3 Ứng dụng
+
+Tủ công nghiệp thường lắp đặt cho hệ thống đèn đường, lắp đặt ở các trạm biến áp, các khu vực công cộng như công viên, khu vui chơi, cũng như các tòa nhà, khu chung cư, đèn chiếu sáng đô thị, đèn trang trí cầu…
+
+Đây là loại thiết bị quan trong trong hệ thống điều khiển đèn LED chiếu sáng nhà xưởng.
+
+Xem thêm: Đánh giá chất lượng 7 loại chip led Cree bán chạy nhất hiện nay
+
+### 3.4 Giá bán
+
+Dòng tủ này thường có giá khoảng 15.072.000 – 16.780.000 đồng/ tủ.
+
+## 4. Tủ điện chiếu sáng PLC
+
+### 4.1 Thông số kỹ thuật
+
+| Điện áp định mức
+| 1 pha 220VAC, 3 pha 380VAC
+
+| Dòng định mức
+| 10A ÷ 630A
+
+| Kích thước tủ
+| 1000 x 700 x 350mm
+
+| Cấp bảo vệ
+| IP54 (tủ điện ngoài trời ) / IP42 (tủ điện trong nhà)
+
+| Tiêu chuẩn lắp ráp
+| IEC 60439-1
+
+[ảnh: Tủ điều khiển thiết bị chiếu sáng PLC] Tủ điều khiển thiết bị chiếu sáng PLC
+
+### 4.2 Đặc điểm chiếu sáng
+
+Có 2 chế độ hoạt động: tự động và bằng tay.
+
+Cài đặt thông số hoạt động thông qua phím chức năng
+
+Cài đặt chế độ hoạt động linh hoạt theo thời gian và công suất của đèn.
+
+Có thể tự động thay đổi chế độ sáng theo mùa.
+
+### 4.3 Ứng dụng
+
+Tủ điều khiển PLC thường được dùng trong trường hợp để đặt thời gian bật hoặc tắt bóng đèn, sử dụng cho các công trình chiếu sáng sân vườn hay chiếu sáng công cộng (tủ điện chiếu sáng đèn đường).
+
+### 4.4 Giá bán
+
+Giá tham khảo của loại tủ này dao động từ 18.035.000 – 19.759.000 đồng/ tủ.
+
+## 5. Tủ điều khiển tự động
+
+### 5.1 Thông số kỹ thuật
+
+| Điện áp vào/ra
+| 220-240V AC/50Hz
+
+| Dòng định mức
+| 65A – 80A
+
+| Kích thước tủ điều khiển chiếu sáng
+| 1200 x 700 x 500mm
+
+| Cấp bảo vệ
+| IP54 (tủ điện ngoài trời ) / IP42 (tủ điện trong nhà)
+
+| Tiêu chuẩn lắp ráp
+| IEC-60947 (hoặc tương đương)
+
+### 5.2 Đặc điểm cấu tạo
+
+Có 2 chế độ làm việc là chế độ điều khiển tự động và điều khiển bằng tay.
+
+Vỏ tủ làm bằng tôn tấm chiều dày lớn hơn 1mm, hàn khung trên giá
+
+### 5.3 Ứng dụng
+
+Tủ điều khiển tự động được dùng để chiếu sáng các khu vực công cộng, các khu vực ngoài trời: vườn hoa, công viên, nhà máy…,
+
+Ngoài ra, thiết bị này còn dùng cho các công trình cần nguồn điện năng chiếu sáng lớn.
+
+### 5.4 Giá bán
+
+Liên hệ trực tiếp với các nơi bán để nhận báo giá chính xác.
+
+## 6. Tủ điều khiển chiếu sáng GPRS 50A
+
+### 6.1 Thông số kỹ thuật
+
+| Điện áp
+| 100 – 240V
+
+| Công suất tiêu thụ
+| 6w
+
+| Kích thước tủ điều khiển chiếu sáng
+| 478 x 775 x 324 (mm)
+
+| Kích thước ngăn chứa thiết bị
+| 478x320x324 mm
+
+| Kích thước ngăn chứa điện kế
+| 478x455x324 mm
+
+| Cấp bảo vệ
+| IP54 (tủ điện ngoài trời ) / IP42 (tủ điện trong nhà)
+
+| Thời gian nhớ dữ liệu khi mất điện
+| 48 giờ
+
+### 6.2 Đặc điểm cấu tạo
+
+Vỏ tủ được cấu tạo từ chất liệu nhựa Composite bền đẹp.
+
+[ảnh: Tủ điều khiển chiếu sáng 50A] Tủ điều khiển chiếu sáng 50A
+Các thiết bị trong tủ bao gồm:
+
+1 cái MCCB 3P-50A-10kA-230/400V
+
+1 cái MCCB 3P-10A-10kA-230/400V
+
+6 cái MCB 1P- xxA- 10kA-230V
+
+1 cái RCCB 4P-100A-300mA-10kA-230/400V
+
+2 cái Contactor 3P-35A-230/400V
+
+1 cái Bộ điều khiển lập trình PLC
+
+1 cái Bộ khống chế điện áp (175-245V)
+
+5 cái Đèn báo 5A – 220V
+
+1 cái Công tắc xoay 6A-250V
+
+Phương thức hoạt động:
+
+Tủ hoạt động từ 17h30 – 6h sáng hôm sau. Ngoài thời gian này PLC sẽ khống chế không cho phép tủ hoạt động.
+
+Tủ có khả năng tiết giảm điện năng 2 tuyến đèn với thời gian đóng, cắt khác nhau.
+
+Tủ có chế độ thao tác tay để phục vụ nhu cầu bảo dưỡng.
+
+### 6.3 Ứng dụng
+
+Sử dụng cho hệ thống đèn điện đường phố, đèn chiếu sáng công nghiệp.
+
+### 6.4 Giá tủ điện chiếu sáng GPRS 50A
+
+Sản phẩm có giá bán tham khảo từ 16.503.000 – 16.789.000 đồng/ tủ.
+
+## 7. Tủ điện chiếu sáng công cộng
+
+[ảnh: Sơ đồ tủ điện chiếu sáng công cộng] Sơ đồ tủ điện chiếu sáng công cộng
+
+### 7.1 Thông số kỹ thuật
+
+#### Aptomat tổng
+
+| MCCB
+| 3 CỰC
+
+| Điện áp định mức
+| Ue >= 500V AC
+
+| Khả năng ngắt dòng ngắn mạch tại 380VAC
+| ≥ 10kA
+
+| Tiêu chuẩn
+| IEC-947-2
+
+| Dòng định mức tại 40°C
+| In = 75A (HOẶC 80A)
+
+#### Contactor
+
+| Contactor
+| điện từ 3 CỰC
+
+| Điện áp định mức tiếp điểm chính
+| ≥ 380V AC
+
+| Điện áp định mức cuộn hút
+| 220V AC/50Hz
+
+| Tuổi thọ điện/ cơ khí
+| ≥ 500.000 / 1.000.000 lần
+
+| Tiêu chuẩn
+| IEC-60947
+
+| Dòng định mức tiếp điểm chính tại 220VAC
+| ≥ 65A
+
+#### Rơle thời gian
+
+| Role thời gian kiểu
+| MOTOR-QUARZ
+
+| Điện áp vào/ ra
+| 220-240V AC/50Hz
+
+| Chương trình đặt
+| 24h
+
+| Bước chỉnh
+| ≤ 15 phút
+
+| Số kênh
+| Tối thiểu 1 kênh đóng cắt
+
+| Dòng định mức tiếp điểm ra
+| ≥ 15A
+
+|  Nguồn nuôi dự phòng
+| pin sạc
+
+| Thời gian lưu trữ sau khi mất điện
+| ≥ 48 giờ
+
+| Độ chính xác của đồng hồ
+| ≤ ±15 giây
+
+#### MCB
+
+| MCB
+| 1 cực
+
+| Điện áp định mức
+| 400VAC/ 50Hz
+
+| Khả năng ngắt dòng ngắn mạch tại 230 VAC
+| ≥ 6kA
+
+| Tiêu chuẩn
+| IEC-898
+
+| Dòng định mức tại 40 độ C
+| In = 50A
+
+### 7.2 Đặc điểm cấu tạo
+
+Vỏ tủ làm bằng tôn tấm với độ dày hơn 1mm, các khung giá hàn với nhau đảm bảo chắc chắn.
+
+[ảnh: Tủ điện chiếu sáng công cộng] Tủ điện chiếu sáng công cộng
+
+### 7.3 Ứng dụng của tủ điện chiếu sáng
+
+Sử dụng cho hệ thống đèn chiếu sáng đường phố, công viên, sân vườn.
+
+Lắp đặt điều khiển hệ thống đèn cho trung tâm thương mại, văn phòng, chưng cư, bệnh viện, sân bay,…
+
+### 7.4 Giá bán
+
+Liên hệ trực tiếp với các nơi bán tủ điện để được báo giá chính xác chi tiết nhất tại thời điểm đặt hàng.
+
+## 8. Báo giá tủ điện chiếu sáng ngoài trời
+
+### 8.1 Báo giá tủ điện điều khiển chiếu sáng
+
+Tham khảo một số tủ ngoài trời được ưa chuộng hiện nay:
+
+| Loại tủ
+| Báo giá 1 chiếc (đồng)
+
+| Tủ điện lắp sẵn 15kw
+| 2.699.000đ
+
+| Tủ điều khiển quạt Bơm
+| 4.700.000đ
+
+| Tủ điều khiển chiếu sáng
+| 4.500.000đ
+
+| Tủ điều khiển chiếu sáng ngoài trời
+| 18.000.000 – 30.000.000đ
+
+| Tủ điều khiển hệ thống điện chiếu sáng công nghiệp
+| 15.00.000 – 25.000.000 đ
+
+| Tủ điều khiển chiếu sáng trong nhà
+| 8.000.000 – 16.000.000đ
+
+### 8.2 Giá tủ điều khiển chiếu sáng đèn đường
+
+| Loại tủ
+| Giá 1 tủ (đồng)
+
+| Tủ TMT điều khiển chiếu sáng đường phố
+| 18.800.000
+
+| Tủ tôn điều khiển đèn đường Rạng Đông
+| 20.450.000
+
+Các bảng báo giá trên chỉ là mức giá tham khảo ở thời điểm hiện tại. Giá bán tủ điều khiển có trên thị trường có thể thay đổi theo thời giá.
+
+Tùy vào loại tủ, giá cũng có sự chênh lệch giữa các đơn vị. Do đó, để nhận được báo giá chính xác chi tiết tại thời điểm đặt hàng hãy yêu cầu báo giá từ đơn vị bán.
+
+## 9. Phát biểu nào sau đây sai về tủ điện chiếu sáng?
+
+A. Tủ phân phối điện từ trạm biến áp để phân chia tới các tủ động lực, tủ chiếu sáng của các phân xưởng.
+
+B. Tủ động lực nhận điện từ tủ phân phối cung cấp cho tủ chiếu sáng.
+
+C. Tủ chiếu sáng nhận điện từ tủ phân phối cung cấp cho mạch chiếu sáng của các phân xưởng.
+
+D. Trạm biến áp cấp điện cho cơ sở sản xuất.
+
+>> Đáp án đúng là B. Tủ động lực chỉ nhận điện từ tủ phân phối cung cấp cho các thiết bị máy sản xuất.
+
+## 10. Sơ đồ nguyên lý tủ điều khiển chiếu sáng
+
+### 10.1 Bản vẽ tủ điện chiếu sáng
+
+Mỗi loại tủ sẽ được thiết lập chế độ điều khiển điện khác nhau. Tuy nhiên, về cơ bản đều chứa các bộ phận như bản vẽ dưới đây.
+
+[ảnh: Sơ đồ nguyên lý tủ điều khiển chiếu sáng] Sơ đồ nguyên lý tủ điều khiển chiếu sáng
+
+### 10.2 Sơ đồ cách đấu nối tủ điện chiếu sáng
+
+Để đấu nối được hệ thống điều khiển điện chiếu sáng cần có chuyên môn kỹ thuật về điện.
+
+Đồng thời, phải đấu nối đúng bản vẽ đã thiết kế nhằm bảo đảm sự an toàn cho người lắp và người dùng về sau.
+
+[ảnh: Tham khảo sơ đồ đấu nối tủ điều khiển thiết bị chiếu sáng] Tham khảo cách đấu nối tủ điều khiển chiếu sáng
+
+### 10.3 Bản vẽ cad tủ điện chiếu sáng
+
+Link Download miễn phí:
+
+https://drive.google.com/file/d/1QKc4quekUBPKcu5K2nO0m3BltwdlDdNg/view?usp=sharing
+
+https://drive.google.com/file/d/1rgd9YVN3fmHtF87tMPG4QHDkOTCUmXFT/view?usp=sharing
+
+### 10.4 Đèn chiếu sáng trong tủ điện hoạt động như thế nào?
+
+Hệ thống thiết bị chiếu sáng hoạt động được điều khiển đóng cắt tự động bởi rơ le thời gian lắp đặt bên trong của tủ điện. Mỗi tủ sẽ được thiết lập chế độ hoạt động sao cho phù hợp với các thiết bị chiếu sáng đã được kết nối.
+
+Chế độ ban ngày thiết lập chế độ tự động tắt 100% các bóng đèn.
+
+Chế độ buổi tối khoảng thời gian từ 18h-22h, hệ thống sẽ tự động bật 100% các bóng đèn.
+
+Chế độ đêm khuya từ 22h-6h bật ⅓ số bóng để tránh lãng phí điện năng, giảm hóa đơn điện hàng tháng.
+
+Khi bật đèn phải giữ điện áp ổn định ở 220V trong suốt quá trình hoạt động của tủ điều khiển.
+
+## 11. Quy trình sản xuất, lắp đặt tủ điện chiếu sáng
+
+Bước 1: Đơn vị sản xuất tiếp nhận yêu cầu của khách hàng.
+
+Bước 2: Chuyên viên kỹ thuật tính toán thông số, xác định loại thiết bị tủ và báo giá.
+
+Bước 3: Thiết kế bản vẽ tủ điện theo sơ đồ.
+
+Bước 4: Sản xuất tủ điện và đấu nối hệ thống dây điện bên trong tủ điện.
+
+Bước 5: Test chất lượng hoạt động của tủ trước khi giao cho khách hàng.
+
+Bước 6: Bàn giao tủ điện và bản vẽ nguyên lý hoạt động.
+
+Bước 7: Lắp đặt tủ điện nếu khách hàng có yêu cầu.
+
+Trên đây là những thông tin chi tiết về tủ điện chiếu sáng – thiết bị không thể thiếu trong chiếu sáng. Trước khi mua và sử dụng, cần cân nhắc kỹ lưỡng về loại tủ, đơn vị bán tủ và mục đích sử dụng. Từ đó, sẽ lựa chọn được loại tủ phù hợp nhất đảm bảo an toàn cho hệ thống điện và người dùng.
+
+Xem thêm: Chip LED samsung có tốt không? 13 loại chip giá rẻ
