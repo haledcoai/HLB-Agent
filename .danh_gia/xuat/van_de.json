@@ -7858,5 +7858,85 @@
   "bai": "DM_den-led-nha-xuong-80w",
   "vong": 5,
   "ten_tieu_chi": "Thương hiệu và giọng văn"
+ },
+ {
+  "nhan": "he-so-tinh-chua-hop-ly",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "FAQ độ rọi chỉ tính MF 0,8 xưởng sạch, bài nay hướng tới xưởng bụi vừa (MF 0,7)",
+  "ma": "L164",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 6,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "muc-ip-chua-theo-moi-truong",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Ẩm cao: gạch đầu dòng thiếu lý do, câu tóm H2 kết không loại xưởng ẩm cao",
+  "ma": "L164",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 6,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "H2 IP54 kết bằng câu chống cháy nổ, không chốt ý và không dẫn sang H2 bảo hành",
+  "ma": "L164",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 6,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "danh-muc-mot-model",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "chon_mua",
+  "mo_ta": "Câu hỏi outline mục 6 về trang một model chưa có trả lời",
+  "ma": "L164",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 6,
+  "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "thong-so-trang-hang-mau-thuan",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Trang sản phẩm BUFO1-240 còn ghi IP40 và không chống nước, cần sửa trên website",
+  "ma": "L164",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 6,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "doan-mot-cau",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "FAQ mét vuông: tách đoạn làm đoạn đầu chỉ còn 1 câu, quy tắc đoạn 2-4 câu",
+  "ma": "L165",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 7,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "danh-muc-mot-model",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "chon_mua",
+  "mo_ta": "Câu hỏi outline mục 6 về trang một model chưa có trả lời",
+  "ma": "L165",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 7,
+  "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "thong-so-trang-hang-mau-thuan",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Phần mô tả trang BUFO1-240 còn ghi IP40 và không chống nước, cần sửa trên website",
+  "ma": "L165",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 7,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
  }
 ]
