@@ -121,6 +121,7 @@ Không ghi danh sách cố định ở đây vì website đổi thường xuyên
 - Thông số là của **một model**. Không áp cho cả dòng hoặc cả mức công suất.
 - Hiệu suất phát quang: được tính bằng quang thông chia công suất nếu trang có đủ hai số, ghi "tính từ thông số công bố".
 - Giá: dùng giá đang bán (giá sau khuyến mãi nếu có), ghi là giá niêm yết, đổi theo số lượng và thời điểm đặt hàng; không gắn ngày vào giá (23/12/2026). Không nhắc phần trăm giảm giá.
+- **Bảng giá trong danh mục ghi hai mức (người dùng chốt 23/12/2026):** hai cột "Giá thấp nhất" và "Giá cao nhất", lấy cột `price` và `regular_price` của CSV (giá đang bán và giá gốc trên website). Dòng gộp nhiều model ghi mức thấp nhất và cao nhất của cả nhóm. Bảng vẫn tối đa 5 cột, thừa thì gộp hai cột ngắn ("IP, quang thông"). Danh mục chỉ có sản phẩm một mức giá thì giữ một cột. Không gọi giá thấp nhất là "giá niêm yết"; ghi "giá thực tế nằm giữa hai mức, tùy số lượng và thời điểm đặt hàng". Trong đoạn văn, nêu một số thì viết "giá từ ...", nêu khoảng thì từ mức thấp nhất đến mức cao nhất.
 - Chỉ lấy giá ở khối thông tin đầu trang của chính sản phẩm, không lấy ở khối "Sản phẩm liên quan". Nguồn giá tin cậy nhất: `https://denlednhaxuongcaocap.com/wp-json/wc/store/v1/products?slug=[slug sản phẩm]`, trường `prices.price`.
 - File gốc dùng dấu chấm thập phân (0.98). Khi viết đổi sang dấu phẩy (0,98).
 - Trường trống hoặc không có: không điền thay, không nhắc trong bài. Trong bảng: tiêu chí nhiều model thiếu thì bỏ cột hoặc dòng đó, ô lẻ để dấu "-".

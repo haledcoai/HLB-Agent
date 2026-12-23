@@ -267,10 +267,10 @@ def san_pham_danh_muc(term_id):
         page += 1
 
 
-def gia(p):
+def gia(p, truong="price"):
     pr = p.get("prices") or {}
     try:
-        return int(pr.get("price") or 0) // (10 ** int(pr.get("currency_minor_unit") or 0))
+        return int(pr.get(truong) or 0) // (10 ** int(pr.get("currency_minor_unit") or 0))
     except ValueError:
         return 0
 
@@ -293,7 +293,7 @@ def cmd_doc(args):
     for p in san_pham_danh_muc(c["id"]):
         r = rows.get(p["permalink"].rstrip("/"))
         sp.append({
-            "id": p["id"], "ten": html.unescape(p["name"]), "link": p["permalink"], "gia": gia(p),
+            "id": p["id"], "ten": html.unescape(p["name"]), "link": p["permalink"], "gia": gia(p), "gia_cao": gia(p, "regular_price"),
             "thong_so": {k: r[k] for k in ("brand", "bh", "ip", "w", "pf", "lm", "life", "cct", "ra", "cert", "goc")} if r else None,
         })
     thu_muc = os.path.join(NGHIEN_CUU, "DM_" + c["slug"])
@@ -313,12 +313,13 @@ def cmd_doc(args):
     with open(os.path.join(thu_muc, "san_pham.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write("# Sản phẩm trong danh mục %s (%d)\n\nNguồn: API cửa hàng của website và %s, đọc lúc %s. "
                 "Chỉ dùng số liệu trong bảng này, ô trống là trang sản phẩm chưa công bố.\n\n"
-                "| Sản phẩm | Giá (đồng) | Hãng | W | lm | IP | Ra | Tuổi thọ (giờ) | Bảo hành |\n|---|---|---|---|---|---|---|---|---|\n"
+                "| Sản phẩm | Giá thấp nhất (đồng) | Giá cao nhất (đồng) | Hãng | W | lm | IP | Ra | Tuổi thọ (giờ) | Bảo hành |\n|---|---|---|---|---|---|---|---|---|---|\n"
                 % (info["ten_day_du"], len(sp), csv_name or "(không có CSV)", info["doc_luc"]))
         for s in sp:
             t = s["thong_so"] or {}
-            f.write("| [%s](%s) | %s | %s | %s | %s | %s | %s | %s | %s |\n" % (
+            f.write("| [%s](%s) | %s | %s | %s | %s | %s | %s | %s | %s | %s |\n" % (
                 s["ten"], s["link"], "{:,}".format(s["gia"]).replace(",", ".") if s["gia"] else "Liên hệ",
+                "{:,}".format(s["gia_cao"]).replace(",", ".") if s["gia_cao"] else "Liên hệ",
                 t.get("brand", ""), t.get("w", ""), t.get("lm", ""), t.get("ip", ""), t.get("ra", ""), t.get("life", ""), t.get("bh", "")))
     thieu = [s["ten"] for s in sp if not s["thong_so"]]
     print("Danh mục %s (ID %d): %d sản phẩm, khối trên %d ký tự, khối dưới %d ký tự."
@@ -340,7 +341,7 @@ def cmd_de_xuat(args):
         q = urllib.parse.quote(args.tim)
         for p in get(wp_draft.API + "/wc/store/v1/products?search=%s&per_page=100" % q):
             r = rows.get(p["permalink"].rstrip("/"))
-            sp.append({"id": p["id"], "ten": html.unescape(p["name"]), "link": p["permalink"], "gia": gia(p),
+            sp.append({"id": p["id"], "ten": html.unescape(p["name"]), "link": p["permalink"], "gia": gia(p), "gia_cao": gia(p, "regular_price"),
                        "thong_so": {k: r[k] for k in ("brand", "bh", "ip", "w", "pf", "lm", "life", "cct", "ra", "cert", "goc")} if r else None})
     thu_muc = os.path.join(NGHIEN_CUU, "DM_" + args.slug)
     info = {"id": 0, "de_xuat": True, "slug": args.slug, "ten": args.ten, "ten_day_du": args.ten,

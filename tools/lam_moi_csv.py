@@ -4,7 +4,8 @@ Cach dung:
   python tools/lam_moi_csv.py            # doc lai gia, thong so 113 san pham, ghi du_lieu_san_pham_HLB_<dd-mm-yyyy>.csv
   python tools/lam_moi_csv.py --xem      # chi in khac biet so voi file CSV moi nhat, khong ghi file
 
-Gia lay tu API WooCommerce Store (truong prices.price, gia dang ban cua chinh san pham).
+Gia lay tu API WooCommerce Store: price = prices.price (gia dang ban, muc thap nhat), regular_price =
+prices.regular_price (muc cao nhat; bang price khi san pham chi co mot gia).
 Thong so lay tu 2 bang tren trang san pham (khoi dau trang va bang "Thong so ky thuat").
 Ghi file moi va xoa file cu (lich su con trong git). In danh sach thay doi gia, thong so,
 san pham moi, san pham bi go de agent biet bai nao co the da cu.
@@ -26,7 +27,7 @@ import tien_ich  # noqa: E402
 
 SITE = "https://denlednhaxuongcaocap.com"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-COLS = ["name", "price", "brand", "bh", "ip", "w", "pf", "lm", "life", "cct", "ra", "cert", "goc", "url"]
+COLS = ["name", "price", "regular_price", "brand", "bh", "ip", "w", "pf", "lm", "life", "cct", "ra", "cert", "goc", "url"]
 # Ten dong trong bang tren trang san pham -> cot CSV. Trang khac nhau ghi nhan khac nhau
 # ("Công suất (W)", "Công suất (w)", "Quang thông (lm)", "Quang thông"), nen so theo dau nhan, thu tu quan trong
 NHAN = [
@@ -114,7 +115,8 @@ def lay_san_pham():
 
     def one(p):
         row = {k: "" for k in COLS}
-        row.update(name=html.unescape(p["name"]), price=p["prices"]["price"] or "0", url=p["permalink"])
+        row.update(name=html.unescape(p["name"]), price=p["prices"]["price"] or "0",
+                   regular_price=p["prices"]["regular_price"] or "0", url=p["permalink"])
         try:
             row.update(doc_trang(p["permalink"]))
         except OSError as e:

@@ -20,7 +20,7 @@ import sys
 import unicodedata
 
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-COT_MAC_DINH = ["name", "price", "brand", "bh", "ip", "w", "lm", "ra", "goc", "url"]
+COT_MAC_DINH = ["name", "price", "regular_price", "brand", "bh", "ip", "w", "lm", "ra", "goc", "url"]
 HANG = {
     "philips": ["philips"],
     "rang dong": ["rang dong", "rạng đông"],

@@ -1181,7 +1181,11 @@ def ghep_model_so(text, so):
 
 
 def check_against_csv(rep, body, models, csv_name, notes_text=""):
-    prices = {to_int(r["price"]) for r in models.values() if r["price"].strip("0 ")}
+    def gia_cua(r):
+        """Gia dang ban (thap nhat) va gia goc (cao nhat, cot regular_price tu 23/12/2026)."""
+        return {to_int(r[k]) for k in ("price", "regular_price") if (r.get(k) or "").strip("0 ")}
+
+    prices = {g for r in models.values() for g in gia_cua(r)}
     verified = load_tieu_chuan()
     def certs_cua(rows):
         out = set()
@@ -1285,7 +1289,7 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
         cmp("cấp bảo vệ", re.findall(r"\bIP[\s-]?(\d{2})\b", text),
             {x for r in known.values() for x in re.findall(r"IP(\d{2})", r["ip"])}, fmt=lambda x: "IP" + x)
         if line_prices:
-            listed = {to_int(r["price"]) for r in known.values() if r["price"].strip("0 ")}
+            listed = {g for r in known.values() for g in gia_cua(r)}
             if not listed and not hang_khac:
                 rep.error(no, "%s: trang sản phẩm ghi giá Liên hệ (CSV giá 0), bài không được nêu giá" % names)
             elif not listed:
@@ -1299,7 +1303,7 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
                       if not m.group(3) and not text[:m.start()].rstrip().endswith("=")]
             for nhan, so, lay in (
                     ("quang thông (lm)", lm_vt, lambda r: {so_csv(x) for x in r["lm"].split("/") if x.strip()}),
-                    ("giá (đồng)", gia_vt, lambda r: {to_int(r["price"])} if r["price"].strip("0 ") else set())):
+                    ("giá (đồng)", gia_vt, gia_cua)):
                 for v, chu in ghep_model_so(text, so):
                     dung = [lay(known[c]) if c in known else set() for c in chu]
                     if all(dung) and not any(khop(v, x) for d in dung for x in d):
