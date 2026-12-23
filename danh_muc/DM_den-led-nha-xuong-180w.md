@@ -6,7 +6,7 @@
 | Term ID | 82 |
 | Link danh mục | https://denlednhaxuongcaocap.com/den-led-nha-xuong-180w/ |
 | Focus keyword | đèn led nhà xưởng 180w |
-| SEO title | Đèn LED nhà xưởng 180w: 6 mẫu từ 1,75 triệu, chọn COB hay SMD |
+| SEO title | Đèn LED nhà xưởng 180w chip COB và SMD: so sánh 6 mẫu B-series |
 | Meta description | Đèn LED nhà xưởng 180w: so sánh 6 model chip COB và SMD, giá từ 1,75 triệu đồng, bảng chọn theo chiều cao trần. Xem chi tiết và nhận báo giá theo số lượng. |
 
 # B. Nội dung danh mục

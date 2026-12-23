@@ -6,7 +6,7 @@
 | Term ID | 84 |
 | Link danh mục | https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/ |
 | Focus keyword | đèn led nhà xưởng 50w |
-| SEO title | Đèn LED nhà xưởng 50w: bảng giá và cách chọn cho trần thấp |
+| SEO title | Đèn LED nhà xưởng 50w cho xưởng nhỏ, kho trần thấp 3-5 m |
 | Meta description | Đèn LED nhà xưởng 50w: so sánh Philips, Rạng Đông, Điện Quang và dòng HLB theo giá, IP, góc chiếu. Xem bảng chọn theo chiều cao trần và nhận báo giá ngay. |
 
 # B. Nội dung danh mục

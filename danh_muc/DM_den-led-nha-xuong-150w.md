@@ -6,7 +6,7 @@
 | Term ID | 70 |
 | Link danh mục | https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/ |
 | Focus keyword | đèn led nhà xưởng 150w |
-| SEO title | Đèn LED nhà xưởng 150w: 21 mẫu từ 1,51 triệu, chọn theo trần cao |
+| SEO title | Đèn LED nhà xưởng 150w: 21 mẫu highbay sáng tới 19.500 lm |
 | Meta description | Đèn LED nhà xưởng 150w: 21 mẫu Philips, Rạng Đông, HLB. Xem bảng chọn theo chiều cao trần, so sánh cấp IP, giá tham khảo và nhận báo giá theo số lượng. |
 
 # B. Nội dung danh mục

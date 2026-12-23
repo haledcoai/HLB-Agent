@@ -6,7 +6,7 @@
 | Term ID | 73 |
 | Link danh mục | https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/ |
 | Focus keyword | đèn led nhà xưởng 200w |
-| SEO title | Đèn LED nhà xưởng 200w: 20 mẫu IP40 đến IP65, giá từ 2,01 triệu |
+| SEO title | 20 mẫu đèn LED nhà xưởng 200w, có IP54, IP65 cho xưởng bụi |
 | Meta description | Đèn LED nhà xưởng 200w: 20 mẫu Philips, Rạng Đông, HLB. Xem bảng chọn theo chiều cao trần, so sánh cấp IP, giá tham khảo và nhận báo giá theo số lượng. |
 
 # B. Nội dung danh mục

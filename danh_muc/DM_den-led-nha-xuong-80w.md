@@ -6,7 +6,7 @@
 | Term ID | 78 |
 | Link danh mục | https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/ |
 | Focus keyword | đèn led nhà xưởng 80w |
-| SEO title | Đèn LED nhà xưởng 80w: bảng giá 6 model và cách chọn theo trần |
+| SEO title | Đèn LED nhà xưởng 80w: xưởng 200-500 m² cần lắp bao nhiêu bộ? |
 | Meta description | Đèn LED nhà xưởng 80w: so sánh 6 model đèn COB và SMD, giá tham khảo, cách chọn theo chiều cao lắp và diện tích. Xem bảng chọn nhanh, nhận báo giá ngay. |
 
 # B. Nội dung danh mục
