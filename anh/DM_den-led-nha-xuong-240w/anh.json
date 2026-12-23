@@ -5,8 +5,8 @@
       "ten": "den-led-nha-xuong-240w-bufo1-240-mat-choa.jpg",
       "file": "anh/DM_den-led-nha-xuong-240w/den-led-nha-xuong-240w-bufo1-240-mat-choa.jpg",
       "nguon": "python",
-      "alt": "Đèn LED nhà xưởng 240w BUFO1-240 nhìn thẳng và nhìn nghiêng từ dưới lên, thấy mặt chóa",
-      "chu_thich": "Hai góc nhìn từ dưới lên của đèn BUFO1-240: ô trái nhìn thẳng mặt chóa với các chip LED, ô phải nhìn nghiêng.",
+      "alt": "Mặt chóa đèn LED nhà xưởng 240w BUFO1-240",
+      "chu_thich": "Đèn LED nhà xưởng 240w BUFO1-240 chiếu sáng nhà xưởng trần cao, treo ở độ cao 10-15 m",
       "mo_ta_media": "",
       "ghi_chu_duoi_anh": "Ảnh gốc website chỉ 600 px nên ghép 2 ảnh cùng model thành khung 820x400",
       "mo_ta": "Đèn LED nhà xưởng BUFO1-240 nhìn từ dưới lên, thấy mặt chóa đèn",
@@ -20,14 +20,15 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói BUFO1-240 treo 10-15 m, chọn góc chiếu; ảnh cho thấy mặt chóa đèn từ dưới lên",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng"
     },
     {
       "ten": "den-led-highbay-240w-bufo1-240-kieu-dang.jpg",
       "file": "anh/DM_den-led-nha-xuong-240w/den-led-highbay-240w-bufo1-240-kieu-dang.jpg",
       "nguon": "python",
-      "alt": "Kiểu dáng đèn LED highbay 240w BUFO1-240 cho nhà xưởng trần cao nhìn từ hai góc",
-      "chu_thich": "Kiểu dáng đèn BUFO1-240: ô trái là góc nhìn chếch mặt chóa có móc treo, ô phải là mặt sau với cánh tản nhiệt.",
+      "alt": "Đèn LED highbay 240w BUFO1-240",
+      "chu_thich": "Đèn LED highbay 240w BUFO1-240 tiết kiệm điện, hiệu suất phát quang 130 lm/W",
       "mo_ta_media": "",
       "ghi_chu_duoi_anh": "Ảnh gốc website chỉ 600 px nên ghép 2 ảnh cùng model",
       "mo_ta": "Kiểu dáng đèn LED nhà xưởng BUFO1-240",
@@ -41,14 +42,15 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước bảng thông số BUFO1-240; ảnh cho thấy kiểu dáng đĩa tròn của đèn",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng"
     },
     {
       "ten": "den-led-nha-xuong-240w-bufo1-240-tan-nhiet.jpg",
       "file": "anh/DM_den-led-nha-xuong-240w/den-led-nha-xuong-240w-bufo1-240-tan-nhiet.jpg",
       "nguon": "python",
-      "alt": "Cánh tản nhiệt của đèn LED nhà xưởng 240w BUFO1-240 nhìn từ mặt sau",
-      "chu_thich": "Ô trái là mặt sau đèn BUFO1-240 với cánh tản nhiệt, ô phải là mặt chóa nhìn từ dưới lên.",
+      "alt": "Cánh tản nhiệt của đèn LED nhà xưởng BUFO1-240",
+      "chu_thich": "Đèn BUFO1-240 bền, cấp bảo vệ IP54 hợp xưởng cơ khí, lắp ráp và nhà kho",
       "mo_ta_media": "",
       "ghi_chu_duoi_anh": "Ảnh gốc website chỉ 600 px nên ghép 2 ảnh cùng model",
       "mo_ta": "Cánh tản nhiệt của đèn LED nhà xưởng BUFO1-240",
@@ -62,7 +64,8 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói BUFO1-240 đạt IP54, bụi ẩm; ảnh cho thấy thân đèn và cánh tản nhiệt",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng"
     }
   ]
 }
