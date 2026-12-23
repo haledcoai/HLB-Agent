@@ -28,7 +28,7 @@ Chóa cũng che bớt ánh nhìn thẳng vào chip, giúp công nhân ngước l
 
 ### Chóa phản quang và thấu kính khác nhau thế nào
 
-Có hai cách chia chùm sáng. Chóa phản quang hắt lại ánh sáng đã rời chip, nên muốn đổi góc chỉ cần đổi chóa. Thấu kính bẻ ánh sáng ngay trên chip, nên đèn không cần chóa.
+Có hai cách chia chùm sáng. Chóa phản quang hắt lại ánh sáng đã rời chip, nên muốn đổi góc chỉ cần đổi chóa. Đèn dùng thấu kính chia góc trên bảng mạch, như BUFO1-50, thì góc chiếu do thấu kính quyết định nên không cần chóa.
 
 Chóa hợp đèn dạng chuông cần chọn góc theo từng công trình, như B3-80 và B11-80 ở phần sau. Thấu kính hợp đèn UFO gọn: BUFO1-50 có ba góc 60, 90 và 120 độ tùy thấu kính, không có chóa nên cũng không có chóa để lau.
 
@@ -40,7 +40,7 @@ Biết đèn thuộc kiểu nào mới biết có phải mua chóa hay không, v
 
 Chóa đèn highbay dạng chuông thường là chi tiết tháo rời, còn đèn UFO gọn thường dùng thấu kính. Ba nhóm đèn dưới đây cho thấy chóa đi cùng đèn theo cách nào.
 
-- **Đèn có chóa rời:** B3-80 và B11-80 có chóa tháo rời, chọn chóa sâu 90 độ hoặc chóa nông 120 độ. B3-80 dùng chip SMD, B11-80 dùng chip COB; cả hai đạt IP40, tức chống bụi nhưng không chống nước, hợp xưởng khô và mái kín.
+- **Đèn có chóa rời:** B3-80 và B11-80 có chóa tháo rời, chọn chóa sâu 90 độ hoặc chóa nông 120 độ. B3-80 dùng chip SMD, B11-80 dùng chip COB; cả hai đạt IP40, tức chỉ chắn vật rắn từ 1 mm, không chống bụi mịn và không chống nước, nên hợp xưởng khô, sạch, mái kín.
 - **Đèn thấu kính:** BUFO1-50 (IP54) có góc chiếu định sẵn từ lúc chế tạo, nên không lắp thêm chóa vào được; muốn đổi góc phải chọn bản đèn khác.
 - **Chóa bán rời:** bóng LED đui E27 treo trong chóa nhôm công nghiệp riêng (đường kính 400 mm, đui sứ), còn đèn UFO nhựa dùng chao nhựa theo mã công suất. Hai nhóm này mua chóa độc lập với bóng, cách chọn nằm ở các phần sau.
 
@@ -50,16 +50,16 @@ Chóa đèn highbay dạng chuông thường là chi tiết tháo rời, còn đ
 
 ## Các góc chóa từ 45 đến 120 độ và cỡ từng loại
 
-Chóa nhôm phổ biến chia thành sáu góc. Chóa càng sâu so với đường kính thì chùm sáng càng hẹp. Chóa 45 độ cao 255 mm trên đường kính 420 mm, còn chóa 120 độ chỉ cao 140 mm trên đường kính 500 mm.
+Chóa nhôm phổ biến chia thành sáu góc. Góc ghi trên chóa là căn cứ chọn, vì độ loe của thành chóa cũng quyết định chùm sáng, không chỉ chiều cao. Chóa 45 độ cao 255 mm trên đường kính 420 mm, còn chóa 120 độ chỉ cao 140 mm trên đường kính 500 mm.
 
-| Góc chóa | Đường kính (mm) | Chiều cao (mm) | Nhóm |
-|---|---|---|---|
-| 45 độ | 420 | 255 | Sâu |
-| 60 độ | 470 | 255 | Sâu |
-| 80 độ | 450 | 255 | Sâu |
-| 90 độ | 520 | 195 | Sâu |
-| 100 độ | 470 | 100 | Nông |
-| 120 độ | 500 | 140 | Nông |
+| Góc chóa | Đường kính (mm) | Chiều cao (mm) | Nhóm | Đèn thường đi kèm |
+|---|---|---|---|---|
+| 45 độ | 420 | 255 | Sâu | 100-150W |
+| 60 độ | 470 | 255 | Sâu | 100-150W |
+| 80 độ | 450 | 255 | Sâu | - |
+| 90 độ | 520 | 195 | Sâu | 100-250W |
+| 100 độ | 470 | 100 | Nông | 50-100W |
+| 120 độ | 500 | 140 | Nông | 50-100W |
 
 Đây là cỡ chóa phổ biến trên thị trường, không gắn với một hãng đèn. Chiều cao lắp hợp với từng góc còn tùy khoảng cách giữa các đèn, xem [cách chọn đèn LED nhà xưởng theo chiều cao](https://denlednhaxuongcaocap.com/tu-van/chon-den-led-cho-nha-xuong/).
 
@@ -85,15 +85,19 @@ Chóa đèn nhôm nhà xưởng là lựa chọn mặc định cho xưởng sả
 
 [ẢNH: Chóa nhôm sâu hình nón cụt mặt trong sần | alt: Chóa nhôm sâu hình nón cụt, mặt trong sần, dùng cho đèn nhà xưởng | tên file: choa-nhom-sau-hinh-non-cut-mat-trong-san.jpg]
 
-Chụp đèn nhà xưởng bằng nhựa, như chao UFO mã 100, 150 và 200 theo công suất, nhẹ hơn nên dễ treo và lắp. Nhựa chịu nhiệt kém hơn nhôm, vì vậy chóa nhựa dành cho đèn công suất vừa trong nhà, ví dụ chóa RFL-100 đi với đèn 100W.
+Chụp đèn nhà xưởng bằng nhựa, như chao UFO mã 100, 150 và 200 theo công suất, nhẹ hơn nên dễ treo và lắp. Nhựa chịu nhiệt kém hơn nhôm, vì vậy chóa nhựa dành cho đèn đặt trong nhà, xưởng sạch, ít nóng.
 
 [ẢNH: Ba chao nhựa UFO trong suốt có gân mã 100, 150, 200 | alt: Ba chao nhựa UFO trong suốt có gân, mã CHAO-UFO-100, 150, 200 | tên file: chao-nhua-ufo-trong-suot-ma-100-150-200.jpg]
 
-Chọn nhôm khi xưởng bụi, nóng hoặc đèn công suất lớn. Chọn nhựa khi kho hay xưởng sạch dùng đèn UFO công suất nhỏ và cần nhẹ.
+Chọn nhôm khi xưởng bụi, nóng hoặc đèn công suất lớn. Chọn nhựa khi kho hay xưởng sạch dùng đèn UFO và cần nhẹ. Chọn xong chất liệu, việc còn lại là kiểm chóa có vừa đúng đèn đang dùng hay không.
 
 ## Chọn chóa theo công suất, đường kính và cách gắn
 
-Chóa chỉ vừa đúng mã đèn, nên đừng mua chỉ theo góc. Ba thông số cần khớp trước khi mua: đường kính ngàm (chỗ chóa ôm vào thân đèn), công suất đèn và cách gắn (vít, ngàm hay treo riêng).
+Nhiều chóa chỉ vừa một mã đèn, nên đừng mua chỉ theo góc. Ba thông số cần khớp trước khi mua:
+
+- **Đường kính ngàm:** chỗ chóa ôm vào thân đèn.
+- **Công suất đèn:** chóa nhựa và chóa nhôm đều chia cỡ theo công suất.
+- **Cách gắn:** vít, ngàm hay treo riêng.
 
 Ví dụ chóa nhựa RFL-100 (Ø412x190x117 mm) chỉ dành cho đèn seri HBV 100W của MPE. Đèn 65W, 80W và 120W cùng seri dùng mã chóa khác (RFL-65, RFL-80, RFL-120).
 
@@ -106,7 +110,7 @@ Giá chóa đèn nhà xưởng bằng nhôm trên thị trường từ vài ch�
 | Loại chóa | Chất liệu, cỡ | Giá (đồng/chóa) |
 |---|---|---|
 | Chóa nhôm nhiều cỡ | Nhôm, nhiều góc và đường kính | 57.000-300.000 |
-| Chóa đui E27 D400 | Nhôm phản quang, Ø400 mm, chưa kèm bóng | 135.000 |
+| Chóa đui E27 D400 | Nhôm phản quang, Ø400 mm, chưa kèm bóng, chưa gồm VAT | 135.000 |
 | Chóa RFL-100 | Nhựa, Ø412x190x117 mm, cho đèn 100W | 105.400 |
 
 Mức 135.000 đồng là giá của Athaco, kèm bảo hành 12 tháng; mức 105.400 đồng là giá bán lẻ đề xuất của MPE. Giá thực tế tùy nơi bán và số lượng mua. Mua nhầm cỡ tốn hơn khoản chênh lệch giữa chóa rẻ và chóa đúng mã.
@@ -115,13 +119,13 @@ Giá đã rõ, phần cuối của vòng đời chóa là vệ sinh và thay.
 
 ## Vệ sinh chóa và khi nào nên thay
 
-Bụi bám trên chóa làm giảm phần ánh sáng được hắt xuống sàn. Khi tính số đèn, hệ số duy trì vì thế giảm từ 0,8 ở xưởng sạch xuống 0,6 ở xưởng bụi nhiều. Xưởng càng bụi thì chóa càng cần lau dày hơn.
+Bụi bám trên chóa làm giảm phần ánh sáng được hắt xuống sàn. Khi tính số đèn, hệ số duy trì vì thế giảm từ 0,8 ở xưởng sạch xuống 0,6 ở xưởng bụi nhiều. Hệ số duy trì (MF) là phần ánh sáng còn lại sau thời gian dùng khi bụi bám. Xưởng càng bụi thì chóa càng cần lau dày hơn.
 
 Cách lau chóa:
 
 1. Ngắt nguồn điện và chờ chóa nguội. Làm việc trên cao bằng thang hoặc giàn giáo vững, tháo chóa nên nhờ thợ điện có chuyên môn.
 2. Phủi bụi khô bằng chổi mềm, rồi lau bằng vải ẩm. Tránh dung dịch tẩy mạnh và vật cứng vì dễ xước lớp phản quang.
-3. Lau khô rồi mới cấp điện lại. Đèn IP40 chỉ chống bụi, nên tránh tia nước.
+3. Lau khô rồi mới cấp điện lại. Đèn IP40 không chống nước, nên chỉ lau bằng vải ẩm, không xịt nước vào đèn.
 
 Thay chóa khi chóa móp hoặc nứt làm lệch góc, khi lớp phản quang ố hay trầy mà lau không sạch, hoặc khi ngàm gắn lỏng. Đèn xuống sáng mà chóa còn tốt thì kiểm tra chip và nguồn, vì lau chóa không cứu được hai bộ phận đó.
 
@@ -139,11 +143,15 @@ Gửi HLB qua hotline 0967569588 (có Zalo cùng số) chiều cao trần, công
 
 ### Chóa rời có thay được cho đèn LED đã lắp không?
 
-Có, với đèn dùng chóa rời như B3-80 và B11-80. Xưởng đổi bố trí, ví dụ đặt thêm giá kệ cao làm sàn cần sáng tập trung hơn, thì đổi chóa 120 độ sang chóa 90 độ mà không phải thay đèn. Tháo lắp trên cao cần thợ điện và dụng cụ làm việc trên cao. Đèn thấu kính như BUFO1-50 không dùng chóa rời, muốn đổi góc phải đổi đèn.
+Có, với đèn dùng chóa rời như B3-80 và B11-80. Xưởng đổi bố trí, ví dụ đặt thêm giá kệ cao, thì sàn cần sáng tập trung hơn. Khi đó đổi chóa 120 độ sang chóa 90 độ cùng mã đèn mà không phải thay đèn. Tháo lắp trên cao cần thợ điện và dụng cụ làm việc trên cao.
+
+### Có đặt đèn B3-80, B11-80 kèm chóa 90 hay 120 độ theo dự án không?
+
+Có. HLB nhận đặt hàng theo yêu cầu về góc chiếu, công suất, nhiệt độ màu và IP. Bạn gửi cấu hình mong muốn và số lượng dự kiến qua hotline 0967569588, HLB xác nhận khả năng đáp ứng và báo giá.
 
 ### Có thể dùng lại chóa đèn cao áp cho đèn LED không?
 
-Không. Chóa đèn cao áp làm cho bóng đui E40 treo giữa lòng chóa, còn đèn LED đặt chip ở mặt đèn nên vị trí phát sáng và góc chùm đều khác. Chỉ dùng lại khi chóa cũ khớp đường kính, cách gắn với đèn LED và còn nguyên lớp phản quang, và nên thử một bộ trước khi làm hàng loạt. Cách thay đèn cao áp xem ở bài [chóa bóng đèn cao áp](https://denlednhaxuongcaocap.com/tu-van/choa-bong-den-cao-ap/).
+Không. Chóa đèn cao áp làm cho bóng đui E40 treo giữa lòng chóa, còn đèn LED đặt chip ở mặt đèn nên vị trí phát sáng và góc chùm đều khác. Chỉ dùng lại khi chóa cũ khớp đường kính, cách gắn với đèn LED và còn nguyên lớp phản quang, và nên thử một bộ trước khi làm hàng loạt. Các mẫu chóa dùng cho bóng cao áp xem ở bài [chóa bóng đèn cao áp](https://denlednhaxuongcaocap.com/tu-van/choa-bong-den-cao-ap/).
 
 # C. Ghi chú cho người duyệt
 
@@ -176,6 +184,9 @@ Không. Chóa đèn cao áp làm cho bóng đui E40 treo giữa lòng chóa, cò
 - H2 "Vệ sinh chóa": không đặt ảnh (khó có ảnh thật), đúng outline.
 - Luân phiên model (file 1 mục 5.3): B3 và B11 chưa bài nào dùng (0), BUFO1 một bài; dùng B3-80 làm ảnh chính, BUFO1-50 chỉ làm ví dụ duy nhất của đèn thấu kính theo outline đã duyệt.
 
+- FAQ thêm (heading ngoài outline, theo góp ý chấm vòng 1): "Có đặt đèn B3-80, B11-80 kèm chóa 90 hay 120 độ theo dự án không?", nguồn Knowledge mục 1.1 (đặt hàng theo yêu cầu, không ghi số lượng tối thiểu).
+- Cột "Đèn thường đi kèm" của bảng góc chóa: bài chọn chao đèn của nhà bán HALEDCO (haledco.com, không link).
+
 **6. Schema:** Article, FAQPage.
 
 **7. Chênh lệch giữa các trang**
@@ -206,7 +217,7 @@ Không. Chóa đèn cao áp làm cho bóng đui E40 treo giữa lòng chóa, cò
 | Chóa chỉ đổi hướng ánh sáng, không làm đèn sáng thêm | không làm đèn sáng thêm; che bớt ánh nhìn | Chóa đèn nhà xưởng làm gì trong bộ đèn |
 | Thấu kính bẻ ánh sáng ngay trên chip | bẻ ánh sáng ngay trên chip; hắt lại ánh sáng đã rời chip | Chóa đèn nhà xưởng làm gì trong bộ đèn |
 | Đèn thấu kính không lắp thêm chóa | không lắp thêm chóa | Đèn nào cần chóa rời, đèn nào không cần |
-| IP40 chống bụi, không chống nước | không chống nước | Đèn nào cần chóa rời, đèn nào không cần |
+| IP40 không chống bụi mịn, không chống nước | không chống nước | Đèn nào cần chóa rời, đèn nào không cần |
 | Chóa sâu gom chùm hẹp, phải lắp dày | lắp dày hơn; chùm hẹp | Các góc chóa từ 45 đến 120 độ và cỡ từng loại |
 | Chóa nông cho trần thấp | xưởng thấp dưới 5 m | Các góc chóa từ 45 đến 120 độ và cỡ từng loại |
 | Nhôm phản xạ, chịu nhiệt; nhựa nhẹ, chịu nhiệt kém | chịu được nhiệt tỏa ra; chịu nhiệt kém hơn nhôm | Chóa nhôm, chóa nhựa UFO: chọn loại nào |
