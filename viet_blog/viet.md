@@ -64,7 +64,7 @@ Người dùng chốt 22/12/2026, thay bản cũ. Sapo có một việc: làm ng
 | Cách chọn, công suất | Lỗi chọn sai hay gặp và hậu quả ở xưởng, hoặc tiêu chí quyết định |
 | Hãng, linh kiện (chip, nguồn) | Điều người mua hay nhầm, hoặc trường hợp nên chọn |
 | Toplist, so sánh | Điểm khiến các mẫu cùng công suất khác hẳn nhau khi dùng |
-| Giá | Khoảng giá và yếu tố làm giá chênh (không gắn ngày vào giá, thông số; người dùng chốt 23/12/2026) |
+| Giá | Khoảng giá từ mức thấp nhất đến cao nhất (Knowledge 3.2) và yếu tố làm giá chênh (không gắn ngày vào giá, thông số; người dùng chốt 23/12/2026) |
 
 Title là câu hỏi thì sapo phải trả lời hoặc nêu tiêu chí để trả lời. Câu đầu chỉ nêu công dụng chung ("hợp kho, xưởng...") không tính là đúng kiểu trong bảng.
 

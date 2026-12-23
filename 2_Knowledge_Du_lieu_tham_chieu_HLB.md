@@ -120,9 +120,12 @@ Không ghi danh sách cố định ở đây vì website đổi thường xuyên
 ### 3.2 Cách dùng số liệu
 - Thông số là của **một model**. Không áp cho cả dòng hoặc cả mức công suất.
 - Hiệu suất phát quang: được tính bằng quang thông chia công suất nếu trang có đủ hai số, ghi "tính từ thông số công bố".
-- Giá: dùng giá đang bán (giá sau khuyến mãi nếu có), ghi là giá niêm yết, đổi theo số lượng và thời điểm đặt hàng; không gắn ngày vào giá (23/12/2026). Không nhắc phần trăm giảm giá.
-- **Bảng giá trong danh mục ghi hai mức (người dùng chốt 23/12/2026):** hai cột "Giá thấp nhất" và "Giá cao nhất", lấy cột `price` và `regular_price` của CSV (giá đang bán và giá gốc trên website). Dòng gộp nhiều model ghi mức thấp nhất và cao nhất của cả nhóm. Bảng vẫn tối đa 5 cột, thừa thì gộp hai cột ngắn ("IP, quang thông"). Danh mục chỉ có sản phẩm một mức giá thì giữ một cột. Không gọi giá thấp nhất là "giá niêm yết"; ghi "giá thực tế nằm giữa hai mức, tùy số lượng và thời điểm đặt hàng". Trong đoạn văn, nêu một số thì viết "giá từ ...", nêu khoảng thì từ mức thấp nhất đến mức cao nhất.
-- Chỉ lấy giá ở khối thông tin đầu trang của chính sản phẩm, không lấy ở khối "Sản phẩm liên quan". Nguồn giá tin cậy nhất: `https://denlednhaxuongcaocap.com/wp-json/wc/store/v1/products?slug=[slug sản phẩm]`, trường `prices.price`.
+- **Giá lấy từ website HLB và haledco.com luôn ghi hai mức, giá thấp nhất và giá cao nhất (người dùng chốt 23/12/2026), ở mọi bài blog và danh mục:** giá thấp nhất là giá đang bán (`prices.price`, cột `price` của CSV), giá cao nhất là giá gốc gạch ngang (`prices.regular_price`, cột `regular_price`). Sản phẩm chỉ có một giá thì ghi một giá, "Liên hệ" thì không nêu giá. Không gọi giá thấp nhất là "giá niêm yết". Không gắn ngày vào giá, không nhắc phần trăm giảm giá.
+  - Trong đoạn văn: "giá từ 1,7 đến 2,9 triệu đồng"; chỉ cần một số thì viết "giá từ ...". Khoảng giá của một nhóm tính từ mức thấp nhất đến mức cao nhất của cả nhóm.
+  - Nhắc một lần trong bài: giá thực tế nằm giữa hai mức, tùy số lượng và thời điểm đặt hàng.
+  - Giá từ haledco.com vẫn theo mục 2.2: không link, không nhắc tên website, nguồn ghi ở phần C.
+  - Trong bảng: hai cột "Giá thấp nhất" và "Giá cao nhất"; dòng gộp nhiều model ghi mức của cả nhóm; mọi sản phẩm trong bảng chỉ có một giá thì giữ một cột. Bảng tối đa 5 cột, thừa thì gộp hai cột ngắn ("IP, quang thông").
+- Chỉ lấy giá ở khối thông tin đầu trang của chính sản phẩm, không lấy ở khối "Sản phẩm liên quan". Nguồn giá tin cậy nhất: `https://denlednhaxuongcaocap.com/wp-json/wc/store/v1/products?slug=[slug sản phẩm]`, trường `prices.price` và `prices.regular_price`.
 - File gốc dùng dấu chấm thập phân (0.98). Khi viết đổi sang dấu phẩy (0,98).
 - Trường trống hoặc không có: không điền thay, không nhắc trong bài. Trong bảng: tiêu chí nhiều model thiếu thì bỏ cột hoặc dòng đó, ô lẻ để dấu "-".
 - Trang sản phẩm có lỗi gõ (ví dụ "130/lm"): dùng giá trị đúng trong bảng thông số, ghi chênh lệch vào phần C.
