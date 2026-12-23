@@ -1481,6 +1481,13 @@ def main():
         LINK_DM = seo.get("Link danh mục", (None, ""))[1].strip("` ")
         check_khoi(rep, b)
         check_san_pham_dm(rep, args.article, b)
+        # Heading khong gan mot muc IP theo hang dang dang (nguoi dung chot 23/12/2026, Knowledge muc 1),
+        # tru khi tu khoa chinh cua danh muc co muc IP do
+        tu_khoa_dm = seo.get("Focus keyword", (None, ""))[1].lower()
+        for no_h, dong_h in b:
+            muc_ip = set(re.findall(r"\bIP\s?-?(\d{2})\b", dong_h, re.I)) if re.match(r"#{2,4} ", dong_h) else set()
+            if len(muc_ip) == 1 and "ip%s" % list(muc_ip)[0] not in tu_khoa_dm.replace(" ", ""):
+                rep.error(no_h, "Heading gắn một mức IP%s, viết \"chọn cấp IP nào\" hoặc nêu từ hai mức (Knowledge mục 1)" % list(muc_ip)[0])
     check_text(rep, a + b)
     check_hau_truong(rep, b)
     no_title, title = seo.get("SEO title", (None, ""))

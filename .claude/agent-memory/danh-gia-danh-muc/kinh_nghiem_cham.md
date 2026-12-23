@@ -46,6 +46,8 @@ metadata:
 - Đổi cấp IP của model (DM 240w vòng 6: IP40 sang IP54): rà cả chỗ không ghi IP, gồm hệ số bảo trì ở FAQ diện tích (bụi vừa 0,7), câu tóm H2 kết, câu kết H2 IP.
 - Tách đoạn khi sửa (DM 240w vòng 7) hay để lại đoạn 1 câu: đếm câu cả hai đoạn sau khi tách (2-4 câu).
 - Đổi riêng SEO title (50w-100w vòng 6, 23/12): title nêu tên hãng, dòng thì so với nhóm model đông nhất trong bài (hay sót B-series); phần C hay còn ghi title cũ, số ký tự cũ; thử title gợi ý bằng tieu_de.trung_khuon.
+- Đổi bảng sang hai cột giá (180w, 200w, 23/12/2026): ghi chú "Giá thấp nhất" trùng tên cột; phần C hay còn giá cao nhất, tỷ lệ, ngày CSV cũ.
+- Đổi sang hai mức giá (120w, 150w, 23/12): hay sót khoảng giá cũ ở phần C, tỷ lệ "gấp X lần" lấy giá cao nhất chia giá thấp nhất của hai model, và "trong bảng" ở H2 không có bảng. B6-B9, BUFO 150W chỉ có một mức giá.
 
 **Why:** rút từ lần chấm DM_den-chong-chay-no-0-6m vòng 1 (25/11/2026).
 **How to apply:** dùng ở bước kiểm tra cơ học và đối chiếu dữ liệu của mỗi lần chấm danh mục.

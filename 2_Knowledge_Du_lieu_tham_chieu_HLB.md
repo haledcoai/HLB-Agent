@@ -26,6 +26,7 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
   - Tính toán bố trí đèn bằng DIALux miễn phí khi khách gửi kích thước nhà xưởng và độ rọi yêu cầu; kết quả gửi kèm báo giá.
   - Đội ngũ kỹ sư HLB khảo sát công trình thực tế trên toàn quốc. Khách có thể gửi file thiết kế để được tư vấn, báo giá ngay.
   - HLB có nhận lắp đặt.
+  - **Tìm và phân phối model của hãng khác theo nhu cầu khách (người dùng chốt 23/12/2026):** website không đăng hết sản phẩm. Danh mục thiếu cấp IP, công suất hay thông số khách cần thì viết "gửi môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp"; không viết như HLB chỉ có hàng đang đăng, không nêu tên model hay hứa có sẵn.
   - Hàng mẫu miễn phí cho dự án: tối đa 2 sản phẩm, khách hoàn lại hàng mẫu.
   - Cấp bảo vệ BUFO1-240 là IP54 như các model BUFO khác (người dùng chốt 23/12/2026); CSV đã sửa, trang sản phẩm còn ghi IP40 ở ô Tiêu chuẩn và mô tả, không dùng. Làm mới CSV từ website khi trang chưa sửa thì sửa lại ô này.
   - Đặt hàng theo yêu cầu (công suất, nhiệt độ màu, góc chiếu, IP, logo): không ghi số lượng tối thiểu trong nội dung (người dùng chốt 23/12/2026, bỏ mức 100 sản phẩm), mời khách gửi cấu hình và số lượng dự kiến để HLB xác nhận.

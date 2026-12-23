@@ -50,7 +50,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
    - Chọn công suất, model theo chiều cao trần và diện tích
    - So sánh các dòng đèn đang có trong danh mục (bảng tối đa 5 cột)
    - Giá tham khảo và cách nhận báo giá theo số lượng
-   - Lưu ý lắp đặt, môi trường (bụi, nóng, ẩm)
+   - Lưu ý lắp đặt, môi trường (bụi, nóng, ẩm). Heading không gắn một mức IP ("lưu ý IP40"), viết "chọn cấp IP nào" hoặc nêu từ hai mức; nội dung hướng dẫn chọn IP theo môi trường, cấp IP danh mục chưa có thì mời khách gửi nhu cầu để HLB tìm model hãng khác (Knowledge mục 1, 23/12/2026)
    - Bảo hành, giao hàng, mua hàng
    - Kết khối dưới, rồi Câu hỏi thường gặp ở cuối (3-5 câu, chỉ hỏi điều phần trên chưa trả lời; FAQ cuối trang, người dùng chốt 07/12/2026)
    Mỗi ý chỉ thuộc một heading (chốt 07/12/2026, chống lặp ý).

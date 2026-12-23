@@ -28,7 +28,7 @@ Không có H1. Câu dẫn 1-2 câu rồi các H2:
   - Bảng tối đa 5 cột: model, loại chip, cân nặng, giá, ghi chú; thông số chung của cả 6 model nói một lần; COB hợp chiếu tập trung, SMD hợp chiếu rộng.
 - **H2: Giá đèn LED nhà xưởng 180w và cách nhận báo giá theo số lượng**
   - Khoảng giá tham khảo có ngày, khách gửi gì để nhận báo giá theo số lượng cho dự án, đại lý.
-- **H2: Lắp đèn nhà xưởng 180w ở xưởng bụi, ẩm, nóng: lưu ý IP40**
+- **H2: Lắp đèn nhà xưởng 180w ở xưởng bụi, ẩm, nóng: chọn cấp IP nào**
   - Cả 6 model IP40: không hợp chỗ ẩm ướt, nhiều bụi; cách treo, bảo dưỡng; khi đó xem danh mục công suất khác có model IP cao hơn.
 - **H2: Bảo hành, đổi trả và giao hàng đèn nhà xưởng 180w**
   - Chính sách Knowledge mục 1.1, bảo hành 24 tháng theo trang sản phẩm.

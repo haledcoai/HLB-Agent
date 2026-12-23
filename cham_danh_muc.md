@@ -1,7 +1,7 @@
 # CHECKLIST CHẤM NỘI DUNG DANH MỤC HLB
 
 Phiên bản: 21/12/2026, thang chấm dm1 (gộp `quy_tac_cham_danh_muc.md` vào file này, người dùng chốt 08/12/2026). Đây là file chấm riêng duy nhất của nội dung danh mục: agent `danh-gia-danh-muc` đọc file này và `cham_chung.md` mục 1-6 (quy tắc chấm chung với blog) mỗi lần chấm file `DM_*.md`. Vai trò của agent là Leader Content 7 năm kinh nghiệm (người dùng chốt 27/10/2026). Agent hiểu kỹ thuật chiếu sáng nhà xưởng, technical SEO của trang danh mục WooCommerce, và biết thế nào là một trang danh mục viết hay, bán được hàng.
-Mã nguồn: 1_Project_Instructions_HLB.md 58e212a36699; viet_danh_muc.md 9e4ab7495822; 2_Knowledge_Du_lieu_tham_chieu_HLB.md d567c6df4cbe
+Mã nguồn: 1_Project_Instructions_HLB.md 58e212a36699; viet_danh_muc.md 8e26dd5cd8f1; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 5588d3c7dd8d
 
 Rút từ `1_Project_Instructions_HLB.md` (quy tắc chung), `viet_danh_muc.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Khi file này khác file gốc, file gốc đúng. Ai sửa ba file đó thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc`. `kiem_tra_bai.py` báo file này làm từ bản cũ thì lần chấm đó đọc file gốc.
 
@@ -96,6 +96,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 | D8 | Mỗi `[CẦN BỔ SUNG]`, `[CẦN KIỂM TRA]` ở phần B là thông tin nội bộ chỉ HLB biết. Thông số, chỉ số không có nguồn bị bỏ khỏi bài: còn placeholder cho thông số, hoặc câu kiểu "chưa công bố", "không công bố" là lỗi (R2, R4, QC4, chốt 07/12/2026) | BB |
 | K1 | (Leader Content) Kiến thức chiếu sáng viết đúng: ý nghĩa IP, Ra, góc chiếu, nhiệt độ màu, hiệu suất lm/W, driver, tản nhiệt; không nhầm công suất với độ sáng; không hứa tuổi thọ, độ bền vượt thông số công bố (QC4) | Sai kiến thức BB |
 | K2 | (Leader Content) Gợi ý chọn đèn hợp lý về kỹ thuật: công suất đi với chiều cao lắp và diện tích, góc chiếu đi với chiều cao trần, cấp IP đi với môi trường bụi, ẩm, nhiệt độ cao. Mỗi gợi ý có điều kiện đi kèm, không đưa một con số áp cho mọi xưởng | Gợi ý sai BB, thiếu điều kiện NS |
+| K5 | Không giới hạn nhu cầu theo hàng đang đăng (Knowledge mục 1, người dùng chốt 23/12/2026): H2, H3 không gắn một mức IP; không viết "danh mục không có IP65" rồi dừng, phải kèm HLB nhận tìm model hãng khác theo nhu cầu; không hứa có sẵn, không nêu model ngoài danh mục | Heading gắn một mức IP BB, thiếu lối ra cho khách NS |
 | K3 | (Leader Content) Mức độ rọi, tiêu chuẩn nêu trong bài đúng `tieu_chuan_da_kiem.csv` hoặc có nguồn; không tra được thì không ghi (chốt 07/12/2026); phần giải thích dài chỉ tóm 1-2 câu rồi link bài blog (R4, QC4) | Sai giá trị (đã mở nguồn) BB; ghi khi không có nguồn BB (QC4) |
 | K4 | Không bịa dự án, khách hàng, chứng nhận, số liệu thị trường; câu chung "nhiều dự án tin dùng" được dùng, `cham_chung.md` mục 1 (QC4) | BB |
 

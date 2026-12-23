@@ -28,7 +28,7 @@ Không có H1. Câu dẫn 1-2 câu rồi các H2:
   - Bảng thông số một model; tùy chọn chip, nguồn, nhiệt độ màu theo dự án.
 - **H2: Giá đèn LED nhà xưởng 240w và cách nhận báo giá theo số lượng**
   - Giá tham khảo có ngày, khách gửi gì để nhận báo giá theo số lượng, chính sách chiết khấu dự án, đại lý.
-- **H2: Đèn nhà xưởng 240w IP54: xưởng nào hợp, xưởng nào không nên lắp**
+- **H2: Đèn nhà xưởng 240w cho xưởng bụi, ẩm: chọn cấp IP nào**
   - IP54 (người dùng xác nhận 23/12/2026) hợp xưởng có mái che, bụi vừa; không hợp ngoài trời, bụi nhiều, ẩm cao, tia nước; xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ.
 - **H2: Bảo hành, đổi trả và giao hàng đèn nhà xưởng 240w**
   - Chính sách Knowledge mục 1.1; bảo hành 24 tháng.

@@ -28,7 +28,7 @@ Không có H1. Câu dẫn 1-2 câu rồi các H2:
   - Bảng tối đa 5 cột: nhóm model, giá, IP, quang thông, bảo hành; nêu chênh lệch giữa các dòng.
 - **H2: Giá đèn LED nhà xưởng 120w và cách nhận báo giá theo số lượng**
   - Khoảng giá tham khảo có ngày, model Philips BY698P, BY688P ghi liên hệ, khách gửi gì để nhận báo giá.
-- **H2: Đèn nhà xưởng 120w cho xưởng bụi, ẩm: khi nào chọn IP65**
+- **H2: Đèn nhà xưởng 120w cho xưởng bụi, ẩm: khi nào chọn IP54, IP65**
   - Model IP65 hợp xưởng bụi, hơi ẩm; 9 model IP40 không hợp chỗ ẩm ướt, nhiều bụi.
 - **H2: Bảo hành, đổi trả và giao hàng đèn nhà xưởng 120w**
   - Chính sách Knowledge mục 1.1, lưu ý bảo hành từng hãng.

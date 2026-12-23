@@ -30,7 +30,7 @@ Không có H1. Câu dẫn 1-2 câu rồi các H2:
   - Khoảng giá tham khảo có ngày, vì sao các model chênh giá, khách gửi gì để nhận báo giá dự án, đại lý.
 - **H2: Màu ánh sáng, chip và nguồn chọn theo dự án**
   - Ba nhóm nhiệt độ màu, hãng chip và hãng nguồn khách chọn được, điều kiện đặt theo yêu cầu.
-- **H2: Đèn 80w IP40 cho xưởng khô: khi nào chọn dòng khác**
+- **H2: Đèn nhà xưởng 80w cho xưởng khô, bụi, ẩm: chọn cấp IP nào**
   - IP40 hợp xưởng khô, kho; không hợp chỗ bụi nhiều, ẩm, hơi nước, nên hỏi tư vấn dòng IP cao hơn.
 - **H2: Bảo hành, đổi trả và giao hàng đèn nhà xưởng 80w**
   - Chính sách Knowledge mục 1.1, bảo hành 24 tháng, đổi mới 15 ngày, giao toàn quốc.

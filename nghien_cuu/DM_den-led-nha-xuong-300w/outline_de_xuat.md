@@ -8,7 +8,7 @@
 
 - Ý bắt buộc: thông số 300W (quang thông, tuổi thọ, IP), giá, 300W hợp xưởng cỡ nào, bảo hành, hotline.
 - Góc khác biệt 1: danh mục chỉ có 1 model nên nói rõ khi nào chọn 300W, khi nào thừa sáng (trần thấp) hoặc nên chọn công suất khác; chọn chóa sâu 90° hay chóa nông 120° theo chiều cao lắp. Trang top chưa có.
-- Góc khác biệt 2: nói thẳng B11-300 là IP40, không chống nước, xưởng nào hợp, xưởng nào không (bụi nhiều, ẩm, ngoài trời), để khách tự loại.
+- Góc khác biệt 2: hướng dẫn chọn cấp IP theo môi trường xưởng, nói rõ B11-300 là IP40 hợp xưởng khô, sạch; xưởng bụi, ẩm thì HLB tìm model cấp IP cao hơn của hãng khác theo nhu cầu.
 
 ## 3. Khối trên
 
@@ -24,8 +24,8 @@ Không có H1. Câu dẫn 1-2 câu rồi các H2:
   - Bảng thông số một model (công suất, điện áp, quang thông, hiệu suất tính từ thông số công bố, tuổi thọ, Ra, IP, góc mở, kích thước, cân nặng).
 - **H2: Chọn đèn nhà xưởng 300w theo chiều cao lắp và góc chiếu**
   - Khi nào 300W hợp (xưởng rộng, trần cao, cần độ rọi cao), khi nào thừa sáng (trần thấp); chóa sâu 90° hay chóa nông 120°; trỏ sang bài cách chọn và danh mục 250w, 240w khi trần thấp hơn.
-- **H2: Đèn nhà xưởng 300w IP40: xưởng nào hợp, xưởng nào không**
-  - IP40 đủ cho xưởng khô, sạch, mái kín; không chống nước, không hợp ngoài trời, xưởng ẩm, nhiều bụi mịn.
+- **H2: Đèn nhà xưởng 300w cho xưởng bụi, ẩm: chọn cấp IP nào**
+  - Chọn IP theo môi trường: IP40 (B11-300 đang đăng) cho xưởng khô, sạch, mái kín; bụi vừa, nước bắn cần IP54; bụi mịn, ẩm cao cần IP65. Cần cấp IP cao hơn thì gửi môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp (người dùng chốt 23/12/2026).
 - **H2: Chip COB, nguồn và tản nhiệt của B11-300**
   - 6 chip COB, chip và nguồn (Meanwell, Done), màu ánh sáng đặt theo dự án; tản nhiệt cánh nhôm, một câu Graphene theo dây chuyền sản xuất của HALEDCO, không nêu số liệu hiệu quả.
 - **H2: Giá đèn LED nhà xưởng 300w và cách nhận báo giá theo số lượng**
