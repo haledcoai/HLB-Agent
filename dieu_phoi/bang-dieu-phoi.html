@@ -127,7 +127,7 @@ code, .mono { font-family: var(--mono); font-size: 13px; }
 .bai .mgy[open] summary, .bai .mgy.has summary { background: var(--you_surface); border-color: var(--color_primary); color: var(--color_body); }
 .bai .mgy textarea { margin-top: 6px; min-height: 70px; }
 .sync { font-size: 14px; font-weight: 700; }
-.sync.ok { color: var(--ok); } .sync.bad { color: var(--danger); } .sync.test { color: var(--muted); }
+.sync.ok { color: var(--ok); } .sync.bad { color: var(--danger); }
 .tsub { font-size: 14px; margin: 14px 0 6px; }
 label.check { display: flex; gap: 8px; align-items: flex-start; font-weight: 500; }
 label.check input { margin-top: 4px; flex: none; }
@@ -353,7 +353,6 @@ select { width: auto; min-width: 220px; max-width: 100%; }
       <p class="hint">Danh mục: dán link danh mục cần viết lại vào cuối dòng đầu của nhóm nếu biết, ví dụ <code>đèn led nhà xưởng 150w https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/</code>. Không có link thì Agent tự tìm danh mục khớp trên website.</p>
       <label for="kwNote">Ghi chú chung cho Agent (không bắt buộc)</label>
       <input type="text" id="kwNote" name="note" placeholder="Ví dụ: ưu tiên khách là chủ xưởng cơ khí">
-      <label class="check" for="kwTest"><input type="checkbox" id="kwTest" name="test"> Chạy thử: Agent làm đủ các bước nhưng không đăng nháp, không tải ảnh lên WordPress</label>
       <div class="actions"><button class="btn ok" type="submit" id="addBtn">Nạp và giao Agent</button><span class="msg" id="addMsg" role="status"></span></div>
     </form>
   </details>
@@ -481,7 +480,7 @@ function renderList() {
     const s = st(r);
     return `<button type="button" class="item" data-id="${esc(r.id)}" aria-current="${r.id === selId}">
       <span class="kw">${esc(r.tu_khoa)}</span>
-      <span class="meta"><span class="pill ${s.c}">${esc(s.t)}</span>${loaiPill(r)}${r.thu_nghiem ? `<span class="pill off">Chạy thử</span>` : ""}${r.id_bai_cu ? `<span>Viết lại #${esc(r.id_bai_cu)}</span>` : ""}<span>${fmt(r.cap_nhat)}</span></span>
+      <span class="meta"><span class="pill ${s.c}">${esc(s.t)}</span>${loaiPill(r)}${r.id_bai_cu ? `<span>Viết lại #${esc(r.id_bai_cu)}</span>` : ""}<span>${fmt(r.cap_nhat)}</span></span>
     </button>`;
   }).join("");
 }
@@ -668,7 +667,7 @@ const MO_LAI = (r, dis, note) => `<details class="sec"><summary>Mở lại để
 function dungHtml(r, dis) {
   const ve = choCua(r, r.truoc_khi_dung || r.truoc_khi_bo || "moi"), veT = (ST[ve] || ST.moi).t;
   if (xoaId === r.id) {
-    const soAnh = anh.filter(a => a.bai === tenBai(r)).length, coNhap = r.draft_id && !r.thu_nghiem;
+    const soAnh = anh.filter(a => a.bai === tenBai(r)).length, coNhap = r.draft_id;
     return `<div class="panel stopbox box delbox">
       <h3>Xóa từ khóa "${esc(r.tu_khoa)}"?</h3>
       <p class="hint">Xóa khỏi bảng, không lấy lại được trên bảng:</p>
@@ -779,7 +778,6 @@ function actionHtml(r) {
 }
 
 function nhapHtml(r) {
-  if (r.thu_nghiem) return `<span class="sync test">Chạy thử: không đăng hay ghi đè bản nháp</span>`;
   const nk = r.nhap_khop, b = bai[r.id];
   if (!nk) return `<span class="sync bad">Chưa cập nhật bản mới nhất. Agent đẩy lại ở lượt chạy kế tiếp</span>`;
   if (nk.sha && b && b.sha && nk.sha !== b.sha) return `<span class="sync bad">Bản nháp là bản cũ (vòng ${esc(nk.vong ?? "")}), bài trên bảng đã sửa sau đó</span>`;
@@ -793,7 +791,7 @@ function renderDetail() {
   const links = [
     r.link_danh_muc ? `<dt>Danh mục</dt><dd><a href="${esc(r.link_danh_muc)}" target="_blank" rel="noopener">${esc(r.link_danh_muc)}</a></dd>` : "",
     r.link_nhap ? `<dt>${laDm(r) ? "Trang nháp" : "Bản nháp"}</dt><dd><a href="${esc(r.link_nhap)}" target="_blank" rel="noopener">Mở trong wp-admin${r.draft_id ? ` (ID ${esc(r.draft_id)})` : ""}</a></dd>` : "",
-    r.draft_id || r.thu_nghiem ? `<dt>Bản nháp WP</dt><dd>${nhapHtml(r)}</dd>` : "",
+    r.draft_id ? `<dt>Bản nháp WP</dt><dd>${nhapHtml(r)}</dd>` : "",
     r.link_xem ? `<dt>Xem trước</dt><dd><a href="${esc(r.link_xem)}" target="_blank" rel="noopener">${laDm(r) ? "Xem Trang nháp (khối trên, lưới sản phẩm, khối dưới)" : "Xem bản nháp"}</a></dd>` : "",
     r.file_bai ? `<dt>File bài</dt><dd class="mono">${esc(r.file_bai)}</dd>` : "",
     r.tieu_de ? `<dt>Tiêu đề</dt><dd>${esc(r.tieu_de)}</dd>` : "",
@@ -805,7 +803,7 @@ function renderDetail() {
   $("#detail").innerHTML = `
     <div class="dhead">
       <h2>${esc(r.tu_khoa)}</h2>
-      <div class="sub"><span class="pill ${s.c}">${esc(s.t)}</span>${r.thu_nghiem ? `<span class="pill off">Chạy thử, không đăng nháp</span>` : ""}${loaiPill(r)}${laDm(r) ? "" : r.id_bai_cu ? `<span>Viết lại bài #${esc(r.id_bai_cu)}</span>` : `<span>Bài mới</span>`}<span>Cập nhật ${fmt(r.cap_nhat)}</span>${r.outline_lan > 1 ? `<span>Outline lần ${esc(r.outline_lan)}</span>` : ""}</div>
+      <div class="sub"><span class="pill ${s.c}">${esc(s.t)}</span>${loaiPill(r)}${laDm(r) ? "" : r.id_bai_cu ? `<span>Viết lại bài #${esc(r.id_bai_cu)}</span>` : `<span>Bài mới</span>`}<span>Cập nhật ${fmt(r.cap_nhat)}</span>${r.outline_lan > 1 ? `<span>Outline lần ${esc(r.outline_lan)}</span>` : ""}</div>
     </div>
     ${actionHtml(r)}
     ${scoresHtml(r)}
@@ -1261,8 +1259,8 @@ async function xoaTuKhoa(r, btn, showErr) {
     try { const d = await db.doc("da_xoa/" + r.id).get(); if (d.exists !== false) anhCu = ((d.data() || {}).anh) || []; } catch (e) {}
     const dsAnh = [...anhCu, ...rsAnh.map(a => ({ id: a.id, ten: a.ten || "", asset_id: a.asset_id || "" })),
       ...(Array.isArray(r.anh_gui) ? r.anh_gui : []).map(x => ({ id: "gui:" + x.asset_id, ten: x.ten || "", asset_id: x.asset_id }))].filter((a, i, ds) => ds.findIndex(x => x.id === a.id) === i);
-    await db.doc("da_xoa/" + r.id).set({ tu_khoa: r.tu_khoa, file_bai: r.file_bai || "", draft_id: r.draft_id || "", thu_nghiem: !!r.thu_nghiem,
-      xoa_nhap: xoaNhap && !!r.draft_id && !r.thu_nghiem, anh: dsAnh.slice(0, 200),
+    await db.doc("da_xoa/" + r.id).set({ tu_khoa: r.tu_khoa, file_bai: r.file_bai || "", draft_id: r.draft_id || "",
+      xoa_nhap: xoaNhap && !!r.draft_id, anh: dsAnh.slice(0, 200),
       trang_thai: "cho_xu_ly", luc: now() });
     for (const a of rsAnh) await db.doc("anh/" + a.id).delete();
     for (const y of rsYc) await db.doc("yeu_cau/" + y.id).delete();
@@ -1635,7 +1633,7 @@ $("#addForm").addEventListener("submit", async e => {
   const nhoms = $("#kwInput").value.split(/\n\s*\n/).map(g => g.split("\n").map(s => s.trim()).filter(Boolean)).filter(g => g.length);
   if (!nhoms.length) return;
   const loaiChon = $("#kwLoai").value || "tu_dong";
-  const note = $("#kwNote").value.trim(), test = $("#kwTest").checked, btn = $("#addBtn"), msg = $("#addMsg");
+  const note = $("#kwNote").value.trim(), btn = $("#addBtn"), msg = $("#addMsg");
   btn.disabled = true; msg.className = "msg"; msg.textContent = "Đang nạp...";
   let ok = 0, trung = [], moiIds = [];
   for (const nhom of nhoms) {
@@ -1655,13 +1653,13 @@ $("#addForm").addEventListener("submit", async e => {
     try {
       const loai = linkDm ? "danh_muc" : loaiChon;
       await db.doc("tu_khoa/" + id).set({ tu_khoa: chinh, tu_khoa_phu: parts.slice(1), id_bai_cu: idCu, ghi_chu: note, loai, ...(linkDm ? { link_danh_muc: linkDm } : {}),
-        trang_thai: "moi", tao_luc: t, cap_nhat: t, goi_agent_luc: t, outline_lan: 0, ...(test ? { thu_nghiem: true } : {}),
-        lich_su: [{ luc: t, ai: "ban", viec: test ? "Nạp từ khóa (chạy thử)" : "Nạp từ khóa" }] });
+        trang_thai: "moi", tao_luc: t, cap_nhat: t, goi_agent_luc: t, outline_lan: 0,
+        lich_su: [{ luc: t, ai: "ban", viec: "Nạp từ khóa" }] });
       ok++; moiIds.push(id);
     } catch (err) { msg.className = "msg err"; msg.textContent = "Chưa lưu được, thử lại sau ít giây."; btn.disabled = false; return; }
   }
   btn.disabled = false;
-  if (ok) { $("#kwInput").value = ""; $("#kwNote").value = ""; $("#kwTest").checked = false; filter = "agent"; stageSel = 0; }
+  if (ok) { $("#kwInput").value = ""; $("#kwNote").value = ""; filter = "agent"; stageSel = 0; }
   // Từ khóa đã có: không nạp trùng, mở sẵn từ khóa cũ để bạn xử lý tiếp (đang tạm dừng thì bấm Tiếp tục)
   const trungHtml = trung.map(r => `<li><b>${esc(r.tu_khoa)}</b>: đã có trên bảng, ${isOff(r) ? "đang tạm dừng. Bấm Tiếp tục ở khung chi tiết để Agent làm lại" : `đang ở chặng "${esc(st(r).t)}"`}. <button type="button" data-id="${esc(r.id)}">Mở từ khóa này</button></li>`).join("");
   if (trung.length && !ok) { filter = "all"; stageSel = 0; selId = trung[0].id; editOutline = false; xoaId = null; }

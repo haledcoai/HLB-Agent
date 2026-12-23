@@ -70,7 +70,6 @@ Collection `tu_khoa`, mỗi tài liệu là một nhóm từ khóa:
 | `khoa_luc` | Agent | Giờ bắt đầu xử lý (chống chạy trùng) |
 | `agent_nhan_luc` | Agent | Giờ Agent xác nhận đã thấy việc (mục 4 bước 3a). Bảng coi là đã nhận khi giờ này không sớm hơn `goi_agent_luc` |
 | `truoc_khi_dung` | Bảng, Agent | Trạng thái lúc người dùng bấm Tạm dừng. Agent xác nhận dừng thì đổi thành trạng thái chờ tương ứng (`dieu_phoi/tam_dung.md`) |
-| `thu_nghiem` | Người dùng | `true`: chạy thử. Agent làm đủ mọi bước nhưng không chạy `wp_draft.py --post`, không tải ảnh lên WordPress. Ghi `tien_do` "Chạy thử: dừng trước bước đăng nháp" thay cho `nhap_khop` |
 | `loai` | Người dùng khi nạp, Agent | `tu_dong` (mặc định, Agent tự nhận diện), `blog`, `danh_muc`. Agent ghi lại `blog` hoặc `danh_muc` sau khi nhận diện (mục 3c) |
 | `link_danh_muc` | Người dùng khi nạp (không bắt buộc), Agent | Link hoặc slug danh mục cần viết lại. Có giá trị thì `loai` là `danh_muc` |
 | `cap_nhat` | Cả hai | Giờ ISO |
@@ -136,8 +135,6 @@ Người dùng đã giao: bài ĐẠT thì tự cập nhật bản nháp và hi�
 2. Kiểm tra qua REST API (`context=edit`): `status` vẫn `draft`, `modified` mới hơn lúc bắt đầu, nội dung có một câu chỉ có ở bản mới. Đạt thì ghi `nhap_khop: {luc, vong, sha}`, `draft_id`, `link_nhap`, `link_xem`.
 3. Ghi `bai_viet/<id>` bằng `bai_len_bang.py`.
 4. Ghi `diem_vong`, `bao_cao`, `cau_hoi`, rồi mới chuyển `cho_duyet_bai`. Bài ĐẠT mà báo cáo vẫn còn điểm "nên sửa" chưa sửa hoặc mục 2b: ghi vào `cau_hoi` (đánh số) để người dùng thấy, không bỏ lặng.
-
-Từ khóa có `thu_nghiem: true`: bỏ bước 1, 2, vẫn làm bước 3, 4.
 
 Bước 1 hoặc 2 lỗi (mạng, đăng nhập, quyền chạy lệnh bị chặn), hoặc gặp `cho_duyet_bai` chưa có `nhap_khop`: `dieu_phoi/loi_dang_nhap.md`.
 
