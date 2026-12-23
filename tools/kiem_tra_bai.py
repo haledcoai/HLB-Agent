@@ -1476,10 +1476,10 @@ def main():
         check_san_pham_dm(rep, args.article, b)
     check_text(rep, a + b)
     check_hau_truong(rep, b)
+    no_title, title = seo.get("SEO title", (None, ""))
+    for ten, t in tieu_de.trung_khuon(title, os.path.splitext(os.path.basename(args.article))[0]):
+        (rep.error if DM else rep.warn)(no_title, "SEO title trùng khuôn với %s (\"%s\"), Knowledge 9.4" % (ten, t))
     if not DM:
-        no_title, title = seo.get("SEO title", (None, ""))
-        for ten, t in tieu_de.trung_khuon(title, os.path.splitext(os.path.basename(args.article))[0]):
-            rep.warn(no_title, "SEO title trùng khuôn với %s (\"%s\"), Knowledge 9.4" % (ten, t))
         for ten, t in tieu_de.sapo_giong(goc, os.path.splitext(os.path.basename(args.article))[0]):
             rep.warn(None, "Câu đầu sapo giống %s (\"%s\"), viet.md mục 2.1" % (ten, short(t)))
     check_connectors(rep, b)
