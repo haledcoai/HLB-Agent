@@ -28,6 +28,7 @@ metadata:
 - Script báo "BNX-50: IP54/65000" ở câu "Chọn A khi..., chọn dòng HLB khi cần IP54..." là dương tính giả (gán nhầm model trong cùng dòng).
 - Hay sót (DM 50w, 22/12): khối trên gán IP54 cho "nhiều bụi" (đúng là bụi vừa); giá trong câu chưa viết triệu đồng; CTA DIALux thiếu kích thước, độ rọi.
 - Hay sót (DM 150w, 23/12): câu "Chọn A khi..." so giá IP54 với IP65 sai (Philips IP65 rẻ hơn BUFO); luôn so từng lý do chọn hãng với giá thật của hãng kia.
+- Câu khối trên viết sẵn để gợi ý: không gộp "nhiều bụi hoặc ẩm" vào "IP54, IP65"; tách bụi vừa IP54, bụi nhiều/ẩm IP65 (DM 150w vòng 2 tự bắt lỗi câu mình gợi ý).
 - Khối trên câu "mỗi model ghi giá, IP... để bạn lọc": trang danh mục chỉ có ô sắp xếp, không bộ lọc; kiểm HTML (curl -A Mozilla, tìm orderby/widget_layered).
 
 **Why:** rút từ lần chấm DM_den-chong-chay-no-0-6m vòng 1 (25/11/2026).
