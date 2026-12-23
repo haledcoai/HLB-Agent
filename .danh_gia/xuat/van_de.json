@@ -8308,5 +8308,105 @@
   "bai": "DM_den-led-nha-xuong-240w",
   "vong": 10,
   "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "kien-thuc-chung-chua-chinh-xac",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "FAQ 3 giải thích chấn lưu là bộ kích, hai linh kiện khác nhau",
+  "ma": "L199",
+  "bai": "DM_den-led-nha-xuong-300w",
+  "vong": 1,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "he-so-tinh-chua-hop-ly",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "MF 0,7 ghi lý do bụi trong khi B11-300 IP40 chỉ cho xưởng khô, sạch",
+  "ma": "L199",
+  "bai": "DM_den-led-nha-xuong-300w",
+  "vong": 1,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "so-sanh-thieu-moc",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Phép so 300W với 200W không nêu tầm treo chung và góc đèn 200W",
+  "ma": "L199",
+  "bai": "DM_den-led-nha-xuong-300w",
+  "vong": 1,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "goi-y-chon-mau-thuan-bai-blog",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Gợi ý chóa 120 độ ở 13-15 m trái trang 200w, 240w và bài cách chọn",
+  "ma": "L199",
+  "bai": "DM_den-led-nha-xuong-300w",
+  "vong": 1,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "khuyen-nghi-thieu-dieu-kien",
+  "muc": "nen_sua",
+  "tieu_chi": "chon_mua",
+  "mo_ta": "Trần thấp hơn hẳn không có số mét, thiếu hướng cho trần trên 15 m",
+  "ma": "L199",
+  "bai": "DM_den-led-nha-xuong-300w",
+  "vong": 1,
+  "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "H2 thông số: đoạn link một câu nằm sau câu kết, đứt mạch sang H2 IP",
+  "ma": "L199",
+  "bai": "DM_den-led-nha-xuong-300w",
+  "vong": 1,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "Đoạn chóa đèn 5 câu, vượt mức 2-4 câu",
+  "ma": "L199",
+  "bai": "DM_den-led-nha-xuong-300w",
+  "vong": 1,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "bao-hanh-bo-dieu-kien",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "Lỗi sau 15 ngày thiếu điều kiện còn trong thời hạn bảo hành",
+  "ma": "L199",
+  "bai": "DM_den-led-nha-xuong-300w",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và giọng văn"
+ },
+ {
+  "nhan": "cta-thieu-dieu-kien-dialux",
+  "muc": "nen_sua",
+  "tieu_chi": "cta",
+  "mo_ta": "CTA kết mời tính DIALux nhưng không xin độ rọi cần đạt",
+  "ma": "L199",
+  "bai": "DM_den-led-nha-xuong-300w",
+  "vong": 1,
+  "ten_tieu_chi": "CTA và chuyển đổi"
+ },
+ {
+  "nhan": "thuat-ngu-chua-giai-thich",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "Cụm dòng B-series ở phép so 200W xuất hiện mà trang chưa giới thiệu là dòng nào",
+  "ma": "L200",
+  "bai": "DM_den-led-nha-xuong-300w",
+  "vong": 2,
+  "ten_tieu_chi": "Thương hiệu và giọng văn"
  }
 ]
