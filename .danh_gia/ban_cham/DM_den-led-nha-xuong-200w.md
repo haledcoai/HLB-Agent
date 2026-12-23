@@ -76,7 +76,7 @@ Chọn xong dòng đèn, câu hỏi tiếp theo là giá và cách nhận báo g
 
 ## Giá đèn LED nhà xưởng 200w và cách nhận báo giá theo số lượng
 
-Thấp nhất là B5-200, khoảng 2,0 triệu đồng, cao nhất là BUFO3-200, khoảng 6,8 triệu đồng. Hai đầu khoảng giá cách nhau khoảng 3,4 lần. Ngay trong B-series cùng IP40, cùng 26.000 lm, giá đã chênh từ 2,0 đến 5,8 triệu đồng. B3-200 có giá khoảng 3,2 triệu đồng, còn BUFO4-200 (IP54) khoảng 4,6 triệu đồng.
+Giá đèn LED nhà xưởng 200w trong danh mục đi từ khoảng 2,0 triệu đồng (B5-200) đến 6,8 triệu đồng (BUFO3-200) mỗi bộ. Hai đầu khoảng giá cách nhau khoảng 3,4 lần. Ngay trong B-series cùng IP40, cùng 26.000 lm, giá đã chênh từ 2,0 đến 5,8 triệu đồng. B3-200 có giá khoảng 3,2 triệu đồng, còn BUFO4-200 (IP54) khoảng 4,6 triệu đồng.
 
 [ẢNH: Đèn LED công nghiệp B3-200 dòng B-series 200W | alt: Đèn LED công nghiệp B3-200 200W, model B-series của HLB | tên file: den-led-cong-nghiep-b3-200-gia-tham-khao.jpg]
 
@@ -159,7 +159,7 @@ Quang thông bóng cũ cũng giảm dần theo năm dùng. Gửi công suất đ
 
 ### Có đặt góc chiếu hoặc cấu hình theo dự án không
 
-Có, với dòng B-series và BUFO. Dự án được đặt theo yêu cầu về công suất, nhiệt độ màu, góc chiếu, cấp IP hoặc logo, số lượng tối thiểu 100 sản phẩm. Philips và Rạng Đông giữ cấu hình của hãng, góc chiếu và nhiệt độ màu theo từng model như phần trên.
+Có, với dòng B-series và BUFO. Dự án được đặt theo yêu cầu về công suất, nhiệt độ màu, góc chiếu, cấp IP hoặc logo. Bạn gửi cấu hình cần đặt và số lượng dự kiến để HLB xác nhận. Philips và Rạng Đông giữ cấu hình của hãng, góc chiếu và nhiệt độ màu theo từng model như phần trên.
 
 # C. Ghi chú cho người duyệt
 

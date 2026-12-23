@@ -34,7 +34,7 @@ Lowbay là đèn lắp ở trần thấp, highbay là đèn lắp cao hơn, cả
 | 5-6 m | 60 độ hoặc 90 độ | - | 60 độ chỉ có ở dòng BUFO; cần sáng sàn thì xem công suất lớn hơn |
 | Trên 6 m | - | - | 50W thường không đủ, nên chuyển sang công suất lớn hơn |
 
-Góc chiếu là độ rộng của chùm sáng: treo thấp dùng góc rộng để phủ đều, treo cao dùng góc hẹp để ánh sáng không tản trước khi tới sàn. **50W không đủ khi trần trên 6 m** hoặc khi mỗi đèn phải phủ hơn 25 m². Xưởng lắp ráp cần sáng hơn kho nên phải đặt đèn 50W dày hơn lưới 4-5 m hoặc chọn công suất lớn hơn, lúc đó bạn nên xem [đèn LED nhà xưởng 80w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/).
+Góc chiếu là độ rộng của chùm sáng: treo thấp dùng góc rộng để phủ đều, treo cao dùng góc hẹp để ánh sáng không tản trước khi tới sàn. **50W không đủ khi trần trên 6 m** hoặc khi mỗi đèn phải phủ hơn 25 m². Xưởng lắp ráp cần sáng hơn kho, nên đặt đèn 50W dày hơn lưới 4-5 m. Nếu muốn giữ lưới thưa, bạn chọn công suất lớn hơn như [đèn LED nhà xưởng 80w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/).
 
 Xưởng sản xuất và kho thường chọn ánh sáng trắng 5500-6700K để nhìn rõ chi tiết, mẫu nào trong danh mục cũng có mức này. Cần ánh sáng trung tính 4000K thì có Rạng Đông HB02L. Khu cần ánh sáng dịu như văn phòng trong xưởng chọn ánh sáng vàng 2700-3500K (dòng BUFO, B-series, B8 DX), 3200K (Philips BNX-50) hoặc 3000K (Rạng Đông HB02L).
 
@@ -44,7 +44,7 @@ Chọn xong chiều cao và góc chiếu, bạn cần so sánh các dòng đang 
 
 ## So sánh các dòng đèn nhà xưởng 50w đang bán
 
-Bảng dưới đặt cạnh nhau ba model của hãng và hai nhóm HLB theo cùng tiêu chí, giá là giá niêm yết.
+Bảng dưới so sánh giá niêm yết và cấu hình của ba model Philips, Rạng Đông, Điện Quang với hai nhóm HLB.
 
 [ẢNH: Đèn Điện Quang BĐQ LEDBU10-50 công suất 50W | alt: Đèn Điện Quang BĐQ LEDBU10-50, đèn công nghiệp 50w | tên file: den-dien-quang-bdq-ledbu10-50-so-sanh-dong-den.jpg]
 
@@ -98,7 +98,9 @@ Biết đủ giá, cấu hình và chính sách, bạn có thể chốt lựa ch
 
 ## Chọn đèn LED nhà xưởng 50w nào cho xưởng của bạn
 
-Xưởng khô, sạch, trần 3-5 m nên chọn model IP40, góc 120 độ cho xưởng trần thấp và 90 độ khi treo gần 5 m. Xưởng bụi vừa hoặc có nước bắn nên chọn BUFO IP54. Ngân sách hạn chế thì Điện Quang LEDBU10-50 là mức giá thấp nhất trong danh mục, còn muốn mua theo thương hiệu Philips hoặc Rạng Đông thì chọn BNX-50 hoặc HB02L. Trần trên 6 m thì chuyển sang công suất lớn hơn.
+Xưởng khô, sạch, trần 3-5 m nên chọn model IP40, góc 120 độ cho xưởng trần thấp và 90 độ khi treo gần 5 m. Xưởng bụi vừa hoặc có nước bắn nên chọn BUFO IP54.
+
+Ngân sách hạn chế thì chọn Điện Quang LEDBU10-50, mẫu có giá thấp nhất trong danh mục. Muốn mua theo thương hiệu Philips hoặc Rạng Đông thì chọn BNX-50 hoặc HB02L. Trần trên 6 m thì chuyển sang công suất lớn hơn.
 
 Bạn gửi cho HLB kích thước xưởng (dài x rộng), chiều cao trần, môi trường (khô, bụi, ẩm), số lượng và mức độ rọi mong muốn nếu có. HLB gửi lại đề xuất model, báo giá theo số lượng và bố trí đèn tính bằng DIALux miễn phí. Liên hệ hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc qua trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Dự án và đại lý được tư vấn chính sách chiết khấu theo số lượng.
 
@@ -106,11 +108,11 @@ Bạn gửi cho HLB kích thước xưởng (dài x rộng), chiều cao trần,
 
 ### Đèn nhà xưởng 50w tiêu thụ bao nhiêu điện mỗi tháng?
 
-Một bộ đèn 50W bật 12 giờ mỗi ngày, 30 ngày dùng khoảng 18 kWh mỗi tháng (0,05 kW x 12 giờ x 30 ngày, ước tính theo công suất ghi trên đèn). Xưởng lắp 10 bộ thì khoảng 180 kWh. Xưởng chạy 2-3 ca thì nhân theo số giờ bật thực tế. Sau đó nhân với đơn giá điện trong hợp đồng của xưởng để ra tiền điện.
+Một bộ đèn 50W bật 12 giờ mỗi ngày dùng khoảng 18 kWh mỗi tháng (0,05 kW x 12 giờ x 30 ngày). Mức này ước tính theo công suất ghi trên đèn, xưởng lắp 10 bộ thì khoảng 180 kWh. Xưởng chạy 2-3 ca thì nhân theo số giờ bật thực tế. Sau đó nhân với đơn giá điện trong hợp đồng của xưởng để ra tiền điện.
 
 ### Có đặt màu ánh sáng hoặc cấu hình theo dự án không?
 
-Có, với dòng HLB (BUFO, B-series, B8 DX). Đơn đặt theo yêu cầu cho phép chọn công suất, nhiệt độ màu, góc chiếu, cấp IP và logo, số lượng tối thiểu 100 sản phẩm. Hãng chip LED chọn trong Cree, Bridgelux, Osram, Philips, Samsung, Nichia, Epistar, hãng driver chọn trong Inventronics, Philips, Meanwell, Done. Đèn Philips, Rạng Đông, Điện Quang không áp dụng các tùy chọn chip và driver này.
+Có, với dòng HLB (BUFO, B-series, B8 DX). Đơn đặt theo yêu cầu cho phép chọn công suất, nhiệt độ màu, góc chiếu, cấp IP và logo. Bạn gửi cấu hình cần đặt và số lượng dự kiến để HLB xác nhận. Hãng chip LED chọn trong Cree, Bridgelux, Osram, Philips, Samsung, Nichia, Epistar, hãng driver chọn trong Inventronics, Philips, Meanwell, Done. Đèn Philips, Rạng Đông, Điện Quang không áp dụng các tùy chọn chip và driver này.
 
 ### Đặt nhầm công suất có đổi sang model khác được không?
 

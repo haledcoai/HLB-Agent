@@ -1,0 +1,35 @@
+{
+ "id": 643,
+ "name": "Đèn led nhà xưởng B11-50",
+ "slug": "b11-50",
+ "permalink": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/b11-50/",
+ "status": "publish",
+ "price": "1324262",
+ "regular_price": "2358750",
+ "sale_price": "1324262",
+ "categories": [
+  {
+   "id": 84,
+   "name": "Đèn LED nhà xưởng 50w",
+   "slug": "den-led-nha-xuong-50w"
+  },
+  {
+   "id": 102,
+   "name": "Đèn LED nhà xưởng cao cấp",
+   "slug": "cao-cap-100w"
+  }
+ ],
+ "date_modified": "2026-12-16T15:26:35",
+ "_links": {
+  "self": [
+   {
+    "href": "https://denlednhaxuongcaocap.com/wp-json/wc/v3/products/643"
+   }
+  ],
+  "collection": [
+   {
+    "href": "https://denlednhaxuongcaocap.com/wp-json/wc/v3/products"
+   }
+  ]
+ }
+}

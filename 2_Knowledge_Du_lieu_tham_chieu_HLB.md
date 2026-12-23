@@ -27,7 +27,7 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
   - Đội ngũ kỹ sư HLB khảo sát công trình thực tế trên toàn quốc. Khách có thể gửi file thiết kế để được tư vấn, báo giá ngay.
   - HLB có nhận lắp đặt.
   - Hàng mẫu miễn phí cho dự án: tối đa 2 sản phẩm, khách hoàn lại hàng mẫu.
-  - Đặt hàng theo yêu cầu (công suất, nhiệt độ màu, góc chiếu, IP, logo), số lượng tối thiểu 100 sản phẩm.
+  - Đặt hàng theo yêu cầu (công suất, nhiệt độ màu, góc chiếu, IP, logo): không ghi số lượng tối thiểu trong nội dung (người dùng chốt 23/12/2026, bỏ mức 100 sản phẩm), mời khách gửi cấu hình và số lượng dự kiến để HLB xác nhận.
   - Không viết "kiểm định chất lượng tại nhà máy" cho HLB: HLB chủ yếu phân phối trung gian, chất lượng được kiểm tra tại nhà máy của hãng sản xuất (HALEDCO, Rạng Đông...).
 - **Chọn hãng chip, hãng nguồn (người dùng xác nhận 22/12/2026):** mọi model mang tên dòng của HLB (BUFO, B-series, B8 DX) và mọi model thương hiệu HALEDCO đều cho khách chọn theo dự án, không cần trang sản phẩm của model đó có ghi.
   - Chip LED: Cree, Bridgelux, Osram, Philips, Samsung, Nichia, Epistar.

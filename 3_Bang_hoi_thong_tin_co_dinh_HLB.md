@@ -40,7 +40,7 @@ Các thông tin dưới đây được chọn vì ít thay đổi và lặp lạ
 | 3.3 | Có nhận lắp đặt không, hay chỉ cung cấp đèn? | Chưa thấy | 08/12/2026: có nhận lắp đặt (thay câu trả lời 11/11/2026 "không nhận lắp đặt") |
 | 3.4 | Hàng mẫu miễn phí cho dự án: điều kiện (số lượng tối thiểu, có hoàn lại không)? | Trang sản phẩm: "Cung cấp hàng mẫu miễn phí cho dự án" | 08/12/2026: gửi tối đa 2 sản phẩm mẫu miễn phí cho dự án, khách hoàn lại hàng mẫu |
 | 3.5 | "Kiểm định chất lượng tại nhà máy" nghĩa là khách đến xem nhà máy được, hay HLB kiểm tra trước khi giao? | Trang sản phẩm có ghi dòng này | 08/12/2026: bỏ câu này. HLB chủ yếu phân phối trung gian; chất lượng được kiểm tra tại nhà máy của hãng sản xuất (HALEDCO, Rạng Đông...), không viết HLB kiểm định tại nhà máy |
-| 3.6 | "Đặt hàng theo yêu cầu" gồm những gì: đổi công suất, nhiệt độ màu, góc chiếu, IP, logo? Số lượng tối thiểu? | Trang sản phẩm có ghi dòng này | 08/12/2026: đặt theo yêu cầu công suất, nhiệt độ màu, góc chiếu, IP, logo. Số lượng tối thiểu 100 sản phẩm |
+| 3.6 | "Đặt hàng theo yêu cầu" gồm những gì: đổi công suất, nhiệt độ màu, góc chiếu, IP, logo? Số lượng tối thiểu? | Trang sản phẩm có ghi dòng này | 08/12/2026: đặt theo yêu cầu công suất, nhiệt độ màu, góc chiếu, IP, logo. Số lượng tối thiểu 100 sản phẩm: bỏ từ 23/12/2026, không ghi trong bài |
 
 ## 4. Dòng BUFO, B-series, B8 DX (website ghi hãng "Đèn led nhà xưởng cao cấp")
 

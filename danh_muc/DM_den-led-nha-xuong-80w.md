@@ -13,7 +13,7 @@
 
 [KHỐI TRÊN]
 
-Đèn LED nhà xưởng 80w trong danh mục gồm 6 model B-series: B1-80, B2-80, B3-80, B4-80, B5-80 và B11-80, dùng chip COB hoặc SMD. Mỗi bộ đèn có quang thông 10.400 lm, cấp bảo vệ IP40 và bảo hành 24 tháng. Công suất này hợp xưởng khô, kho quy mô nhỏ đến vừa, trần cao khoảng 4-8 m.
+Đèn LED nhà xưởng 80w trong danh mục gồm 6 model B-series: B1-80, B2-80, B3-80, B4-80, B5-80 và B11-80, dùng chip COB hoặc SMD. Mỗi bộ đèn có quang thông 10.400 lm, cấp bảo vệ IP40 (dùng cho nơi khô, sạch) và bảo hành 24 tháng. Công suất này hợp xưởng khô, kho quy mô nhỏ đến vừa, trần cao khoảng 4-8 m.
 
 Bạn xem bảng chọn nhanh theo chiều cao lắp và so sánh 6 model ở phần dưới. Gọi hotline 0967569588 để nhận báo giá theo số lượng cho dự án hoặc đại lý.
 
@@ -34,9 +34,11 @@ Mỗi bộ 80W có quang thông 10.400 lm, tức hiệu suất phát quang 130 l
 | 6-8 m | 90 độ | Ánh sáng tập trung xuống sàn |
 | Trên 8 m | 90 độ | 80W thường không đủ, nên xét [đèn LED nhà xưởng 100w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/) trở lên |
 
-Các mốc trên là kinh nghiệm phổ biến, không phải tiêu chuẩn. Về diện tích, trang B2-80 và B4-80 ghi công suất này hợp xưởng khoảng 200-500 m². Ước tính với độ rọi 200 lux, hệ số sử dụng 0,8 và hệ số duy trì 0,7 (xưởng bụi trung bình), mỗi bộ phụ trách khoảng 29 m² sàn. Như vậy xưởng 200-500 m² cần khoảng 7-18 bộ. Ở 300 lux, mỗi bộ còn khoảng 19 m², tức khoảng 11-26 bộ.
+Các mốc trên là kinh nghiệm phổ biến, không phải tiêu chuẩn.
 
-80W không đủ khi trần cao trên 8 m hoặc công việc cần độ rọi cao như lắp ráp chi tiết nhỏ. Xưởng nhiều bụi cũng làm đèn suy giảm nhanh, nên cần dòng có cấp IP cao hơn. Số bộ đèn chính xác cần tính bằng DIALux (phần mềm mô phỏng chiếu sáng) theo mặt bằng thực tế. Chọn được góc chiếu rồi, bước tiếp theo là chọn kiểu chip.
+Về diện tích, B2-80 và B4-80 hợp xưởng khoảng 200-500 m². Ước tính với độ rọi 200 lux, hệ số sử dụng 0,8 và hệ số duy trì 0,7, mỗi bộ phụ trách khoảng 29 m² sàn. Hệ số 0,7 là mức của xưởng lắp ráp, kho hàng thông thường. Như vậy xưởng 200-500 m² cần khoảng 7-18 bộ. Ở 300 lux, mỗi bộ còn khoảng 19 m², tức khoảng 11-26 bộ.
+
+**80W không đủ khi trần cao trên 8 m** hoặc công việc cần độ rọi cao như lắp ráp chi tiết nhỏ. Xưởng nhiều bụi cũng làm đèn suy giảm nhanh, nên cần dòng có cấp IP cao hơn. Số bộ đèn chính xác cần tính bằng DIALux (phần mềm mô phỏng chiếu sáng) theo mặt bằng thực tế. Chọn được góc chiếu rồi, bước tiếp theo là chọn kiểu chip.
 
 ## So sánh 6 model đèn highbay 80w đang bán: COB hay SMD
 
@@ -61,7 +63,7 @@ Chọn COB (B1-80, B11-80) khi cần chùm sáng tập trung, ví dụ lối đi
 
 [ẢNH: Đèn led nhà xưởng B1-80 chip COB | alt: Đèn LED nhà xưởng 80w B1-80 một chip COB | tên file: den-led-nha-xuong-80w-b1-80.jpg]
 
-Giá đèn LED nhà xưởng 80w trong danh mục từ 1.068.121 đồng (B5-80) đến 1.665.000 đồng (B2-80). Với nhu cầu đèn LED nhà xưởng 80w giá rẻ, B5-80 là model có giá thấp nhất. Giá thay đổi theo số lượng, thời điểm đặt hàng và cấu hình khách chọn, trong đó hãng chip và hãng nguồn ảnh hưởng đến giá.
+Giá đèn LED nhà xưởng 80w trong danh mục **khoảng 1,1-1,7 triệu đồng mỗi bộ**, thấp nhất là B5-80, cao nhất là B2-80. Với nhu cầu đèn LED nhà xưởng 80w giá rẻ, bạn có thể bắt đầu từ B5-80. Giá thay đổi theo số lượng, thời điểm đặt hàng và cấu hình khách chọn, trong đó hãng chip và hãng nguồn ảnh hưởng đến giá.
 
 Bạn muốn tra giá của nhiều hãng cùng công suất thì xem [bảng giá đèn LED nhà xưởng 80W](https://denlednhaxuongcaocap.com/tu-van/bang-gia-den-led-nha-xuong-80w/). Với dự án, đại lý và đơn số lượng lớn, HLB có chính sách chiết khấu, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu.
 
@@ -81,7 +83,7 @@ Chỉ số hoàn màu (Ra, khả năng hiển thị đúng màu vật thể) c�
 
 Dự án và đại lý có thể chọn hãng linh kiện khi đặt. Chip LED có Cree, Bridgelux, Osram, Philips, Samsung, Nichia, Epistar.
 
-Nguồn (driver, bộ nguồn) có Inventronics, Philips, Meanwell, Done. Các hãng này là tùy chọn khi đặt, không mặc định trên mọi bộ đèn. Bảng thông số của cả 6 model ghi hệ số công suất trên 0,95. Sau màu sắc và linh kiện, còn một điều kiện lắp đặt quyết định xưởng có hợp đèn 80w hay không là cấp bảo vệ IP.
+Nguồn (driver, bộ nguồn) có Inventronics, Philips, Meanwell, Done. Các hãng này là tùy chọn khi đặt, không mặc định trên mọi bộ đèn. Cả 6 model có hệ số công suất trên 0,95 (càng gần 1 càng ít tổn hao điện). Sau màu sắc và linh kiện, còn một điều kiện lắp đặt quyết định xưởng có hợp đèn 80w hay không là cấp bảo vệ IP.
 
 ## Đèn 80w IP40 cho xưởng khô: khi nào chọn dòng khác
 
@@ -89,11 +91,13 @@ Nguồn (driver, bộ nguồn) có Inventronics, Philips, Meanwell, Done. Các h
 
 Cả 6 model đạt IP40. IP là cấp bảo vệ chống bụi và nước: số 4 là chặn vật rắn từ 1 mm trở lên, chưa chặn được bụi mịn; số 0 là không chống nước. Mức này đủ cho đèn công nghiệp 80w lắp trong xưởng khô, sạch, mái kín, như kho thành phẩm hoặc xưởng lắp ráp.
 
-IP40 không hợp với chỗ có nước bắn khi vệ sinh, hơi nước, độ ẩm cao, hoặc bụi nhiều và bụi mịn như xưởng gỗ, dệt, xi măng. Bụi bám thêm cũng làm đèn nóng hơn và suy giảm nhanh hơn. Môi trường bụi vừa, nước bắn cần tối thiểu IP54; bụi nhiều cần IP65. Gửi điều kiện xưởng cho HLB để được tư vấn dòng có cấp IP cao hơn.
+**IP40 không hợp với chỗ có nước bắn** khi vệ sinh, hơi nước, độ ẩm cao, hoặc bụi nhiều và bụi mịn như xưởng gỗ, dệt, xi măng. Bụi bám thêm cũng làm đèn nóng hơn và suy giảm nhanh hơn. Môi trường bụi vừa, nước bắn cần tối thiểu IP54; bụi nhiều cần IP65. Gửi điều kiện xưởng cho HLB để được tư vấn dòng có cấp IP cao hơn.
 
 ## Bảo hành, đổi trả và giao hàng đèn nhà xưởng 80w
 
-Cả 6 model được bảo hành 24 tháng cho driver và chip LED, cần giấy tờ bảo hành. Sản phẩm lỗi trong 15 ngày đầu, còn nguyên tem nhãn, được đổi mới, kể cả đã lắp. Sau 15 ngày, trong thời hạn bảo hành, HLB sửa chữa hoặc thay linh kiện lỗi. HLB chịu chi phí tháo lắp và vận chuyển khi bảo hành, thời gian xử lý khoảng 10-15 ngày. Hotline kỹ thuật và bảo hành: 02437 918 122.
+Cả 6 model được bảo hành 24 tháng cho driver và chip LED, cần giấy tờ bảo hành. Sản phẩm lỗi trong 15 ngày đầu, còn nguyên tem nhãn, được đổi mới, kể cả đã lắp. Sau 15 ngày, trong thời hạn bảo hành, HLB sửa chữa hoặc thay linh kiện lỗi.
+
+HLB chịu chi phí tháo lắp và vận chuyển khi bảo hành, thời gian xử lý khoảng 10-15 ngày. Hotline kỹ thuật và bảo hành: 02437 918 122.
 
 Nếu sản phẩm không lỗi mà bạn muốn đổi công suất, model hay linh kiện trong 15 ngày, hàng phải còn mới nguyên, chưa qua sử dụng. Trường hợp này khách hàng chịu phí 10% giá trị hàng hóa. Hàng lỗi do nhà sản xuất đổi trả miễn phí.
 
@@ -113,9 +117,9 @@ Gửi kích thước xưởng, chiều cao trần, độ rọi mong muốn, môi
 
 Khoảng 25 kWh nếu bật 12 giờ mỗi ngày, 26 ngày mỗi tháng (80W x 12 giờ x 26 ngày = 24,96 kWh). Với đơn giá giả định 2.500 đồng/kWh, tiền điện hơn 60 nghìn đồng cho mỗi bộ. Đơn giá thực tế tùy hợp đồng mua điện của xưởng.
 
-### Đặt đèn 80w theo yêu cầu cần số lượng tối thiểu bao nhiêu?
+### Có đặt đèn 80w theo yêu cầu riêng được không?
 
-Đơn đặt theo yêu cầu về công suất, nhiệt độ màu, góc chiếu, cấp IP hoặc logo có số lượng tối thiểu 100 sản phẩm. Dưới mức này, bạn chọn trong các model có sẵn của danh mục.
+Có. HLB nhận đặt theo công suất, nhiệt độ màu, góc chiếu, cấp IP hoặc logo. Bạn gửi cấu hình cần đặt và số lượng dự kiến để HLB xác nhận.
 
 ### Dự án có nhận hàng mẫu không?
 
@@ -135,4 +139,5 @@ Có. HLB cho dự án nhận tối đa 2 sản phẩm mẫu miễn phí, khách 
   - den-led-nha-xuong-80w-b1-80.jpg = ảnh sản phẩm website B1-80
   - den-led-nha-xuong-80w-b4-80.jpg = ảnh sản phẩm website B4-80
   - den-cong-nghiep-80w-b2-80.jpg = ảnh sản phẩm website B2-80
+- Câu FAQ về đặt theo yêu cầu đổi tiêu đề và bỏ mức tối thiểu theo ý người dùng 23/12/2026.
 - Điểm cần người dùng quyết: không có.

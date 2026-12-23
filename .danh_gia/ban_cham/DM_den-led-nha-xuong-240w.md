@@ -94,7 +94,7 @@ Xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ, loại
 
 ## Bảo hành, đổi trả và giao hàng đèn nhà xưởng 240w
 
-Lắp đúng môi trường khô, mái kín, BUFO1-240 được bảo hành 24 tháng cho driver và chip LED theo các điều kiện dưới đây.
+BUFO1-240 bảo hành 24 tháng, chính sách đổi mới, bảo hành và đổi trả tại HLB như sau.
 
 - **15 ngày đầu:** đèn lỗi còn nguyên tem nhãn thì được đổi mới, kể cả đã lắp và đã dùng.
 - **Sau 15 ngày, trong thời hạn bảo hành:** sửa chữa hoặc thay linh kiện lỗi. Bảo hành áp dụng cho driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành. HLB chịu chi phí tháo lắp và vận chuyển, thời gian xử lý khoảng 10-15 ngày.
@@ -123,7 +123,7 @@ Gửi cho HLB kích thước xưởng (dài, rộng), chiều cao trần, độ 
 
 ### Có đặt góc chiếu hoặc cấu hình theo dự án không
 
-Có, với đơn dự án từ 100 sản phẩm. Ngoài góc chiếu, hãng chip, hãng nguồn và nhiệt độ màu, đơn dự án còn đặt được công suất, cấp IP hoặc in logo theo yêu cầu. Xưởng bụi hoặc ẩm có thể đặt cấp IP cao hơn mức tiêu chuẩn, bạn gửi môi trường lắp để HLB xác nhận.
+Có. Ngoài góc chiếu, hãng chip, hãng nguồn và nhiệt độ màu, bạn còn đặt được công suất, cấp IP hoặc in logo theo yêu cầu. Xưởng bụi hoặc ẩm có thể đặt cấp IP cao hơn mức tiêu chuẩn. Bạn gửi cấu hình cần đặt, môi trường lắp và số lượng dự kiến để HLB xác nhận.
 
 ### Một đèn 240w chiếu được bao nhiêu mét vuông
 

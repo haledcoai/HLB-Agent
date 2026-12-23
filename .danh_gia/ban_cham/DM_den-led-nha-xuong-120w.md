@@ -125,7 +125,7 @@ Không có mức quy đổi cố định theo W. Đèn cao áp mất dần quang
 
 ### Có đặt góc chiếu hoặc cấu hình theo dự án không
 
-Có. HLB nhận đặt theo công suất, nhiệt độ màu, góc chiếu, IP và logo với số lượng tối thiểu 100 sản phẩm. B-series còn cho chọn chip LED (Cree, Bridgelux, Osram, Philips, Samsung, Nichia, Epistar) và driver (Inventronics, Philips, Meanwell, Done) theo dự án; điều này không áp cho đèn Philips và Rạng Đông.
+Có. HLB nhận đặt theo công suất, nhiệt độ màu, góc chiếu, IP và logo. Bạn gửi cấu hình cần đặt và số lượng dự kiến để HLB xác nhận. B-series còn cho chọn chip LED (Cree, Bridgelux, Osram, Philips, Samsung, Nichia, Epistar) và driver (Inventronics, Philips, Meanwell, Done) theo dự án; điều này không áp cho đèn Philips và Rạng Đông.
 
 # C. Ghi chú cho người duyệt
 

@@ -7568,5 +7568,295 @@
   "bai": "DM_den-led-nha-xuong-80w",
   "vong": 3,
   "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "bao-hanh-bo-dieu-kien",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D6 FAQ bao hanh bo ve can giay to bao hanh cua Knowledge 1.1 (chua sua tu vong 2)",
+  "ma": "L150",
+  "bai": "chip-led-nichia",
+  "vong": 3,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "link-nguon-phan-c-hong",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D3 link datasheet LM281B+ o phan C chuyen ve trang chu Samsung (chua sua)",
+  "ma": "L150",
+  "bai": "chip-led-nichia",
+  "vong": 3,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "faq-lap-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S8 FAQ bao hanh lap y ma chip tren phieu da co o muc kiem chip (chua sua)",
+  "ma": "L150",
+  "bai": "chip-led-nichia",
+  "vong": 3,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S12 S3 H2 Chip LED Nichia la gi ket bang danh sach thieu cau ket (chua sua)",
+  "ma": "L150",
+  "bai": "chip-led-nichia",
+  "vong": 3,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "thieu-y-outline",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S5 bo link ngoai trang dong 757 Nichia ma outline da chot (chua sua)",
+  "ma": "L150",
+  "bai": "chip-led-nichia",
+  "vong": 3,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "cau-mo-thieu-chu-ngu",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "Cau dau H2 Gia van mo bang 'Thap nhat la', chua sua tu vong 3",
+  "ma": "L151",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 4,
+  "ten_tieu_chi": "Thương hiệu và giọng văn"
+ },
+ {
+  "nhan": "cta-thieu-thong-tin-can-gui",
+  "muc": "nen_sua",
+  "tieu_chi": "cta",
+  "mo_ta": "FAQ dat theo yeu cau chua moi gui cau hinh, so luong du kien de HLB xac nhan",
+  "ma": "L151",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 4,
+  "ten_tieu_chi": "CTA và chuyển đổi"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Khoi tren: chu giai chong bui, chong nuoc dat ngay sau IP40, de hieu IP40 chong nuoc",
+  "ma": "L152",
+  "bai": "DM_den-led-nha-xuong-150w",
+  "vong": 4,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "dan-sai-vi-tri-bang",
+  "muc": "nen_sua",
+  "tieu_chi": "chon_mua",
+  "mo_ta": "FAQ 3 dan 'nhu bang o tren' nhung khong bang nao co goc chieu, nhiet do mau theo model",
+  "ma": "L152",
+  "bai": "DM_den-led-nha-xuong-150w",
+  "vong": 4,
+  "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "cta-thieu-dau-vao-dich-vu",
+  "muc": "nen_sua",
+  "tieu_chi": "cta",
+  "mo_ta": "FAQ 3 dat theo yeu cau thieu loi moi gui cau hinh, so luong du kien (Knowledge muc 1)",
+  "ma": "L152",
+  "bai": "DM_den-led-nha-xuong-150w",
+  "vong": 4,
+  "ten_tieu_chi": "CTA và chuyển đổi"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "H2 ket doan 1 co 5 cau sau khi tach cau dai, chuan 2-4 cau",
+  "ma": "L153",
+  "bai": "DM_den-led-nha-xuong-50w",
+  "vong": 4,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "cta-thieu-dau-vao-dich-vu",
+  "muc": "nen_sua",
+  "tieu_chi": "cta",
+  "mo_ta": "FAQ dat theo yeu cau thieu loi moi gui cau hinh va so luong du kien",
+  "ma": "L153",
+  "bai": "DM_den-led-nha-xuong-50w",
+  "vong": 4,
+  "ten_tieu_chi": "CTA và chuyển đổi"
+ },
+ {
+  "nhan": "phan-c-sai-so-lieu",
+  "muc": "nen_sua",
+  "tieu_chi": "seo",
+  "mo_ta": "Phan C con ghi B11-50 la diem cho nguoi dung quyet, trong khi da chot giu cach ghi 19 model 100W",
+  "ma": "L154",
+  "bai": "DM_den-led-nha-xuong-100w",
+  "vong": 4,
+  "ten_tieu_chi": "SEO và technical"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "Doan 1 H2 ket co 5 cau, 4 truong hop don mot doan, nen tach gach dau dong",
+  "ma": "L154",
+  "bai": "DM_den-led-nha-xuong-100w",
+  "vong": 4,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "he-so-tinh-chua-hop-ly",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "MF 0,7 ghi la xuong bui trung binh, trai voi cau bui vua can toi thieu IP54",
+  "ma": "L156",
+  "bai": "DM_den-led-nha-xuong-80w",
+  "vong": 4,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "gia-trong-cau-chua-viet-trieu-dong",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "Cau khoang gia viet du den dong, phai viet 1,1-1,7 trieu dong",
+  "ma": "L156",
+  "bai": "DM_den-led-nha-xuong-80w",
+  "vong": 4,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "y-chinh-chua-in-dam",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "Doan van khoi duoi khong in dam ket luan, luu y chinh nao",
+  "ma": "L156",
+  "bai": "DM_den-led-nha-xuong-80w",
+  "vong": 4,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "dong-tu-bao-nguon-lap",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "Trang B2-80 va B4-80 ghi..., Bang thong so... ghi: viet thang thong so",
+  "ma": "L156",
+  "bai": "DM_den-led-nha-xuong-80w",
+  "vong": 4,
+  "ten_tieu_chi": "Thương hiệu và giọng văn"
+ },
+ {
+  "nhan": "thuat-ngu-chua-giai-thich",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "IP40 o khoi tren va he so cong suat chua giai thich o lan dau",
+  "ma": "L156",
+  "bai": "DM_den-led-nha-xuong-80w",
+  "vong": 4,
+  "ten_tieu_chi": "Thương hiệu và giọng văn"
+ },
+ {
+  "nhan": "cta-thieu-thong-tin-can-gui",
+  "muc": "nen_sua",
+  "tieu_chi": "cta",
+  "mo_ta": "FAQ đặt cấu hình (dòng 126) chưa mời gửi cấu hình, số lượng dự kiến",
+  "ma": "L158",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 4,
+  "ten_tieu_chi": "CTA và chuyển đổi"
+ },
+ {
+  "nhan": "bao-hanh-them-dieu-kien",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "Câu dẫn H2 bảo hành (dòng 97) gắn bảo hành với môi trường khô, file 2 không có",
+  "ma": "L158",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 4,
+  "ten_tieu_chi": "Thương hiệu và giọng văn"
+ },
+ {
+  "nhan": "thong-so-trang-hang-mau-thuan",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Trang BUFO1-240 ghi IP54 ở bảng thông số, IP40 ở mô tả và CSV",
+  "ma": "L158",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 4,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "danh-muc-mot-model",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "chon_mua",
+  "mo_ta": "Câu hỏi outline mục 6 về trang một model chưa có trả lời",
+  "ma": "L158",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 4,
+  "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "FAQ dat cau hinh theo du an co 5 cau mot doan, loi moi gui cau hinh chen giua, nen tach 2 doan",
+  "ma": "L160",
+  "bai": "DM_den-led-nha-xuong-100w",
+  "vong": 5,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "FAQ dat theo yeu cau co 5 cau sau khi them cau moi gui cau hinh, chuan 2-4 cau",
+  "ma": "L161",
+  "bai": "DM_den-led-nha-xuong-50w",
+  "vong": 5,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "thong-so-trang-hang-mau-thuan",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Trang BUFO1-240 ghi IP54 ở bảng thông số, IP40 ở mô tả và CSV",
+  "ma": "L162",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 5,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "danh-muc-mot-model",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "chon_mua",
+  "mo_ta": "Câu hỏi outline mục 6 về trang một model chưa có trả lời",
+  "ma": "L162",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 5,
+  "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "Doan tinh dien tich 200-500 m2 co 5 cau sau khi sua, quy tac 2-4 cau",
+  "ma": "L163",
+  "bai": "DM_den-led-nha-xuong-80w",
+  "vong": 5,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "thuat-ngu-chua-giai-thich",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "He so su dung, he so duy tri o doan dien tich chua giai thich o lan dau",
+  "ma": "L163",
+  "bai": "DM_den-led-nha-xuong-80w",
+  "vong": 5,
+  "ten_tieu_chi": "Thương hiệu và giọng văn"
  }
 ]

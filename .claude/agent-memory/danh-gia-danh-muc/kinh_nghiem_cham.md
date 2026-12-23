@@ -40,6 +40,9 @@ metadata:
 - Hay sót: "COB tập trung, SMD rộng" rồi khuyên COB cho khu thao tác; góc chiếu do chóa, ghi K2 NS.
 - Quy tắc D4 (23/12/2026): ngày gắn với giá/thông số trong phần B là BB; ngày ở phần C (nguồn) không tính. Grep "/20" trong phần B. Bỏ cụm "Giá tham khảo tại thời điểm X:" hay để lại câu đầu H2 thiếu chủ ngữ ("Thấp nhất là...").
 - "Giá niêm yết" gắn với giá sau khuyến mãi (website còn giá gốc gạch ngang) là đúng Knowledge 3.2, không bắt lỗi; lấy giá cả danh mục nhanh: API wc/store/v1/products?category=<term id>&per_page=50.
+- Chú giải "(cấp bảo vệ chống bụi, chống nước)" không đặt ngay sau IP40 (số 0 là không chống nước); FAQ ghi "như bảng ở trên" thì kiểm bảng có đúng cột đó không (DM 150w vòng 4).
+- Gợi ý tách câu dài: đếm luôn số câu của cả đoạn sau khi tách (quá 4 thì gợi ý tách đoạn); DM 50w vòng 4 tự bắt lỗi câu mình gợi ý.
+- Bỏ mức tối thiểu 100 sản phẩm (23/12/2026): kiểm thêm FAQ có lời mời gửi cấu hình, số lượng dự kiến (Knowledge mục 1).
 
 **Why:** rút từ lần chấm DM_den-chong-chay-no-0-6m vòng 1 (25/11/2026).
 **How to apply:** dùng ở bước kiểm tra cơ học và đối chiếu dữ liệu của mỗi lần chấm danh mục.
