@@ -54,3 +54,4 @@ metadata:
 
 **Why:** rút từ lần chấm DM_den-chong-chay-no-0-6m vòng 1 (25/11/2026).
 **How to apply:** dùng ở bước kiểm tra cơ học và đối chiếu dữ liệu của mỗi lần chấm danh mục.
+- Danh mục một model (300w, 23/12/2026): kiểm chú giải linh kiện ở FAQ (chấn lưu khác bộ kích), MF có khớp môi trường IP của đèn không, phép so hai công suất có chung tầm treo không (đối chiếu bảng trần DM 200w, 240w).
