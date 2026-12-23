@@ -4,7 +4,7 @@
 
 Người dùng chỉ bấm được "Xóa hẳn" khi từ khóa đã `tam_dung`. Bảng tự xóa `tu_khoa/<id>`, `bai_viet/<id>`, các dòng `anh` và `yeu_cau` của bài, và ghi `da_xoa/<id>`.
 
-Collection `da_xoa`, tài liệu cùng id với từ khóa đã xóa: `tu_khoa`, `file_bai`, `draft_id`, `thu_nghiem`, `xoa_nhap` (người dùng tick chuyển nháp vào Thùng rác), `anh` (mảng `{id, ten, asset_id}` các ảnh đã xóa khỏi bảng), `trang_thai` (`cho_xu_ly` | `da_xu_ly`), `luc`, `ket_qua` (Agent ghi).
+Collection `da_xoa`, tài liệu cùng id với từ khóa đã xóa: `tu_khoa`, `file_bai`, `draft_id`, `thu_nghiem`, `xoa_nhap` (người dùng tick chuyển nháp vào Thùng rác), `anh` (mảng `{id, ten, asset_id}` các ảnh đã xóa khỏi bảng, gồm cả ảnh người dùng gửi từ máy, `id` dạng `gui:<asset_id>`), `trang_thai` (`cho_xu_ly` | `da_xu_ly`), `luc`, `ket_qua` (Agent ghi).
 
 Agent xử lý ở lượt kế tiếp (việc ngắn, không tính suất):
 1. Xóa từng tài sản ảnh trên bảng: Artifact `action: "delete"`, `url` bảng, `path` là `asset_id`.

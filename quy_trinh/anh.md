@@ -20,6 +20,13 @@ Việc của trưởng phòng. Agent viết đặt `[ẢNH]` theo Knowledge 9.5,
 - Ảnh nằm ở `anh/<tên bài>/` và `anh.json`. Không chèn ảnh vào file bài `.md`. `wp_draft.py` tự chèn khi đăng bản nháp, nên phiếu duyệt không mất hiệu lực.
 - Ảnh tải lên thư viện Media của WordPress là công khai ngay, dù bài còn ở trạng thái nháp. `wp_draft.py` chỉ chèn ảnh có `trang_thai: "duyet"` trong `anh.json`; ảnh chưa duyệt được xử lý như ảnh thiếu.
 
+## Ảnh người dùng gửi từ máy (người dùng chốt 23/12/2026)
+
+Trên bảng, người dùng bấm "Chọn ảnh từ máy" (hoặc dán Ctrl+V) ở khung "Agent dừng lại, cần bạn xử lý" và ở chỗ báo thiếu ảnh trong tab Kiểm duyệt hình ảnh. Ảnh nằm ở trường `anh_gui` của từ khóa, lời nhắn ở `tra_loi`, từ khóa về `cho_tao_anh`. Câu hỏi thiếu ảnh ghi trong `ly_do` thì nói rõ cần ảnh gì, cho chỗ nào, và mời người dùng bấm "Chọn ảnh từ máy".
+1. Lấy ảnh về: `python tools/bang.py lay-anh tu_khoa/<id>`, lưu thành `anh/<tên bài>/_goc/nguoi-dung-<số>.jpg`, in kèm tên gốc và lời nhắn. Phiên không có ứng dụng bảng: đọc từng `asset_id` bằng công cụ `read_asset` của artifact, lưu cùng chỗ.
+2. Gọi `tao-anh`, truyền các đường dẫn, tên gốc và lời nhắn. Ảnh người dùng gửi dùng trước mọi nguồn khác, ghi `--nguon nguoi-dung`, vẫn chuẩn hóa kích thước, viết alt, chú thích theo cái thấy trong ảnh và chờ người dùng duyệt như ảnh khác.
+3. Ảnh gốc chỉ để ở `_goc/` (không lên GitHub, repo đang công khai). Ảnh thấy mặt người rõ, tên khách hàng, biển số thì cắt bỏ phần đó, không cắt được thì báo người dùng trước khi dùng.
+
 ## Trang duyệt ảnh
 
 Người dùng duyệt ảnh ở tab **Kiểm duyệt hình ảnh** của **Bảng điều phối HLB**: https://claude.ai/artifact/57apPM1U3HKFqe2PVvFsXM. Dữ liệu đọc ghi bằng công cụ `ArtifactData` với URL trên (lượt chạy ngầm trên máy dùng `python tools/bang.py`, kể cả tải ảnh bằng `tai-anh`, xem `DIEU_PHOI.md` mục 2):

@@ -263,6 +263,13 @@ a.btn.main:hover { color: var(--color_body); }
 .bai-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; border-bottom: 2px solid var(--color_main); padding-bottom: 8px; }
 .bai-head h3 { font-size: 17px; color: var(--color_body); min-width: 0; }
 .bai-head .mono { color: var(--muted); }
+.guianh { display: grid; gap: 8px; margin: 10px 0; }
+.guianh .ds { display: flex; flex-wrap: wrap; gap: 10px; }
+.guianh figure { margin: 0; width: 132px; display: grid; gap: 4px; font-size: 12px; color: var(--muted); }
+.guianh img { width: 132px; height: 88px; object-fit: cover; border: 1px solid var(--gray_300); border-radius: var(--radius-sm); }
+.guianh figcaption { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.guianh .btn { min-width: 0; padding: 6px 12px; justify-self: start; }
+.guianh figure .btn { padding: 2px 8px; font-size: 12px; }
 .req { background: var(--surface); border: 1px dashed var(--line_strong); border-radius: var(--radius-lg); padding: 10px 16px; }
 .req > summary { cursor: pointer; font-weight: 700; font-size: 14px; color: var(--color_main); }
 .req[open] > summary { margin-bottom: 10px; }
@@ -555,6 +562,55 @@ function anhTienDo(r) {
     ${rs.length && r.trang_thai !== "cho_duyet_anh" ? ` <button class="btn ghost" type="button" data-go="anh" data-bai="${esc(key)}">Mở tab Kiểm duyệt hình ảnh</button>` : ""}</p>`;
 }
 
+// Gửi ảnh từ máy (người dùng chốt 23/12/2026): ảnh chọn hoặc dán nằm ở anhCho tới khi bấm gửi, rồi tải lên bảng và ghi vào
+// tu_khoa.anh_gui. Agent lấy về bằng `python tools/bang.py lay-anh tu_khoa/<id>`.
+const anhCho = {}, GA_CANH = 2400, GA_TOI_DA = 12;
+function guiAnhHtml(r) {
+  if (readOnly) return "";
+  const ds = anhCho[r.id] || [];
+  return `<div class="guianh" data-ga="${esc(r.id)}">
+    <button class="btn redo" type="button" data-gachon="${esc(r.id)}">Chọn ảnh từ máy</button>
+    <p class="hint">Chọn được nhiều ảnh, hoặc bấm vào ô chữ rồi Ctrl+V để dán ảnh. Ảnh chỉ gửi khi bạn bấm nút gửi bên dưới.</p>
+    ${ds.length ? `<div class="ds">${ds.map((x, i) => `<figure><img src="${esc(x.nho)}" alt="${esc(x.ten)}"><figcaption title="${esc(x.ten)}">${esc(x.ten)}</figcaption><button class="btn ghost" type="button" data-gabo="${esc(r.id)}" data-i="${i}" aria-label="Bỏ ảnh ${esc(x.ten)}">Bỏ</button></figure>`).join("")}</div>` : ""}
+    <div class="msg err" data-gaerr role="status" hidden></div></div>`;
+}
+function veGuiAnh(id, loi) {
+  const r = rows.find(x => x.id === id); if (!r) return;
+  document.querySelectorAll(`[data-ga="${CSS.escape(id)}"]`).forEach(el => {
+    el.outerHTML = guiAnhHtml(r);
+  });
+  if (loi) document.querySelectorAll(`[data-ga="${CSS.escape(id)}"] [data-gaerr]`).forEach(el => { el.textContent = loi; el.hidden = false; });
+}
+// Vẽ lại thành JPG cạnh dài tối đa 2400 px: nhẹ, đúng chiều xoay, bỏ dữ liệu vị trí chụp trong ảnh điện thoại
+async function docAnhMay(f) {
+  const bm = await createImageBitmap(f);
+  const ve = canh => {
+    const k = Math.min(1, canh / Math.max(bm.width, bm.height)), c = document.createElement("canvas");
+    c.width = Math.max(1, Math.round(bm.width * k)); c.height = Math.max(1, Math.round(bm.height * k));
+    const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.imageSmoothingQuality = "high"; g.drawImage(bm, 0, 0, c.width, c.height);
+    return c;
+  };
+  const c = ve(GA_CANH), blob = await new Promise(ok => c.toBlob(ok, "image/jpeg", 0.92));
+  if (!blob) throw new Error("toBlob");
+  return { ten: f.name || "anh-dan.png", blob, nho: ve(300).toDataURL("image/jpeg", 0.8), rong: c.width, cao: c.height };
+}
+async function themAnhMay(id, files) {
+  const hong = []; let thua = 0;
+  for (const f of files) {
+    if ((anhCho[id] || []).length >= GA_TOI_DA) { thua++; continue; }
+    try { const x = await docAnhMay(f); (anhCho[id] = anhCho[id] || []).push(x); } catch (e) { hong.push(f.name || "ảnh dán"); }
+  }
+  veGuiAnh(id, [hong.length ? `Không đọc được: ${hong.join(", ")}. Dùng ảnh JPG, PNG hoặc WebP (ảnh HEIC của iPhone cần đổi sang JPG trước).` : "", thua ? `Mỗi lần gửi tối đa ${GA_TOI_DA} ảnh, bỏ lại ${thua} ảnh.` : ""].filter(Boolean).join(" "));
+}
+// Tải ảnh lên bảng; ảnh đã tải xong giữ lại kết quả để bấm gửi lại không tải trùng
+async function taiAnhCho(id) {
+  const ds = [...(anhCho[id] || [])]; if (!ds.length) return [];
+  const as = await claude.use("assets");
+  if (!as) throw new Error("Tài khoản này không có quyền tải ảnh lên bảng.");
+  for (const x of ds) if (!x.tai) x.tai = await as.upload(x.blob);
+  return ds.map(x => ({ ten: x.ten, asset_id: x.tai.id, url: x.tai.url, rong: x.rong, cao: x.cao, luc: now() }));
+}
+
 const DUNG_BTN = dis => `<button class="btn stop" type="button" data-act="dung" ${dis}>Tạm dừng</button>`;
 // Nhận việc: bảng ghi goi_agent_luc (và goi_agent_kq) mỗi lần giao việc cho Agent; Agent ghi agent_nhan_luc khi đọc thấy việc
 // Gọi chạy ngay thì Agent phải xác nhận trong 10 phút; gọi không được thì nút Gọi lại sáng ngay
@@ -713,7 +769,7 @@ function actionHtml(r) {
       <h3>Agent dừng lại, cần bạn xử lý</h3>
       <div class="md">${md(r.ly_do) || "Agent chưa ghi lý do."}</div>
       <label for="note-${esc(r.id)}">Trả lời của bạn</label>
-      <textarea id="note-${esc(r.id)}" data-note="${esc(r.id)}" placeholder="Trả lời từng câu hỏi theo số thứ tự" ${dis}>${esc(note)}</textarea>
+      <textarea id="note-${esc(r.id)}" data-note="${esc(r.id)}" placeholder="Trả lời từng câu hỏi theo số thứ tự" ${dis}>${esc(note)}</textarea>${guiAnhHtml(r)}
       <div class="actions">
         <button class="btn ok" type="button" data-act="tra_loi" ${dis}>Gửi trả lời, cho Agent làm tiếp</button>
         <button class="btn stop" type="button" data-act="dung" ${dis}>Tạm dừng</button>
@@ -899,7 +955,10 @@ function renderAnh() {
       // Đang lọc theo trạng thái thì ẩn bài không có ảnh khớp, trừ bài kẹt vì thiếu ảnh (22/12/2026)
       if (!sh.length && locAnh !== "tat_ca" && !locBai && !(locAnh === "cho_duyet" && thieu.length)) return "";
       return `<section class="pane"><div class="bai-head"><h3>${esc((rs[0] && rs[0].tieu_de_bai) || b)}</h3><span class="mono">${esc(b)}.md, đã duyệt ${rs.filter(a => a.trang_thai === "duyet").length}/${rs.filter(a => a.trang_thai !== "loai_bo").length}${rs.some(a => a.trang_thai === "loai_bo") ? `, loại bỏ ${rs.filter(a => a.trang_thai === "loai_bo").length}` : ""}</span></div>
-        ${thieu.length ? `<div class="anote">Agent chưa nhận việc tiếp vì bài còn thiếu ${thieu.length} ảnh: ${thieu.map(esc).join(", ")}. Gửi ảnh cho Agent, hoặc báo Agent bỏ chỗ ảnh này.</div>` : ""}
+        ${thieu.length ? `<div class="anote">Agent chưa nhận việc tiếp vì bài còn thiếu ${thieu.length} ảnh: ${thieu.map(esc).join(", ")}. Gửi ảnh cho Agent, hoặc báo Agent bỏ chỗ ảnh này.</div>
+        ${readOnly ? "" : `<div class="panel box"><label for="ganote-${esc(tk.id)}">Gửi ảnh còn thiếu</label>
+          <textarea id="ganote-${esc(tk.id)}" data-note="${esc(tk.id)}" placeholder="Ảnh nào dùng cho chỗ nào, hoặc chỗ ảnh nào bỏ (không bắt buộc khi đã chọn ảnh)">${esc(drafts[tk.id] ?? "")}</textarea>${guiAnhHtml(tk)}
+          <div class="actions"><button class="btn ok" type="button" data-act="gui_anh" data-rid="${esc(tk.id)}">Gửi, cho Agent làm tiếp</button></div><div class="msg err" data-err hidden></div></div>`}` : ""}
         ${sh.length ? `<div class="agrid">${sh.map(card).join("")}</div>` : ""}${req(b)}</section>`;
     }).join("")}`;
   const n = c.cho_duyet, el = $("#cntAnh"); el.hidden = !n; el.textContent = n;
@@ -1063,19 +1122,29 @@ async function fireAgent(reason, epCloud = false) {
   return fireLoi + " Việc đã lưu trên bảng, bấm Gọi lại Agent ở bài đó để thử lại.";
 }
 
+let dangGuiAnh = false;
 async function act(r, kind, btn) {
-  const noteEl = document.querySelector(`[data-note="${CSS.escape(r.id)}"]`);
+  if (dangGuiAnh) return;
+  const noteEl = (btn.closest(".box") || document).querySelector(`[data-note="${CSS.escape(r.id)}"]`);
   const note = noteEl ? noteEl.value.trim() : "";
   const errEl = btn.closest(".panel")?.querySelector("[data-err]");
   const showErr = m => { if (errEl) { errEl.textContent = m; errEl.hidden = false; } };
   const muc = r.trang_thai === "cho_duyet_bai" ? mucNotes(r) : [];
   if (["duyet_bai", "ap_dung"].includes(kind) && muc.length) { showErr(`Bạn đang có góp ý ở ${muc.length} mục. Bấm "Gửi góp ý, sửa bài", hoặc xóa góp ý mục rồi mới duyệt.`); return; }
-  const need = ["gop_y_outline", "tra_loi"].concat(muc.length ? [] : ["gop_y_bai"]);
+  const coAnh = ["tra_loi", "gui_anh"].includes(kind) && (anhCho[r.id] || []).length > 0;
+  if (kind === "gui_anh" && !note && !coAnh) { showErr("Chọn ảnh, hoặc ghi cho Agent biết bỏ chỗ ảnh nào."); return; }
+  const need = (coAnh ? ["gop_y_outline"] : ["gop_y_outline", "tra_loi"]).concat(muc.length ? [] : ["gop_y_bai"]);
   if (need.includes(kind) && !note) { showErr("Ghi nội dung góp ý hoặc trả lời để Agent biết cần làm gì."); noteEl && noteEl.focus(); return; }
   if (kind === "sua_tay") { editOutline = !editOutline; renderDetail(); return; }
   const upd = { cap_nhat: now() };
-  let viec = "", queue = false;
-  if (["dung", "huy_dung", "tiep_tuc", "duyet_outline", "gop_y_outline", "duyet_bai", "gop_y_bai", "ap_dung", "anh_xong", "tra_loi"].includes(kind)) {
+  let viec = "", queue = false, anhMoi = [];
+  if (coAnh) {
+    const chu = btn.textContent; dangGuiAnh = true; btn.disabled = true; btn.textContent = "Đang tải ảnh lên...";
+    try { anhMoi = await taiAnhCho(r.id); }
+    catch (e) { showErr("Chưa tải được ảnh lên bảng: " + String((e && e.message) || e).slice(0, 200)); return; }
+    finally { dangGuiAnh = false; btn.disabled = false; btn.textContent = chu; }
+  }
+  if (["dung", "huy_dung", "tiep_tuc", "duyet_outline", "gop_y_outline", "duyet_bai", "gop_y_bai", "ap_dung", "anh_xong", "tra_loi", "gui_anh"].includes(kind)) {
     // Kho dữ liệu không có transaction: đọc lại bản mới nhất ngay trước khi ghi, để không ghi đè lich_su Agent vừa thêm
     // và không đổi trạng thái theo bản cũ (ví dụ Agent vừa chuyển tam_dung mà mình bấm "Không dừng nữa")
     try {
@@ -1101,7 +1170,10 @@ async function act(r, kind, btn) {
   else if (kind === "gop_y_bai") { upd.trang_thai = "sua_bai"; upd.gop_y_bai = note; upd.gop_y_muc = muc; viec = "Góp ý bài" + (muc.length ? ` (${muc.length} mục: ${muc.map(x => x.muc).join("; ")})` : ""); queue = true; }
   else if (kind === "ap_dung") { upd.trang_thai = "da_duyet_nhap"; upd.duyet_nhap_luc = upd.cap_nhat; upd.ghi_chu_duyet_bai = note; viec = "Duyệt nội dung danh mục, giữ ở Trang nháp"; }
   else if (kind === "anh_xong") { upd.trang_thai = "cho_hoan_thien"; viec = "Báo đã duyệt ảnh xong"; queue = true; }
-  else if (kind === "tra_loi") { upd.trang_thai = r.quay_ve && ST[r.quay_ve] ? r.quay_ve : "moi"; upd.tra_loi = note; viec = "Trả lời câu hỏi của Agent"; queue = true; }
+  else if (kind === "tra_loi") { upd.trang_thai = r.quay_ve && ST[r.quay_ve] ? r.quay_ve : "moi"; upd.tra_loi = note; viec = "Trả lời câu hỏi của Agent"; queue = true;
+    // Có ảnh mới thì phải qua bước tạo ảnh: quay về "chờ duyệt ảnh" thì Agent không nhận việc
+    if (anhMoi.length && upd.trang_thai === "cho_duyet_anh") upd.trang_thai = "cho_tao_anh"; }
+  else if (kind === "gui_anh") { upd.trang_thai = "cho_tao_anh"; upd.tra_loi = note; viec = "Gửi ảnh còn thiếu"; queue = true; }
   else if (kind === "dung") {
     if (st(r).run) { upd.trang_thai = "dang_dung"; viec = "Tạm dừng (Agent đang chạy, dừng sau bước đang làm)"; }
     else { upd.trang_thai = "tam_dung"; viec = "Tạm dừng"; }
@@ -1113,6 +1185,10 @@ async function act(r, kind, btn) {
   else if (kind === "thoi_xoa") { xoaId = null; renderDetail(); return; }
   else if (kind === "xoa_han") { await xoaTuKhoa(r, btn, showErr); return; }
   else return;
+  if (anhMoi.length) {
+    upd.anh_gui = [...(Array.isArray(r.anh_gui) ? r.anh_gui : []), ...anhMoi]; viec += ` (kèm ${anhMoi.length} ảnh từ máy)`;
+    if (!note) upd.tra_loi = `Đã gửi ${anhMoi.length} ảnh từ máy: ${anhMoi.map(x => x.ten).join(", ")}.`;
+  }
   if (note) viec += ": " + note.slice(0, 300);
   // Ghi đè tien_do cũ (vd "Chờ bạn duyệt bài") để Agent không đọc nhầm ghi chú cũ thành việc chờ người dùng (sửa 04/12/2026)
   if (queue) { upd.goi_agent_luc = upd.cap_nhat; upd.goi_agent_kq = null; upd.goi_agent_loi = null;
@@ -1121,6 +1197,7 @@ async function act(r, kind, btn) {
   btn.disabled = true;
   try {
     await db.doc("tu_khoa/" + r.id).update(upd);
+    if (anhMoi.length) { delete anhCho[r.id]; veGuiAnh(r.id); }
     delete drafts[r.id]; delete drafts["ol:" + r.id]; Object.keys(drafts).filter(k => k.startsWith(r.id + "#") || k.startsWith("anhbo:" + r.id + ":")).forEach(k => delete drafts[k]); editOutline = false;
     if (queue) { const m = await fireAgent(`Bảng điều phối: ${viec.split(":")[0]} cho từ khóa "${r.tu_khoa}" (${r.id}).`); flash(m); ghiKetQuaGoi([r.id]); }
   } catch (e) {
@@ -1182,7 +1259,8 @@ async function xoaTuKhoa(r, btn, showErr) {
     // Xóa dở rồi bấm lại: giữ danh sách ảnh của lần trước (các dòng anh đó đã bị xóa khỏi bảng), để Agent vẫn xóa được tài sản ảnh
     let anhCu = [];
     try { const d = await db.doc("da_xoa/" + r.id).get(); if (d.exists !== false) anhCu = ((d.data() || {}).anh) || []; } catch (e) {}
-    const dsAnh = [...anhCu, ...rsAnh.map(a => ({ id: a.id, ten: a.ten || "", asset_id: a.asset_id || "" }))].filter((a, i, ds) => ds.findIndex(x => x.id === a.id) === i);
+    const dsAnh = [...anhCu, ...rsAnh.map(a => ({ id: a.id, ten: a.ten || "", asset_id: a.asset_id || "" })),
+      ...(Array.isArray(r.anh_gui) ? r.anh_gui : []).map(x => ({ id: "gui:" + x.asset_id, ten: x.ten || "", asset_id: x.asset_id }))].filter((a, i, ds) => ds.findIndex(x => x.id === a.id) === i);
     await db.doc("da_xoa/" + r.id).set({ tu_khoa: r.tu_khoa, file_bai: r.file_bai || "", draft_id: r.draft_id || "", thu_nghiem: !!r.thu_nghiem,
       xoa_nhap: xoaNhap && !!r.draft_id && !r.thu_nghiem, anh: dsAnh.slice(0, 200),
       trang_thai: "cho_xu_ly", luc: now() });
@@ -1365,6 +1443,13 @@ async function docHopThu() {
             kq = { ok: true, op: l.op, file: l.file, url: r.url, asset_id: r.id };
           }
         }
+        if (l.op === "lay_anh") {  // ảnh người dùng gửi: trả nội dung base64, bang.py ghi ra file
+          if (!/^[\w.-]+$/.test(l.asset_id || "")) throw new Error("asset_id sai");
+          const t = await fetch("/_blob/" + l.asset_id); if (!t.ok) throw new Error("Không đọc được ảnh (" + t.status + ")");
+          const bl = await t.blob();
+          const b64 = await new Promise((ok, ko) => { const f = new FileReader(); f.onload = () => ok(String(f.result).split(",")[1]); f.onerror = () => ko(f.error); f.readAsDataURL(bl); });
+          kq = { ok: true, op: l.op, asset_id: l.asset_id, type: bl.type, b64 };
+        }
         if (!kq && !/^[a-z_]+\/[^/]+$/.test(l.duong || "")) throw new Error("Đường dẫn sai: " + l.duong);
         const ref = kq ? null : db.doc(l.duong);
         if (!kq && l.neu_cap_nhat) {
@@ -1477,6 +1562,12 @@ document.addEventListener("input", e => { const d = e.target.dataset || {}; if (
   if (d.akw) drafts["akw:" + d.akw] = e.target.value;
   { const f = e.target.closest && e.target.closest("form[data-rbai]"); if (f && e.target.name) drafts["yc:" + f.dataset.rbai + ":" + e.target.name] = e.target.value; } if (d.anote) drafts["anh:" + d.anote] = e.target.value; if (d.muc) { drafts[d.muc] = e.target.value; e.target.closest(".mgy")?.classList.toggle("has", !!e.target.value); } });
 
+document.addEventListener("paste", e => {
+  const box = e.target.closest && e.target.closest(".box"), ga = box && box.querySelector("[data-ga]"); if (!ga) return;
+  const fs = [...((e.clipboardData && e.clipboardData.files) || [])].filter(f => f.type.startsWith("image/"));
+  if (fs.length) { e.preventDefault(); themAnhMay(ga.dataset.ga, fs); }
+});
+
 document.addEventListener("click", async e => {
   const b = e.target.closest("button"); if (!b) return;
   if (b.dataset.pane) { showPane(b.dataset.pane); return; }
@@ -1508,7 +1599,13 @@ document.addEventListener("click", async e => {
     const r = rows.find(x => x.id === selId); if (!r) return;
     if (db) await goiLai(r, b); return;
   }
-  if (b.dataset.act && db) { const r = rows.find(x => x.id === selId); if (r) act(r, b.dataset.act, b); }
+  if (b.dataset.gachon) {
+    // Ô chọn file tạo rời khỏi trang: bảng vẽ lại lúc đang chọn cũng không mất
+    const inp = document.createElement("input"), id = b.dataset.gachon; inp.type = "file"; inp.accept = "image/*"; inp.multiple = true;
+    inp.addEventListener("change", () => themAnhMay(id, [...inp.files])); inp.click(); return;
+  }
+  if (b.dataset.gabo) { (anhCho[b.dataset.gabo] || []).splice(+b.dataset.i, 1); veGuiAnh(b.dataset.gabo); return; }
+  if (b.dataset.act && db) { const r = rows.find(x => x.id === (b.dataset.rid || selId)); if (r) act(r, b.dataset.act, b); }
 });
 
 document.addEventListener("click", e => {

@@ -23,6 +23,7 @@ Cách dùng (thay cho ArtifactData trong phiên chạy ngầm):
   python tools/bang.py tai-anh anh/Bai_<slug>/<tên>.jpg [...]   # tải ảnh lên bảng, in {file, url, asset_id} (thay Artifact asset)
   python tools/bang.py tai-anh <file> ... --ra <file JSON>     # ghi {tên file: {url, asset_id}} cho anh_len_bang.py --tai-san
   python tools/bang.py xoa-anh <asset_id>
+  python tools/bang.py lay-anh tu_khoa/<id>                    # tải ảnh người dùng gửi từ máy (trường anh_gui) về anh/<bài>/_goc/
 
 Phiên chat có công cụ db_* của artifact (không cần ứng dụng bảng): gọi db_list, db_query, db_get với `as_file: true`,
 rồi đọc file nhận được bằng `--tu-file`:
@@ -39,9 +40,11 @@ Hết giờ chờ: lệnh có `--neu-cap-nhat` nằm lại chờ ứng dụng m�
 không ghi đè dữ liệu mới.
 """
 import argparse
+import base64
 import datetime
 import json
 import os
+import re
 import sys
 import time
 import uuid
@@ -277,6 +280,37 @@ def ghi(op, duong, data, neu_cap_nhat, cho, them=None, thoat=True):
         "đọc lại trước khi ghi tiếp." % (cho, lenh_file.relative_to(ROOT).as_posix()))
 
 
+def lay_anh(duong, cho):
+    """Ảnh người dùng gửi trên bảng: lưu vào _goc/ (không commit, tự xóa khi đủ ảnh). Ảnh đã tải thì bỏ qua."""
+    coll, id_ = tach(duong)
+    can_song()
+    d = doc_coll(coll).get(id_)
+    if d is None:
+        loi("Không có tài liệu %s" % duong, 2)
+    ds = d.get("anh_gui") or []
+    if not ds:
+        print("Người dùng chưa gửi ảnh nào cho từ khóa này.")
+        return 0
+    bai = re.sub(r"\.md$", "", d.get("file_bai") or "")
+    if not re.fullmatch(r"[\w-]+", bai):
+        loi("Từ khóa chưa có file_bai hợp lệ: %r" % bai)
+    goc = ROOT / "anh" / bai / "_goc"
+    goc.mkdir(parents=True, exist_ok=True)
+    hong = 0
+    for i, x in enumerate(ds, 1):
+        p = goc / ("nguoi-dung-%02d.jpg" % i)
+        if not p.is_file():
+            kq = ghi("lay_anh", None, None, None, cho, {"asset_id": x.get("asset_id")}, thoat=False)
+            if not kq.get("ok"):
+                hong += 1
+                print("LỖI ảnh %d (%s): %s" % (i, x.get("ten"), kq.get("loi")))
+                continue
+            p.write_bytes(base64.b64decode(kq["b64"]))
+        print("%s | tên gốc: %s | %sx%s | gửi %s" % (p.relative_to(ROOT).as_posix(), x.get("ten"), x.get("rong"), x.get("cao"), x.get("luc")))
+    print("Lời nhắn của người dùng: %s" % (d.get("tra_loi") or "(không có)"))
+    return 1 if hong else 0
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(allow_abbrev=False)
@@ -295,6 +329,7 @@ def main():
     p = sub.add_parser("delete"); p.add_argument("duong"); p.add_argument("--cho", type=int, default=90)
     p = sub.add_parser("tai-anh"); p.add_argument("file", nargs="+"); p.add_argument("--ra"); p.add_argument("--cho", type=int, default=120)
     p = sub.add_parser("xoa-anh"); p.add_argument("asset_id"); p.add_argument("--cho", type=int, default=90)
+    p = sub.add_parser("lay-anh"); p.add_argument("duong"); p.add_argument("--cho", type=int, default=120)
     a = ap.parse_args()
 
     if a.lenh == "hook":
@@ -314,6 +349,8 @@ def main():
             if a.out_dir:
                 xuat(a.out_dir, c, {i: d for i, (d, _) in docs.items()})
         return
+    if a.lenh == "lay-anh":
+        sys.exit(lay_anh(a.duong, a.cho))
     if a.lenh == "xoa-anh":
         ghi("xoa_anh", None, None, None, a.cho, {"asset_id": a.asset_id})
     if a.lenh == "tai-anh":
