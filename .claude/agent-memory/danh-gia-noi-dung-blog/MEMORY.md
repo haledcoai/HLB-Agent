@@ -2,4 +2,5 @@
 - [Nguồn và lỗi bài chip LED](nguon_chip_led.md) — web.archive chặn, Samsung 404; công suất danh định, hạ hãng chip khác
 - [Nguồn hãng chip](nguon_hang_chip.md) — curl bảng bridgelux.com; lỗi ghép CRI/CCT khác thế hệ vào dòng Gen 9
 - [Datasheet Mean Well](nguon_datasheet_meanwell.md) — đọc PDF bằng pypdf; lỗi lấy hiệu suất cả dòng áp cho model
+- [Lỗi bài nguồn rời](loi_hay_gap_bai_nguon.md) — sụt áp theo dòng tải, làm tròn xuống, câu dẫn được phép, --van-de dùng khóa tiêu chí
 - [Lỗi hay gặp ở toplist](loi_hay_gap_toplist.md) — G10 còn sót, lặp vế nhãn Ex, kết bài xếp sai loại đèn; nguồn hãng WebFetch được
