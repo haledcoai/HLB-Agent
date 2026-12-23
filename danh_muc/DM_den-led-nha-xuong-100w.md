@@ -41,7 +41,7 @@ Chọn xong góc chiếu, câu hỏi tiếp theo là model nào trong 19 mẫu h
 
 [ẢNH: Đèn LED highbay B6-100 trong danh mục đèn LED nhà xưởng 100w | alt: Đèn LED nhà xưởng B6-100 100W dòng B-series | tên file: den-led-b6-100-trong-bang-so-sanh-100w.jpg]
 
-Bảng so sánh gom các dòng cùng công suất 100W theo giá tham khảo tại thời điểm 22/12/2026. Quang thông (lm, tổng lượng ánh sáng đèn phát ra) càng cao thì cùng công suất càng sáng. IP là cấp bảo vệ chống bụi và nước. IP40 chặn vật rắn từ 1 mm nhưng không chống bụi mịn và không chống nước. IP54 chống bụi một phần và nước bắn, IP65 kín bụi và chịu tia nước.
+Bảng so sánh gom các dòng cùng công suất 100W theo giá niêm yết. Quang thông (lm, tổng lượng ánh sáng đèn phát ra) càng cao thì cùng công suất càng sáng. IP là cấp bảo vệ chống bụi và nước. IP40 chặn vật rắn từ 1 mm nhưng không chống bụi mịn và không chống nước. IP54 chống bụi một phần và nước bắn, IP65 kín bụi và chịu tia nước.
 
 | Dòng đèn | Giá tham khảo | Quang thông | IP | Góc chiếu |
 |---|---|---|---|---|
@@ -61,7 +61,7 @@ Giá chênh nhau nhiều như vậy là do đâu, và nhận báo giá theo số
 
 [ẢNH: Đèn LED highbay B9-100 đang bán trong danh mục | alt: Đèn LED highbay 100w B9-100 | tên file: den-led-highbay-b9-100-dang-ban.jpg]
 
-Giá đèn LED nhà xưởng 100w trong danh mục **dao động khoảng 1,3-4,1 triệu đồng mỗi bộ** (giá tham khảo tại thời điểm 22/12/2026, chưa nêu chiết khấu). Mức thấp nằm ở các model B-series IP40, mức cao ở nhóm BUFO IP54 và vài model B-series cao hơn. Khoảng cách này đến từ thương hiệu, cấp bảo vệ IP và model cụ thể. So giá cần đặt cạnh quang thông và môi trường lắp, không chỉ nhìn con số.
+Giá đèn LED nhà xưởng 100w trong danh mục **dao động khoảng 1,3-4,1 triệu đồng mỗi bộ** (giá niêm yết, chưa tính chiết khấu). Mức thấp nằm ở các model B-series IP40, mức cao ở nhóm BUFO IP54 và vài model B-series cao hơn. Khoảng cách này đến từ thương hiệu, cấp bảo vệ IP và model cụ thể. So giá cần đặt cạnh quang thông và môi trường lắp, không chỉ nhìn con số.
 
 Các model B-series công bố cùng 13.000 lm, IP40 và góc 90 hoặc 120 độ, nên xưởng khô chỉ cần đủ sáng có thể bắt đầu từ B5-100, B7-100 ở khoảng 1,3-1,4 triệu đồng.
 

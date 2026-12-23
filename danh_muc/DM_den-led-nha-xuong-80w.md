@@ -44,7 +44,7 @@ Các mốc trên là kinh nghiệm phổ biến, không phải tiêu chuẩn. V�
 
 [Đèn highbay](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-la-gi/) là kiểu đèn treo cao, chóa dạng chuông hoặc chiếc loa. Chip COB gom nhiều điểm sáng vào một khối liền, nên ánh sáng tập trung. Chip SMD gồm nhiều chip nhỏ rải trên bản mạch, nên ánh sáng phân tán đều.
 
-| Model | Nguồn sáng | Kích thước, cân nặng | Giá tham khảo 22/12/2026 (đồng) |
+| Model | Nguồn sáng | Kích thước, cân nặng | Giá niêm yết (đồng) |
 |---|---|---|---|
 | B1-80 | Một chip COB | Ø420 x H630 mm, 3 kg | 1.178.820 |
 | B11-80 | Một chip COB trong thấu kính lồi | Ø420 x H380 mm, 3,3 kg | 1.286.820 |
@@ -61,7 +61,7 @@ Chọn COB (B1-80, B11-80) khi cần chùm sáng tập trung, ví dụ lối đi
 
 [ẢNH: Đèn led nhà xưởng B1-80 chip COB | alt: Đèn LED nhà xưởng 80w B1-80 một chip COB | tên file: den-led-nha-xuong-80w-b1-80.jpg]
 
-Giá đèn LED nhà xưởng 80w trong danh mục từ 1.068.121 đồng (B5-80) đến 1.665.000 đồng (B2-80), giá tham khảo tại thời điểm 22/12/2026. Với nhu cầu đèn LED nhà xưởng 80w giá rẻ, B5-80 là model có giá thấp nhất. Giá thay đổi theo số lượng, thời điểm đặt hàng và cấu hình khách chọn, trong đó hãng chip và hãng nguồn ảnh hưởng đến giá.
+Giá đèn LED nhà xưởng 80w trong danh mục từ 1.068.121 đồng (B5-80) đến 1.665.000 đồng (B2-80). Với nhu cầu đèn LED nhà xưởng 80w giá rẻ, B5-80 là model có giá thấp nhất. Giá thay đổi theo số lượng, thời điểm đặt hàng và cấu hình khách chọn, trong đó hãng chip và hãng nguồn ảnh hưởng đến giá.
 
 Bạn muốn tra giá của nhiều hãng cùng công suất thì xem [bảng giá đèn LED nhà xưởng 80W](https://denlednhaxuongcaocap.com/tu-van/bang-gia-den-led-nha-xuong-80w/). Với dự án, đại lý và đơn số lượng lớn, HLB có chính sách chiết khấu, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu.
 

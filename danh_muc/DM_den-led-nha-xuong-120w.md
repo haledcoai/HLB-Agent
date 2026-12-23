@@ -60,7 +60,7 @@ Với [đèn nhà xưởng 120w Philips](https://denlednhaxuongcaocap.com/den-le
 
 ## Giá đèn LED nhà xưởng 120w và cách nhận báo giá theo số lượng
 
-Giá tham khảo tại thời điểm 22/12/2026: 9 model có giá niêm yết từ 1,5 triệu đồng (B5-120) đến 3,3 triệu đồng (Rạng Đông HB03L). Hai model Philips BY698P-120 G3 và BY688P-120 báo giá theo liên hệ.
+Trong danh mục, 9 model có giá niêm yết từ 1,5 triệu đồng (B5-120) đến 3,3 triệu đồng (Rạng Đông HB03L). Hai model Philips BY698P-120 G3 và BY688P-120 báo giá theo liên hệ.
 
 | Model | Giá tham khảo (đồng) | Dòng |
 |---|---|---|

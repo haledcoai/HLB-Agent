@@ -39,6 +39,7 @@ metadata:
 - B-series: mọi trang đều có chóa 90/120, "đúc nguyên khối" (B2, B3), kích thước Ø500 x H800 dùng chung; ghi chú bảng gán riêng một model là sai.
 - Hay sót: "COB tập trung, SMD rộng" rồi khuyên COB cho khu thao tác; góc chiếu do chóa, ghi K2 NS.
 - Quy tắc D4 (23/12/2026): ngày gắn với giá/thông số trong phần B là BB; ngày ở phần C (nguồn) không tính. Grep "/20" trong phần B. Bỏ cụm "Giá tham khảo tại thời điểm X:" hay để lại câu đầu H2 thiếu chủ ngữ ("Thấp nhất là...").
+- "Giá niêm yết" gắn với giá sau khuyến mãi (website còn giá gốc gạch ngang) là đúng Knowledge 3.2, không bắt lỗi; lấy giá cả danh mục nhanh: API wc/store/v1/products?category=<term id>&per_page=50.
 
 **Why:** rút từ lần chấm DM_den-chong-chay-no-0-6m vòng 1 (25/11/2026).
 **How to apply:** dùng ở bước kiểm tra cơ học và đối chiếu dữ liệu của mỗi lần chấm danh mục.

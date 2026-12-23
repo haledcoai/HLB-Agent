@@ -50,7 +50,7 @@ Diện tích quyết định số đèn chứ không quyết định model, và 
 
 ## So sánh các dòng đèn highbay 150w đang bán: Philips, Rạng Đông, HLB
 
-Bảng dưới đặt cùng tiêu chí ba nhóm đèn đang bán trong danh mục. Giá tham khảo tại thời điểm 23/12/2026, quang thông tính theo số công bố của từng model.
+Bảng dưới đặt cùng tiêu chí ba nhóm đèn đang bán trong danh mục. Giá là giá niêm yết, quang thông tính theo số công bố của từng model.
 
 | Nhóm model | Giá tham khảo | IP | Quang thông | Bảo hành |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ Chọn xong dòng đèn, câu hỏi tiếp theo là giá và cách nhận báo g
 
 ## Giá đèn LED nhà xưởng 150w và cách nhận báo giá theo số lượng
 
-Giá tham khảo tại thời điểm 23/12/2026: thấp nhất là B5-150, khoảng 1,5 triệu đồng, cao nhất là BUFO3-150, khoảng 5,0 triệu đồng. Hai đầu khoảng giá cách nhau khoảng 3,3 lần, và ngay trong B-series cùng IP40, cùng 19.500 lm, giá đã chênh từ 1,5 đến 4,9 triệu đồng. B6-150 có giá khoảng 2,1 triệu đồng, còn BUFO4-150 (IP54) khoảng 3,6 triệu đồng.
+Giá niêm yết thấp nhất là B5-150, khoảng 1,5 triệu đồng, cao nhất là BUFO3-150, khoảng 5,0 triệu đồng. Hai đầu khoảng giá cách nhau khoảng 3,3 lần, và ngay trong B-series cùng IP40, cùng 19.500 lm, giá đã chênh từ 1,5 đến 4,9 triệu đồng. B6-150 có giá khoảng 2,1 triệu đồng, còn BUFO4-150 (IP54) khoảng 3,6 triệu đồng.
 
 [ẢNH: Đèn LED nhà xưởng B6-150 dòng B-series 150W | alt: Đèn LED nhà xưởng B6-150 150W, model B-series của HLB | tên file: den-led-nha-xuong-b6-150-gia-tham-khao.jpg]
 
