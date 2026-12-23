@@ -6,7 +6,7 @@
 | Term ID | 78 |
 | Link danh mục | https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/ |
 | Focus keyword | đèn led nhà xưởng 80w |
-| SEO title | Đèn LED nhà xưởng 80w: bảng giá 6 model và cách chọn theo trần |
+| SEO title | Đèn LED nhà xưởng 80w 10.400 lm cho xưởng khô 200-500 m² |
 | Meta description | Đèn LED nhà xưởng 80w: so sánh 6 model đèn COB và SMD, giá tham khảo, cách chọn theo chiều cao lắp và diện tích. Xem bảng chọn nhanh, nhận báo giá ngay. |
 
 # B. Nội dung danh mục
@@ -36,7 +36,9 @@ Mỗi bộ 80W có quang thông 10.400 lm, tức hiệu suất phát quang 130 l
 
 Các mốc trên là kinh nghiệm phổ biến, không phải tiêu chuẩn.
 
-Về diện tích, B2-80 và B4-80 hợp xưởng khoảng 200-500 m². Ước tính với độ rọi 200 lux, hệ số sử dụng 0,8 và hệ số duy trì 0,7, mỗi bộ phụ trách khoảng 29 m² sàn. Hệ số 0,7 là mức của xưởng lắp ráp, kho hàng thông thường. Như vậy xưởng 200-500 m² cần khoảng 7-18 bộ. Ở 300 lux, mỗi bộ còn khoảng 19 m², tức khoảng 11-26 bộ.
+Về diện tích, B2-80 và B4-80 hợp xưởng khoảng 200-500 m². Ước tính với độ rọi 200 lux, mỗi bộ phụ trách khoảng 29 m² sàn, nên xưởng cỡ này cần **khoảng 7-18 bộ**. Ở 300 lux, mỗi bộ còn khoảng 19 m², tức khoảng 11-26 bộ.
+
+Phép tính dùng hệ số sử dụng 0,8, tức phần ánh sáng đèn tới được mặt cần chiếu. Hệ số duy trì là 0,7, tức phần độ sáng còn giữ được khi đèn bám bụi và dùng lâu ngày, ở mức của xưởng lắp ráp, kho hàng thông thường.
 
 **80W không đủ khi trần cao trên 8 m** hoặc công việc cần độ rọi cao như lắp ráp chi tiết nhỏ. Xưởng nhiều bụi cũng làm đèn suy giảm nhanh, nên cần dòng có cấp IP cao hơn. Số bộ đèn chính xác cần tính bằng DIALux (phần mềm mô phỏng chiếu sáng) theo mặt bằng thực tế. Chọn được góc chiếu rồi, bước tiếp theo là chọn kiểu chip.
 

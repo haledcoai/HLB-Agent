@@ -1,0 +1,39 @@
+## 1. Search intent
+
+Người tìm "đèn chiếu sáng nhà xưởng 250w" đã biết công suất, đang ở bước chọn mua: xem mẫu 250W, quang thông, giá, nơi bán. Kết quả là các model cụ thể của nhiều hãng (Rạng Đông HB03 390/250W, MPE LHB-250T, NC Lighting XNC-16, Duhal SAPB513, WEV WE-LOH2-250W), nên người tìm đang so các model 250W giữa nhiều hãng.
+
+## 2. Định dạng nội dung
+
+Top 8 mở ra đều là trang sản phẩm hoặc trang danh mục của hãng, đại lý (rangdong.com.vn, mpe.com.vn, nclighting.vn, duhal.com.vn, anlacphat.com, we-vn.com, thietbibenthanh.com và một trang danh mục của nhà phân phối khác); không có bài blog. Định dạng đúng là trang danh mục, nên viết lại nội dung danh mục, không viết blog. Trang top chủ yếu liệt kê thông số và giá; chưa trang nào chỉ rõ từng model 250W hợp độ cao lắp bao nhiêu hay khi nào không hợp.
+
+## 3. Gộp hay tách
+
+Giữ "đèn nhà xưởng 250w", "đèn led highbay 250w", "giá đèn led nhà xưởng 250w" (cùng intent chọn mua). Tách sang danh mục con theo hãng: Rạng Đông 250w, Philips 250w. Bỏ 100W, 200W, 300W (danh mục công suất khác) và bóng cao áp 250w (đèn truyền thống, ngoài intent).
+
+## 4. Kiểm tra trùng trên website
+
+Tìm "250w" trong mục Tư vấn chỉ ra bài về bóng đèn cao áp 250w và đèn chống cháy nổ 250W, không có bài chọn mua đèn LED nhà xưởng 250W. Bài gần nhất: "Cách chọn đèn LED nhà xưởng" (https://denlednhaxuongcaocap.com/tu-van/cach-chon-den-led-nha-xuong/). Phân vai: danh mục giữ từ khóa chọn mua và báo giá model đang bán; bài cách chọn giữ kiến thức tính số đèn, độ rọi; hai bên link qua lại. Danh mục có 3 danh mục con đang có sản phẩm (Philips, Rạng Đông, HLB cao cấp) và 1 danh mục con Điện Quang chưa có sản phẩm.
+
+## 5. Phạm vi
+
+Thuộc chiếu sáng nhà xưởng, đúng phạm vi. Danh mục cha 250w có 10 sản phẩm đang bán: 1 Philips, 1 Rạng Đông, 8 dòng HLB (7 B-series, 1 BUFO2), đọc 23/12/2026. Người dùng đưa link danh mục cha nên làm danh mục cha, bảng so sánh theo dòng đèn; trang con theo hãng làm sau nếu cần.
+
+### Bảng Giữ/Bỏ nội dung cũ
+
+| Ý trong nội dung cũ | Xử lý | Lý do |
+|---|---|---|
+| Chọn chóa sâu 90 độ khi cần độ rọi cao, chóa nông 120 độ khi cần chiếu rộng; màu ánh sáng trắng, vàng | Giữ, viết lại | Góc chiếu từng model theo trang sản phẩm (B-series 90/120, BUFO2 60/90/120, Philips 45/60/90/120, Rạng Đông 95) |
+| Treo đèn cao 13-16 m, khoảng cách 12-14 m, treo xích hoặc cáp | Giữ, viết lại theo từng model | Trang sản phẩm ghi độ cao khác nhau: 8-10 m (Philips, Rạng Đông), trên 10 m (BUFO2), 10-15 m (B-series), 13-16 m (B8-250); không ghi chung một số |
+| IP54 của dòng UFO hợp xưởng bụi, ẩm | Giữ, viết lại | Khớp BUFO2-250; thêm Philips, Rạng Đông IP65 và cảnh báo 7 model IP40 |
+| Ảnh xưởng sản xuất, nhà kho trần cao | Giữ nhà kho (media 6451) | Ảnh thật, hợp phần chọn theo độ cao |
+| Bảng giá theo loại chip (3 dòng) và giá Shopee | Bỏ, thay bằng giá từng model | Giá cũ theo khoảng rộng, không khớp lưới hiện tại; không nêu giá sàn thương mại điện tử |
+| Chiết khấu 25%-45%, "20-45% cho dự án" | Bỏ mức cụ thể | Chỉ nêu có chính sách chiết khấu dự án, đại lý |
+| Thông số chung 130lm/w, 85Ra, 25000-65000 giờ, IP40-IP65, 12-24 tháng | Bỏ | Không đúng từng model (Ra >70 hoặc 80, tuổi thọ 30000-65000 giờ, bảo hành 24 tháng), dùng theo trang sản phẩm |
+| Bảng so sánh với đèn cao áp 250w | Bỏ | Nội dung kiến thức, thuộc bài blog; số 50-70lm/w, 20000-30000 giờ không có nguồn |
+| Bảng so sánh "cao cấp, Rạng Đông, Philips" | Bỏ, viết lại bảng mới | Số trong bảng cũ không khớp trang sản phẩm |
+| "Sản phẩm của HLB được nhiều dự án tin dùng", ảnh đánh giá khách hàng, công nghệ Graphene | Bỏ | Không có nguồn, câu tuyệt đối |
+| Thiết kế chiếu sáng chung, cục bộ, khẩn cấp, bổ sung; quy trình đấu dây; màu dây | Bỏ | Phần thuộc bài blog; có chỗ nhầm "đèn nhà xưởng 50w" |
+| Hiệu quả kinh tế "tiết kiệm 75%", ứng dụng sân thể thao, hầm xe | Bỏ | Phần trăm không có nguồn so sánh; ứng dụng chung chung, không điều kiện |
+| Catalogue Drive, hotline 24/7, liệt kê danh mục công suất khác | Bỏ | Link Drive không rõ nguồn; hotline và link công suất theo Knowledge mục 1 và link nội bộ |
+
+Bỏ 11 nhóm ý: 6 nhóm sai hoặc lỗi thời (bảng giá, chiết khấu, thông số chung, bảng so sánh), 5 nhóm không hợp trang danh mục (cao áp, thiết kế chiếu sáng, đấu dây, hiệu quả kinh tế, đánh giá khách hàng).

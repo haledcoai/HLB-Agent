@@ -6,7 +6,7 @@
 | Term ID | 72 |
 | Link danh mục | https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/ |
 | Focus keyword | đèn led nhà xưởng 100w |
-| SEO title | Đèn LED nhà xưởng 100w: bảng giá và cách chọn theo trần cao |
+| SEO title | Đèn LED nhà xưởng 100w: chọn Philips, Rạng Đông hay dòng HLB? |
 | Meta description | Đèn LED nhà xưởng 100w: so sánh Philips, Rạng Đông và dòng HLB theo giá tham khảo, góc chiếu, cấp IP. Xem bảng chọn theo chiều cao trần, nhận báo giá ngay. |
 
 # B. Nội dung danh mục

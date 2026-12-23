@@ -127,7 +127,7 @@ Có, trong vòng 15 ngày, với điều kiện sản phẩm còn mới nguyên 
 - **Bỏ ý trong outline:** FAQ "đèn 50w thay được đèn cao áp bao nhiêu W": không tìm được nguồn hãng đọc được (tài liệu Rạng Đông không truy cập được, bảng quy đổi không rõ), nên bỏ theo quy tắc không bịa; thay bằng FAQ đổi trả khi đặt nhầm công suất (ý này không đặt ở H2 bảo hành để khỏi lặp). Phần "khi nào 50W không đủ" đặt ở H2 chọn theo chiều cao trần, ngưỡng trên 6 m là kinh nghiệm, không phải tiêu chuẩn.
 - **[CẦN BỔ SUNG] còn lại:** 0.
 - **Bài blog trùng intent:** https://denlednhaxuongcaocap.com/tu-van/bao-gia-den-led-nha-xuong-50w/ (giữ từ khóa tra giá theo hãng) và https://denlednhaxuongcaocap.com/tu-van/den-led-lowbay/ (giữ phần giải thích loại đèn); danh mục giữ từ khóa chọn mua và báo giá theo model đang bán, hai bên link qua lại. Bài blog nên link ngược về danh mục này.
-- **SEO title** dùng đúng đề xuất trong outline đã duyệt (58 ký tự). Không dùng cụm từ khóa đã giao cho bài blog làm title.
+- **SEO title** đổi ngày 23/12/2026 theo yêu cầu của người dùng (không ghi giá cụ thể, khác kiểu với các danh mục khác), 56 ký tự, thay đề xuất trong outline. Không dùng cụm từ khóa đã giao cho bài blog.
 - **Ảnh:**
   - den-led-cong-nghiep-b7-50-cho-xuong-tran-thap.jpg = ảnh sản phẩm website B7-50
   - den-dien-quang-bdq-ledbu10-50-so-sanh-dong-den.jpg = ảnh sản phẩm website Điện Quang BĐQ LEDBU10-50
