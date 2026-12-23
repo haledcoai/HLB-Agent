@@ -8288,5 +8288,25 @@
   "bai": "DM_den-led-nha-xuong-240w",
   "vong": 9,
   "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "phan-c-con-ghi-chu-cu",
+  "muc": "nen_sua",
+  "tieu_chi": "seo",
+  "mo_ta": "Phần C còn ghi câu hỏi một model chưa có trả lời, trái chốt 23/12/2026",
+  "ma": "L198",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 10,
+  "ten_tieu_chi": "SEO và technical"
+ },
+ {
+  "nhan": "thong-so-trang-hang-mau-thuan",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Phần mô tả trang BUFO1-240 còn ghi IP40, cần sửa trên website",
+  "ma": "L198",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 10,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
  }
 ]

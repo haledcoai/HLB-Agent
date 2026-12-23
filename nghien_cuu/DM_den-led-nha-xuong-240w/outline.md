@@ -49,11 +49,11 @@ Không có H1. Câu dẫn 1-2 câu rồi các H2:
 ## 6. Câu hỏi cho người dùng
 
 1. Danh mục chỉ có 1 model (BUFO1-240), trang viết cho một model, không có bảng so sánh nhiều model. Đồng ý, hay chờ thêm model vào danh mục?
+   - Người dùng chốt 23/12/2026: danh mục 240w chỉ dùng model đúng 240W, không đưa model 250W hay công suất gần đó vào thay. Đã tra: Rạng Đông, Philips, Điện Quang chưa thấy model 240W (Philips "LED240" là mã quang thông, đèn khoảng 200W).
 
 ## 7. Link nội bộ
 
 - https://denlednhaxuongcaocap.com/tu-van/cach-chon-den-led-nha-xuong/ (bài cách chọn, ở H2 chọn theo chiều cao)
-- https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/ (công suất lớn hơn, ở H2 kết)
 - https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/ (công suất nhỏ hơn khi trần thấp hơn)
 - https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-la-gi/ (bài giải thích highbay, ở câu dẫn khối dưới)
 

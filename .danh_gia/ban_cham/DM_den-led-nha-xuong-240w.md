@@ -92,7 +92,7 @@ Không nên lắp đèn IP54 ở các chỗ sau:
 
 Bụi nhiều hoặc ẩm cao thì cần IP65, rửa vòi áp lực hoặc ngoài trời cần IP65-IP66. Xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ, loại này không thuộc danh mục.
 
-Danh mục [đèn LED nhà xưởng 250w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/) có mẫu IP65 với quang thông gần bằng 240W. Cần đúng 240W, bạn gửi môi trường lắp và số lượng để HLB đặt cấp IP cao hơn hoặc tìm model của hãng khác. Nếu xưởng hợp với IP54, phần còn lại cần xem trước khi đặt là bảo hành và giao hàng.
+Cần đèn 240W cấp IP65, bạn gửi môi trường lắp và số lượng để HLB đặt cấp IP cao hơn hoặc tìm model 240W của hãng khác. Nếu xưởng hợp với IP54, phần còn lại cần xem trước khi đặt là bảo hành và giao hàng.
 
 ## Bảo hành, đổi trả và giao hàng đèn nhà xưởng 240w
 
@@ -136,7 +136,7 @@ Với hệ số sử dụng 0,8, độ rọi trung bình ước tính khoảng 2
 # C. Ghi chú cho người duyệt
 
 - **Nội dung cũ:**
-  - Giữ, viết lại: thông số công suất, quang thông 31.200 lm, 130 lm/W, chóa 90/120 độ, chọn góc theo mục đích, màu ánh sáng trắng và vàng, hotline, chính sách bảo hành, đổi trả, vận chuyển, link 250w.
+  - Giữ, viết lại: thông số công suất, quang thông 31.200 lm, 130 lm/W, chóa 90/120 độ, chọn góc theo mục đích, màu ánh sáng trắng và vàng, hotline, chính sách bảo hành, đổi trả, vận chuyển. Bỏ link 250w: người dùng chốt 23/12/2026, danh mục 240w chỉ dùng model đúng 240W.
   - Bỏ: "240 chip", "tản nhiệt tăng 3 lần", 65000 giờ, 85Ra, 12-15 m và khoảng cách 10-12 m (trang sản phẩm ghi 10-15 m, 8-10 m), chiết khấu 25-45%, bảng giá cũ (Epistar giá rẻ, loại cao cấp), "nhận sản xuất theo yêu cầu", link catalogue Google Drive, câu "không phải đơn vị nào cũng sản xuất, phân phối".
 - **Nguồn số liệu (đọc 23/12/2026):** `san_pham.md` (API cửa hàng, CSV 15/12/2026): BUFO1-240, 240W, 31.200 lm, Ra >70, bảo hành 24 tháng, giá 3.328.600 đồng. Trang sản phẩm bufo1-240 mở lại: góc 60/90/120 độ, treo cao 10-15 m, khoảng cách 8-10 m, nhiệt độ màu 2700-3500K, 5500-6700K, 4000-4500K theo yêu cầu. Chip và nguồn theo Knowledge mục 1 (người dùng xác nhận 22/12/2026). 130 lm/W = 31.200 / 240. Tính điện: 0,24 kW x 10 giờ x 26 ngày = 62,4 kWh, x 2.000 đồng = 124.800 đồng (đơn giá là giả định). Diện tích: 8 x 8 = 64, 10 x 10 = 100 m2 (ước tính từ khoảng cách lắp). Độ rọi: 31.200 x 0,8 x 0,8 / 100 = 200, / 64 = 312 lux (xưởng sạch); 31.200 x 0,8 x 0,7 / 100 = 175, / 64 = 273 lux (bụi vừa). Mốc chiều cao và góc chiếu trong bảng là kinh nghiệm phổ biến, đã nói rõ không phải tiêu chuẩn.
 - Người dùng chốt 23/12/2026: nội dung không giới hạn cấp IP theo hàng đang đăng, HLB nhận tìm và phân phối model hãng khác theo nhu cầu (Knowledge mục 1).
