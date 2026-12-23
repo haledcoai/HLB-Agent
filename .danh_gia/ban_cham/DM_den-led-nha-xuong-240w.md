@@ -88,9 +88,11 @@ Không nên lắp đèn IP54 ở các chỗ sau:
 
 - **Ngoài trời hoặc mái hở:** mưa tạt lâu ngày vượt mức nước bắn nhẹ, dễ làm hỏng driver.
 - **Xưởng nhiều bụi mịn (gỗ, dệt, xi măng, bột):** IP54 chưa kín bụi hoàn toàn, bụi bám lên chip LED và driver làm đèn nóng hơn và giảm sáng.
-- **Xưởng ẩm cao hoặc rửa nền bằng vòi:** tia nước có áp lực vẫn vào được thân đèn.
+- **Xưởng ẩm cao hoặc rửa nền bằng vòi:** hơi ẩm đọng lâu ngày dễ làm hỏng driver, tia nước có áp lực vẫn vào được thân đèn.
 
-Bụi nhiều hoặc ẩm cao thì cần IP65, rửa vòi áp lực hoặc ngoài trời cần IP65-IP66. Danh mục [đèn LED nhà xưởng 250w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/) có mẫu IP65 với quang thông gần bằng 240W, hoặc bạn gửi môi trường lắp để HLB gợi ý model. Xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ, loại này không thuộc danh mục.
+Bụi nhiều hoặc ẩm cao thì cần IP65, rửa vòi áp lực hoặc ngoài trời cần IP65-IP66. Xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ, loại này không thuộc danh mục.
+
+Danh mục [đèn LED nhà xưởng 250w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/) có mẫu IP65 với quang thông gần bằng 240W, hoặc bạn gửi môi trường lắp để HLB gợi ý model. Nếu xưởng hợp với IP54, phần còn lại cần xem trước khi đặt là bảo hành và giao hàng.
 
 ## Bảo hành, đổi trả và giao hàng đèn nhà xưởng 240w
 
@@ -105,7 +107,7 @@ HLB giao hàng toàn quốc từ kho Hà Nội, thời gian tùy khu vực. Đơ
 
 ## Chọn đèn LED nhà xưởng 240w cho xưởng của bạn
 
-Tóm lại, chọn đèn LED nhà xưởng 240w khi xưởng có mái che, bụi vừa trở xuống và trần cao từ 10 m; góc chiếu quyết định theo chiều cao.
+Tóm lại, chọn đèn LED nhà xưởng 240w khi trần cao từ 10 m, xưởng có mái che, không ẩm cao và bụi từ mức vừa trở xuống. Góc chiếu quyết định theo chiều cao.
 
 - **Trần 10-12 m:** BUFO1-240 góc 90 độ khi đèn đặt cách nhau 8-10 m, góc 60 độ khi cần độ rọi cao.
 - **Trần 12-15 m:** góc 60 độ để ánh sáng xuống tới sàn.
@@ -127,14 +129,16 @@ Có. Ngoài góc chiếu, hãng chip, hãng nguồn và nhiệt độ màu, bạ
 
 ### Một đèn 240w chiếu được bao nhiêu mét vuông
 
-Ước tính theo khoảng cách lắp 8-10 m giữa hai đèn, mỗi đèn phụ trách khoảng 64-100 m2 (8 x 8 đến 10 x 10). Với khoảng đó, độ rọi trung bình ước tính khoảng 200-310 lux (hệ số sử dụng 0,8, hệ số bảo trì 0,8 cho xưởng sạch). Đây là con số tham khảo, diện tích thực tế phụ thuộc chiều cao trần, góc chiếu và độ rọi cần đạt của xưởng.
+Ước tính theo khoảng cách lắp 8-10 m giữa hai đèn, mỗi đèn phụ trách khoảng 64-100 m2 (8 x 8 đến 10 x 10).
+
+Với hệ số sử dụng 0,8, độ rọi trung bình ước tính khoảng 200-310 lux ở xưởng sạch (hệ số bảo trì 0,8). Xưởng bụi vừa lấy hệ số bảo trì 0,7, độ rọi còn khoảng 175-270 lux. Diện tích thực tế phụ thuộc chiều cao trần, góc chiếu và độ rọi cần đạt của xưởng.
 
 # C. Ghi chú cho người duyệt
 
 - **Nội dung cũ:**
   - Giữ, viết lại: thông số công suất, quang thông 31.200 lm, 130 lm/W, chóa 90/120 độ, chọn góc theo mục đích, màu ánh sáng trắng và vàng, hotline, chính sách bảo hành, đổi trả, vận chuyển, link 250w.
   - Bỏ: "240 chip", "tản nhiệt tăng 3 lần", 65000 giờ, 85Ra, 12-15 m và khoảng cách 10-12 m (trang sản phẩm ghi 10-15 m, 8-10 m), chiết khấu 25-45%, bảng giá cũ (Epistar giá rẻ, loại cao cấp), "nhận sản xuất theo yêu cầu", link catalogue Google Drive, câu "không phải đơn vị nào cũng sản xuất, phân phối".
-- **Nguồn số liệu (đọc 23/12/2026):** `san_pham.md` (API cửa hàng, CSV 15/12/2026): BUFO1-240, 240W, 31.200 lm, Ra >70, bảo hành 24 tháng, giá 3.328.600 đồng. Trang sản phẩm bufo1-240 mở lại: góc 60/90/120 độ, treo cao 10-15 m, khoảng cách 8-10 m, nhiệt độ màu 2700-3500K, 5500-6700K, 4000-4500K theo yêu cầu. Chip và nguồn theo Knowledge mục 1 (người dùng xác nhận 22/12/2026). 130 lm/W = 31.200 / 240. Tính điện: 0,24 kW x 10 giờ x 26 ngày = 62,4 kWh, x 2.000 đồng = 124.800 đồng (đơn giá là giả định). Diện tích: 8 x 8 = 64, 10 x 10 = 100 m2 (ước tính từ khoảng cách lắp). Mốc chiều cao và góc chiếu trong bảng là kinh nghiệm phổ biến, đã nói rõ không phải tiêu chuẩn.
+- **Nguồn số liệu (đọc 23/12/2026):** `san_pham.md` (API cửa hàng, CSV 15/12/2026): BUFO1-240, 240W, 31.200 lm, Ra >70, bảo hành 24 tháng, giá 3.328.600 đồng. Trang sản phẩm bufo1-240 mở lại: góc 60/90/120 độ, treo cao 10-15 m, khoảng cách 8-10 m, nhiệt độ màu 2700-3500K, 5500-6700K, 4000-4500K theo yêu cầu. Chip và nguồn theo Knowledge mục 1 (người dùng xác nhận 22/12/2026). 130 lm/W = 31.200 / 240. Tính điện: 0,24 kW x 10 giờ x 26 ngày = 62,4 kWh, x 2.000 đồng = 124.800 đồng (đơn giá là giả định). Diện tích: 8 x 8 = 64, 10 x 10 = 100 m2 (ước tính từ khoảng cách lắp). Độ rọi: 31.200 x 0,8 x 0,8 / 100 = 200, / 64 = 312 lux (xưởng sạch); 31.200 x 0,8 x 0,7 / 100 = 175, / 64 = 273 lux (bụi vừa). Mốc chiều cao và góc chiếu trong bảng là kinh nghiệm phổ biến, đã nói rõ không phải tiêu chuẩn.
 - **Lưu ý dữ liệu:** trang sản phẩm ghi cấp IP không thống nhất (bảng thông số IP54, phần mô tả IP40, và nói đèn không chống nước, không dùng ngoài trời). Người dùng xác nhận IP54 ngày 23/12/2026, nội dung và outline đã sửa theo; CSV đã sửa, trang sản phẩm còn ghi IP40 ở ô Tiêu chuẩn và mô tả, cần sửa trên website.
 - **[CẦN BỔ SUNG] còn lại:** 0.
 - **Bài blog trùng intent:** không có bài blog cùng từ khóa "đèn led nhà xưởng 240w". Link sang bài cách chọn đèn và bài đèn highbay là gì để người đọc muốn tìm hiểu sâu thêm; danh mục giữ từ khóa chọn mua và báo giá.
