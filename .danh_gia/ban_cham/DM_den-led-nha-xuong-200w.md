@@ -50,7 +50,7 @@ Diện tích quyết định số đèn chứ không quyết định model, và 
 
 ## So sánh các dòng đèn highbay 200w đang bán: Philips, Rạng Đông, HLB
 
-Bảng dưới đặt cùng tiêu chí các nhóm đèn đang bán trong danh mục. Giá tham khảo tại thời điểm 23/12/2026, quang thông tính theo số công bố của từng model.
+Bảng dưới đặt cùng tiêu chí các nhóm đèn đang bán trong danh mục. Quang thông tính theo số công bố của từng model.
 
 | Nhóm model | Giá tham khảo | IP | Quang thông | Bảo hành |
 |---|---|---|---|---|
@@ -76,7 +76,7 @@ Chọn xong dòng đèn, câu hỏi tiếp theo là giá và cách nhận báo g
 
 ## Giá đèn LED nhà xưởng 200w và cách nhận báo giá theo số lượng
 
-Giá tham khảo tại thời điểm 23/12/2026: thấp nhất là B5-200, khoảng 2,0 triệu đồng, cao nhất là BUFO3-200, khoảng 6,8 triệu đồng. Hai đầu khoảng giá cách nhau khoảng 3,4 lần. Ngay trong B-series cùng IP40, cùng 26.000 lm, giá đã chênh từ 2,0 đến 5,8 triệu đồng. B3-200 có giá khoảng 3,2 triệu đồng, còn BUFO4-200 (IP54) khoảng 4,6 triệu đồng.
+Thấp nhất là B5-200, khoảng 2,0 triệu đồng, cao nhất là BUFO3-200, khoảng 6,8 triệu đồng. Hai đầu khoảng giá cách nhau khoảng 3,4 lần. Ngay trong B-series cùng IP40, cùng 26.000 lm, giá đã chênh từ 2,0 đến 5,8 triệu đồng. B3-200 có giá khoảng 3,2 triệu đồng, còn BUFO4-200 (IP54) khoảng 4,6 triệu đồng.
 
 [ẢNH: Đèn LED công nghiệp B3-200 dòng B-series 200W | alt: Đèn LED công nghiệp B3-200 200W, model B-series của HLB | tên file: den-led-cong-nghiep-b3-200-gia-tham-khao.jpg]
 

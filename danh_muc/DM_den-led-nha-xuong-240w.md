@@ -52,7 +52,7 @@ Bảng dưới là thông số của BUFO1-240, đèn HLB phân phối, lắp r�
 | Góc chiếu | 60, 90 hoặc 120 độ |
 | Cấp bảo vệ | IP40 |
 | Bảo hành | 24 tháng |
-| Giá tham khảo tại thời điểm 23/12/2026 | 3.328.600 đồng |
+| Giá niêm yết | 3.328.600 đồng |
 
 [ẢNH: Kiểu dáng đèn LED nhà xưởng BUFO1-240 | alt: Kiểu dáng đèn LED highbay 240w BUFO1-240 cho nhà xưởng trần cao | tên file: den-led-highbay-240w-bufo1-240-kieu-dang.jpg]
 
@@ -68,7 +68,7 @@ Chip và nguồn là tùy chọn khi đặt, ảnh hưởng đến giá, nên b�
 
 ## Giá đèn LED nhà xưởng 240w và cách nhận báo giá theo số lượng
 
-Giá tham khảo tại thời điểm 23/12/2026 của BUFO1-240 khoảng 3,3 triệu đồng mỗi bộ, giá đủ ghi ở bảng thông số phía trên. Giá thay đổi theo số lượng, thời điểm và hãng chip, hãng nguồn bạn chọn.
+Giá niêm yết của BUFO1-240 khoảng 3,3 triệu đồng mỗi bộ, giá đủ ghi ở bảng thông số phía trên. Giá thay đổi theo số lượng và thời điểm, cũng như hãng chip, hãng nguồn bạn chọn.
 
 Để nhận báo giá theo số lượng, bạn gửi cho HLB:
 
