@@ -72,7 +72,7 @@ Không có ý kiến khác thì làm theo phương án A, không ghi ngưỡng d
 
 - Ảnh cũ: nội dung cũ của danh mục không có ảnh, không dùng lại.
 - Chỗ ảnh mới (ảnh sản phẩm website B11-300):
-  - H2 24 đèn hay 36 đèn: ảnh kho rộng trần cao bố trí đèn theo lưới (media 5190), nguồn ảnh sản phẩm website B11-300; ảnh minh họa chung, alt không gọi đèn trong ảnh là B11-300.
+  - H2 so sánh 24 đèn hay 36 đèn: ảnh kho rộng trần cao bố trí đèn theo lưới (media 5190), nguồn ảnh sản phẩm website B11-300; ảnh minh họa chung, alt không gọi đèn trong ảnh là B11-300.
   - H2 treo đèn trên mái: ảnh đèn nhìn nghiêng thấy chóa và thân đèn (media 5187), nguồn ảnh sản phẩm website B11-300.
   - H2 thông số: ảnh mặt 6 chip COB nhìn thẳng (ảnh cấu tạo chip LED trên trang sản phẩm), nguồn ảnh sản phẩm website B11-300.
 - H2 trần cao, IP, giá, bảo hành, kết, FAQ không đặt ảnh (ảnh còn lại gần trùng góc chụp; không có ảnh thật cho môi trường bụi ẩm).
