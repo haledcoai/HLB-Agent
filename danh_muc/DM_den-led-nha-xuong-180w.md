@@ -56,7 +56,7 @@ Chip COB gom ánh sáng vào vài khối chip lớn (B1 có 4 mắt, B11 có 3 c
 | B1-180 | COB | 8 kg | 4.079.250 | 4 mắt chip COB, nặng nhất; điện áp vào 165-265 VAC |
 | B11-180 | COB | 6,7 kg | 4.199.938 | 3 chip COB, giá cao nhất |
 
-Giá trong bảng là giá tham khảo tại thời điểm 23/12/2026.
+Giá trong bảng là giá niêm yết, thay đổi theo số lượng và thời điểm đặt hàng.
 
 Thông số chung của cả 6 model: công suất 180W, quang thông 23.400 lm, hiệu suất 130 lm/W (mỗi watt cho 130 lumen), tuổi thọ 50.000-65.000 giờ. Chỉ số hoàn màu Ra trên 70, hệ số công suất trên 0,95, kích thước Ø500 x H800 mm.
 
@@ -68,7 +68,7 @@ Cùng là SMD, B4 (3,8 kg) và B5 (4,5 kg) nhẹ hơn nên dễ treo hơn, B2 (7
 
 ## Giá đèn LED nhà xưởng 180w và cách nhận báo giá theo số lượng
 
-Giá đèn LED nhà xưởng 180w ở thời điểm 23/12/2026 đi từ khoảng 1,7 đến 4,2 triệu đồng mỗi bộ. Nhóm SMD (B2 đến B5) khoảng 1,7-3,2 triệu đồng, nhóm COB (B1, B11) khoảng 4,1-4,2 triệu đồng. Giá niêm yết đổi theo thời điểm và số lượng đặt.
+Giá đèn LED nhà xưởng 180w đi từ khoảng 1,7 đến 4,2 triệu đồng mỗi bộ. Nhóm SMD (B2 đến B5) khoảng 1,7-3,2 triệu đồng, nhóm COB (B1, B11) khoảng 4,1-4,2 triệu đồng.
 
 HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu. Dự án có thể nhận hàng mẫu miễn phí, tối đa 2 sản phẩm, khách hoàn lại hàng mẫu sau khi kiểm tra.
 
@@ -80,7 +80,7 @@ HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lư�
 
 IP40 chặn vật rắn từ 1 mm trở lên, không chặn nước và không kín bụi mịn. Cả 6 model đều IP40, nên chỉ hợp xưởng khô, sạch, mái kín như kho thành phẩm, xưởng lắp ráp.
 
-Xưởng có nước bắn khi vệ sinh cần tối thiểu IP54. Xưởng bụi gỗ, bụi xi măng, bột, dệt cần IP65. Xưởng rửa bằng vòi áp lực, độ ẩm cao cần IP65-IP66. Gặp các môi trường này, xem danh mục đèn LED nhà xưởng 150w và 200w (link ở bảng chọn theo chiều cao trần). Danh mục đó có model IP54 và IP65, ghi rõ ở bảng thông số từng sản phẩm.
+Xưởng có nước bắn khi vệ sinh cần tối thiểu IP54, xưởng bụi gỗ, bụi xi măng, bột, dệt cần IP65. Xưởng rửa bằng vòi áp lực, độ ẩm cao cần IP65-IP66. Gặp các môi trường này, xem danh mục đèn LED nhà xưởng 150w và 200w (link ở bảng chọn theo chiều cao trần). Hai danh mục này có model IP54 và IP65, ghi rõ ở bảng thông số từng sản phẩm.
 
 Bụi bám lên thân đèn làm đèn nóng hơn và giảm lượng sáng, nên xưởng nhiều bụi vẫn cần vệ sinh định kỳ dù đèn đã đủ cấp IP. Xưởng có nguồn nhiệt như lò sấy, lò đúc thì treo đèn cách xa nguồn nhiệt, chừa khoảng thoáng quanh thân tản nhiệt. Hãy gửi điều kiện lắp đặt cho HLB trước khi chọn model.
 
@@ -135,4 +135,4 @@ Có. Khách đặt cho dự án được chọn hãng chip LED (Cree, Bridgelux,
   - den-nha-xuong-180w-model-b11-180.jpg = ảnh sản phẩm website B11-180
   - den-nha-xuong-180w-model-b2-180.jpg = ảnh sản phẩm website B2-180
   - Bài cũ không có ảnh trong nội dung nên không dùng lại. H2 IP40, bảo hành, kết, FAQ không đặt ảnh theo outline đã duyệt.
-- Điểm cần người dùng quyết: không có. Kết khối dưới nói xưởng trần cao hơn 13 m và dưới 6 m nên xem công suất khác; đã link 150w, 200w ở bảng chọn nhanh.
+- Điểm cần người dùng quyết: không có. Kết khối dưới nói xưởng trần cao hơn 13 m và dưới 6 m nên xem công suất khác; đã link 120w, 150w, 200w ở bảng chọn nhanh.
