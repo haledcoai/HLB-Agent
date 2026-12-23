@@ -63,6 +63,27 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói BUFO1-100 dùng 100 chip SMD; ảnh thấy đĩa bay mặt chip SMD",
       "trang_thai": "cho_duyet"
+    },
+    {
+      "ten": "nichia-757-3030-chip-led-trang-hang.jpg",
+      "file": "anh/Bai_chip-led-nichia/nichia-757-3030-chip-led-trang-hang.jpg",
+      "nguon": "nha-san-xuat",
+      "alt": "Chip LED Nichia dòng 757 kích thước 3030 nhìn nghiêng, hai die phát sáng trong lớp phosphor vàng",
+      "chu_thich": "Chip LED Nichia dòng 757 (3030) do hãng công bố, linh kiện phát sáng nằm trong đèn.",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "Ảnh gốc 510 px đặt trên nền trắng, chip là mã NF2W757GR-V3 cùng dòng 757",
+      "mo_ta": "Chip LED Nichia dòng 757 kích thước 3030",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh NF2W757GR-V3 trang Nichia, ghép lên nền trắng, không logo bên trung gian",
+      "prompt": "",
+      "tac_gia": "Nichia",
+      "url_nguon": "https://led-ld.nichia.co.jp/en/product/lighting_757.html",
+      "kieu": "",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Đoạn giới thiệu Nichia và chip LED; ảnh cho thấy chip 757 3030 của hãng, nền trắng",
+      "trang_thai": "cho_duyet"
     }
   ]
 }
