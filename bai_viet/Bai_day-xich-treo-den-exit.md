@@ -14,7 +14,7 @@
 
 # Dây xích treo đèn exit: chọn cỡ xích đủ tải cho đèn thoát hiểm
 
-Dây xích treo đèn exit nên chọn theo tải của cả bộ đèn, kể cả pin. Chia tải cho hai sợi rồi nhân hệ số an toàn 5: đèn 2 kg cần tải phá hủy từ 5 kg mỗi sợi. Xích dài theo độ cao trần, để biển cách sàn 2 đến 2,7 m. Xưởng ẩm nên dùng inox 304.
+Dây xích treo đèn exit nên chọn theo khối lượng cả bộ đèn, kể cả pin. Chúng tôi chia tải cho hai sợi rồi nhân hệ số an toàn 5: đèn 2 kg cần mỗi sợi có tải phá hủy từ 5 kg, thường là xích 1,6 đến 2 mm. Xích dài theo độ cao trần, để biển cách sàn 2 đến 2,7 m. Xưởng ẩm nên dùng inox 304.
 
 ## Đèn exit nào cần xích và xích gồm những gì
 
@@ -28,7 +28,7 @@ Một bộ xích gồm đoạn xích cắt theo độ cao trần, móc hoặc kh
 
 [ẢNH: Dây xích treo đèn exit hai mặt, hai sợi xích có móc vòng ở hai đầu | alt: Dây xích treo đèn exit hai mặt, hai sợi xích có móc vòng ở hai đầu | tên file: den-exit-hai-mat-treo-tran-hai-soi-xich.jpg]
 
-Biết đèn nào cần xích rồi, câu hỏi kế tiếp là xích của đèn exit khác xích dùng cho đèn nặng ở điểm nào.
+Xích của đèn exit không dùng chung được với xích treo đèn nặng, vì hai loại khác nhau về tải và đầu móc.
 
 ### Xích exit khác xích highbay ở tải và đầu móc
 
@@ -38,7 +38,7 @@ Cách treo đèn nặng có những yêu cầu riêng, xem thêm [3 cách treo �
 
 [ẢNH: Đèn exit nhìn từ mặt trước với hai vòng treo ở mép trên khung | alt: Đèn exit nhìn từ mặt trước với hai vòng treo ở mép trên khung | tên file: den-exit-hai-vong-treo-mep-tren-khung.jpg]
 
-Tách đúng loại xích xong, bạn còn phải chọn chất liệu hợp với không khí trong xưởng.
+Chất liệu xích quyết định xích gỉ sau bao lâu, nên chọn theo không khí trong xưởng trước khi tính cỡ.
 
 ## Chọn chất liệu xích theo môi trường xưởng
 
