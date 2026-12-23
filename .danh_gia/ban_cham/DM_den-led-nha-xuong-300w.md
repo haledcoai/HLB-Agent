@@ -23,10 +23,11 @@ Chọn 300W là chọn một cách bố trí: ít điểm treo hơn, mỗi đi�
 
 ## Cùng 2.400 m², nên treo 24 đèn 300w hay 36 đèn 200w?
 
-Giả định để tính: xưởng 40 x 60 m, cần độ rọi (lượng ánh sáng trên mặt sàn) trung bình 200 lux. Hệ số sử dụng UF 0,8 là phần ánh sáng tới được mặt làm việc, hệ số duy trì MF 0,7 trừ hao do bụi và đèn giảm sáng. Đèn B11-300 cho 39.000 lm. Đèn 200W giả định cho 26.000 lm, tức cùng 130 lm/W (lumen trên mỗi watt).
+Giả định để tính: xưởng 40 x 60 m, cần độ rọi (lượng ánh sáng trên mặt sàn) trung bình 200 lux. Hệ số sử dụng UF 0,8 là phần ánh sáng tới được mặt làm việc. Hệ số duy trì MF lấy 0,7 để dự phòng đèn giảm sáng và bám bẩn, vì treo cao khó lau thường xuyên. Đèn B11-300 cho 39.000 lm, đèn 200W giả định cho 26.000 lm, cùng 130 lm/W (lumen trên mỗi watt).
 
 - **Số đèn tối thiểu 300W:** 200 x 2.400 / (39.000 x 0,8 x 0,7) = 21,98, làm tròn lên 22 đèn.
 - **Số đèn tối thiểu 200W:** 200 x 2.400 / (26.000 x 0,8 x 0,7) = 32,97, làm tròn lên 33 đèn.
+- **Nếu xưởng sạch và lau đèn đều:** lấy MF 0,8, tối thiểu còn 20 đèn 300W hoặc 29 đèn 200W.
 - **Sau khi xếp lưới đều:** 24 đèn 300W (4 x 6) hoặc 36 đèn [200W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/) (6 x 6).
 
 | Tiêu chí | 24 đèn 300W | 36 đèn 200W |
@@ -40,15 +41,24 @@ Giả định để tính: xưởng 40 x 60 m, cần độ rọi (lượng ánh 
 
 Với 8 giờ mỗi ngày, 26 ngày mỗi tháng, cả hai phương án đều dùng khoảng **1.498 kWh mỗi tháng**. Phương án 300W bớt 12 bộ đèn phải treo, đấu điện và lau chùi. Phương án 200W có lưới dày hơn, đáng xét khi xưởng có nhiều dãy kệ, máy cao che sáng.
 
-Đây là ước tính ban đầu. Vị trí đèn và độ đều ánh sáng cần được mô phỏng bằng DIALux (phần mềm tính chiếu sáng) theo mặt bằng thật, xem thêm [cách chọn đèn LED nhà xưởng](https://denlednhaxuongcaocap.com/tu-van/cach-chon-den-led-nha-xuong/). Phép so trên chỉ có ý nghĩa khi mái đủ cao cho đèn 300W.
+Đây là ước tính ban đầu. Vị trí đèn và độ đều ánh sáng cần được mô phỏng bằng DIALux (phần mềm tính chiếu sáng) theo mặt bằng thật, xem thêm [cách chọn đèn LED nhà xưởng](https://denlednhaxuongcaocap.com/tu-van/cach-chon-den-led-nha-xuong/).
+
+Phép so này dùng cho độ cao treo khoảng 13-14 m, với đèn 200W loại góc chiếu 60 độ (dòng B-series 200W chỉ có 90 và 120 độ). Treo trên 14 m thì đèn 200W thường không đủ, đừng lấy phương án 36 đèn thay cho 300W; mái thấp hơn 13 m thì phải chọn lại công suất.
 
 ## Trần cao bao nhiêu thì đèn 300w mới phát huy
 
 B11-300 được khuyến nghị treo ở độ cao **13-15 m**, các đèn cách nhau 10-12 m. Ở tầm này chùm sáng có đủ quãng đường để mở rộng, vùng sáng của hai đèn kề nhau chồng lên nhau.
 
-Trần thấp hơn hẳn thì bạn gặp một trong hai lỗi. Giữ lưới thưa, sàn sẽ có vệt sáng tối xen kẽ. Treo dày cho đều thì thừa sáng và chói mắt người ngẩng lên. Khi đó nên chuyển sang [đèn 250W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/) hoặc 200W.
+Trần thấp hơn hẳn thì bạn gặp một trong hai lỗi. Giữ lưới thưa, sàn sẽ có vệt sáng tối xen kẽ. Treo dày cho đều thì thừa sáng và chói mắt người ngẩng lên. Khi trần nằm ngoài khoảng 13-15 m, bạn có thể chọn theo các mức sau:
 
-Chóa là phần loe quanh chip, có nhiệm vụ định hướng ánh sáng. Theo kinh nghiệm, chóa sâu 90 độ hợp điểm treo cao hoặc lối đi giữa kệ. Chóa nông 120 độ dùng khi cần phủ rộng khu sản xuất thoáng. Đây không phải tiêu chuẩn. Đủ chiều cao rồi, việc tiếp theo là xem mái có chỗ treo đèn an toàn hay không.
+- **Trần 10-13 m:** xem [đèn 250W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/).
+- **Trần 8-10 m:** đèn 200W thường đủ sáng.
+- **Trần dưới 8 m:** xét đèn 100-150W.
+- **Trần trên 15 m:** gửi HLB mặt bằng và độ rọi cần đạt để tính lại bằng DIALux trước khi chọn B11-300.
+
+Chóa là phần loe quanh chip, có nhiệm vụ định hướng ánh sáng. Theo kinh nghiệm, không phải tiêu chuẩn, ở tầm 13-15 m nên chọn chóa sâu 90 độ để ánh sáng xuống tới sàn.
+
+Chóa nông 120 độ ở tầm này làm ánh sáng loãng khi xuống đến nơi, chỉ đặt khi mô phỏng cho thấy sàn vẫn đủ độ rọi. Đủ chiều cao rồi, việc tiếp theo là xem mái có chỗ treo đèn an toàn hay không.
 
 ## Treo đèn 5,3 kg, đường kính 570 mm: kiểm gì trên mái trước khi đặt
 
@@ -89,9 +99,7 @@ PF càng gần 1 thì dòng điện trên đường dây càng ít phần vô í
 - **Hãng nguồn (driver):** Meanwell hoặc Done.
 - **Màu ánh sáng:** trắng 5500-6700K, vàng 2700-3500K, hoặc trung tính 4000-4500K khi đặt riêng.
 
-B11-300 tản nhiệt bằng công nghệ Graphene theo dây chuyền sản xuất của HALEDCO. Chốt xong cấu hình, bạn cần chắc rằng môi trường xưởng không vượt quá cấp bảo vệ của đèn.
-
-Muốn xem thêm kiểu dáng khác, bạn tham khảo [các mẫu đèn LED nhà xưởng 300W](https://denlednhaxuongcaocap.com/tu-van/den-led-nha-xuong-300w/).
+B11-300 tản nhiệt bằng công nghệ Graphene theo dây chuyền sản xuất của HALEDCO. Muốn so thêm kiểu dáng, bạn xem [các mẫu đèn LED nhà xưởng 300W](https://denlednhaxuongcaocap.com/tu-van/den-led-nha-xuong-300w/). Chốt xong cấu hình, bạn cần chắc rằng môi trường xưởng không vượt quá cấp bảo vệ của đèn.
 
 ## Mái xưởng ẩm, nhiều bụi có lắp đèn 300w này được không
 
@@ -116,7 +124,8 @@ B11-300 có giá **7.344.000 đồng một bộ**. Với ví dụ 24 bộ ở tr
 B11-300 bảo hành 24 tháng cho chip LED và driver, cần giấy tờ bảo hành. Đèn ở độ cao 13 m tốn công tháo, nên bạn được lợi khi **HLB chịu chi phí tháo lắp và vận chuyển khi bảo hành**.
 
 - **Đèn lỗi trong 15 ngày đầu:** còn nguyên tem nhãn thì được đổi mới.
-- **Lỗi sau 15 ngày:** sửa chữa hoặc thay linh kiện, xử lý trong khoảng 10-15 ngày. Lỗi do nhà sản xuất được đổi trả miễn phí.
+- **Sau 15 ngày, còn trong thời hạn bảo hành:** sửa chữa hoặc thay linh kiện, xử lý trong khoảng 10-15 ngày.
+- **Lỗi do nhà sản xuất:** đổi trả hoàn toàn miễn phí.
 - **Đặt nhầm, muốn đổi model:** trong 15 ngày, đèn còn mới nguyên, chưa sử dụng, phí 10% giá trị hàng.
 
 Hàng giao toàn quốc từ kho Hà Nội, miễn phí với đơn trên 5 triệu đồng trong bán kính 10 km từ văn phòng Xuân Đỉnh. Hỗ trợ kỹ thuật và bảo hành qua số 02437 918 122.
@@ -125,7 +134,7 @@ Hàng giao toàn quốc từ kho Hà Nội, miễn phí với đơn trên 5 tri�
 
 Đèn led nhà xưởng 300w đáng chọn khi trần khoảng 13-15 m, mặt bằng rộng, khô, sạch và bạn muốn ít điểm treo. Xưởng trần thấp, nhiều kệ cao che khuất hoặc nhiều bụi, ẩm thì chưa nên. Đèn HLB được nhiều dự án tin dùng, nhưng phương án đúng vẫn bắt đầu từ mặt bằng của bạn.
 
-Gửi HLB kích thước xưởng, chiều cao lắp, môi trường và số lượng dự kiến. Kỹ sư tính bố trí bằng DIALux miễn phí, gửi kèm báo giá. Liên hệ hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/).
+Gửi HLB kích thước xưởng, chiều cao lắp, độ rọi cần đạt, môi trường và số lượng dự kiến. Kỹ sư tính bố trí bằng DIALux miễn phí, gửi kèm báo giá. Liên hệ hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/).
 
 ## Câu hỏi thường gặp
 
@@ -139,7 +148,7 @@ Có, khi xưởng có khu trần thấp như gác lửng, phòng đóng gói hay
 
 ### Dùng lại điểm treo đèn cao áp cũ cho đèn 300w được không
 
-Được nếu điểm treo cũ còn chắc và khoảng cách giữa chúng khớp với lưới tính toán mới. Đừng giả định một đổi một là đủ sáng: cần tính lại độ rọi theo vị trí thật. Thợ điện kiểm tra dây cũ và tháo chấn lưu (bộ kích của đèn cao áp) khỏi mạch trước khi đấu đèn LED.
+Được nếu điểm treo cũ còn chắc và khoảng cách giữa chúng khớp với lưới tính toán mới. Đừng giả định một đổi một là đủ sáng: cần tính lại độ rọi theo vị trí thật. Trước khi đấu đèn LED, thợ điện kiểm tra dây cũ, tháo chấn lưu (bộ ổn định dòng cho bóng cao áp), bộ kích và tụ khỏi mạch.
 
 # C. Ghi chú cho người duyệt
 
@@ -147,7 +156,7 @@ Có, khi xưởng có khu trần thấp như gác lửng, phòng đóng gói hay
   - Giữ, viết lại: hiệu suất 130 lm/W, tuổi thọ 50.000-65.000 giờ (từ meta cũ), chip theo yêu cầu dự án.
   - Bỏ: SEO title "chính hãng bền đẹp giá rẻ" (từ tuyệt đối), "Sẵn kho" (không có dữ liệu tồn kho). Khối trên, khối dưới cũ trống.
 - **Nguồn số liệu (đọc 23/12/2026):** API cửa hàng và trang https://denlednhaxuongcaocap.com/den-led-nha-xuong-300w/b11-300/ (giá 7.344.000 đồng, giá gốc bằng giá bán; 120-265 VAC, PF >0,95, 39.000 lm, 130 lm/W, 2700-3500K, 5500-6700K, 4000-4500K theo yêu cầu, Ra >70, IP40, CE, RoHS, 90/120 độ, Ø570 x 470 mm, 5,3 kg, 6 chip COB, nguồn Meanwell hoặc Done, treo 13-15 m, cách nhau 10-12 m). Chip theo Knowledge mục 1. Bảo hành, đổi trả, giao hàng theo Knowledge mục 1.1.
-- **Giả định phép tính:** đèn 200W 26.000 lm là giả định (mức của nhiều mẫu trong danh mục 200w), không nêu mã. N = 21,98 và 32,97; lưới 4 x 6 và 6 x 6; 24 x 39.000 = 36 x 26.000 = 936.000 lm; 7,2 kW x 8 giờ x 26 ngày = 1.497,6 kWh; 24 x 7.344.000 = 176.256.000 đồng; 8 x 300W = 2,4 kW mỗi pha.
+- **Giả định phép tính:** đèn 200W 26.000 lm là giả định (mức của nhiều mẫu trong danh mục 200w), không nêu mã. N = 21,98 và 32,97 (MF 0,7), 19,23 và 28,85 (MF 0,8); mốc 13-14 m, góc 60 độ cho đèn 200W theo bảng chiều cao của danh mục 200w (kinh nghiệm); lưới 4 x 6 và 6 x 6; 24 x 39.000 = 36 x 26.000 = 936.000 lm; 7,2 kW x 8 giờ x 26 ngày = 1.497,6 kWh; 24 x 7.344.000 = 176.256.000 đồng; 8 x 300W = 2,4 kW mỗi pha.
 - **Gợi ý diện tích trên trang sản phẩm:** trang B11-300 ghi xưởng dưới 2.000 m² nên tham khảo đèn 250W. Theo câu trả lời "phương án A", nội dung không nêu ngưỡng này.
 - **Không dùng từ trang sản phẩm:** "tiết kiệm điện gấp 3 lần", "tiết kiệm 70%", "không nên chiếu sáng quá 10 tiếng", câu ghép ISO với TCVN, hiệu suất nguồn 0,98. Chính sách trên trang sản phẩm (vận chuyển Hà Nội và TP.HCM, số bảo hành 0967569588) khác Knowledge 1.1, đã viết theo Knowledge; nên sửa trang sản phẩm.
 - **[CẦN BỔ SUNG] còn lại:** 0.
