@@ -54,4 +54,6 @@ metadata:
 
 **Why:** rút từ lần chấm DM_den-chong-chay-no-0-6m vòng 1 (25/11/2026).
 **How to apply:** dùng ở bước kiểm tra cơ học và đối chiếu dữ liệu của mỗi lần chấm danh mục.
+- Viết lại để hết trùng câu chữ (150w vòng 9, 23/12): hay sinh câu sai kiến thức ("số đèn không suy ra từ m²", "góc rộng đỡ chói", "ánh sáng vàng đỡ mỏi mắt"), câu dẫn bảng tả sai cột giá, đoạn 5 câu/1 câu; đọc từng câu mới.
+- Đếm câu bằng regex tách theo dấu ":" đếm thừa câu (định nghĩa "Độ rọi (lux) là...: ..."); đọc lại tay đoạn báo 4-5 câu.
 - Danh mục một model (300w, 23/12/2026): kiểm chú giải linh kiện ở FAQ (chấn lưu khác bộ kích), MF có khớp môi trường IP của đèn không, phép so hai công suất có chung tầm treo không (đối chiếu bảng trần DM 200w, 240w).
