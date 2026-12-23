@@ -534,8 +534,8 @@ def test_trang_nhap_danh_muc_khong_nhan():
 def test_outline_len_bang():
     """Outline du 6 muc duoc chep nguyen van vao JSON; thieu muc thi thoat ma 1, khong ghi file."""
     script = os.path.join(ROOT, "dieu_phoi", "outline_len_bang.py")
-    muc = ["**1. Loại bài:** hướng dẫn chọn đèn cho nhà xưởng", "**2. Từ khóa phụ:** đèn led, đèn xưởng, highbay",
-           "**3. Outline**\n- H1: %s\n- SEO title: %s" % ("H" * 60, "S" * 60),
+    muc = ["**1. Loại bài:** hướng dẫn chọn đèn cho nhà xưởng\n- Khác bài HLB cùng loạt: chưa có bài gần chủ đề", "**2. Từ khóa phụ:** đèn led, đèn xưởng, highbay",
+           "**3. Outline**\n- H1: %s\n- SEO title 1: %s\n- SEO title 2: %s\n- SEO title 3: %s" % ("H" * 60, "S" * 60, "T" * 60, "U" * 60),
            "**4. Câu hỏi:** không có câu hỏi nào cho người dùng", "**5. CTA:** gửi diện tích, nhận báo giá",
            "**6. Ảnh:** bài mới, không có ảnh cũ"]
     goc = duong_dan.ROOT
@@ -675,6 +675,33 @@ def test_hook_nhac_cham_bo_qua_bao_cao():
                 chay(p.da_sua, tool_input={"file_path": path})
                 ra = chay(p.stop)
                 assert '"block"' in ra and "Bai_x.md" in ra, ra
+
+
+def test_trung_noi_bo():
+    """Cung cau chu, cung khuon H2 voi bai khac thi bat; chinh sach giong nhau va dau ngat thi khong."""
+    import trung_noi_bo
+    tu_van = " ".join("tu%d" % i for i in range(30)) + "."
+    rieng = " ".join("rieng%d" % i for i in range(30)) + "."
+    chinh_sach = "Bảo hành " + " ".join("cs%d" % i for i in range(30)) + "."
+    h2 = ["Cách chọn đèn %s theo chiều cao trần", "So sánh các dòng %s đang bán", "Giá đèn %s và cách nhận báo giá"]
+
+    def bai(w, doan):
+        return "# A. SEO\n\n# B. Bài\n\n" + "\n\n".join("## %s\n\n%s" % (h % w, doan) for h in h2[:1]) + \
+            "\n\n" + "\n\n".join("## " + h % w for h in h2[1:]) + "\n\n## Kết\n\n" + chinh_sach + "\n\n# C. Ghi chú\n"
+    goc = duong_dan.ROOT
+    with tempfile.TemporaryDirectory() as d:
+        duong_dan.ROOT = d
+        try:
+            p = {w: os.path.join(d, "danh_muc", "DM_den-%s.md" % w) for w in ("100w", "200w", "300w")}
+            _ghi(p["100w"], bai("100w", tu_van))
+            _ghi(p["200w"], bai("200w", tu_van))
+            _ghi(p["300w"], bai("300w", rieng))
+            assert [(t, x[0][1]) for t, _, x in trung_noi_bo.trung_chu(p["100w"])] == [("DM_den-200w", 30)]
+            assert trung_noi_bo.trung_chu(p["300w"]) == []
+            assert len(trung_noi_bo.trung_dan_bai([h % "100w" for h in h2], p["100w"])) == 2
+            assert trung_noi_bo.trung_dan_bai(["Trần cao 12 m lắp mấy bộ", "Thay cao áp 400W", "Khi nào nên lên 240W"], p["100w"]) == []
+        finally:
+            duong_dan.ROOT = goc
 
 
 def load_tests(_loader, _tests, _pattern):

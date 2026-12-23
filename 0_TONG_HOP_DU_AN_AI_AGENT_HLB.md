@@ -32,6 +32,7 @@ Agent nhận bộ từ khóa, nghiên cứu SERP, lập outline gửi duyệt, v
 | tools/loc_san_pham.py | Lọc CSV sản phẩm theo từ khóa (công suất, hãng, tên dòng), để Agent không đọc cả file CSV |
 | tools/nghien_cuu.py | Lấy SERP (SerpApi), lưu văn bản bài top, lưu outline đã chốt (`luu-outline`) |
 | tools/kiem_tra_bai.py | Kiểm tra lỗi cơ học của bài (dấu gạch, từ cấm, link, độ dài SEO, định dạng số, giọng văn, heading lệch outline, đoạn trùng bài top). Thoát mã 1 khi còn LỖI |
+| tools/trung_noi_bo.py | So câu chữ và khuôn H2 giữa các bài blog, danh mục trong repo; `--cung-loat <file>` in heading các bài gần chủ đề. `kiem_tra_bai.py` và `outline_len_bang.py` dùng chung |
 | tools/tien_ich.py | Hàm dùng chung: `sua_json` sửa file JSON trạng thái có khóa (chạy song song không mất dữ liệu), `bien_moi_truong` đọc biến môi trường, thiếu thì đọc registry Windows |
 | tests/test_cong_cu.py | Bài kiểm tự động cho công cụ (mọi dòng CSV nhận ra model, chứng nhận theo model, khóa đang chấm). Chạy `python tests/test_cong_cu.py` sau khi sửa `kiem_tra_bai.py`, `phieu_duyet.py` hoặc làm mới CSV |
 | tools/phieu_duyet.py | Ghi và kiểm tra phiếu duyệt (`.danh_gia/<bài>.json`, kèm mã kiểm tra nội dung); `lan-truoc`, `khac` cho vòng 2; `bac-bo`; `xuat`. Kiêm các hook: chặn đăng khi chưa có phiếu ĐẠT; chỉ agent đánh giá được ghi phiếu; đánh dấu đang chấm; ghi nhận bài vừa sửa; không cho kết thúc lượt khi bài vừa sửa chưa được chấm lại |
@@ -81,6 +82,8 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 - Lệnh `site:` trên Google không trả kết quả đúng cho website này, dùng ô tìm kiếm của website (`/?s=từ khóa&post_type=post`) để kiểm tra trùng chủ đề.
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
+
+- **Nội dung độc nhất giữa các trang HLB (23/12/2026, người dùng chốt trong chat, kèm 3 tài liệu Google Search):** file 1 mục 7.1, `viet_blog/nghien_cuu.md`, `viet.md`, `viet_danh_muc.md`, `cham_blog.md` D13, `cham_danh_muc.md` G8, `cham_chung.md`, hai agent viết; thêm `tools/trung_noi_bo.py`, outline bắt buộc có dòng "Khác bài HLB cùng loạt". Bài viết trước ngày này chưa sửa: danh mục 150w và 200w trùng khoảng một nửa câu chữ, 240w trùng 19% với hai danh mục đó; blog chống cháy nổ (0,6m, 1m2, 20w, 40w, 50w, 80w, 100w, 250w, highbay) và chip Cree, Luxeon cũng vượt ngưỡng.
 
 - **Cho dùng câu "được nhiều dự án tin dùng" ở mọi bài (23/12/2026, người dùng chốt qua bình luận trên bảng):** outline danh mục 250w đề xuất bỏ câu này với lý do "không có nguồn, câu tuyệt đối", là suy rộng sai quy tắc. Sửa file 1 mục 3, Knowledge mục 1, `cham_*`, `agent-blog.md`, `agent-danh-muc.md`. Vẫn không kèm số dự án, tên công trình, tên khách khi chưa có dữ liệu.
 - **Bỏ ô "Chạy thử" khi nạp từ khóa (23/12/2026, người dùng chốt):** ô này để thử công cụ thời gian đầu, không còn bài nào dùng. Xóa ô, nhãn và trường `thu_nghiem` khỏi `bang-dieu-phoi.html`, `DIEU_PHOI.md`, `dieu_phoi/xoa.md`, `prompt_lich_phien_rieng.md`.

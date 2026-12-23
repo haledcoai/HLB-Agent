@@ -35,6 +35,7 @@ import duong_dan  # noqa: E402
 import tien_ich  # noqa: E402
 import nghien_cuu  # noqa: E402
 import tieu_de  # noqa: E402
+import trung_noi_bo  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUY_TAC = os.path.join(ROOT, "cham_chung.md")
@@ -1352,6 +1353,28 @@ def check_chep_bai(rep, article, body):
     rep.info(None, "Đã so với %d bài top SERP" % len(nguon))
 
 
+def check_trung_noi_bo(rep, article, body):
+    """Khong trung noi dung giua cac trang HLB (nguoi dung chot 23/12/2026, file 1 muc 7.1)."""
+    nhe = []
+    for ten, ty_le, doan in trung_noi_bo.trung_chu(article, body):
+        no, n, chu = max(doan, key=lambda x: x[1])
+        if n < trung_noi_bo.N_LOI and ty_le < trung_noi_bo.TY_LE_LOI:
+            nhe.append("%s dòng %d (%d từ)" % (ten, no, n))
+            continue
+        rep.error(no, "Trùng câu chữ %.0f%% với %s, %d đoạn (dòng %s), dài nhất %d từ: \"%s\". Thay bằng ý, ví dụ, tình huống "
+                      "riêng của bài hoặc link sang bài kia, không chỉ đổi từ đồng nghĩa" % (
+                          ty_le * 100, ten, len(doan), ", ".join(str(d[0]) for d in doan[:12]) + ("..." if len(doan) > 12 else ""),
+                          n, short(chu, 90)))
+    if nhe:
+        rep.warn(None, "Có câu giống bài HLB khác: %s. Xem đủ: python tools/trung_noi_bo.py %s" % (
+            "; ".join(nhe[:4]) + ("; và %d bài nữa" % (len(nhe) - 4) if len(nhe) > 4 else ""), os.path.basename(article)))
+    # Chi canh bao: heading phai dung outline nguoi dung da duyet, loi chan o buoc outline (outline_len_bang.py)
+    dan = trung_noi_bo.trung_dan_bai([l[3:] for _, l in body if l.startswith("## ")], article)
+    if dan:
+        rep.warn(None, "Dàn bài cùng khuôn: " + "; ".join("%s (%d/%d H2)" % (t, n, tong) for t, n, tong, _ in dan)
+                 + ". Heading theo outline đã duyệt, muốn đổi thì người dùng duyệt lại outline")
+
+
 # ---------- File quy tac cham rut gon ----------
 
 # Ban chep quy tac khong co dong "Ma nguon": nhac nguoi sua doi chieu bang tay
@@ -1513,6 +1536,7 @@ def main():
     check_placeholders(rep, b, c)
     check_outline(rep, args.article, b)
     check_chep_bai(rep, args.article, b)
+    check_trung_noi_bo(rep, args.article, b)
     check_quy_tac(rep)
 
     csv_path = args.csv or tim_csv(ROOT)

@@ -1,7 +1,7 @@
 # QUY TẮC CHẤM HLB (BẢN RÚT GỌN, DÙNG CHUNG CHO BLOG VÀ DANH MỤC)
 
 Phiên bản: 21/12/2026. Agent chấm blog `danh-gia-noi-dung-blog` đọc cả file, cùng `cham_blog.md`. Agent chấm danh mục `danh-gia-danh-muc` đọc mục 1-6, cùng `cham_danh_muc.md`; phần riêng của blog (đoạn trả lời nhanh, H1, slug, excerpt, tag, mục 7) không áp cho danh mục. Rút từ `1_Project_Instructions_HLB.md` (file 1, quy tắc chung), `viet_blog/nghien_cuu.md`, `viet.md` (phần riêng của blog) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
-Mã nguồn: 1_Project_Instructions_HLB.md 58e212a36699; viet_blog/nghien_cuu.md 9d3be16a81c7; viet_blog/viet.md 11801baa0e29; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 5588d3c7dd8d
+Mã nguồn: 1_Project_Instructions_HLB.md 713aebba3303; viet_blog/nghien_cuu.md d72f2dba4337; viet_blog/viet.md a90a6a312f69; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 5588d3c7dd8d
 
 Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "cham_chung.md làm từ bản quy tắc cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
@@ -47,6 +47,7 @@ Ai sửa file 1, `viet_blog/` hoặc Knowledge thì sửa luôn file này nếu 
 - Ví dụ tính: ghi đủ giả định; N = (E x S) / (Φ x UF x MF); UF khoảng 0,8; MF theo môi trường kèm lý do (người dùng chốt 07/12/2026, Knowledge 8.2): sạch 0,8, bụi trung bình 0,7 (khoảng 0,65-0,7), bụi nhiều 0,6; MF 0,8 cho xưởng có bụi là nên sửa (người dùng chốt mức 08/12/2026); làm tròn lên; ưu tiên quang thông của một model cụ thể; kết bằng lưu ý cần mô phỏng DIALux theo mặt bằng thật. Đơn giá điện có nguồn và ngày hoặc ghi giả định.
 
 - Không chép nguyên câu, đoạn, bảng của bài đối thủ (file 1 mục 4). Nghi chép thì ghi nên sửa kèm câu nghi ngờ. `kiem_tra_bai.py` so với văn bản bài top đã lưu ở `nghien_cuu/<bài>/serp/`: đoạn từ 25 từ liền nhau trùng là LỖI, từ 10 từ là cảnh báo.
+- Nội dung độc nhất (file 1 mục 7.1, người dùng chốt 23/12/2026): không trùng câu chữ, trùng ý với trang khác của HLB, chỉ đổi từ khóa và số W là trùng. Chính sách, liên hệ, thông số cùng model, định nghĩa ngắn, công thức được giống nhau. Cách xét ở `cham_blog.md` D13, `cham_danh_muc.md` G8. Bài chỉ tóm tắt lại nguồn khác, không thêm phân tích hay kinh nghiệm, là nên sửa.
 
 ## 5. Thương hiệu (file 1 mục 5, Knowledge 8.5)
 

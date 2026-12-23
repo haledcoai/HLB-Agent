@@ -23,7 +23,9 @@ import unicodedata
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "tools"))
 import duong_dan  # noqa: E402
+import nghien_cuu  # noqa: E402
 import tieu_de  # noqa: E402
+import trung_noi_bo  # noqa: E402
 
 GOC = pathlib.Path(duong_dan.ROOT)
 
@@ -211,6 +213,15 @@ if kiem_outline and outline:
                 loi.append("ghi_chu_viet.md có link haledco.com")
     # Tiêu đề viết như báo cáo gửi người duyệt (người dùng chốt 15/12/2026)
     n_ol = 4 if la_dm else 3
+    # Không trùng nội dung giữa các trang HLB (người dùng chốt 23/12/2026, file 1 mục 7.1)
+    n_goc = 2 if la_dm else 1
+    if n_goc in muc and not re.search(r"Khác bài HLB cùng loạt\**\s*:\**\s*\S", muc[n_goc]):
+        loi.append("Mục %d thiếu dòng 'Khác bài HLB cùng loạt: ...' (chạy trung_noi_bo.py --cung-loat)" % n_goc)
+    if n_ol in muc:
+        h2 = [t for cap, t in nghien_cuu.heading_outline(muc[n_ol]) if cap == 2]
+        for ten, n, tong, cap in trung_noi_bo.trung_dan_bai(h2, str(p)):
+            loi.append("Dàn bài cùng khuôn với %s: %d/%d H2 chỉ khác từ khóa, con số (vd \"%s\" và \"%s\"). Đổi góc, thứ tự, câu hỏi mà H2 trả lời" % (
+                ten, n, tong, cap[0][0], cap[0][1]))
     if n_ol in muc:
         for l in muc[n_ol].splitlines():
             if re.search(r"\b(H[1-4]|SEO title)\b", l) and re.search(r"lên Google|đã gặp nhưng|chưa đưa vào danh sách|các mẫu đã kiểm", l, re.I):

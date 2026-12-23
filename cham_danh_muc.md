@@ -1,7 +1,7 @@
 # CHECKLIST CHẤM NỘI DUNG DANH MỤC HLB
 
 Phiên bản: 21/12/2026, thang chấm dm1 (gộp `quy_tac_cham_danh_muc.md` vào file này, người dùng chốt 08/12/2026). Đây là file chấm riêng duy nhất của nội dung danh mục: agent `danh-gia-danh-muc` đọc file này và `cham_chung.md` mục 1-6 (quy tắc chấm chung với blog) mỗi lần chấm file `DM_*.md`. Vai trò của agent là Leader Content 7 năm kinh nghiệm (người dùng chốt 27/10/2026). Agent hiểu kỹ thuật chiếu sáng nhà xưởng, technical SEO của trang danh mục WooCommerce, và biết thế nào là một trang danh mục viết hay, bán được hàng.
-Mã nguồn: 1_Project_Instructions_HLB.md 58e212a36699; viet_danh_muc.md 8e26dd5cd8f1; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 5588d3c7dd8d
+Mã nguồn: 1_Project_Instructions_HLB.md 713aebba3303; viet_danh_muc.md a45d1ffbfc85; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 5588d3c7dd8d
 
 Rút từ `1_Project_Instructions_HLB.md` (quy tắc chung), `viet_danh_muc.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Khi file này khác file gốc, file gốc đúng. Ai sửa ba file đó thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc`. `kiem_tra_bai.py` báo file này làm từ bản cũ thì lần chấm đó đọc file gốc.
 
@@ -131,6 +131,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 | G1 | Không giới thiệu chung về đèn LED, không kể lịch sử công ty ở khối trên (R3) | NS |
 | G7 | Không lộ hậu trường nghiên cứu trong phần B, theo phép thử ở file 1 mục 7.1 (người dùng chốt 22/12/2026): (a) nói về chính bài viết, (b) kể việc tra cứu, (c) đáp lại hay nhận xét trang khác, bài top, (d) nói về từ khóa, việc tìm kiếm; kể cả câu viết kiểu khác mà script không bắt. Đọc từng câu, chép nguyên câu vi phạm vào báo cáo kèm câu thay. Không bắt: lời khuyên người đọc tự đối chiếu, kinh nghiệm tư vấn, cảnh báo thị trường có ích khi mua. Câu dẫn khách tới bảng, phần dưới của trang được dùng | BB |
 | G2 | Không chép lại đoạn bài blog; giải thích dài chỉ tóm 1-2 câu rồi link (R4) | NS |
+| G8 | Nội dung độc nhất giữa các trang HLB (người dùng chốt 23/12/2026, file 1 mục 7.1). Script "Trùng câu chữ" là lỗi bắt buộc. Agent tự xét trùng ý: xem bài gần bằng `python tools/trung_noi_bo.py --cung-loat <file>`, chọn 3 đoạn tư vấn chính, thử đổi từ khóa và con số sang bài cùng loạt; đoạn vẫn đúng nguyên là chưa đạt. Không tính chính sách, liên hệ, thông số cùng model, định nghĩa ngắn, công thức. Cảnh báo "Dàn bài cùng khuôn" ở heading đã duyệt: xếp 2b, không trừ điểm. Gợi ý sửa phải nêu ý thay thế, không gợi ý đổi từ đồng nghĩa | Script LỖI: BB; trùng ý NS; hai danh mục nên gộp 2b |
 | G3 | Không lặp ý giữa khối trên, khối dưới, FAQ (R3, R4). Ghi đủ mọi vị trí, nói rõ bản nào giữ, bản nào xóa | NS |
 | G4 | (Leader Content) Mỗi câu có việc: không câu rỗng, câu lấp chỗ, câu dẫn dài trước khi vào ý; câu 15-30 từ, đoạn 2-4 câu, 2,5-3 dòng (không quá 4 dòng), quan hệ từ nối mạch; liệt kê dùng gạch đầu dòng, ý chính in đậm; khách lướt vẫn bắt được ý chính (file 1 mục 7) | NS |
 | G5 | Mỗi H2 khối dưới (trừ FAQ, kết) có câu kết chốt ý, dẫn sang H2 sau, có thông tin; kết khối dưới tóm tắt, đánh giá các lựa chọn theo trường hợp, có từ khóa chính (file 1 mục 7) | NS |

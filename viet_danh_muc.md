@@ -36,7 +36,7 @@ Agent Danh mục viết lại nội dung cho **danh mục sản phẩm đã có*
    - `noi_dung_cu.md`: chữ của nội dung cũ để chia ý.
 2. **Chia ý nội dung cũ** thành Giữ / Bỏ vì sai hoặc lỗi thời (thông số, giá, câu ở Knowledge mục 5) / Bỏ vì không hợp trang danh mục (phần nên nằm ở bài blog). Danh sách ý bỏ và lý do ghi vào phần C.
 3. **SERP** cho từ khóa chính: đọc 5-10 kết quả đầu như `viet_blog/nghien_cuu.md` Bước 1, chú ý các trang danh mục đang lên top: khối trên dài bao nhiêu, có bảng so sánh model, bảng giá, FAQ không. Lưu văn bản các trang top bằng `python tools/nghien_cuu.py luu-serp DM_<slug>.md <url> ...` (không mở được thì WebFetch rồi `--tu-file`).
-4. **Kiểm tra trùng:** tìm bài blog trên website nhắm cùng từ khóa (ô tìm kiếm của website, Knowledge 2.4). Có bài blog cùng intent thì ghi URL, đề xuất phân vai: danh mục giữ từ khóa mua hàng, bài blog giữ từ khóa tìm hiểu, hai bên link qua lại.
+4. **Kiểm tra trùng:** tìm bài blog trên website nhắm cùng từ khóa (ô tìm kiếm của website, Knowledge 2.4). Có bài blog cùng intent thì ghi URL, đề xuất phân vai: danh mục giữ từ khóa mua hàng, bài blog giữ từ khóa tìm hiểu, hai bên link qua lại. Chạy `python tools/trung_noi_bo.py --cung-loat DM_<slug>.md` để xem heading các danh mục, bài blog gần từ khóa (23/12/2026).
 
 Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, gộp/tách, trùng, phạm vi), kèm bảng Giữ/Bỏ.
 
@@ -44,9 +44,9 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 
 Đúng 8 mục:
 1. **Từ khóa:** từ khóa chính (không tự đổi, `viet_blog/nghien_cuu.md`, Nhóm từ khóa), từ khóa phụ giữ/tách/bỏ, tối đa 4 cụm giữ.
-2. **Phân tích trang top:** ý bắt buộc, 1-2 góc khác biệt (ví dụ bảng chọn nhanh model theo chiều cao trần, so sánh các hãng trong danh mục theo cùng tiêu chí).
+2. **Phân tích trang top:** ý bắt buộc, 1-2 góc khác biệt (ví dụ bảng chọn nhanh model theo chiều cao trần, so sánh các hãng trong danh mục theo cùng tiêu chí). Kèm một dòng bắt buộc `Khác bài HLB cùng loạt: ...` (người dùng chốt 23/12/2026, file 1 mục 7.1): khách tìm công suất này cần quyết điều gì mà các danh mục công suất gần (nêu tên) không nói, dựa trên sản phẩm, SERP nào.
 3. **Khối trên:** 1 dòng nội dung chính cần nói. Kèm đề xuất SEO title 55-65 ký tự (đếm bằng công cụ, ghi số ký tự).
-4. **Khối dưới:** các H2, H3 (không có H1, theme tự hiện tên danh mục làm H1), dưới mỗi heading 1 dòng nội dung. Cách trình bày do Agent quyết theo search intent và các trang danh mục đang lên top, như một người làm SEO 10 năm: người tìm muốn chọn mua thì ưu tiên bảng chọn model, giá, cách đặt hàng; muốn so sánh hãng thì ưu tiên bảng so sánh cùng tiêu chí. Không đưa phần không phục vụ intent chỉ để đủ khung. Gợi ý khung, không bắt buộc đủ:
+4. **Khối dưới:** các H2, H3 (không có H1, theme tự hiện tên danh mục làm H1), dưới mỗi heading 1 dòng nội dung. Cách trình bày do Agent quyết theo search intent và các trang danh mục đang lên top, như một người làm SEO 10 năm: người tìm muốn chọn mua thì ưu tiên bảng chọn model, giá, cách đặt hàng; muốn so sánh hãng thì ưu tiên bảng so sánh cùng tiêu chí. Không đưa phần không phục vụ intent chỉ để đủ khung. Gợi ý ý nên có, **không phải dàn bài mẫu** (23/12/2026): chọn, gộp, đổi thứ tự và đặt H2 theo góc riêng của danh mục; từ 60% H2 cùng khuôn với một danh mục khác là LỖI ở bước outline:
    - Chọn công suất, model theo chiều cao trần và diện tích
    - So sánh các dòng đèn đang có trong danh mục (bảng tối đa 5 cột)
    - Giá tham khảo và cách nhận báo giá theo số lượng
@@ -66,6 +66,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 - **Khối trên:** 80-150 từ, 1-2 đoạn, không heading. Đoạn đầu là sapo: **từ khóa chính ở câu đầu tiên**, 2,5-3 dòng, nêu khái quát danh mục. Nói danh mục có những dòng đèn nào (theo hãng, kiểu đèn), hợp với xưởng nào, một câu mời gọi báo giá có hotline (Knowledge mục 1). Không kể lịch sử công ty, không giới thiệu chung về đèn LED.
 - **Khối dưới:** mở bằng 1-2 câu dẫn, rồi các H2 theo outline. Phương án hợp trường hợp phổ biến nói trước. Bảng so sánh dùng đúng sản phẩm đang bán trong danh mục, ô không có dữ liệu để "-", tiêu chí nhiều sản phẩm thiếu thì bỏ (chốt 07/12/2026). Bảng giá ghi hai cột giá thấp nhất, giá cao nhất (Knowledge 3.2, 23/12/2026); không gắn ngày vào giá hay thông số trong nội dung, ngày đọc dữ liệu chỉ ghi ở phần C (23/12/2026; hãng khác theo file 1 mục 4.2).
 - **Gợi ý chọn đèn có điều kiện:** công suất đi với chiều cao lắp và diện tích, góc chiếu đi với chiều cao trần, cấp IP đi với môi trường (file 1 mục 5.3); không đưa một con số cho mọi xưởng. Nói rõ khi nào một dòng đèn KHÔNG hợp (xưởng nóng, trần thấp, nhiều bụi) để khách tự loại.
+- **Nội dung độc nhất** (người dùng chốt 23/12/2026, file 1 mục 7.1): lời tư vấn, tình huống xưởng, ví dụ, FAQ, kết là của riêng danh mục này; đổi số W sang danh mục khác mà đoạn vẫn đúng nguyên thì thay hoặc bỏ. Chính sách bảo hành, đổi trả, giao hàng được giống nhau, viết gọn. `kiem_tra_bai.py` báo "Trùng câu chữ" thì thay ý hoặc link, không đổi từ đồng nghĩa cho qua.
 - **Số đếm** ("21 mẫu", "4 thương hiệu", "từ ... đến ... lm"): đếm bằng script trên `san_pham.json`, không đếm bằng mắt.
 - **Từ khóa, link, định dạng:** ít nhất một H2 có từ khóa chính hoặc biến thể gần; từ khóa phụ đã chốt có mặt tự nhiên trong chữ. Link nội bộ theo mục 7 của outline (2-6), link ngoài tối đa 2. Không chèn shortcode, script, HTML.
 - **FAQ:** hỏi thắc mắc trước khi mua (giá theo số lượng, bảo hành, giao hàng, chọn công suất), câu đầu trả lời thẳng.
