@@ -272,7 +272,7 @@ def media_description(a):
         desc += " Ảnh cắt từ video của %s: %s." % (a.get("tac_gia") or "?", a["url_nguon"])
     elif a.get("tac_gia"):
         desc += " Ảnh: %s." % a["tac_gia"]
-    elif a["nguon"] == "python":
+    elif a["nguon"] == "python" and a.get("kieu") != "ghep-anh-that":
         desc += " Sơ đồ minh họa theo số liệu trong bài."
     return desc
 
@@ -435,6 +435,20 @@ def bo_sung_media_website(a, auth):
     a["bo_sung_media_da_ghi"] = True
 
 
+def len_media(a, auth, luu):
+    """Dua mot anh len Media (hoac dung lai) va ghi alt, chu thich khop voi bai. Dung chung cho blog va danh muc."""
+    if a["nguon"] == "website":
+        bo_sung_media_website(a, auth)
+        return
+    tai_anh_bai(a, auth, luu)
+    # Anh dung lai tu bai khac: media dung chung, khong ghi de chu thich cua bai goc
+    if not a.get("dung_lai_tu") and a.get("chu_thich_da_ghi") != image_caption(a):
+        call("POST", "/wp/v2/media/%d" % a["media_id"], {
+            "caption": image_caption(a), "alt_text": hoa_dau(a["alt"]), "title": hoa_dau(a["alt"]),
+            "description": media_description(a)}, auth=auth)
+        a["chu_thich_da_ghi"] = image_caption(a)
+
+
 # ---------- Ghep noi dung ban nhap ----------
 
 def build(seo, title, body_lines, notes_lines, mode, original):
@@ -575,16 +589,7 @@ def main():
             tien_ich.ghi_json(manifest_path(args.article), manifest)
 
         for a in images.values():
-            if a["nguon"] == "website":
-                bo_sung_media_website(a, auth)
-            else:
-                tai_anh_bai(a, auth, luu)
-                # Anh dung lai tu bai khac: media dung chung, khong ghi de chu thich cua bai goc
-                if not a.get("dung_lai_tu") and a.get("chu_thich_da_ghi") != image_caption(a):
-                    call("POST", "/wp/v2/media/%d" % a["media_id"], {
-                        "caption": image_caption(a), "alt_text": hoa_dau(a["alt"]), "title": hoa_dau(a["alt"]),
-                        "description": media_description(a)}, auth=auth)
-                    a["chu_thich_da_ghi"] = image_caption(a)
+            len_media(a, auth, luu)
             if a.get("dai_dien"):
                 featured = a.get("media_id")
         luu()

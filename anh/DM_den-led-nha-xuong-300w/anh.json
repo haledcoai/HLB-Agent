@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn highbay B11-300 nhìn nghiêng thấy chóa và thân tản nhiệt",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9255,
       "dai_dien": false,
       "ghi_chu": "Ghép 2 ảnh website HLB B11-300, media 5189 (trái) và 5188 (phải)",
       "prompt": "",
@@ -21,7 +21,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn kiểm mái trước khi treo đèn 5,3 kg, đường kính 570 mm; ảnh cho thấy chóa và thân tản nhiệt",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng duyệt trên bảng"
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-led-highbay-300w-b11-300-choa-va-than.jpg",
+      "sha_da_tai": "a9ae9dd97bbcba58586d961741d7c54e04ae7e7502dbe5b10786c10bb100b3d0",
+      "chu_thich_da_ghi": "Đèn LED highbay 300w B11-300 nặng 5,3 kg, cần kiểm tra kết cấu mái trước khi treo"
     },
     {
       "ten": "den-led-nha-xuong-300w-b11-300-mat-chip-cob.jpg",
@@ -33,7 +36,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sáu chip COB nằm giữa chóa đèn B11-300 nhìn thẳng",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9256,
       "dai_dien": false,
       "ghi_chu": "Ghép 2 ảnh website HLB B11-300, media 5186 (trái) và 5187 (phải)",
       "prompt": "",
@@ -43,7 +46,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói đèn dùng 6 chip COB; ảnh cho thấy 6 chip giữa chóa",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng duyệt trên bảng"
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-led-nha-xuong-300w-b11-300-mat-chip-cob.jpg",
+      "sha_da_tai": "f1c47aaa2cd8773595f0855345d86a7d94ed12052ae4ccf26c6d91d4bcbe8bf2",
+      "chu_thich_da_ghi": "Đèn B11-300 chất lượng với 6 chip COB, quang thông 39.000 lm cho nhà xưởng trần cao"
     },
     {
       "ten": "den-led-nha-xuong-300w-bo-tri-luoi-nha-kho.jpg",
@@ -55,7 +61,7 @@
       "ghi_chu_duoi_anh": "Thay ảnh nhà kho thật bằng sơ đồ; muốn ảnh thật thì cung cấp ảnh kho trần cao đèn đang sáng.",
       "mo_ta": "Nhà kho rộng trần cao treo đèn highbay theo nhiều hàng",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9257,
       "dai_dien": true,
       "ghi_chu": "Sơ đồ luoi_bo_tri, số liệu lấy từ bài; không có ảnh kho thật hợp",
       "prompt": "",
@@ -65,7 +71,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói xếp lưới đều 24 đèn 300W (4 x 6) cho 2.400 m²; sơ đồ cho thấy đúng 4 hàng x 6 cột, mặt bằng 60 x 40 m",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng duyệt trên bảng"
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-led-nha-xuong-300w-bo-tri-luoi-nha-kho.jpg",
+      "sha_da_tai": "28c53de14ac8265e34e3914f6174858234245516b789280c0baeb866f9ac9991",
+      "chu_thich_da_ghi": "Xưởng 2.400 m² cần 24 đèn LED nhà xưởng 300w, xếp lưới 4 x 6, cách nhau 10 m"
     }
   ]
 }

@@ -505,6 +505,7 @@ def sua_chu(args):
     args.khop_ngu_canh = a.get("khop_ngu_canh") or "ảnh cũ"
     kiem_chu(args)
     a["alt"], a["chu_thich"] = args.alt.strip(), args.chu_thich.strip()
+    a.pop("bo_sung_media_da_ghi", None)  # lan day nhap sau ghi lai chu thich trong Media
     with open(manifest_path(args.article), "w", encoding="utf-8") as f:
         json.dump(m, f, ensure_ascii=False, indent=2)
     print("Đã sửa alt, chú thích của %s (trạng thái: %s)" % (args.ten, a.get("trang_thai")))

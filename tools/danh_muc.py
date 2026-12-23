@@ -421,8 +421,7 @@ def chuan_bi_anh(article, tren, duoi, auth=None):
             manifest["anh"] = [images.get(t, a) for t, a in all_images.items()]
             ghi_json(wp_draft.manifest_path(article), manifest)
         for a in images.values():
-            if a["nguon"] != "website":
-                wp_draft.tai_anh_bai(a, auth, luu)
+            wp_draft.len_media(a, auth, luu)
         luu()
     return images, missing, (lambda a: a.get("url_da_tai") or a.get("url_website") or a["file"])
 
