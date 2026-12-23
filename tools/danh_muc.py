@@ -475,40 +475,22 @@ def kiem_phieu(article):
 
 # ---------- Trang nhap ----------
 
-def ghi_chu_nhap(c, seo, ghi_chu, missing):
-    dm = ('%s (đề xuất, CHƯA CÓ trên website: tạo danh mục slug <code>%s</code>%s rồi gắn sản phẩm)'
-          % (html.escape(c["name"]), c["slug"], (", danh mục cha <code>%s</code>" % c["cha"]) if c.get("cha") else "")
-          if c.get("de_xuat") else
-          '<a href="%s">%s</a> (ID %d)' % (c["link"], html.escape(html.unescape(c["name"])), c["id"]))
-    rows = [("Danh mục", dm),
-            ("Focus keyword", html.escape(seo.get("Focus keyword", ""))),
-            ("SEO title", html.escape(seo.get("SEO title", ""))),
-            ("Meta description", html.escape(seo.get("Meta description", "")))]
-    bang = "<table><tbody>%s</tbody></table>" % "".join(
-        "<tr><td><strong>%s</strong></td><td>%s</td></tr>" % (k, v) for k, v in rows)
-    thieu = ("<p><strong>ẢNH CÒN THIẾU:</strong> %s</p>" % html.escape(", ".join(missing))) if missing else ""
-    return ("<p><strong>BẢN NHÁP NỘI DUNG DANH MỤC, KHÔNG ĐĂNG TRANG NÀY.</strong> Trang này chỉ để xem trước. "
-            "Agent không ghi nội dung này lên danh mục. Sau khi duyệt, bạn tự chép từng khối vào danh mục "
-            "trong wp-admin (Sản phẩm, Danh mục) khi muốn đưa lên.</p>\n%s\n%s\n%s\n<hr>\n"
-            % (bang, wp_draft.md_to_html(ghi_chu, headings=False), thieu))
-
-
-def ghep_trang(c, seo, h_tren, h_duoi, ghi_chu, missing):
-    return (ghi_chu_nhap(c, seo, ghi_chu, missing)
-            + "<p><strong>KHỐI TRÊN (hiện trên lưới sản phẩm)</strong></p>\n" + h_tren
-            + ('\n<p><em>(Lưới sản phẩm hiện ở đây sau khi bạn tạo danh mục và gắn sản phẩm.)</em></p>\n'
-               if c.get("de_xuat") else
-               '\n[products category="%s" limit="8" columns="4" paginate="false"]\n' % c["slug"])
-            + "<p><strong>KHỐI DƯỚI (hiện sau lưới sản phẩm)</strong></p>\n" + h_duoi)
+def ghep_trang(c, h_tren, h_duoi):
+    """Trang nhap chi co noi dung hoan chinh: khoi tren, luoi san pham, khoi duoi (nguoi dung chot 23/12/2026).
+    SEO title, meta, ghi chu phan C va nhan the chi hien o trang duyet tren Bang dieu phoi."""
+    luoi = "" if c.get("de_xuat") else '[products category="%s" limit="8" columns="4" paginate="false"]\n' % c["slug"]
+    return h_tren + "\n" + luoi + h_duoi
 
 
 def cmd_nhap(args):
     if args.post:
         kiem_phieu(args.article)
     auth = wp_draft.credentials() if args.post else None
-    seo, h_tren, h_duoi, ghi_chu, missing = noi_dung(args.article, auth)
+    seo, h_tren, h_duoi, _, missing = noi_dung(args.article, auth)
     c = danh_muc_cua_bai(seo, args.article, cho_phep_de_xuat=True)
-    content = ghep_trang(c, seo, h_tren, h_duoi, ghi_chu, missing)
+    content = ghep_trang(c, h_tren, h_duoi)
+    if missing:
+        print("LƯU Ý, ảnh còn thiếu (không đưa vào Trang nháp):", ", ".join(missing))
     title = TIEN_TO_NHAP + html.unescape(c["name"]) + (" (%s)" % c["slug"] if c["parent"] else "")
     preview = os.path.splitext(args.article)[0] + ".preview.html"
     with open(preview, "w", encoding="utf-8", newline="\n") as f:

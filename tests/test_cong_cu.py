@@ -525,6 +525,12 @@ def test_khong_ghi_len_danh_muc():
     assert "Không ghi lên danh mục" in str(ma), ma
 
 
+def test_trang_nhap_danh_muc_khong_nhan():
+    """Trang nhap danh muc chi co noi dung bai, khong nhan duyet, khong ghi chu SEO."""
+    h = danh_muc.ghep_trang({"slug": "den-x"}, "<p>Tren</p>", "<h2>Duoi</h2>")
+    assert h == '<p>Tren</p>\n[products category="den-x" limit="8" columns="4" paginate="false"]\n<h2>Duoi</h2>', h
+
+
 def test_outline_len_bang():
     """Outline du 6 muc duoc chep nguyen van vao JSON; thieu muc thi thoat ma 1, khong ghi file."""
     script = os.path.join(ROOT, "dieu_phoi", "outline_len_bang.py")

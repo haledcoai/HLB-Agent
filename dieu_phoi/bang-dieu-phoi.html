@@ -109,6 +109,19 @@ code, .mono { font-family: var(--mono); font-size: 13px; }
 .panel.stopbox h3 { color: var(--danger); }
 .bai .muc { border-top: 1px dashed var(--gray_300); padding-top: 4px; }
 .bai .muc:first-child { border-top: 0; }
+/* Nhãn thẻ chỉ để duyệt (người dùng chốt 23/12/2026): bảng tự vẽ, không nằm trong nội dung bài nên bản nháp không có nhãn */
+.nhan, .bai .md h2::before, .bai .md h3::before, .bai .md h4::before { display: inline-block; font-size: 12px; font-weight: 700; line-height: 1.5; padding: 1px 7px; border-radius: var(--radius-sm); background: var(--main_surface); color: var(--color_main); white-space: nowrap; }
+.bai .md h2::before, .bai .md h3::before, .bai .md h4::before { margin-right: 8px; vertical-align: 2px; }
+.bai .md h2::before { content: "H2"; background: var(--color_main); color: var(--surface); }
+.bai .md h3::before { content: "H3"; }
+.bai .md h4::before { content: "H4"; background: var(--gray_200); color: var(--color_body); }
+.bai .md h2 { font-size: 19px; } .bai .md h3 { font-size: 16px; } .bai .md h4 { font-size: 15px; }
+.nhan.sapo { background: var(--you_surface); color: var(--color_body); margin-top: 8px; }
+.nhan.khoi { background: var(--gray_200); color: var(--color_body); margin-top: 8px; }
+.seobox { border: 1px solid var(--gray_300); border-radius: var(--radius-lg); background: var(--gray_100); padding: 12px 14px; margin: 10px 0; display: grid; gap: 12px; }
+.seobox p { margin: 4px 0 0; font-size: 15px; line-height: 1.6; overflow-wrap: anywhere; }
+.seobox .h1 { font-size: 21px; font-weight: 700; line-height: 1.35; }
+.seobox small { color: var(--muted); font-size: 13px; margin-left: 6px; }
 .bai .mgy { margin: 4px 0 10px; }
 .bai .mgy summary { cursor: pointer; font-size: 13px; font-weight: 700; color: var(--color_main); list-style: none; display: inline-block; padding: 2px 8px; border: 1px solid var(--color_main); border-radius: var(--radius-sm); }
 .bai .mgy[open] summary, .bai .mgy.has summary { background: var(--you_surface); border-color: var(--color_primary); color: var(--color_body); }
@@ -485,6 +498,17 @@ function splitMuc(text) {
   return out;
 }
 
+// Nhãn SEO title, meta description, H1, sapo cho người duyệt đọc nhanh; H2-H4 gắn nhãn bằng CSS (.bai .md h2::before)
+function seoHtml(r, b) {
+  const h1 = b.h1 || String(b.tieu_de || "").replace(/^Danh mục: /, "");
+  const o = (ten, chu, phu, lop) => chu ? `<div><span class="nhan">${ten}</span><small>${phu}</small><p class="${lop || ""}">${esc(chu)}</p></div>` : "";
+  const dai = s => `${[...String(s || "")].length} ký tự`;
+  return `<div class="seobox">${o("Tiêu đề SEO", b.seo_title, dai(b.seo_title))}${o("Meta description", b.meta_description, dai(b.meta_description))}${o("H1", h1, laDm(r) ? "tên danh mục, website tự hiện" : dai(h1), "h1")}</div>`;
+}
+const nhanKhoi = h => h
+  .replace(/<p><em>Khối trên \(([^)<]*)\):<\/em><\/p>/, '<span class="nhan sapo">Sapo (khối trên, $1)</span>')
+  .replace(/<p><em>Khối dưới \(([^)<]*)\):<\/em><\/p>/, '<span class="nhan khoi">Khối dưới ($1)</span>');
+
 function baiHtml(r, canNote) {
   const b = bai[r.id];
   if (b === undefined) return r.file_bai ? `<p class="hint">Đang tải bài...</p>` : "";
@@ -496,10 +520,11 @@ function baiHtml(r, canNote) {
     const key = r.id + "#" + i, v = drafts[key] ?? "";
     const box = canNote ? `<details class="mgy ${v ? "has" : ""}" ${v ? "open" : ""}><summary>Góp ý mục này</summary>
       <textarea id="muc-${esc(key)}" data-muc="${esc(key)}" data-h="${esc(m.h)}" aria-label="Góp ý mục ${esc(m.h)}" placeholder="Ví dụ: đoạn này dài, rút còn 3 câu; thêm ví dụ trần 8 m" ${dis}>${esc(v)}</textarea></details>` : "";
-    return `<div class="muc"><div class="md">${md(m.lines.join("\n"))}</div>${box}</div>`;
+    const sapo = i === 0 && m.h === "Mở bài" && !laDm(r) ? `<span class="nhan sapo">Sapo</span>` : "";
+    return `<div class="muc">${sapo}<div class="md">${nhanKhoi(md(m.lines.join("\n")))}</div>${box}</div>`;
   }).join("");
   const ghiChu = b.ghi_chu ? `<details class="sec"><summary>Ghi chú cho người duyệt (phần C)</summary><div class="md">${md(b.ghi_chu)}</div></details>` : "";
-  return head + `<div class="bai">${body}</div>` + ghiChu;
+  return head + seoHtml(r, b) + `<div class="bai">${body}</div>` + ghiChu;
 }
 
 function watchBai() {

@@ -2,7 +2,7 @@
 
 Dùng: python dieu_phoi/bai_len_bang.py Bai_<slug>.md|DM_<slug>.md [--thay-doi "markdown"] > /tmp/bai.json
 Sau đó ghi bằng ArtifactData action "set" (collection bai_viet, doc_id = id từ khóa, file_path = file JSON).
-Lấy phần B (nội dung bài) và phần C (ghi chú cho người duyệt, trường ghi_chu), bỏ phần A. Số vòng lấy từ phiếu
+Lấy SEO title, meta description ở phần A, phần B (nội dung bài) và phần C (ghi chú cho người duyệt, trường ghi_chu), bỏ các dòng khác của phần A. Nhãn Sapo, H1-H4 do bảng tự vẽ, không ghi vào nội dung. Số vòng lấy từ phiếu
 .danh_gia/<file>.json. Trường sha là mã nội dung file bài: ghi kèm vào nhap_khop.sha khi đẩy nháp, để lượt sau biết
 bản nháp và bài trên bảng có khớp file hiện tại không (dieu_phoi/doi_chieu_bang.py).
 Dừng khi bài chưa có phiếu khớp nội dung hiện tại: bảng chỉ hiện bài đã chấm.
@@ -45,17 +45,20 @@ for i, line in enumerate(body):
         tieu_de = line[2:].strip()
         body = body[:i] + body[i + 1:]
         break
+# Phần A: SEO title, meta description hiện kèm nhãn ở trang duyệt (người dùng chốt 23/12/2026)
+a_rows = {}
+for line in lines[:start]:
+    cells = [c.strip() for c in line.strip().strip("|").split("|")]
+    if len(cells) >= 2:
+        a_rows[cells[0]] = cells[1]
+h1 = tieu_de
 loai = "danh_muc" if p.name.startswith("DM_") else "blog"
 if loai == "danh_muc":
     # Noi dung danh muc khong co H1: tieu de lay ten danh muc (nghien_cuu/DM_x/danh_muc.json), khong co thi SEO title
-    a_rows = {}
-    for line in lines[:start]:
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if len(cells) >= 2:
-            a_rows[cells[0]] = cells[1]
     dm_json = GOC / "nghien_cuu" / p.stem / "danh_muc.json"
     if dm_json.exists():
-        tieu_de = "Danh mục: " + json.loads(dm_json.read_text(encoding="utf-8")).get("ten", "")
+        h1 = json.loads(dm_json.read_text(encoding="utf-8")).get("ten", "")
+        tieu_de = "Danh mục: " + h1
     if tieu_de in ("", "Danh mục: "):
         tieu_de = "Danh mục: " + a_rows.get("SEO title", p.stem)
     nhan = {"[KHỐI TRÊN]": "*Khối trên (hiện trên lưới sản phẩm):*", "[KHỐI DƯỚI]": "*Khối dưới (hiện dưới lưới sản phẩm):*"}
@@ -82,6 +85,9 @@ for c in tao_anh.doc_cho_anh(str(p)):
 
 out = {
     "tieu_de": tieu_de,
+    "h1": h1,
+    "seo_title": a_rows.get("SEO title", ""),
+    "meta_description": a_rows.get("Meta description", ""),
     "loai": loai,
     "noi_dung": "\n".join(body).strip(),
     "vong": vong,
