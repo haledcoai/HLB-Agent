@@ -20,7 +20,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói mẫu Rạng Đông HB03L 390/250W; ảnh là chính đèn này trên nền trắng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-led-nha-xuong-bufo2-250-ip54.jpg",
@@ -41,7 +43,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói BUFO2-250 IP54; ảnh là chính đèn BUFO2-250 trên nền trắng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-led-highbay-b5-250-nhom-b-series.jpg",
@@ -62,7 +66,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói nhóm B-series, B5-250 đại diện; ảnh là chính B5-250",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-highbay-250w-kho-tran-cao-xe-nang.jpg",
@@ -84,7 +90,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn mở mục chọn đèn 250w cho trần cao; ảnh nhà kho trần cao, nhiều đèn highbay sáng, xe nâng, kệ hàng",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     }
   ]
 }
