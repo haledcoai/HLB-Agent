@@ -176,7 +176,7 @@ if kiem_outline and outline:
             urls = link_noi_bo(muc[7], ["dự phòng", "từ bài khác", "link ngoài"])
             if not 2 <= len(urls) <= 6:
                 loi.append("Mục 7 có %d link nội bộ, cần 2-6 (không tính trang Liên hệ)" % len(urls))
-            if p.stem[3:] and any(u.rstrip("/").endswith("/" + p.stem[3:]) for u in urls):
+            if p.stem[3:] and any("/tu-van/" not in u and u.rstrip("/").endswith("/" + p.stem[3:]) for u in urls):
                 loi.append("Mục 7 link về chính danh mục này")
     else:
         if 3 in muc:
