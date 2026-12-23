@@ -672,8 +672,8 @@ def check_images(rep, body, slug=""):
             name = parts.get("tên file", "")
             if not alt:
                 rep.error(no, "Ảnh thiếu alt text")
-            elif len(alt) > 125:
-                rep.error(no, "Alt text dài %d ký tự, tối đa 125" % len(alt))
+            elif len(alt) > 100:
+                rep.error(no, "Alt text dài %d ký tự, tối đa 100" % len(alt))
             mo_ta = m.group(1).split("|")[0].strip()
             if any(t[:1].islower() for t in (mo_ta, alt) if t):
                 rep.warn(no, "Mô tả hoặc alt ảnh viết thường chữ đầu, nên viết hoa như câu chú thích (Knowledge 9.5)")

@@ -318,7 +318,7 @@ def test_trao_so_giua_hai_model():
     trao = lambda cau: [m for _, m in _kiem(cau)["CẢNH BÁO"] if "tráo số" in m]
     assert len(trao("B1-100 đạt 19.500 lm và B1-150 đạt 13.000 lm.")) == 2
     assert len(trao("B1-100 và B1-150 lần lượt đạt 19.500 lm và 13.000 lm.")) == 2
-    assert len(trao("B1-100 giá 3.829.500 đồng, B1-150 giá 2.297.700 đồng.")) == 2
+    assert len(trao("B2-100 giá 2.947.050 đồng, B2-150 giá 1.964.700 đồng.")) == 2
     assert not trao("B1-100 đạt 13.000 lm và B1-150 đạt 19.500 lm.")
     assert not trao("B1-100 và B1-150 lần lượt đạt 13.000 lm và 19.500 lm.")
     assert not trao("B1-150 sáng hơn B1-100 (13.000 lm).")

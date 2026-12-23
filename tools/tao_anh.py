@@ -70,7 +70,7 @@ RONG, MIN_RONG, MAX_RONG = 820, 800, 850
 MIN_CAO, MAX_CAO = 400, 800
 MAX_KB = 200  # nguoi dung chot 16/11/2026
 GACH = re.compile("[\u2013\u2014]")
-MAX_ALT = 125
+MAX_ALT = 100  # nguoi dung chot 23/12/2026, truoc do 125
 # Chu thich, alt (nguoi dung chot 23/12/2026, file 1 muc 7.3): chi CANH BAO, agent xem ngoai le trong quy_trinh/anh.md
 MAX_TU_CHU_THICH = 20
 TA_GOC_CHUP = re.compile(r"ô (?:bên )?(?:trái|phải)|bên (?:trái|phải) là|(?:nhìn|chụp) (?:nghiêng|thẳng|ngang|chéo|chếch|chính diện|"
@@ -711,7 +711,7 @@ def main():
     p = sub.add_parser("ghi"); p.add_argument("article"); p.add_argument("--ten", required=True)
     p.add_argument("--file", required=True); p.add_argument("--nguon", required=True, choices=NGUON)
     p.add_argument("--url-website"); p.add_argument("--media-id", type=int)
-    p.add_argument("--alt", required=True, help="alt theo noi dung anh that va doan van, toi da 125 ky tu")
+    p.add_argument("--alt", required=True, help="alt theo noi dung anh that va doan van, toi da 100 ky tu")
     p.add_argument("--chu-thich", required=True, help="chu thich hien duoi anh, dung noi dung anh va ngu canh doan van")
     p.add_argument("--mo-ta-media", help="mo ta trong thu vien Media; bo trong thi dung chu thich")
     p.add_argument("--ghi-chu-duoi-anh", help="luu y cho nguoi dung ve anh (nguon, ngay lay so lieu, nghi van). Khong vao "

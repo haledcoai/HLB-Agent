@@ -170,7 +170,7 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 | | Nội dung | Độ dài | Ví dụ |
 |---|---|---|---|
 | Tên file | Sản phẩm + bối cảnh có trong ảnh | 4-8 từ, không dấu, không chứa giá | `den-led-highbay-nha-kho-tran-cao.jpg` |
-| Alt | Sản phẩm + bối cảnh có trong ảnh | 6-15 từ, tối đa 125 ký tự; ảnh chỉ có một sản phẩm được ngắn hơn | Đèn LED Highbay chiếu sáng nhà kho có trần cao |
+| Alt | Sản phẩm + bối cảnh có trong ảnh | 6-15 từ, tối đa 100 ký tự (người dùng chốt 23/12/2026); ảnh chỉ có một sản phẩm được ngắn hơn | Đèn LED Highbay chiếu sáng nhà kho có trần cao |
 | Chú thích | Sản phẩm + một công dụng, lợi ích, giá trị hoặc thông số có trong bài, dữ liệu sản phẩm | 10-20 từ, một câu | Đèn LED Highbay chất lượng, chiếu sáng không gian nhà kho trần cao |
 
 - **Từ quảng cáo trong chú thích ảnh sản phẩm HLB:** được dùng "chất lượng", "giá rẻ", "cao cấp", "bền", "tiết kiệm điện" không cần số liệu kèm theo. Mỗi chú thích một từ, không lặp cùng một từ ở mọi ảnh trong bài. Không dùng cho ảnh sản phẩm hãng khác, sơ đồ, bảng, ảnh nhận biết hàng thật giả.
