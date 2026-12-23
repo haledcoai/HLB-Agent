@@ -23,7 +23,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 - Danh mục có 0 sản phẩm đang bán (`san_pham.json` trống) thì không viết nội dung danh mục, Agent Danh mục chuyển từ khóa sang bài blog (`viet_danh_muc.md` Bước 0, người dùng chốt 02/12/2026, nhắc lại 08/12/2026).
 - `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết; thông số không quét được thì bỏ, không nhắc, không ghi chú (file 1 mục 3, người dùng chốt 07/12/2026).
 - Chỉ nêu sản phẩm đang bán trong chính danh mục: model phải có trong `nghien_cuu/DM_<slug>/san_pham.json` (`kiem_tra_bai.py` tự so). Nêu model của danh mục khác hoặc không còn bán là lỗi bắt buộc.
-- Thông số, giá theo `san_pham.md` (đọc từ trang sản phẩm và CSV mới nhất). Giá ghi "giá tham khảo tại thời điểm [ngày]", hãng khác theo `cham_chung.md` mục 4.
+- Thông số, giá theo `san_pham.md` (đọc từ trang sản phẩm và CSV mới nhất). Giá không gắn ngày trong nội dung (lỗi bắt buộc nếu có, 23/12/2026), hãng khác theo `cham_chung.md` mục 4.
 - Số model, số hãng trong danh mục ("danh mục có 21 mẫu", "4 thương hiệu") phải đếm đúng `san_pham.json`.
 - Ý giữ lại từ nội dung cũ vẫn phải đúng nguồn hiện tại. Thông số, giá, câu ở Knowledge mục 5 trong nội dung cũ phải đã bị bỏ, và ghi ở phần C.
 
@@ -89,7 +89,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 | D1 | Mọi model nêu trong bài có trong `san_pham.json` của chính danh mục, còn bán (R2) | BB |
 | D2 | Thông số (công suất, lumen, hiệu suất, góc chiếu, IP, Ra, nhiệt độ màu, kích thước) khớp `san_pham.md` của đúng model, không áp cho cả dòng hay cả hãng. Tra bằng `kiem_tra_bai.py --tra` (R2, QC4) | BB |
 | D3 | Số đếm ("21 mẫu", "4 thương hiệu", "từ ... đến ... lm") đếm lại bằng script trên `san_pham.json` (R2) | BB |
-| D4 | Giá ghi "giá tham khảo tại thời điểm [ngày]", lấy ở khối đầu trang của chính sản phẩm; hãng khác theo QC4 (R2) | Sai giá BB, thiếu ngày NS |
+| D4 | Giá lấy ở khối đầu trang của chính sản phẩm, không gắn ngày vào giá trong nội dung; hãng khác theo QC4 (R2) | Sai giá BB, có ngày gắn với giá BB |
 | D5 | Ý giữ lại từ nội dung cũ vẫn đúng nguồn hiện tại; thông số, giá, câu cấm (Knowledge mục 5) trong nội dung cũ đã bỏ và ghi ở phần C (R2) | BB |
 | D6 | Số suy ra (lm/W tự tính, số đèn ước tính) ghi rõ "ước tính" hoặc "tính từ thông số công bố"; tính lại bằng Python (QC4) | Tính sai BB, thiếu ghi chú NS |
 | D7 | Danh mục có sản phẩm đang bán: `san_pham.json` trống thì không viết nội dung danh mục, từ khóa chuyển sang bài blog (R2, `viet_danh_muc.md` Bước 0) | 2b |
@@ -128,7 +128,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 | Mã | Kiểm tra | Mức |
 |---|---|---|
 | G1 | Không giới thiệu chung về đèn LED, không kể lịch sử công ty ở khối trên (R3) | NS |
-| G7 | Không lộ hậu trường nghiên cứu trong phần B, theo phép thử ở file 1 mục 7.1 (người dùng chốt 22/12/2026): (a) nói về chính bài viết, (b) kể việc tra cứu, (c) đáp lại hay nhận xét trang khác, bài top, (d) nói về từ khóa, việc tìm kiếm; kể cả câu viết kiểu khác mà script không bắt. Đọc từng câu, chép nguyên câu vi phạm vào báo cáo kèm câu thay. Không bắt: "giá tham khảo tại thời điểm", lời khuyên người đọc tự đối chiếu, kinh nghiệm tư vấn, cảnh báo thị trường có ích khi mua. Câu dẫn khách tới bảng, phần dưới của trang được dùng | BB |
+| G7 | Không lộ hậu trường nghiên cứu trong phần B, theo phép thử ở file 1 mục 7.1 (người dùng chốt 22/12/2026): (a) nói về chính bài viết, (b) kể việc tra cứu, (c) đáp lại hay nhận xét trang khác, bài top, (d) nói về từ khóa, việc tìm kiếm; kể cả câu viết kiểu khác mà script không bắt. Đọc từng câu, chép nguyên câu vi phạm vào báo cáo kèm câu thay. Không bắt: lời khuyên người đọc tự đối chiếu, kinh nghiệm tư vấn, cảnh báo thị trường có ích khi mua. Câu dẫn khách tới bảng, phần dưới của trang được dùng | BB |
 | G2 | Không chép lại đoạn bài blog; giải thích dài chỉ tóm 1-2 câu rồi link (R4) | NS |
 | G3 | Không lặp ý giữa khối trên, khối dưới, FAQ (R3, R4). Ghi đủ mọi vị trí, nói rõ bản nào giữ, bản nào xóa | NS |
 | G4 | (Leader Content) Mỗi câu có việc: không câu rỗng, câu lấp chỗ, câu dẫn dài trước khi vào ý; câu 15-30 từ, đoạn 2-4 câu, 2,5-3 dòng (không quá 4 dòng), quan hệ từ nối mạch; liệt kê dùng gạch đầu dòng, ý chính in đậm; khách lướt vẫn bắt được ý chính (file 1 mục 7) | NS |

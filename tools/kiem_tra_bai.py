@@ -1047,8 +1047,9 @@ def check_price_note(rep, body):
     """Gia phai ghi "giá tham khảo" kem thoi diem (file 1 muc 4.2)."""
     price_lines = [no for no, line in body if re.search(r"\d{1,3}(?:\.\d{3})+\s*(đồng|đ\b|vnđ)", line, re.I)]
     text = norm(" ".join(l for _, l in body))
-    if price_lines and "tham khảo" not in text:
-        rep.warn(price_lines[0], "Bài có giá nhưng không ghi \"giá tham khảo tại thời điểm [ngày]\"")
+    m = re.search(r"(giá[^.\n]{0,60}(tại |ở )?thời điểm\s+\d{1,2}/\d{1,2}|cập nhật (ngày|tháng)\s+\d|giá tham khảo tháng\s+\d)", text, re.I)
+    if m:
+        rep.error(price_lines[0] if price_lines else body[0][0], "Ngày gắn với giá trong nội dung (cấm từ 23/12/2026): \"%s\"" % m.group(0))
 
 
 def check_placeholders(rep, body, notes):

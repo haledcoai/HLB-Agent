@@ -119,7 +119,7 @@ Không ghi danh sách cố định ở đây vì website đổi thường xuyên
 ### 3.2 Cách dùng số liệu
 - Thông số là của **một model**. Không áp cho cả dòng hoặc cả mức công suất.
 - Hiệu suất phát quang: được tính bằng quang thông chia công suất nếu trang có đủ hai số, ghi "tính từ thông số công bố".
-- Giá: dùng giá đang bán (giá sau khuyến mãi nếu có), ghi "giá tham khảo tại thời điểm [ngày]". Không nhắc phần trăm giảm giá.
+- Giá: dùng giá đang bán (giá sau khuyến mãi nếu có), ghi là giá niêm yết, đổi theo số lượng và thời điểm đặt hàng; không gắn ngày vào giá (23/12/2026). Không nhắc phần trăm giảm giá.
 - Chỉ lấy giá ở khối thông tin đầu trang của chính sản phẩm, không lấy ở khối "Sản phẩm liên quan". Nguồn giá tin cậy nhất: `https://denlednhaxuongcaocap.com/wp-json/wc/store/v1/products?slug=[slug sản phẩm]`, trường `prices.price`.
 - File gốc dùng dấu chấm thập phân (0.98). Khi viết đổi sang dấu phẩy (0,98).
 - Trường trống hoặc không có: không điền thay, không nhắc trong bài. Trong bảng: tiêu chí nhiều model thiếu thì bỏ cột hoặc dòng đó, ô lẻ để dấu "-".
@@ -294,7 +294,7 @@ Tiền điện = công suất (kW) x số giờ dùng mỗi ngày x số ngày x
 Quy tắc so sánh thương hiệu (nguồn, cùng điều kiện, công bằng, "Chọn A khi ..., chọn B khi ...", tối đa 5 cột): `1_Project_Instructions_HLB.md` mục 5. Riêng theo loại bài:
 
 - **Toplist:** mỗi mục cùng cấu trúc (thông số chính, giá tham khảo, hợp loại nhà xưởng nào, lưu ý khi chọn). Không chấm điểm, không xếp hạng kiểu "tốt nhất", "đứng đầu"; số thứ tự chỉ để đánh mục. Vị trí các dòng BUFO, B-series trong danh sách: hỏi người dùng ở Bước 2. Cuối bài hướng dẫn chọn theo nhu cầu.
-- **Báo giá:** giá lấy từ trang sản phẩm, ghi ngày kiểm tra ngay trong bài ("giá tham khảo tháng 12/2026"); nói rõ giá đổi theo số lượng, thời điểm và cấu hình (hãng chip, driver với model HLB, HALEDCO, mục 1); bảng giá nhóm theo công suất hoặc thương hiệu.
+- **Báo giá:** giá lấy từ trang sản phẩm, không ghi ngày kiểm tra trong bài (23/12/2026, ngày chỉ ghi ở phần C); nói rõ giá đổi theo số lượng, thời điểm và cấu hình (hãng chip, driver với model HLB, HALEDCO, mục 1); bảng giá nhóm theo công suất hoặc thương hiệu.
 - **So sánh công nghệ** (LED và đèn cao áp, COB và SMD, UFO và highbay chuông): nêu công bằng ưu, nhược của từng phương án, kể cả phương án website không bán.
 
 ### 8.6 CTA
