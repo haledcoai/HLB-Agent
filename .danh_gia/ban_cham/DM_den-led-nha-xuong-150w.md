@@ -50,16 +50,16 @@ Diện tích quyết định số đèn chứ không quyết định model, và 
 
 ## So sánh các dòng đèn highbay 150w đang bán: Philips, Rạng Đông, HLB
 
-Bảng dưới đặt cùng tiêu chí ba nhóm đèn đang bán trong danh mục. Giá là giá niêm yết, quang thông tính theo số công bố của từng model.
+Bảng dưới đặt cùng tiêu chí ba nhóm đèn đang bán trong danh mục. Giá là mức thấp nhất và cao nhất của cả nhóm, quang thông tính theo số công bố của từng model.
 
-| Nhóm model | Giá tham khảo | IP | Quang thông | Bảo hành |
+| Nhóm model | Giá thấp nhất (triệu đồng) | Giá cao nhất (triệu đồng) | IP, quang thông | Bảo hành |
 |---|---|---|---|---|
-| Philips BY239P LED180 PSU GM G2 | 3,3 triệu | IP65 | 19.500 lm | Theo từng model |
-| Philips BPLCE-150, BNX-150 | 1,9-2,1 triệu | IP40 | 16.500 lm | Theo từng model |
-| Rạng Đông BD HB03L 350/150W | 3,8 triệu | IP65 | 18.000-19.500 lm | 24 tháng |
-| Rạng Đông BD HB01L, HB02L, HB03L 310 | 2,9-3,8 triệu | IP40 | 12.000-16.500 lm | 24 tháng |
-| HLB B-series (B1-B9, B11, 10 model) | 1,5-4,9 triệu | IP40 | 19.500 lm | 2 năm |
-| HLB BUFO1-150 đến BUFO4-150 | 3,6-5,0 triệu | IP54 | 19.500 lm | 2 năm |
+| Philips BY239P LED180 PSU GM G2 | 3,3 | 4,7 | IP65, 19.500 lm | Theo từng model |
+| Philips BPLCE-150, BNX-150 | 1,9 | 3,0 | IP40, 16.500 lm | Theo từng model |
+| Rạng Đông BD HB03L 350/150W | 3,8 | 4,5 | IP65, 18.000-19.500 lm | 24 tháng |
+| Rạng Đông BD HB01L, HB02L, HB03L 310 | 2,9 | 4,3 | IP40, 12.000-16.500 lm | 24 tháng |
+| HLB B-series (B1-B9, B11, 10 model) | 1,5 | 6,6 | IP40, 19.500 lm | 2 năm |
+| HLB BUFO1-150 đến BUFO4-150 | 3,6 | 5,0 | IP54, 19.500 lm | 2 năm |
 
 [ẢNH: Đèn LED nhà xưởng B7-150 trong nhóm B-series 150W | alt: Đèn LED nhà xưởng B7-150, một model B-series 150W của HLB | tên file: den-led-nha-xuong-b7-150-nhom-b-series.jpg]
 
@@ -67,19 +67,19 @@ Chênh lệch lớn nhất nằm ở quang thông. Tính từ số công bố, 1
 
 Về hãng, danh mục có 3 model [Philips 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/), 4 model [Rạng Đông 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/) và 14 model dòng [B-series, BUFO 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/) do HLB phân phối, lắp ráp tại nhà máy HALEDCO.
 
-Chọn Philips khi cần góc chiếu hẹp 45 độ, Ra từ 80, hoặc model IP65 giá thấp nhất danh mục (BY239P, khoảng 3,3 triệu đồng). Chọn Rạng Đông khi ưu tiên thương hiệu nội địa, cần Ra 80 và đa số model có góc 120 độ phủ rộng.
+Chọn Philips khi cần góc chiếu hẹp 45 độ, Ra từ 80, hoặc model IP65 giá thấp nhất danh mục (BY239P, từ khoảng 3,3 triệu đồng). Chọn Rạng Đông khi ưu tiên thương hiệu nội địa, cần Ra 80 và đa số model có góc 120 độ phủ rộng.
 
-Chọn dòng HLB khi cần 19.500 lm ở nhiều mức giá từ 1,5 triệu đồng, hoặc IP54 với ba góc 60, 90, 120 độ. Giới hạn của dòng HLB là Ra trên 70 và chưa có model IP65 ở mức 150W.
+Chọn dòng HLB khi cần 19.500 lm ở nhiều mức giá từ 1,5 triệu đồng, hoặc IP54 với ba góc 60, 90, 120 độ. Dòng HLB có Ra trên 70, cần IP65 thì chọn hai model Philips, Rạng Đông trong bảng hoặc đặt cấp IP theo yêu cầu.
 
 Chọn xong dòng đèn, câu hỏi tiếp theo là giá và cách nhận báo giá theo số lượng.
 
 ## Giá đèn LED nhà xưởng 150w và cách nhận báo giá theo số lượng
 
-Giá niêm yết thấp nhất là B5-150, khoảng 1,5 triệu đồng, cao nhất là BUFO3-150, khoảng 5,0 triệu đồng. Hai đầu khoảng giá cách nhau khoảng 3,3 lần, và ngay trong B-series cùng IP40, cùng 19.500 lm, giá đã chênh từ 1,5 đến 4,9 triệu đồng. B6-150 có giá khoảng 2,1 triệu đồng, còn BUFO4-150 (IP54) khoảng 3,6 triệu đồng.
+Giá thấp nhất là B5-150, từ khoảng 1,5 triệu đồng, cao nhất là B11-150, đến khoảng 6,6 triệu đồng. Hai model cùng thuộc B-series, cùng IP40 và 19.500 lm, nhưng so theo giá thấp nhất thì B11-150 (khoảng 3,9 triệu đồng) vẫn gấp khoảng 2,6 lần B5-150. B6-150 có giá khoảng 2,1 triệu đồng, còn BUFO4-150 (IP54) khoảng 3,6 triệu đồng.
 
 [ẢNH: Đèn LED nhà xưởng B6-150 dòng B-series 150W | alt: Đèn LED nhà xưởng B6-150 150W, model B-series của HLB | tên file: den-led-nha-xuong-b6-150-gia-tham-khao.jpg]
 
-Giá niêm yết trên website thay đổi theo số lượng và thời điểm. Với dòng B-series, BUFO, hãng chip LED và hãng driver (bộ nguồn) chọn theo dự án cũng ảnh hưởng giá. Để so sánh mặt bằng giá giữa các thương hiệu cùng công suất, bạn xem thêm [bảng giá đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/tu-van/bang-gia-den-led-nha-xuong-150w/) theo thương hiệu.
+Giá thực tế nằm giữa hai mức trong bảng so sánh ở phần trên, tùy số lượng và thời điểm đặt hàng. Với dòng B-series, BUFO, hãng chip LED và hãng driver (bộ nguồn) chọn theo dự án cũng ảnh hưởng giá. Để so sánh mặt bằng giá giữa các thương hiệu cùng công suất, bạn xem thêm [bảng giá đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/tu-van/bang-gia-den-led-nha-xuong-150w/) theo thương hiệu.
 
 Để nhận báo giá theo số lượng, bạn gửi cho HLB:
 
@@ -95,13 +95,13 @@ Cấp bảo vệ IP gồm hai chữ số: số đầu là mức chống bụi, s
 
 - **Xưởng, kho khô, sạch, mái kín: IP40 là đủ.** Đây là cấp của 15 model: Philips BPLCE-150 và BNX-150, Rạng Đông BD HB01L, HB02L và HB03L 310, cùng 10 model B-series.
 - **Bụi vừa, nước bắn khi vệ sinh: IP54.** Có 4 model BUFO1-150 đến BUFO4-150, giá từ khoảng 3,6 triệu đồng.
-- **Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng, bột), rửa bằng vòi, ẩm cao: IP65.** Có 2 model là Philips BY239P LED180 PSU GM G2 (khoảng 3,3 triệu đồng) và Rạng Đông BD HB03L 350/150W (khoảng 3,8 triệu đồng).
+- **Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng, bột), rửa bằng vòi, ẩm cao: IP65.** Có 2 model là Philips BY239P LED180 PSU GM G2 (từ khoảng 3,3 triệu đồng) và Rạng Đông BD HB03L 350/150W (từ khoảng 3,8 triệu đồng).
 
 [ẢNH: Đèn LED nhà xưởng BUFO1-150, model IP54 dòng BUFO | alt: Đèn LED nhà xưởng Highbay BUFO1-150 IP54 150W cho xưởng có bụi vừa | tên file: den-led-nha-xuong-bufo1-150-ip54.jpg]
 
 Dùng model IP40 ở chỗ nhiều bụi hoặc ẩm ướt, bụi mịn và hơi nước dễ lọt vào thân đèn. Bụi và ẩm bám lên chip LED, driver làm đèn giảm sáng và nhanh hỏng hơn. Với xưởng gỗ, xi măng hay xưởng phải rửa nền bằng vòi, nên bỏ qua 15 model IP40. Xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ, loại này không thuộc danh mục.
 
-Chọn đúng cấp IP xong, bạn còn cần biết đèn được bảo hành và đổi trả thế nào.
+Danh mục chưa có mẫu đúng cấp IP bạn cần thì gửi môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp. Chọn đúng cấp IP xong, bạn còn cần biết đèn được bảo hành và đổi trả thế nào.
 
 ## Bảo hành, đổi trả và giao hàng đèn nhà xưởng 150w
 
@@ -149,7 +149,9 @@ Có, với dòng B-series và BUFO. Dự án được đặt theo yêu cầu v�
 - **Nội dung cũ:**
   - Giữ, viết lại: chóa nông 120 độ và chóa sâu 90 độ (theo góc chiếu từng model), cách chọn theo chiều cao treo, bảng giá model (theo giá mới), bảo hành, đổi trả, vận chuyển, hotline, IP, màu ánh sáng.
   - Bỏ: "30 model", 65000 giờ, 130lm/w và 85Ra cho mọi model (trang sản phẩm ghi khác theo model), "tiết kiệm 70%", Graphene 45% và 60%, chiết khấu 25-45%, bảng giá và so sánh hãng không còn bán (HALEDCO, Daxinco, Duhal, Paragon), bảng so sánh với cao áp 150W (số liệu mâu thuẫn), quy trình sản xuất, ISO, TCVN, cấu tạo đèn, 7 tiêu chuẩn đèn tốt, dự án, catalogue, địa chỉ chi nhánh.
-- **Nguồn số liệu (đọc 23/12/2026):** `san_pham.md` và `san_pham.json` (API cửa hàng, CSV 15/12/2026): 21 sản phẩm (Philips 3, Rạng Đông 4, HLB 14), giá, IP, quang thông, bảo hành, góc chiếu, nhiệt độ màu, Ra; trang B7-150 mở lại để kiểm giá và màu ánh sáng. Giá thấp nhất 1.510.277 đồng (B5-150), cao nhất 4.998.000 đồng (BUFO3-150). Số đếm bằng script: IP65 2 model, IP54 4 model, IP40 15 model. Quang thông 19.500, 16.500, 12.000 lm chia cho 150W ra 130, 110, 80 lm/W (tính từ thông số công bố). Chính sách theo Knowledge mục 1, 1.1. Tính điện: 0,15 kW x 10 giờ x 26 ngày = 39 kWh; 0,15 x 24 x 30 = 108 kWh; đơn giá 2.000 đồng/kWh là giả định.
+- **Nguồn số liệu (đọc 23/12/2026):** `san_pham.md` và `san_pham.json` (API cửa hàng, CSV 23/12/2026): 21 sản phẩm (Philips 3, Rạng Đông 4, HLB 14), giá, IP, quang thông, bảo hành, góc chiếu, nhiệt độ màu, Ra; trang B7-150 mở lại để kiểm giá và màu ánh sáng. Giá thấp nhất 1.510.277 đồng (B5-150), cao nhất 6.582.500 đồng (B11-150, `regular_price`). Số đếm bằng script: IP65 2 model, IP54 4 model, IP40 15 model. Quang thông 19.500, 16.500, 12.000 lm chia cho 150W ra 130, 110, 80 lm/W (tính từ thông số công bố). Chính sách theo Knowledge mục 1, 1.1. Tính điện: 0,15 kW x 10 giờ x 26 ngày = 39 kWh; 0,15 x 24 x 30 = 108 kWh; đơn giá 2.000 đồng/kWh là giả định.
+- Người dùng chốt 23/12/2026: nội dung không giới hạn cấp IP theo hàng đang đăng, HLB nhận tìm và phân phối model hãng khác theo nhu cầu (Knowledge mục 1).
+- **Hai mức giá (người dùng chốt 23/12/2026):** bảng ghi giá thấp nhất (`price`) và giá cao nhất (`regular_price`) trên website, lấy từ `du_lieu_san_pham_HLB_23-12-2026.csv`; dòng gộp nhiều model ghi mức thấp nhất và cao nhất của cả nhóm.
 - **Lưu ý dữ liệu:** Rạng Đông BD HB03L 350/150W ghi quang thông 3 giá trị (18000/19500/19500), bảng ghi 18.000-19.500 lm. Tài liệu Signify về dòng highbay Philips thay đèn cao áp ghi quy đổi theo từng mã (ví dụ mã 160W thay HPI 400W), không có mã khớp model 150W trong danh mục, nên FAQ không nêu một con số quy đổi chung. Các mốc chiều cao và góc chiếu trong bảng là kinh nghiệm phổ biến, có nói rõ không phải tiêu chuẩn.
 - **[CẦN BỔ SUNG] còn lại:** 0.
 - **Bài blog trùng intent:** "Bảng giá đèn LED nhà xưởng 150W trên thị trường" (https://denlednhaxuongcaocap.com/tu-van/bang-gia-den-led-nha-xuong-150w/). Phân vai: danh mục giữ từ khóa chọn mua và báo giá theo model đang bán, bài blog giữ từ khóa tra giá theo thương hiệu, hai bên link qua lại. Outline nhắc trỏ sang bài tính số đèn nhưng website chưa có bài này (tìm "tính số lượng", "tính số đèn", "độ rọi" không ra bài phù hợp) nên không đặt link. Đề xuất blog "cách tính số lượng đèn nhà xưởng".

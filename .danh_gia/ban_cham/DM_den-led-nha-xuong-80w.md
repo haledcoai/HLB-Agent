@@ -6,14 +6,14 @@
 | Term ID | 78 |
 | Link danh mục | https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/ |
 | Focus keyword | đèn led nhà xưởng 80w |
-| SEO title | Đèn LED nhà xưởng 80w 10.400 lm cho xưởng khô 200-500 m² |
+| SEO title | Đèn LED nhà xưởng 80w 10.400 lm cho xưởng, kho 200-500 m² |
 | Meta description | Đèn LED nhà xưởng 80w: so sánh 6 model đèn COB và SMD, giá tham khảo, cách chọn theo chiều cao lắp và diện tích. Xem bảng chọn nhanh, nhận báo giá ngay. |
 
 # B. Nội dung danh mục
 
 [KHỐI TRÊN]
 
-Đèn LED nhà xưởng 80w trong danh mục gồm 6 model B-series: B1-80, B2-80, B3-80, B4-80, B5-80 và B11-80, dùng chip COB hoặc SMD. Mỗi bộ đèn có quang thông 10.400 lm, cấp bảo vệ IP40 (dùng cho nơi khô, sạch) và bảo hành 24 tháng. Công suất này hợp xưởng khô, kho quy mô nhỏ đến vừa, trần cao khoảng 4-8 m.
+Đèn LED nhà xưởng 80w trong danh mục gồm 6 model B-series: B1-80, B2-80, B3-80, B4-80, B5-80 và B11-80, dùng chip COB hoặc SMD. Mỗi bộ đèn có quang thông 10.400 lm, cấp bảo vệ IP40 (dùng cho nơi khô, sạch) và bảo hành 24 tháng. Công suất này hợp xưởng, kho quy mô nhỏ đến vừa, trần cao khoảng 4-8 m. Xưởng bụi, ẩm cần cấp IP cao hơn, bạn báo HLB tìm mẫu phù hợp.
 
 Bạn xem bảng chọn nhanh theo chiều cao lắp và so sánh 6 model ở phần dưới. Gọi hotline 0967569588 để nhận báo giá theo số lượng cho dự án hoặc đại lý.
 
@@ -48,14 +48,14 @@ Phép tính dùng hệ số sử dụng 0,8, tức phần ánh sáng đèn tới
 
 [Đèn highbay](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-la-gi/) là kiểu đèn treo cao, chóa dạng chuông hoặc chiếc loa. Chip COB gom nhiều điểm sáng vào một khối liền, nên ánh sáng tập trung. Chip SMD gồm nhiều chip nhỏ rải trên bản mạch, nên ánh sáng phân tán đều.
 
-| Model | Nguồn sáng | Kích thước, cân nặng | Giá niêm yết (đồng) |
-|---|---|---|---|
-| B1-80 | Một chip COB | Ø420 x H630 mm, 3 kg | 1.178.820 |
-| B11-80 | Một chip COB trong thấu kính lồi | Ø420 x H380 mm, 3,3 kg | 1.286.820 |
-| B2-80 | 80 chip SMD | Ø420 x H630 mm, 3 kg | 1.665.000 |
-| B3-80 | 80 chip SMD | Ø420 x H560 mm, 3 kg | 1.272.000 |
-| B4-80 | 80 chip SMD | Ø420 x H460 mm, 1,8 kg | 1.205.400 |
-| B5-80 | Chip SMD | -, 2,8 kg | 1.068.121 |
+| Model | Nguồn sáng | Kích thước, cân nặng | Giá thấp nhất (đồng) | Giá cao nhất (đồng) |
+|---|---|---|---|---|
+| B1-80 | Một chip COB | Ø420 x H630 mm, 3 kg | 1.178.820 | 1.964.700 |
+| B11-80 | Một chip COB trong thấu kính lồi | Ø420 x H380 mm, 3,3 kg | 1.286.820 | 2.144.700 |
+| B2-80 | 80 chip SMD | Ø420 x H630 mm, 3 kg | 1.665.000 | 2.775.000 |
+| B3-80 | 80 chip SMD | Ø420 x H560 mm, 3 kg | 1.272.000 | 2.120.000 |
+| B4-80 | 80 chip SMD | Ø420 x H460 mm, 1,8 kg | 1.205.400 | 2.009.000 |
+| B5-80 | Chip SMD | -, 2,8 kg | 1.068.121 | 1.780.203 |
 
 Cả 6 model cùng 80W, 10.400 lm, IP40; khác nhau ở kiểu chip, chiều cao thân đèn và cân nặng. Trần thấp nên ưu tiên thân thấp như B11-80, B4-80.
 
@@ -65,7 +65,7 @@ Chọn COB (B1-80, B11-80) khi cần chùm sáng tập trung, ví dụ lối đi
 
 [ẢNH: Đèn led nhà xưởng B1-80 chip COB | alt: Đèn LED nhà xưởng 80w B1-80 một chip COB | tên file: den-led-nha-xuong-80w-b1-80.jpg]
 
-Giá đèn LED nhà xưởng 80w trong danh mục **khoảng 1,1-1,7 triệu đồng mỗi bộ**, thấp nhất là B5-80, cao nhất là B2-80. Với nhu cầu đèn LED nhà xưởng 80w giá rẻ, bạn có thể bắt đầu từ B5-80. Giá thay đổi theo số lượng, thời điểm đặt hàng và cấu hình khách chọn, trong đó hãng chip và hãng nguồn ảnh hưởng đến giá.
+Giá đèn LED nhà xưởng 80w trong danh mục **khoảng 1,1-2,8 triệu đồng mỗi bộ**, thấp nhất là B5-80, cao nhất là B2-80. Với nhu cầu đèn LED nhà xưởng 80w giá rẻ, bạn có thể bắt đầu từ B5-80. Giá thực tế nằm giữa hai mức trong bảng so sánh, tùy số lượng và thời điểm đặt hàng.
 
 Bạn muốn tra giá của nhiều hãng cùng công suất thì xem [bảng giá đèn LED nhà xưởng 80W](https://denlednhaxuongcaocap.com/tu-van/bang-gia-den-led-nha-xuong-80w/). Với dự án, đại lý và đơn số lượng lớn, HLB có chính sách chiết khấu, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu.
 
@@ -85,15 +85,17 @@ Chỉ số hoàn màu (Ra, khả năng hiển thị đúng màu vật thể) c�
 
 Dự án và đại lý có thể chọn hãng linh kiện khi đặt. Chip LED có Cree, Bridgelux, Osram, Philips, Samsung, Nichia, Epistar.
 
-Nguồn (driver, bộ nguồn) có Inventronics, Philips, Meanwell, Done. Các hãng này là tùy chọn khi đặt, không mặc định trên mọi bộ đèn. Cả 6 model có hệ số công suất trên 0,95 (càng gần 1 càng ít tổn hao điện). Sau màu sắc và linh kiện, còn một điều kiện lắp đặt quyết định xưởng có hợp đèn 80w hay không là cấp bảo vệ IP.
+Nguồn (driver, bộ nguồn) có Inventronics, Philips, Meanwell, Done. Các hãng này là tùy chọn khi đặt, không mặc định trên mọi bộ đèn. Cả 6 model có hệ số công suất trên 0,95 (càng gần 1 càng ít tổn hao điện). Chọn xong màu ánh sáng và linh kiện, bạn cần xác định cấp bảo vệ IP theo mức bụi, ẩm của xưởng.
 
-## Đèn 80w IP40 cho xưởng khô: khi nào chọn dòng khác
+## Đèn nhà xưởng 80w cho xưởng khô, bụi, ẩm: chọn cấp IP nào
 
 [ẢNH: Đèn LED công nghiệp B2-80 thân dạng chiếc loa | alt: Đèn LED công nghiệp 80w B2-80 thân dạng chiếc loa | tên file: den-cong-nghiep-80w-b2-80.jpg]
 
-Cả 6 model đạt IP40. IP là cấp bảo vệ chống bụi và nước: số 4 là chặn vật rắn từ 1 mm trở lên, chưa chặn được bụi mịn; số 0 là không chống nước. Mức này đủ cho đèn công nghiệp 80w lắp trong xưởng khô, sạch, mái kín, như kho thành phẩm hoặc xưởng lắp ráp.
+Sáu model đang đăng đạt IP40. IP là cấp bảo vệ chống bụi và nước: số 4 là chặn vật rắn từ 1 mm trở lên, chưa chặn được bụi mịn; số 0 là không chống nước. Mức này đủ cho đèn công nghiệp 80w lắp trong xưởng khô, sạch, mái kín, như kho thành phẩm hoặc xưởng lắp ráp.
 
-**IP40 không hợp với chỗ có nước bắn** khi vệ sinh, hơi nước, độ ẩm cao, hoặc bụi nhiều và bụi mịn như xưởng gỗ, dệt, xi măng. Bụi bám thêm cũng làm đèn nóng hơn và suy giảm nhanh hơn. Môi trường bụi vừa, nước bắn cần tối thiểu IP54; bụi nhiều cần IP65. Gửi điều kiện xưởng cho HLB để được tư vấn dòng có cấp IP cao hơn.
+**IP40 không hợp với chỗ có nước bắn** khi vệ sinh, hơi nước, độ ẩm cao, hoặc bụi nhiều và bụi mịn như xưởng gỗ, dệt, xi măng. Bụi bám thêm cũng làm đèn nóng hơn và suy giảm nhanh hơn. Môi trường bụi vừa, nước bắn cần tối thiểu IP54; bụi nhiều cần IP65.
+
+Cần đèn 80W cấp IP54 hoặc IP65, bạn gửi điều kiện xưởng và số lượng cho HLB. Ngoài 6 model đang đăng, chúng tôi nhận tìm và phân phối model của hãng khác có cấp IP phù hợp.
 
 ## Bảo hành, đổi trả và giao hàng đèn nhà xưởng 80w
 
@@ -107,9 +109,9 @@ HLB giao toàn quốc từ kho Hà Nội, thời gian tùy khu vực. Đơn trê
 
 ## Chọn đèn LED nhà xưởng 80w nào cho xưởng của bạn
 
-Nhìn chung, đèn LED nhà xưởng 80w hợp xưởng khô, kho nhỏ đến vừa, trần 4-8 m. Xưởng trần 4-6 m cần phủ đều nên chọn chóa 120 độ, SMD như B3-80 hay B4-80. Trần 6-8 m hoặc lối đi hẹp nên chọn chóa 90 độ, model nào cũng có. Cần chùm sáng gọn hơn thì xét B11-80, chip COB đặt trong thấu kính lồi.
+Nhìn chung, đèn LED nhà xưởng 80w hợp xưởng, kho nhỏ đến vừa, trần 4-8 m. Xưởng trần 4-6 m cần phủ đều nên chọn chóa 120 độ, SMD như B3-80 hay B4-80. Trần 6-8 m hoặc lối đi hẹp nên chọn chóa 90 độ, model nào cũng có. Cần chùm sáng gọn hơn thì xét B11-80, chip COB đặt trong thấu kính lồi.
 
-Cần giá thấp nhất thì B5-80. Xưởng ẩm, nhiều bụi hoặc trần trên 8 m nên hỏi dòng khác trước khi đặt.
+Cần giá thấp nhất thì B5-80. Xưởng ẩm, nhiều bụi thì báo HLB tìm mẫu 80W có cấp IP cao hơn. Trần trên 8 m thì xét công suất lớn hơn.
 
 Gửi kích thước xưởng, chiều cao trần, độ rọi mong muốn, môi trường và số lượng qua hotline hoặc Zalo 0967569588, email denlednhaxuongcaocap@gmail.com, hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). HLB phản hồi bằng báo giá theo số lượng kèm bố trí đèn tính bằng DIALux, miễn phí. Dự án và đại lý có chính sách riêng.
 
@@ -131,6 +133,8 @@ Có. HLB cho dự án nhận tối đa 2 sản phẩm mẫu miễn phí, khách 
 
 - Nội dung cũ: giữ và viết lại có điều kiện các ý 80W hợp xưởng nhỏ đến vừa, 6 model B1-B11, COB (B1, B11) và SMD (B2-B5), 3 màu ánh sáng, chọn chip và nguồn theo dự án, bảo hành, chính sách, hotline. Bỏ: link catalogue Drive, "30+ mẫu", "tiết kiệm 70%", "65000 giờ", bảng so sánh Rạng Đông, Philips, Duhal, chiết khấu 20-45%, quy trình sản xuất, video, ảnh nhà thi đấu và bãi xe, địa chỉ chi nhánh HCM và Đà Nẵng, "công ty nhập khẩu linh kiện", ý đèn LED chung (không tia UV, nhôm chịu lực).
 - Nguồn số liệu (đọc 22/12/2026): `nghien_cuu/DM_den-led-nha-xuong-80w/san_pham.md` và trang sản phẩm B1-80, B2-80, B3-80, B4-80, B5-80, B11-80 (API cửa hàng): giá, IP40, 10.400 lm, góc 90/120 độ, nhiệt độ màu, chip COB/SMD, bảo hành 24 tháng, diện tích 200-500 m² (B2-80, B4-80), hệ số công suất >0,95 (bảng thông số trang sản phẩm, CSV), Ra trên 70, kích thước và cân nặng 6 model (bảng thông số trang sản phẩm, đọc 22/12/2026). Hiệu suất 130 lm/W = 10.400 / 80, tính bằng Python. Ước tính 29 m² và 19 m² một đèn: 10.400 x 0,8 x 0,7 / 200 = 29,1; / 300 = 19,4 (hệ số UF, MF theo Knowledge 8.2). Số bộ: 200 / 29,12 = 6,9 và 500 / 29,12 = 17,2 (7-18 bộ); 200 / 19,41 = 10,3 và 500 / 19,41 = 25,8 (11-26 bộ), tính bằng Python. Điện năng: 80W x 12 giờ x 26 ngày = 24,96 kWh, đơn giá 2.500 đồng/kWh là giả định. Chip, nguồn, bảo hành, đổi trả, giao hàng, liên hệ, DIALux, hàng mẫu, đặt theo yêu cầu: Knowledge mục 1, 1.1. Số đếm 6 model đếm từ `san_pham.json`.
+- Người dùng chốt 23/12/2026: nội dung không giới hạn cấp IP theo hàng đang đăng, HLB nhận tìm và phân phối model hãng khác theo nhu cầu (Knowledge mục 1).
+- **Hai mức giá (người dùng chốt 23/12/2026):** bảng ghi giá thấp nhất (`price`) và giá cao nhất (`regular_price`) trên website, lấy từ `du_lieu_san_pham_HLB_23-12-2026.csv`; dòng gộp nhiều model ghi mức thấp nhất và cao nhất của cả nhóm.
 - Mốc chiều cao lắp và góc chiếu ở H2 1 là kinh nghiệm phổ biến (Knowledge mục 6), đã ghi rõ không phải tiêu chuẩn.
 - [CẦN BỔ SUNG] còn lại: 0.
 - Khác outline: câu FAQ "đèn 80w thay được đèn cao áp bao nhiêu W" bỏ, vì chỉ tìm được bảng quy đổi của nhà cung cấp Mỹ, không có nguồn hãng hay tiêu chuẩn cho 80W (quy tắc bỏ thông số không quét được). Thay bằng câu "Dự án có nhận hàng mẫu không?" (Knowledge mục 1, chưa nhắc ở phần trên).

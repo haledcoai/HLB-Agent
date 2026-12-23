@@ -1,14 +1,14 @@
 {
   "file": "DM_den-led-nha-xuong-50w.md",
-  "sha256": "bc66cbd8b93235caca82403c2a84484b7bf9286dc9158d89d8909f6f01317315",
-  "diem": 99,
+  "sha256": "d63a959e0bc9896e89fadf27a78652b4930b0bcc1dfcd7ba697c701c9e9d29df",
+  "diem": 100,
   "diem_cho_nguoi_dung": 0,
-  "diem_tinh": 99,
+  "diem_tinh": 100,
   "loi_bat_buoc": 0,
   "nguong": 95,
   "ket_luan": "DAT",
-  "vong": 7,
+  "vong": 10,
   "che_do": "kiem-lai",
-  "thoi_gian": "2026-12-23T13:19:57+07:00",
-  "bao_cao": ".danh_gia/bao_cao/DM_den-led-nha-xuong-50w_202612231319_vong7.md"
+  "thoi_gian": "2026-12-23T14:10:17+07:00",
+  "bao_cao": ".danh_gia/bao_cao/DM_den-led-nha-xuong-50w_202612231410_vong10.md"
 }

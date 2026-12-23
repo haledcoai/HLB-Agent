@@ -41,17 +41,19 @@ Chọn xong góc chiếu, câu hỏi tiếp theo là model nào trong 19 mẫu h
 
 [ẢNH: Đèn LED highbay B6-100 trong danh mục đèn LED nhà xưởng 100w | alt: Đèn LED nhà xưởng B6-100 100W dòng B-series | tên file: den-led-b6-100-trong-bang-so-sanh-100w.jpg]
 
-Bảng so sánh gom các dòng cùng công suất 100W theo giá niêm yết. Quang thông (lm, tổng lượng ánh sáng đèn phát ra) càng cao thì cùng công suất càng sáng. IP là cấp bảo vệ chống bụi và nước. IP40 chặn vật rắn từ 1 mm nhưng không chống bụi mịn và không chống nước. IP54 chống bụi một phần và nước bắn, IP65 kín bụi và chịu tia nước.
+Bảng so sánh gom các dòng cùng công suất 100W theo mức giá thấp nhất và cao nhất của từng dòng. Quang thông (lm, tổng lượng ánh sáng đèn phát ra) càng cao thì cùng công suất càng sáng.
 
-| Dòng đèn | Giá tham khảo | Quang thông | IP | Góc chiếu |
+IP là cấp bảo vệ chống bụi và nước. IP40 chặn vật rắn từ 1 mm nhưng không chống bụi mịn và không chống nước. IP54 chống bụi một phần và nước bắn, IP65 kín bụi và chịu tia nước.
+
+| Dòng đèn | Giá thấp nhất (triệu đồng) | Giá cao nhất (triệu đồng) | Quang thông | IP, góc chiếu |
 |---|---|---|---|---|
-| Philips BNX-100 | 2,7 triệu đồng | 11.000 lm | IP40 | 120 độ |
-| Rạng Đông HB01L 500/100W | 2,8 triệu đồng | 8.500 lm | IP40 | 120 độ |
-| Rạng Đông HB02L 430/100W | 2,5 triệu đồng | 10.000 lm | IP40 | 90 độ |
-| Rạng Đông HB03L 230/100W | 2,8 triệu đồng | 11.000 lm | IP40 | 120 độ |
-| Rạng Đông HB03L 290/100W | 1,9 triệu đồng | - | IP65 | 120 độ |
-| B-series (10 model) | 1,3-4,0 triệu đồng | 13.000 lm | IP40 | 90 hoặc 120 độ |
-| BUFO (4 model) | 2,8-4,1 triệu đồng | 13.000 lm | IP54 | BUFO1, BUFO2, BUFO3: 60, 90, 120 độ; BUFO4: 90 độ |
+| Philips BNX-100 | 2,7 | 3,0 | 11.000 lm | IP40, 120 độ |
+| Rạng Đông HB01L 500/100W | 2,8 | 3,2 | 8.500 lm | IP40, 120 độ |
+| Rạng Đông HB02L 430/100W | 2,5 | 2,9 | 10.000 lm | IP40, 90 độ |
+| Rạng Đông HB03L 230/100W | 2,8 | 3,2 | 11.000 lm | IP40, 120 độ |
+| Rạng Đông HB03L 290/100W | 1,9 | 2,3 | - | IP65, 120 độ |
+| B-series (10 model) | 1,3 | 4,2 | 13.000 lm | IP40, 90 hoặc 120 độ |
+| BUFO (4 model) | 2,8 | 4,1 | 13.000 lm | IP54; 60, 90 hoặc 120 độ (BUFO4: 90 độ) |
 
 Xem đầy đủ từng hãng ở trang [đèn LED nhà xưởng HLB 100w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/), [đèn LED highbay 100w Rạng Đông](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/rang-dong-100w/) và [đèn LED nhà xưởng 100w Philips](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/philips-100w/). Chọn B-series khi xưởng khô, sạch và cần quang thông cao với giá thấp. Nhóm BUFO có IP54 cho xưởng có bụi, phần IP bên dưới nói rõ hơn. Chọn Philips BNX-100 hoặc Rạng Đông khi xưởng cần Ra 80 để phân biệt màu, hoặc dự án đã chỉ định thương hiệu.
 
@@ -61,11 +63,13 @@ Giá chênh nhau nhiều như vậy là do đâu, và nhận báo giá theo số
 
 [ẢNH: Đèn LED highbay B9-100 đang bán trong danh mục | alt: Đèn LED highbay 100w B9-100 | tên file: den-led-highbay-b9-100-dang-ban.jpg]
 
-Giá đèn LED nhà xưởng 100w trong danh mục **dao động khoảng 1,3-4,1 triệu đồng mỗi bộ** (giá niêm yết, chưa tính chiết khấu). Mức thấp nằm ở các model B-series IP40, mức cao ở nhóm BUFO IP54 và vài model B-series cao hơn. Khoảng cách này đến từ thương hiệu, cấp bảo vệ IP và model cụ thể. So giá cần đặt cạnh quang thông và môi trường lắp, không chỉ nhìn con số.
+Giá đèn LED nhà xưởng 100w trong danh mục **dao động khoảng 1,3-4,2 triệu đồng mỗi bộ**, tính từ mức thấp nhất đến mức cao nhất. Mức thấp nằm ở các model B-series IP40, mức cao ở nhóm BUFO IP54 và vài model B-series cao hơn. Khoảng cách này đến từ thương hiệu, cấp bảo vệ IP và model cụ thể. So giá cần đặt cạnh quang thông và môi trường lắp, không chỉ nhìn con số.
 
-Các model B-series công bố cùng 13.000 lm, IP40 và góc 90 hoặc 120 độ. Xưởng khô chỉ cần đủ sáng có thể bắt đầu từ B5-100, B7-100 ở khoảng 1,3-1,4 triệu đồng.
+Các model B-series công bố cùng 13.000 lm, IP40 và góc 90 hoặc 120 độ. Xưởng khô chỉ cần đủ sáng có thể bắt đầu từ B5-100, B7-100, giá từ khoảng 1,3-1,4 triệu đồng.
 
-Giá thay đổi theo số lượng và thời điểm. HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu. Để nhận báo giá sát, bạn gửi diện tích, chiều cao trần, môi trường (khô, bụi, ẩm), số lượng dự kiến và hãng muốn dùng. Bài [giá đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/tu-van/gia-den-led-nha-xuong-100w/) có thêm cách đọc giá theo từng phân khúc.
+Giá thực tế nằm giữa hai mức trong bảng, tùy số lượng và thời điểm đặt hàng. HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu.
+
+Để nhận báo giá sát, bạn gửi diện tích, chiều cao trần, môi trường (khô, bụi, ẩm), số lượng dự kiến và hãng muốn dùng. Bài [giá đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/tu-van/gia-den-led-nha-xuong-100w/) có thêm cách đọc giá theo từng phân khúc.
 
 Giá chỉ là một vế, vế còn lại là xưởng có bụi, có ẩm hay không, nên phần sau nói về cấp IP.
 
@@ -77,7 +81,9 @@ Chọn cấp IP theo môi trường xưởng:
 
 - **IP40:** xưởng khô, sạch, mái kín.
 - **Tối thiểu IP54:** xưởng có bụi vừa hoặc nước bắn khi vệ sinh; trong danh mục có BUFO1, BUFO2, BUFO3, BUFO4.
-- **IP65:** xưởng nhiều bụi mịn (dệt, xi măng) hoặc ẩm cao. Danh mục chỉ có một mẫu là Rạng Đông HB03L 290/100W, giá tham khảo khoảng 1,9 triệu đồng, thấp hơn các mẫu BUFO IP54.
+- **IP65:** xưởng nhiều bụi mịn (dệt, xi măng) hoặc ẩm cao. Danh mục đang có Rạng Đông HB03L 290/100W, giá từ khoảng 1,9 triệu đồng, thấp hơn các mẫu BUFO IP54.
+
+Cần mẫu IP65 khác hoặc cấp IP cao hơn, bạn báo môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp.
 
 Đèn IP40 không hợp chỗ ẩm ướt hay nhiều bụi, vì bụi bám làm đèn nóng và giảm quang thông theo thời gian. IP54 chỉ dùng trong nhà xưởng, không dùng ngoài trời. Xưởng có khí hoặc bụi dễ cháy như bụi gỗ mịn, bột cần đèn chống cháy nổ, cấp IP không thay được, và HLB không bán loại đèn này.
 
@@ -111,7 +117,9 @@ Khoảng 26 kWh nếu bật 10 giờ mỗi ngày, 26 ngày mỗi tháng. Cách t
 
 ### Có đặt màu ánh sáng hoặc cấu hình theo dự án được không?
 
-Có, với dòng BUFO và B-series. Dự án đặt theo yêu cầu về công suất, nhiệt độ màu, góc chiếu, cấp IP và logo. Bạn gửi cấu hình cần đặt và số lượng dự kiến để HLB xác nhận. Khách cũng chọn được hãng chip LED (Cree, Bridgelux, Osram, Philips, Samsung, Nichia, Epistar) và hãng driver (Inventronics, Philips, Meanwell, Done). Đèn Philips và Rạng Đông theo cấu hình hãng đã ghi ở trang sản phẩm.
+Có, với dòng BUFO và B-series. Dự án đặt theo yêu cầu về công suất, nhiệt độ màu, góc chiếu, cấp IP và logo. Bạn gửi cấu hình cần đặt và số lượng dự kiến để HLB xác nhận.
+
+Khách cũng chọn được hãng chip LED (Cree, Bridgelux, Osram, Philips, Samsung, Nichia, Epistar) và hãng driver (Inventronics, Philips, Meanwell, Done). Đèn Philips và Rạng Đông theo cấu hình hãng đã ghi ở trang sản phẩm.
 
 ### Có nhận hàng mẫu để thử trước khi mua số lượng lớn không?
 
@@ -120,7 +128,9 @@ Có, với dự án. HLB cho mượn hàng mẫu miễn phí tối đa 2 sản p
 # C. Ghi chú cho người duyệt
 
 - Nội dung cũ: giữ có chọn lọc ý hợp xưởng, góc chiếu 60/90/120, màu ánh sáng, IP40/54, bảo hành, hotline; bỏ 37 ý theo bảng Giữ/Bỏ ở `nghien_cuu/DM_den-led-nha-xuong-100w/serp_bao_cao.md` (giá cũ, hãng không bán, nhận xét hãng, chiết khấu, dự án, cấu tạo, đấu nối).
-- Nguồn số liệu: API cửa hàng và trang sản phẩm của website, đọc 22/12/2026 (`san_pham.md`, `san_pham.json`). Số đếm bằng script: 19 model 100W (Philips 1, Rạng Đông 4, HLB 14: B-series 10, BUFO 4); IP40 14 model, IP54 4, IP65 1. Giá thấp nhất B5-100 1.276.722 đồng, cao nhất BUFO3-100 4.080.000 đồng; B-series 1.276.722-3.978.000 đồng, BUFO 2.754.000-4.080.000 đồng. Chính sách: Knowledge mục 1, 1.1.
+- Nguồn số liệu: API cửa hàng và trang sản phẩm của website, đọc 22/12/2026 (`san_pham.md`, `san_pham.json`). Số đếm bằng script: 19 model 100W (Philips 1, Rạng Đông 4, HLB 14: B-series 10, BUFO 4); IP40 14 model, IP54 4, IP65 1. Giá thấp nhất B5-100 1.276.722 đồng, cao nhất B11-100 4.177.700 đồng; B-series 1.276.722-4.177.700 đồng, BUFO 2.754.000-4.080.000 đồng. Chính sách: Knowledge mục 1, 1.1.
+- Người dùng chốt 23/12/2026: nội dung không giới hạn cấp IP theo hàng đang đăng, HLB nhận tìm và phân phối model hãng khác theo nhu cầu (Knowledge mục 1).
+- **Hai mức giá (người dùng chốt 23/12/2026):** bảng ghi giá thấp nhất (`price`) và giá cao nhất (`regular_price`) trên website, lấy từ `du_lieu_san_pham_HLB_23-12-2026.csv`; dòng gộp nhiều model ghi mức thấp nhất và cao nhất của cả nhóm.
 - Chiều cao lắp 5-8 m, 120 độ cho trần thấp hơn, 90 và 60 độ cho trần cao hơn: kinh nghiệm phổ biến (Knowledge mục 6), không phải tiêu chuẩn.
 - Ô quang thông HB03L 290/100W để "-" vì trang ghi "12000/13000/13000" không rõ. B7-100, B6-100 có hệ số công suất 0.8 trên trang, không đưa vào bài. Philips bảo hành theo từng model nên không ghi 24 tháng dù trang sản phẩm ghi.
 - Công thức điện năng: Python, 100 x 10 x 26 = 26.000 Wh; 100 x 20 x 26 = 52.000 Wh.

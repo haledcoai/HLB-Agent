@@ -48,6 +48,9 @@ metadata:
 - Đổi riêng SEO title (50w-100w vòng 6, 23/12): title nêu tên hãng, dòng thì so với nhóm model đông nhất trong bài (hay sót B-series); phần C hay còn ghi title cũ, số ký tự cũ; thử title gợi ý bằng tieu_de.trung_khuon.
 - Đổi bảng sang hai cột giá (180w, 200w, 23/12/2026): ghi chú "Giá thấp nhất" trùng tên cột; phần C hay còn giá cao nhất, tỷ lệ, ngày CSV cũ.
 - Đổi sang hai mức giá (120w, 150w, 23/12): hay sót khoảng giá cũ ở phần C, tỷ lệ "gấp X lần" lấy giá cao nhất chia giá thấp nhất của hai model, và "trong bảng" ở H2 không có bảng. B6-B9, BUFO 150W chỉ có một mức giá.
+- Thêm câu "HLB tìm model hãng khác" (100w, 120w vòng 9, 23/12): hay thành đoạn một câu hoặc làm đoạn IP dồn 4 mức; xem câu mời có gộp với câu kết H2, mức IP có gạch đầu dòng không.
+- Đổi heading H2 cấp IP (50w, 80w vòng 9, 23/12): hay sót câu kết H2 liền trước còn dẫn theo heading cũ ("khi nào chọn IP54") và khối trên còn ghi "hợp xưởng khô" cho cả công suất.
+- Bỏ giới hạn IP theo hàng đang đăng (180w, 240w, 23/12/2026): hay quên khối trên ("dòng đèn 180W hợp kho khô, sạch") và FAQ lặp câu đặt cấp IP; script không bắt "1000 m²", "m2", grep tay.
 
 **Why:** rút từ lần chấm DM_den-chong-chay-no-0-6m vòng 1 (25/11/2026).
 **How to apply:** dùng ở bước kiểm tra cơ học và đối chiếu dữ liệu của mỗi lần chấm danh mục.

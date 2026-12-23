@@ -50,15 +50,15 @@ Diện tích quyết định số đèn chứ không quyết định model, và 
 
 ## So sánh các dòng đèn highbay 200w đang bán: Philips, Rạng Đông, HLB
 
-Bảng dưới đặt cùng tiêu chí các nhóm đèn đang bán trong danh mục. Quang thông tính theo số công bố của từng model.
+Bảng dưới đặt cùng tiêu chí các nhóm đèn đang bán trong danh mục. Giá là mức thấp nhất và cao nhất của cả nhóm, quang thông tính theo số công bố của từng model.
 
-| Nhóm model | Giá tham khảo | IP | Quang thông | Bảo hành |
+| Nhóm model | Giá thấp nhất (triệu đồng) | Giá cao nhất (triệu đồng) | IP, quang thông | Bảo hành |
 |---|---|---|---|---|
-| Philips BPLCE-200, BY218P-200 | 2,2-5,1 triệu | IP65 | 18.000-26.000 lm | Theo từng model |
-| Philips BNX-200 | 6,0 triệu | IP40 | 20.000 lm | Theo từng model |
-| Rạng Đông BD HB03L 360, 390, HB02L 500 | 3,6-4,7 triệu | IP40 | 19.000-26.000 lm | 24 tháng |
-| HLB B-series (B1-B9, B11, 10 model) | 2,0-5,8 triệu | IP40 | 26.000 lm | 2 năm |
-| HLB BUFO1-200 đến BUFO4-200 | 4,6-6,8 triệu | IP54 | 26.000 lm | 2 năm |
+| Philips BPLCE-200, BY218P-200 | 2,2 | 7,3 | IP65, 18.000-26.000 lm | Theo từng model |
+| Philips BNX-200 | 6,0 | 6,2 | IP40, 20.000 lm | Theo từng model |
+| Rạng Đông BD HB03L 360, 390, HB02L 500 | 3,6 | 5,1 | IP40, 19.000-26.000 lm | 24 tháng |
+| HLB B-series (B1-B9, B11, 10 model) | 2,0 | 7,2 | IP40, 26.000 lm | 2 năm |
+| HLB BUFO1-200 đến BUFO4-200 | 4,6 | 6,8 | IP54, 26.000 lm | 2 năm |
 
 [ẢNH: Đèn LED nhà xưởng B9-200 trong nhóm B-series 200W | alt: Đèn LED nhà xưởng B9-200, một model B-series 200W của HLB | tên file: den-led-nha-xuong-b9-200-nhom-b-series.jpg]
 
@@ -68,19 +68,19 @@ Tuổi thọ công bố cũng khác nhau: dòng HLB 50.000-65.000 giờ, Rạng 
 
 Về hãng, danh mục có 3 model [Philips 200W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/philips-200w/) và 3 model [Rạng Đông 200W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/rang-dong-200w/). Còn lại là 14 model dòng [B-series, BUFO 200W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/cao-cap-200w/) do HLB phân phối, lắp ráp tại nhà máy HALEDCO.
 
-Chọn Philips khi cần model IP65 giá thấp (BPLCE-200, khoảng 2,2 triệu đồng, 26.000 lm), góc 60, 90 hoặc 120 độ và Ra từ 80. Chọn Rạng Đông khi ưu tiên thương hiệu trong nước, cần Ra 80 cho xưởng khô, sạch (IP40), giá khoảng 3,6-4,7 triệu đồng. Nếu cần ánh sáng 4000K, BD HB03L 390/200W và BD HB02L 500/200W có mức này với giá khoảng 3,6-3,7 triệu đồng.
+Chọn Philips khi cần model IP65 giá thấp (BPLCE-200, từ khoảng 2,2 triệu đồng, 26.000 lm), góc 60, 90 hoặc 120 độ và Ra từ 80. Chọn Rạng Đông khi ưu tiên thương hiệu trong nước, cần Ra 80 cho xưởng khô, sạch (IP40), giá từ khoảng 3,6 triệu đồng. Nếu cần ánh sáng 4000K, BD HB03L 390/200W và BD HB02L 500/200W có mức này với giá từ khoảng 3,6-3,7 triệu đồng.
 
-Chọn dòng HLB khi cần 26.000 lm ở nhiều mức giá từ 2,0 triệu đồng, hoặc IP54 với ba góc 60, 90, 120 độ. Giới hạn của dòng HLB là Ra trên 70 và trong danh mục chưa có model IP65 ở mức 200W.
+Chọn dòng HLB khi cần 26.000 lm ở nhiều mức giá từ 2,0 triệu đồng, hoặc IP54 với ba góc 60, 90, 120 độ. Dòng HLB có Ra trên 70, cần IP65 thì chọn hai model Philips trong bảng hoặc đặt cấp IP theo yêu cầu.
 
 Chọn xong dòng đèn, câu hỏi tiếp theo là giá và cách nhận báo giá theo số lượng.
 
 ## Giá đèn LED nhà xưởng 200w và cách nhận báo giá theo số lượng
 
-Giá đèn LED nhà xưởng 200w trong danh mục đi từ khoảng 2,0 triệu đồng (B5-200) đến 6,8 triệu đồng (BUFO3-200) mỗi bộ. Hai đầu khoảng giá cách nhau khoảng 3,4 lần. Ngay trong B-series cùng IP40, cùng 26.000 lm, giá đã chênh từ 2,0 đến 5,8 triệu đồng. B3-200 có giá khoảng 3,2 triệu đồng, còn BUFO4-200 (IP54) khoảng 4,6 triệu đồng.
+Giá đèn LED nhà xưởng 200w trong danh mục đi từ khoảng 2,0 triệu đồng (B5-200) đến 7,3 triệu đồng (Philips BY218P-200) mỗi bộ. Hai đầu khoảng giá cách nhau khoảng 3,6 lần. Ngay trong B-series cùng IP40, cùng 26.000 lm, giá đã chênh từ 2,0 đến 7,2 triệu đồng. B3-200 có giá từ khoảng 3,2 triệu đồng, còn BUFO4-200 (IP54) khoảng 4,6 triệu đồng.
 
 [ẢNH: Đèn LED công nghiệp B3-200 dòng B-series 200W | alt: Đèn LED công nghiệp B3-200 200W, model B-series của HLB | tên file: den-led-cong-nghiep-b3-200-gia-tham-khao.jpg]
 
-Giá niêm yết trên website thay đổi theo số lượng và thời điểm. Với dòng B-series, BUFO, hãng chip LED và hãng driver (bộ nguồn) chọn theo dự án cũng ảnh hưởng giá. Để so sánh mặt bằng giá giữa các thương hiệu cùng công suất, bạn xem thêm [báo giá đèn LED nhà xưởng 200W](https://denlednhaxuongcaocap.com/tu-van/bao-gia-den-led-nha-xuong-200w/) theo thương hiệu.
+Giá thực tế nằm giữa hai mức trong bảng so sánh ở phần trên, tùy số lượng và thời điểm đặt hàng. Với dòng B-series, BUFO, hãng chip LED và hãng driver (bộ nguồn) chọn theo dự án cũng ảnh hưởng giá. Để so sánh mặt bằng giá giữa các thương hiệu cùng công suất, bạn xem thêm [báo giá đèn LED nhà xưởng 200W](https://denlednhaxuongcaocap.com/tu-van/bao-gia-den-led-nha-xuong-200w/) theo thương hiệu.
 
 Để nhận báo giá theo số lượng, bạn gửi cho HLB:
 
@@ -96,13 +96,13 @@ Cấp bảo vệ IP gồm hai chữ số: số đầu là mức chống bụi, s
 
 - **Xưởng, kho khô, sạch, mái kín: IP40 là đủ.** Đây là cấp của 14 model: Philips BNX-200, Rạng Đông BD HB03L 360, HB03L 390 và HB02L 500, cùng 10 model B-series.
 - **Bụi vừa, nước bắn khi vệ sinh: IP54.** Có 4 model BUFO1-200 đến BUFO4-200, giá từ khoảng 4,6 triệu đồng.
-- **Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng), rửa bằng vòi, ẩm cao: IP65.** Có 2 model Philips là BPLCE-200 (khoảng 2,2 triệu đồng) và BY218P-200 (khoảng 5,1 triệu đồng).
+- **Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng), rửa bằng vòi, ẩm cao: IP65.** Có 2 model Philips là BPLCE-200 (từ khoảng 2,2 triệu đồng) và BY218P-200 (từ khoảng 5,1 triệu đồng).
 
 [ẢNH: Đèn LED nhà xưởng BUFO2-200, model IP54 dòng BUFO | alt: Đèn LED nhà xưởng Highbay BUFO2-200 IP54 200W cho xưởng có bụi vừa | tên file: den-led-nha-xuong-bufo2-200-ip54.jpg]
 
 Dùng model IP40 ở chỗ nhiều bụi hoặc ẩm ướt, bụi mịn và hơi nước dễ lọt vào thân đèn. Bụi và ẩm bám lên chip LED, driver làm đèn giảm sáng và nhanh hỏng hơn. Với xưởng gỗ, xi măng hay xưởng phải rửa nền bằng vòi, nên bỏ qua 14 model IP40. Xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ, loại này không thuộc danh mục.
 
-Chọn đúng cấp IP xong, bạn cần biết cách treo đèn lên trần cao.
+Cần mẫu 200W có cấp IP khác, bạn gửi môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp. Chọn đúng cấp IP xong, bạn cần biết cách treo đèn lên trần cao.
 
 ## Lắp đèn nhà xưởng 200w: treo xích, cáp hay vặn ống
 
@@ -166,7 +166,9 @@ Có, với dòng B-series và BUFO. Dự án được đặt theo yêu cầu v�
 - **Nội dung cũ:**
   - Giữ, viết lại: lắp đặt bằng xích, cáp, móc treo (khớp ảnh sơ đồ 7032), cách chọn theo chiều cao treo, bảng giá model (theo giá mới), bảo hành, đổi trả, vận chuyển, hotline, IP, màu ánh sáng.
   - Bỏ: "hơn 30 mẫu", 65000 giờ, 130lm/w và 85Ra cho mọi model (trang sản phẩm ghi khác theo model), độ cao treo 12-14 m và khoảng cách 8-10 m không kèm điều kiện, "tiết kiệm 70%", Graphene với số phần trăm, chiết khấu theo mức cụ thể, bảng giá và so sánh hãng không còn bán, quy trình sản xuất, ISO, TCVN, cấu tạo đèn, tiêu chuẩn đèn tốt, dự án, catalogue, địa chỉ chi nhánh, thời gian giao 1-5 ngày và bán kính 5 km (khác chính sách Knowledge 1.1), 8 ảnh cũ còn lại.
-- **Nguồn số liệu (đọc 23/12/2026):** `san_pham.md` và `san_pham.json` (API cửa hàng, CSV 15/12/2026): 20 sản phẩm (Philips 3, Rạng Đông 3, HLB 14), giá, IP, quang thông, bảo hành, tuổi thọ, góc chiếu, nhiệt độ màu, Ra. Giá thấp nhất 2.013.984 đồng (B5-200), cao nhất 6.800.000 đồng (BUFO3-200), tỷ lệ 3,38 lần. Số đếm: IP65 2 model, IP54 4 model, IP40 14 model. Quang thông 26.000, 22.000, 18.000 lm chia 200W ra 130, 110, 90 lm/W (tính từ thông số công bố). Chính sách theo Knowledge mục 1, 1.1. Tính điện: 0,2 kW x 10 giờ x 26 ngày = 52 kWh; 0,2 x 24 x 30 = 144 kWh; đơn giá 2.000 đồng/kWh là giả định.
+- **Nguồn số liệu (đọc 23/12/2026):** `san_pham.md` và `san_pham.json` (API cửa hàng, CSV 23/12/2026): 20 sản phẩm (Philips 3, Rạng Đông 3, HLB 14), giá, IP, quang thông, bảo hành, tuổi thọ, góc chiếu, nhiệt độ màu, Ra. Giá thấp nhất 2.013.984 đồng (B5-200), cao nhất 7.250.000 đồng (BY218P-200, `regular_price`), tỷ lệ 3,60 lần. Số đếm: IP65 2 model, IP54 4 model, IP40 14 model. Quang thông 26.000, 22.000, 18.000 lm chia 200W ra 130, 110, 90 lm/W (tính từ thông số công bố). Chính sách theo Knowledge mục 1, 1.1. Tính điện: 0,2 kW x 10 giờ x 26 ngày = 52 kWh; 0,2 x 24 x 30 = 144 kWh; đơn giá 2.000 đồng/kWh là giả định.
+- Người dùng chốt 23/12/2026: nội dung không giới hạn cấp IP theo hàng đang đăng, HLB nhận tìm và phân phối model hãng khác theo nhu cầu (Knowledge mục 1).
+- **Hai mức giá (người dùng chốt 23/12/2026):** bảng ghi giá thấp nhất (`price`) và giá cao nhất (`regular_price`) trên website, lấy từ `du_lieu_san_pham_HLB_23-12-2026.csv`; dòng gộp nhiều model ghi mức thấp nhất và cao nhất của cả nhóm.
 - **Lưu ý dữ liệu:** Rạng Đông BD HB03L 390/200W ghi quang thông 3 giá trị (26000/26000/24000), HB02L 500/200W ghi 21000/21000/19000; bảng ghi khoảng giá trị tối thiểu-tối đa của nhóm. Chưa tra được mã quy đổi cụ thể 200W thay đèn cao áp theo tài liệu hãng nên FAQ không nêu một con số quy đổi chung. Các mốc chiều cao, góc chiếu, khoảng cách đèn 1-1,5 lần chiều cao treo là kinh nghiệm phổ biến, trong bài có nói rõ không phải tiêu chuẩn. Nhận định "trang bị treo tùy model" vì trang sản phẩm không ghi kiểu treo từng model.
 - **[CẦN BỔ SUNG] còn lại:** 0.
 - **Bài blog trùng intent:** "Báo giá đèn Led nhà xưởng 200W thương hiệu nổi tiếng" (https://denlednhaxuongcaocap.com/tu-van/bao-gia-den-led-nha-xuong-200w/). Phân vai: danh mục giữ từ khóa chọn mua và báo giá theo model đang bán, bài blog giữ từ khóa tra giá theo thương hiệu, hai bên link qua lại. Outline nhắc trỏ sang bài tính số đèn nhưng website chưa có bài này nên không đặt link; đề xuất blog "cách tính số lượng đèn nhà xưởng".

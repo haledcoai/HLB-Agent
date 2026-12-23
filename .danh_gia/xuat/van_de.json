@@ -8038,5 +8038,255 @@
   "bai": "DM_den-led-nha-xuong-120w",
   "vong": 6,
   "ten_tieu_chi": "SEO và technical"
+ },
+ {
+  "nhan": "bang-ghi-chu-trung-ten-cot",
+  "muc": "nen_sua",
+  "tieu_chi": "chon_mua",
+  "mo_ta": "Ghi chú B5, B11 'giá thấp nhất', 'giá cao nhất' trùng tên hai cột giá mới",
+  "ma": "L179",
+  "bai": "DM_den-led-nha-xuong-180w",
+  "vong": 6,
+  "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "phan-c-sai-so-lieu",
+  "muc": "nen_sua",
+  "tieu_chi": "seo",
+  "mo_ta": "Phần C còn giá cao nhất 6.800.000, tỷ lệ 3,38 lần, CSV 15/12, lệch thân bài",
+  "ma": "L180",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 7,
+  "ten_tieu_chi": "SEO và technical"
+ },
+ {
+  "nhan": "phan-c-con-ghi-chu-cu",
+  "muc": "nen_sua",
+  "tieu_chi": "seo",
+  "mo_ta": "Phần C còn ghi khoảng giá 1.494.000-3.331.000 đồng, lệch hai mức giá mới",
+  "ma": "L181",
+  "bai": "DM_den-led-nha-xuong-120w",
+  "vong": 8,
+  "ten_tieu_chi": "SEO và technical"
+ },
+ {
+  "nhan": "so-sanh-thieu-moc",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Tỷ lệ 4,4 lần so giá thấp nhất của B5 với giá cao nhất của B11, khác mức giá",
+  "ma": "L182",
+  "bai": "DM_den-led-nha-xuong-150w",
+  "vong": 7,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "dan-sai-vi-tri-bang",
+  "muc": "nen_sua",
+  "tieu_chi": "chon_mua",
+  "mo_ta": "H2 giá ghi 'hai mức trong bảng' nhưng bảng nằm ở H2 so sánh phía trên",
+  "ma": "L182",
+  "bai": "DM_den-led-nha-xuong-150w",
+  "vong": 7,
+  "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "phan-c-con-ghi-chu-cu",
+  "muc": "nen_sua",
+  "tieu_chi": "seo",
+  "mo_ta": "Phần C ghi cao nhất 4.998.000 đồng (BUFO3-150) và CSV 15/12 đã xóa",
+  "ma": "L182",
+  "bai": "DM_den-led-nha-xuong-150w",
+  "vong": 7,
+  "ten_tieu_chi": "SEO và technical"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "FAQ dat theo yeu cau van 5 cau mot doan, chuan 2-4 cau (co y de nguyen)",
+  "ma": "L183",
+  "bai": "DM_den-led-nha-xuong-50w",
+  "vong": 8,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "H2 gia: y gia tuy so luong va thoi diem dat hang lap o dong 69 va 73",
+  "ma": "L183",
+  "bai": "DM_den-led-nha-xuong-50w",
+  "vong": 8,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "H2 gia dong 68: cau gia thuc te 34 tu, lap y hang linh kien voi dong 72",
+  "ma": "L184",
+  "bai": "DM_den-led-nha-xuong-80w",
+  "vong": 8,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "FAQ dat cau hinh 5 cau (co y de nguyen); doan dan bang so sanh dong 44 cung 5 cau",
+  "ma": "L185",
+  "bai": "DM_den-led-nha-xuong-100w",
+  "vong": 8,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "phan-c-con-ghi-chu-cu",
+  "muc": "nen_sua",
+  "tieu_chi": "seo",
+  "mo_ta": "Phan C dong 125 con ghi gia cao nhat BUFO3-100 4.080.000, nay la B11-100 4.177.700",
+  "ma": "L185",
+  "bai": "DM_den-led-nha-xuong-100w",
+  "vong": 8,
+  "ten_tieu_chi": "SEO và technical"
+ },
+ {
+  "nhan": "liet-ke-sai-dinh-dang",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "H2 IP: 4 mức IP theo môi trường dồn trong một đoạn, IP54 đặt sau IP66, nên gạch đầu dòng",
+  "ma": "L188",
+  "bai": "DM_den-led-nha-xuong-120w",
+  "vong": 9,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "doan-mot-cau",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "H2 IP: câu mời tìm mẫu IP khác đứng riêng thành đoạn một câu, tách khỏi câu kết H2",
+  "ma": "L189",
+  "bai": "DM_den-led-nha-xuong-100w",
+  "vong": 9,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "dan-sai-vi-tri-bang",
+  "muc": "nen_sua",
+  "tieu_chi": "chon_mua",
+  "mo_ta": "H2 giá: 'Giá trong bảng' đứng sau link bài bảng giá, mục này không có bảng",
+  "ma": "L190",
+  "bai": "DM_den-led-nha-xuong-50w",
+  "vong": 9,
+  "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "Câu kết H2 giá còn dẫn 'chọn dòng IP54', lệch heading mới 'chọn cấp IP nào'",
+  "ma": "L190",
+  "bai": "DM_den-led-nha-xuong-50w",
+  "vong": 9,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "muc-ip-chua-theo-moi-truong",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "K5: khối trên và câu dẫn H2 màu còn gắn công suất 80W với xưởng khô, IP40",
+  "ma": "L191",
+  "bai": "DM_den-led-nha-xuong-80w",
+  "vong": 9,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "gioi-han-theo-hang-dang-dang",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Khối trên gán đèn 180W chỉ cho xưởng khô, sạch, chưa nói HLB tìm model IP cao hơn",
+  "ma": "L192",
+  "bai": "DM_den-led-nha-xuong-180w",
+  "vong": 7,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "dinh-dang-so-chua-thong-nhat",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "Khối trên ghi 1000 m², thân bài ghi 1.000 m²",
+  "ma": "L192",
+  "bai": "DM_den-led-nha-xuong-180w",
+  "vong": 7,
+  "ten_tieu_chi": "Thương hiệu và giọng văn"
+ },
+ {
+  "nhan": "doan-mot-cau",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "FAQ mét vuông: đoạn đầu vẫn chỉ có 1 câu, lỗi vòng 7 chưa sửa",
+  "ma": "L193",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 8,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "faq-lap-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "FAQ cấu hình lặp ý đặt cấp IP cao hơn vừa thêm ở H2 chọn cấp IP",
+  "ma": "L193",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 8,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "dinh-dang-so-chua-thong-nhat",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "FAQ ghi 100 m2, đúng quy ước là 100 m²",
+  "ma": "L193",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 8,
+  "ten_tieu_chi": "Thương hiệu và giọng văn"
+ },
+ {
+  "nhan": "danh-muc-mot-model",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "chon_mua",
+  "mo_ta": "Câu hỏi outline mục 6 về trang một model chưa có trả lời",
+  "ma": "L193",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 8,
+  "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "thong-so-trang-hang-mau-thuan",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Phần mô tả trang BUFO1-240 còn ghi IP40, cần sửa trên website",
+  "ma": "L193",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 8,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "danh-muc-mot-model",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "chon_mua",
+  "mo_ta": "Câu hỏi outline mục 6 về trang một model chưa có trả lời",
+  "ma": "L197",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 9,
+  "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "thong-so-trang-hang-mau-thuan",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Phần mô tả trang BUFO1-240 còn ghi IP40, cần sửa trên website",
+  "ma": "L197",
+  "bai": "DM_den-led-nha-xuong-240w",
+  "vong": 9,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
  }
 ]

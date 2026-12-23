@@ -14,7 +14,7 @@
 [KHỐI TRÊN]
 Đèn LED nhà xưởng 120w trong danh mục này gồm 11 model highbay của Philips, Rạng Đông và dòng B-series do HLB phân phối, hợp nhất với xưởng, kho có trần khoảng 6-8 m. Các model cùng công suất 120W nhưng khác nhau về quang thông (từ 11.400 đến 16.000 lm), góc chiếu và giá.
 
-Xưởng khô, sạch chọn trong 9 model IP40, giá tham khảo từ 1,5 đến 3,3 triệu đồng; xưởng bụi, ẩm nên chọn 2 model Philips IP65. Gọi hotline 0967569588 (có Zalo cùng số) để nhận báo giá theo số lượng.
+Xưởng khô, sạch chọn trong 9 model IP40, giá từ 1,5 đến 4,6 triệu đồng; xưởng bụi, ẩm nên chọn 2 model Philips IP65. Gọi hotline 0967569588 (có Zalo cùng số) để nhận báo giá theo số lượng.
 
 [KHỐI DƯỚI]
 Phần dưới giúp bạn chọn model theo chiều cao lắp và diện tích, so sánh các dòng đèn, xem giá tham khảo và chính sách mua hàng.
@@ -44,13 +44,13 @@ Kết quả chỉ để ước lượng ban đầu, số lượng và vị trí 
 
 Danh mục có ba nhóm: Philips 3 model, Rạng Đông 2 model và B-series do HLB phân phối 6 model. Điểm khác rõ nhất là cấp bảo vệ IP (số đầu chỉ mức chống bụi, số sau chỉ mức chống nước): 9 model IP40, chỉ 2 model Philips đạt IP65.
 
-| Nhóm model | Giá tham khảo (đồng) | IP | Quang thông (lm) | Bảo hành |
+| Nhóm model | Giá thấp nhất (đồng) | Giá cao nhất (đồng) | IP, quang thông | Bảo hành |
 |---|---|---|---|---|
-| B-series (B1, B2, B3, B4, B5, B11) | 1.494.000-2.750.700 | IP40 | 15.600 | 24 tháng |
-| Rạng Đông BD HB03L 310/120W | 3.331.000 | IP40 | 13.200 | 24 tháng |
-| Rạng Đông BD HB02L 430/120W | 2.840.000 | IP40 | 11.400-12.000 | 24 tháng |
-| Philips OEM HB-120 | 1.850.000 | IP40 | 12.000 | Theo từng model |
-| Philips BY688P-120, BY698P-120 G3 | Liên hệ | IP65 | 16.000 | Theo từng model |
+| B-series (B1, B2, B3, B4, B5, B11) | 1.494.000 | 4.584.500 | IP40, 15.600 lm | 24 tháng |
+| Rạng Đông BD HB03L 310/120W | 3.331.000 | 3.918.000 | IP40, 13.200 lm | 24 tháng |
+| Rạng Đông BD HB02L 430/120W | 2.840.000 | 3.150.000 | IP40, 11.400-12.000 lm | 24 tháng |
+| Philips OEM HB-120 | 1.850.000 | 2.150.000 | IP40, 12.000 lm | Theo từng model |
+| Philips BY688P-120, BY698P-120 G3 | Liên hệ | Liên hệ | IP65, 16.000 lm | Theo từng model |
 
 [ẢNH: Đèn LED nhà xưởng 120w B11-120 có ba chip COB, chóa sâu | alt: Đèn LED highbay 120w B11-120 có ba chip COB, chóa sâu | tên file: den-led-highbay-120w-b11-120-so-sanh-dong-den.jpg]
 
@@ -60,21 +60,21 @@ Với [đèn nhà xưởng 120w Philips](https://denlednhaxuongcaocap.com/den-le
 
 ## Giá đèn LED nhà xưởng 120w và cách nhận báo giá theo số lượng
 
-Trong danh mục, 9 model có giá niêm yết từ 1,5 triệu đồng (B5-120) đến 3,3 triệu đồng (Rạng Đông HB03L). Hai model Philips BY698P-120 G3 và BY688P-120 báo giá theo liên hệ.
+Trong danh mục, 9 model có giá từ 1,5 triệu đồng (B5-120) đến 4,6 triệu đồng (B11-120). Giá thực tế nằm giữa hai mức trong bảng, tùy số lượng và thời điểm đặt hàng. Hai model Philips BY698P-120 G3 và BY688P-120 báo giá theo liên hệ.
 
-| Model | Giá tham khảo (đồng) | Dòng |
-|---|---|---|
-| B5-120 | 1.494.000 | B-series |
-| B4-120 | 1.788.000 | B-series |
-| Philips OEM HB-120 | 1.850.000 | Philips |
-| B3-120 | 2.247.750 | B-series |
-| B2-120 | 2.497.500 | B-series |
-| B1-120 | 2.630.700 | B-series |
-| B11-120 | 2.750.700 | B-series |
-| Rạng Đông HB02L 430/120W | 2.840.000 | Rạng Đông |
-| Rạng Đông HB03L 310/120W | 3.331.000 | Rạng Đông |
-| Philips BY688P-120 | Liên hệ | Philips |
-| Philips BY698P-120 G3 | Liên hệ | Philips |
+| Model | Giá thấp nhất (đồng) | Giá cao nhất (đồng) | Dòng |
+|---|---|---|---|
+| B5-120 | 1.494.000 | 2.490.000 | B-series |
+| B4-120 | 1.788.000 | 2.980.000 | B-series |
+| Philips OEM HB-120 | 1.850.000 | 2.150.000 | Philips |
+| B3-120 | 2.247.750 | 3.746.250 | B-series |
+| B2-120 | 2.497.500 | 4.162.500 | B-series |
+| B1-120 | 2.630.700 | 4.384.500 | B-series |
+| B11-120 | 2.750.700 | 4.584.500 | B-series |
+| Rạng Đông HB02L 430/120W | 2.840.000 | 3.150.000 | Rạng Đông |
+| Rạng Đông HB03L 310/120W | 3.331.000 | 3.918.000 | Rạng Đông |
+| Philips BY688P-120 | Liên hệ | Liên hệ | Philips |
+| Philips BY698P-120 G3 | Liên hệ | Liên hệ | Philips |
 
 [ẢNH: Đèn LED nhà xưởng 120w B1-120 | alt: Đèn LED nhà xưởng 120w B1-120 | tên file: den-led-nha-xuong-120w-b1-120-bang-gia.jpg]
 
@@ -82,15 +82,17 @@ Giá thay đổi theo số lượng, thời điểm đặt hàng và cấu hình
 
 Để nhận báo giá, bạn gửi tên model cần mua, số lượng và nơi nhận hàng. Giá chỉ là một phần, còn môi trường xưởng quyết định model nào dùng bền, nên bước sau là xét bụi và độ ẩm.
 
-## Đèn nhà xưởng 120w cho xưởng bụi, ẩm: khi nào chọn IP65
+## Đèn nhà xưởng 120w cho xưởng bụi, ẩm: khi nào chọn IP54, IP65
 
-IP40 đủ cho xưởng khô, sạch, mái kín. Xưởng nhiều bụi hoặc bụi mịn (gỗ, dệt, xi măng, bột), xưởng ẩm cao hoặc có tia nước bắn vào đèn cần IP65, tức kín bụi và chịu được tia nước. Khu rửa bằng vòi áp lực cần IP66 trở lên, cao hơn mức IP65 của các model 120W đang bán. Danh mục không có model IP54, nên xưởng bụi vừa cũng nên chọn trong nhóm IP65.
+IP40 đủ cho xưởng khô, sạch, mái kín. Xưởng nhiều bụi hoặc bụi mịn (gỗ, dệt, xi măng, bột), xưởng ẩm cao hoặc có tia nước bắn vào đèn cần IP65, tức kín bụi và chịu được tia nước. Khu rửa bằng vòi áp lực cần IP66 trở lên. Xưởng bụi vừa cần tối thiểu IP54, chọn luôn model IP65 cũng được.
 
 [ẢNH: Đèn LED highbay 120w Philips BY688P-120 dạng tròn, thân có cánh tản nhiệt | alt: Đèn LED highbay 120w Philips BY688P-120 dạng tròn, thân có cánh tản nhiệt | tên file: den-led-highbay-120w-philips-by688p-xuong-bui.jpg]
 
-Hai model IP65 là Philips BY688P-120 (góc chiếu 120 độ, Ra 85) và BY698P-120 G3 (góc chiếu 60/100 độ, Ra 80). BY698P góc hẹp hơn nên hợp trần cao hơn BY688P. Ra là chỉ số hoàn màu, thang tới 100, càng cao thì màu vật thể hiển thị càng đúng.
+Hai model IP65 đang đăng là Philips BY688P-120 (góc chiếu 120 độ, Ra 85) và BY698P-120 G3 (góc chiếu 60/100 độ, Ra 80). BY698P góc hẹp hơn nên hợp trần cao hơn BY688P. Ra là chỉ số hoàn màu, thang tới 100, càng cao thì màu vật thể hiển thị càng đúng.
 
-Chín model IP40 không hợp chỗ ẩm ướt hoặc nhiều bụi: bụi bám vào cánh tản nhiệt làm đèn nóng hơn và giảm quang thông. Xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ, cấp IP không thay được yêu cầu đó. Chọn đúng cấp bảo vệ rồi, bạn cần biết chính sách bảo hành và giao hàng đi kèm.
+Chín model IP40 không hợp chỗ ẩm ướt hoặc nhiều bụi: bụi bám vào cánh tản nhiệt làm đèn nóng hơn và giảm quang thông. Xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ, cấp IP không thay được yêu cầu đó.
+
+Cần đèn 120W cấp IP54, IP66 hoặc mẫu IP65 khác, bạn gửi môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp. Chọn đúng cấp bảo vệ rồi, bạn cần biết chính sách bảo hành và giao hàng đi kèm.
 
 ## Bảo hành, đổi trả và giao hàng đèn nhà xưởng 120w
 
@@ -106,7 +108,7 @@ Chín model IP40 không hợp chỗ ẩm ướt hoặc nhiều bụi: bụi bám
 
 Nhìn chung, chiều cao lắp và môi trường quyết định model, giá chỉ để chọn trong các model đã hợp:
 
-- **Xưởng khô, sạch, trần 6-8 m, cần giá thấp:** B-series, từ 1,5 triệu đồng (B5-120) đến 2,8 triệu đồng (B11-120).
+- **Xưởng khô, sạch, trần 6-8 m, cần giá thấp:** B-series, giá từ 1,5 triệu đồng (B5-120).
 - **Cần chọn góc chiếu theo chiều cao trần:** Rạng Đông BD HB03L 310/120W với bốn mức góc 45, 60, 90, 120 độ.
 - **Xưởng bụi, ẩm:** Philips BY688P-120 (trần thấp hơn) hoặc BY698P-120 G3 (trần cao hơn), cả hai IP65.
 - **Trần trên 8 m:** nên chuyển sang nhóm 150w thay vì kéo 120W lên cao.
@@ -131,7 +133,9 @@ Có. HLB nhận đặt theo công suất, nhiệt độ màu, góc chiếu, IP v
 
 - **Nội dung cũ, ý giữ:** 120W hợp xưởng vừa và nhỏ (viết lại có điều kiện chiều cao, không còn "dưới 1000m2"); góc chiếu 90/120; bảng giá theo model (giá mới từ trang sản phẩm); bảng Rạng Đông, Philips gộp vào bảng so sánh; độ cao treo (viết thành bảng kinh nghiệm); chính sách bảo hành, giao hàng theo Knowledge 1.1.
 - **Nội dung cũ, ý bỏ:** "30+ mẫu", 130lm/w, 65000 giờ, "tiết kiệm 70%", Graphene, PF 0,98, chiết khấu 45% (không khớp trang sản phẩm hoặc thiếu mốc so sánh); phép tính "500 m² cần 300 bộ" (sai); IP65 của HB03L và OEM HB-120, 11000 lm của BY698P G3, 75000 giờ của BY688P (trang sản phẩm hiện ghi khác); bảng giá Daxinco, Duhal, HALEDCO và theo chip (hãng, mức giá không còn trong danh mục); bảng "cao cấp vượt trội hơn Rạng Đông, Philips"; quy trình sản xuất; cấu tạo đèn, ưu điểm chung, mẹo tuổi thọ, ứng dụng nhà thi đấu, chiếu sáng cục bộ, khẩn cấp (hợp bài blog); dự án TPC Vina, báo chí, catalogue, video, địa chỉ chi nhánh.
-- **Nguồn số liệu (đọc 22/12/2026):** `nghien_cuu/DM_den-led-nha-xuong-120w/san_pham.md` và `san_pham.json` (11 sản phẩm); giá 11 model kiểm lại bằng API cửa hàng `wp-json/wc/store/v1/products?slug=...`, khớp (9 model có giá, 2 model Philips giá 0 hiển thị "Liên hệ"). Góc chiếu từ `loc_san_pham.py`. Số đếm (11 model, Philips 3, Rạng Đông 2, B-series 6, IP40 9, IP65 2, quang thông 11.400-16.000 lm, giá 1.494.000-3.331.000 đồng) tính trên `san_pham.json`. Hiệu suất 130 lm/W (15.600/120) và 110 lm/W (13.200/120) tính từ thông số công bố. Ví dụ 300 m² và tiền điện tính bằng Python (N = 6,87 làm tròn 7; 31,2 kWh x 2.500 = 78.000; 86,4 kWh x 2.500 = 216.000); 200 lux, UF 0,8, MF 0,7 và đơn giá 2.500 đồng/kWh là giả định ghi rõ trong bài. Bảng chọn theo chiều cao theo bảng kinh nghiệm trong bài blog cách-chon-den-led-nha-xuong, ghi là kinh nghiệm phổ biến.
+- **Nguồn số liệu (đọc 22/12/2026):** `nghien_cuu/DM_den-led-nha-xuong-120w/san_pham.md` và `san_pham.json` (11 sản phẩm); giá 11 model kiểm lại bằng API cửa hàng `wp-json/wc/store/v1/products?slug=...`, khớp (9 model có giá, 2 model Philips giá 0 hiển thị "Liên hệ"). Góc chiếu từ `loc_san_pham.py`. Số đếm (11 model, Philips 3, Rạng Đông 2, B-series 6, IP40 9, IP65 2, quang thông 11.400-16.000 lm, giá 1.494.000-4.584.500 đồng (giá thấp nhất của B5-120 đến giá cao nhất của B11-120)) tính trên `san_pham.json`. Hiệu suất 130 lm/W (15.600/120) và 110 lm/W (13.200/120) tính từ thông số công bố. Ví dụ 300 m² và tiền điện tính bằng Python (N = 6,87 làm tròn 7; 31,2 kWh x 2.500 = 78.000; 86,4 kWh x 2.500 = 216.000); 200 lux, UF 0,8, MF 0,7 và đơn giá 2.500 đồng/kWh là giả định ghi rõ trong bài. Bảng chọn theo chiều cao theo bảng kinh nghiệm trong bài blog cách-chon-den-led-nha-xuong, ghi là kinh nghiệm phổ biến.
+- Người dùng chốt 23/12/2026: nội dung không giới hạn cấp IP theo hàng đang đăng, HLB nhận tìm và phân phối model hãng khác theo nhu cầu (Knowledge mục 1).
+- **Hai mức giá (người dùng chốt 23/12/2026):** bảng ghi giá thấp nhất (`price`) và giá cao nhất (`regular_price`) trên website, lấy từ `du_lieu_san_pham_HLB_23-12-2026.csv`; dòng gộp nhiều model ghi mức thấp nhất và cao nhất của cả nhóm.
 - **Quang thông HB02L:** `san_pham.md` ghi "12000/12000/11400", trong bài ghi khoảng 11.400-12.000 lm.
 - **Bảo hành:** Philips ghi "theo từng model" theo Knowledge 1.1, không dùng dòng "24 tháng" của trang sản phẩm Philips; B-series 2 năm (người dùng xác nhận), Rạng Đông 24 tháng (Knowledge 1.1).
 - **Câu hỏi FAQ "thay cao áp bao nhiêu W":** outline yêu cầu kiểm nguồn hãng. Tra thử chỉ thấy tài liệu Rạng Đông có bảng bị lỗi định dạng và quảng cáo của hãng khác, không có bảng quy đổi chính thức cho đúng 120W, nên bài không nêu con số quy đổi, chỉ hướng dẫn so quang thông.
