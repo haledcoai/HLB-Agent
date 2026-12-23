@@ -14,7 +14,7 @@
 
 # Nguồn LED 12V cho nhà xưởng: chọn đúng công suất, dây và IP
 
-Nguồn LED 12V chạy liên tục trong xưởng chỉ nên chịu tối đa 80% công suất ghi trên vỏ: tải 288W cần nguồn 12V 30A (360W). Ở 30A, dây đồng 6 mm² dài hơn 2 m đã sụt quá 3% điện áp, nên đèn cuối tuyến tối đi. Đèn highbay 220V có driver riêng, không dùng nguồn 12V rời.
+Nguồn LED 12V chạy liên tục trong xưởng chỉ nên chịu tối đa 80% công suất ghi trên vỏ: tải 288W cần nguồn 12V 30A (360W). Tải 24A này đi dây 6 mm² quá 2,5 m đã sụt trên 3% điện áp, nên đèn cuối tuyến tối đi. Đèn highbay 220V có driver riêng, không dùng nguồn 12V rời.
 
 ## Nguồn LED 12V dùng cho tải nào trong nhà xưởng
 
@@ -33,7 +33,7 @@ Số A trên nhãn là dòng tối đa nguồn chịu được, không phải m�
 
 ### Hệ số dự phòng và giới hạn 80% tải
 
-Quy ước thiết kế hay dùng là tải thực không quá 80% công suất nguồn, tức công suất nguồn bằng công suất tải chia 0,8, hay dư 25% so với tải. Xưởng chạy 2-3 ca thì nguồn bật liên tục, nên dự phòng này có hai lý do.
+Với nguồn 12V, số A trên nhãn trừ 20% là dòng nên chạy liên tục: nguồn 30A chỉ nên gánh 24A, nguồn 10A gánh 8A. Xưởng chạy 2-3 ca thì nguồn bật liên tục, nên dự phòng này có hai lý do.
 
 Lý do thứ nhất là nhiệt. Meanwell LRS-350-12 có hiệu suất 85%, nên khi ra đủ 348W nguồn tự hao khoảng 61W thành nhiệt. Ở 278W mức hao còn khoảng 49W, ít hơn 12W (ước tính, coi hiệu suất không đổi).
 
@@ -62,24 +62,26 @@ Dây quá dài hoặc quá mảnh thì nguồn đặt đúng công suất vẫn 
 
 ### Tiết diện dây và khoảng cách tối đa
 
-Mức sụt áp trên dây nên giữ dưới 3% điện áp nguồn, tức 0,36V ở 12V. Bảng dưới tính chiều dài một chiều tối đa (m) của dây đồng để giữ mức đó, theo từng dòng và tiết diện.
+Mức sụt áp trên dây nên giữ dưới 3% điện áp nguồn, tức 0,36V ở 12V. Bảng dưới tính chiều dài một chiều tối đa (m, làm tròn xuống) của dây đồng để giữ mức đó, theo dòng tải thực chạy trên dây và tiết diện.
 
 | Dòng | 1,5 mm² | 2,5 mm² | 4 mm² | 6 mm² |
 |---|---|---|---|---|
-| 5A | 3,1 m | 5,1 m | 8,2 m | 12,3 m |
-| 10A | 1,5 m | 2,6 m | 4,1 m | 6,2 m |
-| 20A | 0,8 m | 1,3 m | 2,1 m | 3,1 m |
-| 30A | 0,5 m | 0,9 m | 1,4 m | 2,1 m |
+| 5A | 3,0 m | 5,1 m | 8,2 m | 12,3 m |
+| 10A | 1,5 m | 2,5 m | 4,1 m | 6,1 m |
+| 20A | 0,7 m | 1,2 m | 2,0 m | 3,0 m |
+| 30A | 0,5 m | 0,8 m | 1,3 m | 2,0 m |
 
 Nếu chấp nhận 5% (0,6V), khoảng cách tăng khoảng 1,7 lần. Bảng chỉ xét sụt áp: từ 20A trở lên cần kiểm thêm bảng dòng cho phép của nhà sản xuất dây, vì dòng 30A vượt khả năng chịu nhiệt của dây 1,5 mm².
 
-Quay lại ví dụ 20 m LED dây. Nguồn 30A đặt cách tải 5 m bằng dây 6 mm² sụt 0,875V, tức 7,3%, quá mức. Chia thành hai nguồn 12V 15A, mỗi nguồn đặt cách nửa tải 3 m bằng dây 6 mm², sụt khoảng 0,26V, tức 2,2%. Mỗi cuộn dải đèn nên cấp riêng từ dây trục, thường không quá 5 m một cuộn theo hướng dẫn của dải đèn.
+Quay lại ví dụ 20 m LED dây: tải thực 24A, nguồn đặt cách tải 5 m bằng dây 6 mm² sụt 0,7V, tức 5,8%, quá mức. Chia thành hai nguồn 12V 15A, mỗi nguồn cấp 10 m dải (12A) và đặt cách tải 3 m bằng dây 6 mm², sụt khoảng 0,21V, tức 1,75%. Mỗi cuộn dải đèn nên cấp riêng từ dây trục, thường không quá 5 m một cuộn theo hướng dẫn của dải đèn.
 
 ### Khi nào nên chuyển sang nguồn 24V
 
 Cùng công suất, nguồn 24V có dòng bằng một nửa: 360W là 15A ở 24V thay cho 30A ở 12V. Sụt áp tính bằng volt giảm một nửa, còn tính theo phần trăm giảm còn một phần tư vì điện áp gốc gấp đôi.
 
-Với dây 6 mm² và mức 3%, tuyến 12V 30A đi được 2,1 m, còn tuyến 24V 15A đi được 8,2 m, gấp bốn lần. Hãy chuyển sang 24V khi bảng trên cho khoảng cách ngắn hơn đường dây thực tế mà không thể đặt nguồn sát tải. Điều kiện đi kèm: toàn bộ tải phải là loại 24V, vì nguồn 24V không cấp được cho LED dây hay camera 12V.
+Với dây 6 mm² và mức 3%, tuyến 12V 30A đi được 2,0 m, còn tuyến 24V 15A đi được 8,2 m, gấp bốn lần. Hãy chuyển sang 24V khi bảng trên cho khoảng cách ngắn hơn đường dây thực tế mà không thể đặt nguồn sát tải. Điều kiện đi kèm: toàn bộ tải phải là loại 24V, vì nguồn 24V không cấp được cho LED dây hay camera 12V.
+
+Đã chốt dòng và dây, việc còn lại là chọn vỏ nguồn chịu được bụi, ẩm ở chỗ đặt.
 
 ## Chọn loại nguồn 12V theo môi trường xưởng
 
@@ -91,11 +93,13 @@ Nguồn tổ ong có vỏ kim loại đục lỗ thông gió. Theo thông tin c�
 
 [ẢNH: Nguồn tổ ong 12V với nhãn đầu vào AC và đầu ra DC | alt: Nguồn tổ ong 12V có nhãn đầu vào AC và đầu ra DC | tên file: nguon-to-ong-12v-nhan-ac-input-dc-output.jpg]
 
-Lỗ thông gió và quạt hút theo cả bụi, sợi vải vào bo mạch. Bụi bám lên linh kiện giữ nhiệt, gặp hơi ẩm còn có thể gây chập. Vì vậy nguồn tổ ong chỉ hợp tủ điện kín bụi hoặc xưởng sạch như điện tử, thực phẩm, kho thành phẩm. Xưởng gỗ, dệt, xi măng cần loại vỏ kín ở phần sau.
+Lỗ thông gió và quạt hút theo cả bụi, sợi vải vào bo mạch. Bụi bám lên linh kiện giữ nhiệt, gặp hơi ẩm còn có thể gây chập. Vì vậy nguồn tổ ong chỉ hợp tủ điện kín bụi hoặc xưởng sạch như điện tử, thực phẩm, kho thành phẩm. 
+
+Nguồn cấp LED dây lối đi hay camera nên đặt trong tủ điện có cấp IP hợp xưởng, không treo hở trên trần cạnh dải đèn. Chỗ không có tủ thì dùng nguồn kín ở phần sau.
 
 ### Nguồn siêu mỏng cho hộp đèn, tủ máy
 
-Nguồn siêu mỏng không quạt, thân dày chừng 2 cm (một dòng phổ biến dày 22 mm). Nhờ vậy nó lắp được vào hộp đèn hẹp hoặc khe tủ máy mà tổ ong dày 30 mm không vừa. Nhiệt thoát qua vỏ kim loại mỏng, diện tích tản nhiệt nhỏ hơn.
+Nguồn siêu mỏng không quạt, thân dày chừng 2 cm (một dòng phổ biến dày 22 mm). Nhờ vậy nó lắp được vào hộp đèn hẹp hoặc khe tủ máy mà nguồn tổ ong như LRS-350-12 dày 30 mm không vừa. Nhiệt thoát qua vỏ kim loại mỏng, diện tích tản nhiệt nhỏ hơn.
 
 Giới hạn nằm ở đó: chạy sát đầy tải, vỏ nóng nhanh và tụ bên trong lão hóa sớm. Hãy giữ tải ở mức đã tính ở phần trước, lắp nơi thoáng và chọn loại này cho tải nhẹ như vài camera hoặc vài mét LED dây.
 
@@ -103,11 +107,13 @@ Giới hạn nằm ở đó: chạy sát đầy tải, vỏ nóng nhanh và tụ
 
 Nguồn kín có vỏ kim loại liền, không lỗ thông gió và không quạt, nên bụi, hơi nước không vào được bo mạch. Meanwell HLG-120H-12 (12V 10A, 120W, hiệu suất 92%) và HLG-240H-12 (12V 16A, 192W, hiệu suất 90%) nhận điện 90-305VAC. Nhiệt độ vỏ làm việc từ -40 đến +80 độ C (120H) hoặc +90 độ C (240H).
 
-[ẢNH: Nguồn Meanwell HLG-120H vỏ kín dùng cho nguồn LED 12V ngoài trời | alt: Nguồn LED 12V ngoài trời Meanwell HLG-120H vỏ kín | tên file: nguon-meanwell-hlg-120h-vo-kin-12v.jpg]
+[ẢNH: Nguồn Meanwell HLG-120H vỏ kim loại kín, dây ra hai đầu | alt: Nguồn LED 12V vỏ kín Meanwell HLG-120H | tên file: nguon-meanwell-hlg-120h-vo-kin-12v.jpg]
 
 Cấp bảo vệ của hai dòng này là IP65 hoặc IP67 tùy phiên bản (mã đuôi), nên cần hỏi rõ mã khi đặt. IP65 đủ cho xưởng bụi nhiều và khu rửa bằng vòi áp lực. IP67 thêm khả năng chịu ngâm nước tạm thời, đáng chọn khi nguồn đặt sát nền hoặc gần rãnh thoát nước.
 
 Dùng nguồn kín thì đầu nối dây cũng phải kín cùng cấp. Dòng HLG còn dùng cho đèn nhà xưởng, xem thêm về [nguồn Meanwell cho đèn nhà xưởng](https://denlednhaxuongcaocap.com/tu-van/bao-gia-bo-nguon-meanwell/).
+
+Biết loại vỏ rồi, bảng dưới quy mỗi mức A ra tải nên dùng và số mét LED dây để chọn nhanh.
 
 ## Bảng chọn nhanh nguồn 12V 5A đến 40A
 
@@ -116,11 +122,11 @@ Công suất danh định bằng 12V nhân dòng. Bảng dưới đã trừ dự
 | Mức nguồn | Công suất danh định | Tải nên dùng | LED dây 14,4 W/m |
 |---|---|---|---|
 | 12V 5A | 60W | 48W | 3,3 m |
-| 12V 10A | 120W | 96W | 6,7 m |
+| 12V 10A | 120W | 96W | 6,6 m |
 | 12V 15A | 180W | 144W | 10 m |
 | 12V 20A | 240W | 192W | 13,3 m |
 | 12V 30A | 360W | 288W | 20 m |
-| 12V 40A | 480W | 384W | 26,7 m |
+| 12V 40A | 480W | 384W | 26,6 m |
 
 Dải 7,2 W/m (30 LED/m SMD5050) đi được gấp đôi số mét trong bảng. Nguồn LED 12V 5A và 10A hợp tải nhẹ: vài camera, tủ điều khiển nhỏ, vài mét LED dây báo hiệu. Từ 15A trở lên là tuyến LED dây dài hoặc nhiều camera, và phải tính sụt áp theo bảng dây ở trên. Mức 30A và 40A có bài riêng theo từng model: [nguồn LED 12V 30A](https://denlednhaxuongcaocap.com/tu-van/nguon-led-12v-30a/) và [nguồn LED 12V 40A](https://denlednhaxuongcaocap.com/tu-van/nguon-led-12v-40a/).
 
@@ -139,17 +145,17 @@ Trên thị trường, nguồn tổ ong 12V từ 5A đến 40A có giá khoảng
 | Tổ ong 12V 30A đến 40A | 360-480W | 320.000-450.000 |
 | Siêu mỏng 12V | 60-150W | 80.000-150.000 |
 | Siêu mỏng 12V | 200-300W | 190.000-235.000 |
-| Meanwell LRS-350-12 | 348W | 617.000 |
+| Meanwell LRS-350-12 | 348W | 550.000-617.000 |
 
 Có ba yếu tố làm giá chênh. Thứ nhất là công suất thực và linh kiện bên trong, vì tụ, cuộn cảm tốt đắt hơn.
 
-Thứ hai là thương hiệu cùng hồ sơ nhập hàng. LRS-350-12 cao gần gấp đôi nguồn tổ ong phổ thông 30A, và đổi lại có datasheet công khai để đối chiếu. Thứ ba là vỏ: nguồn kín tốn thêm vật liệu và công đoạn chống bụi nước nên thường đắt hơn vỏ lưới cùng công suất.
+Thứ hai là thương hiệu cùng hồ sơ nhập hàng. LRS-350-12 cao hơn khoảng 1,7-1,9 lần nguồn tổ ong phổ thông 30A, và đổi lại có datasheet công khai để đối chiếu. Thứ ba là vỏ: nguồn kín tốn thêm vật liệu và công đoạn chống bụi nước nên thường đắt hơn vỏ lưới cùng công suất.
 
 Giá rẻ chỉ có lợi khi nguồn thật sự chịu được dòng ghi trên nhãn, nên bước cuối là tránh các lỗi lắp và chọn hay gặp ở phần tiếp theo.
 
 ## Lỗi hay gặp khi chọn và lắp nguồn 12V
 
-Bốn lỗi dưới đây chưa nằm ở các phần trên và thường gặp khi kiểm tra hệ thống 12V trong xưởng.
+Bốn lỗi dưới đây thường gặp khi kiểm tra hệ thống 12V trong xưởng, và đều làm nguồn hỏng sớm hoặc gây mất an toàn.
 
 - **Nguồn ghi sai dòng A:** một số nguồn siêu mỏng bán dưới tên "20A" nhưng ghi công suất 200W, tức dòng thật chỉ 16,7A (200 / 12). Nguồn không rõ nguồn gốc cũng có thể ghi công suất cao hơn khả năng chịu tải. Hãy lấy công suất theo nhãn kỹ thuật, chạy thử với tải thực khoảng 30 phút rồi sờ vỏ, và mua nơi có hóa đơn, bảo hành.
 - **Thiếu tiếp địa:** vỏ kim loại của nguồn tổ ong có cọc FG nối đất. Thiếu dây tiếp địa, khi điện 220V rò ra vỏ thì người chạm vào sẽ bị giật. Đấu phía 220V và tiếp địa do thợ điện có chuyên môn làm, sau khi ngắt aptomat cấp cho nguồn.
@@ -168,7 +174,7 @@ Gửi công suất tải (W hoặc tổng mét LED dây), khoảng cách từ ng
 
 ### Đèn highbay nhà xưởng có cần nguồn 12V không?
 
-Không. Đèn highbay có driver (bộ nguồn) riêng nhận điện 220V và đấu thẳng vào lưới điện xưởng, nên không cần nguồn 12V rời. Nguồn 12V chỉ dành cho tải điện áp thấp như LED dây, hộp đèn lối thoát hay camera. Cần chọn đèn cho xưởng thì xem các mức công suất tại [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/).
+Không. Đèn highbay có driver (bộ nguồn) riêng nhận điện 220V và đấu thẳng vào lưới điện xưởng, nên không cần nguồn 12V rời. Nguồn 12V chỉ dành cho tải điện áp thấp như LED dây, hộp đèn lối thoát hay camera. Cần chọn đèn cho xưởng thì xem các mẫu [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/).
 
 ### Có đấu song song hai nguồn 12V để tăng dòng được không?
 
@@ -183,13 +189,13 @@ Thường do ba nguyên nhân. Nguồn quá tải: nhiều nguồn tổ ong ng�
 **1. Placeholder:** không có `[CẦN BỔ SUNG]` trong bài.
 
 **2. Nguồn đã dùng (truy cập 23/12/2026)**
-- Meanwell LRS-350 (12V 29A, 348W, hiệu suất 85%, nhiệt độ làm việc, quạt, dung sai, ngưỡng quá tải), LRS-200, LRS-100: https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF (cùng đường dẫn LRS-200, LRS-100). Đọc bằng pdftotext, đối chiếu V x A = W (12 x 29 = 348; 12 x 17 = 204; 12 x 8,5 = 102). Ngưỡng quạt LRS-350 bản trích chữ mất ký hiệu độ ("RTH3 50 FAN ON, 40 FAN OFF"), viết 50 và 40 độ C theo cách đọc quen thuộc của dòng này; người duyệt đối chiếu lại PDF nếu cần.
+- Meanwell LRS-350 (12V 29A, 348W, hiệu suất 85%, nhiệt độ làm việc, quạt, dung sai, ngưỡng quá tải), LRS-200, LRS-100: https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF (cùng đường dẫn LRS-200, LRS-100). Đọc bằng pdftotext, đối chiếu V x A = W (12 x 29 = 348; 12 x 17 = 204; 12 x 8,5 = 102). Ngưỡng quạt LRS-350 bản trích chữ mất ký hiệu độ ("RTH3 50 FAN ON, 40 FAN OFF"), viết 50 và 40 độ C theo cách đọc quen thuộc của dòng này; đã đối chiếu lại datasheet. Kích thước LRS-350-12: 215 x 115 x 30 mm.
 - Meanwell HLG-120H, HLG-240H (12V 10A và 16A, hiệu suất 92% và 90%, 90-305VAC, nhiệt độ vỏ, IP65 hoặc IP67, không quạt): https://www.meanwell.com/Upload/PDF/HLG-120H/HLG-120H-SPEC.PDF và HLG-240H. Phiên bản nào IP65, phiên bản nào IP67 datasheet không tách rõ trong bản trích chữ, nên bài chỉ viết "tùy phiên bản".
 - Giá nguồn tổ ong 5A-40A, siêu mỏng 60W, 200W, 300W (chưa VAT theo khối chung của trang): https://athaco.vn/bang-gia-nguon-led-day-12v-cac-loai
 - Giá siêu mỏng 100W 120.000, 150W 150.000, 200W 195.000, 300W 235.000; dày 22 mm; trang ghi tên "20A" và "30A" nhưng thông số 16,7A và 25A: https://dailydenled.vn/nguon-led-12v-10a-125a-20a-30a-sieu-mong-220
-- Giá Meanwell LRS-350-12: 617.000 đồng, https://gialuctech.com/?s=LRS-350-12&post_type=product
+- Giá Meanwell LRS-350-12: 550.000-617.000 đồng (giá gốc 617.000, hiện tại 590.000, mục LRS 350 12 30A 550.000), https://gialuctech.com/?s=LRS-350-12&post_type=product
 - Công thức sụt áp V = 2 x I x rho x L / S, rho đồng 0,0175 ohm mm²/m: kiến thức vật lý chung, đã tính lại bằng Python. Mức sụt áp mục tiêu 3% và 5% là quy ước thiết kế, không nêu tên tiêu chuẩn. Quy tắc "10 độ C giảm một nửa tuổi thọ tụ" là quy tắc kinh nghiệm, đã ghi trong bài là "theo quy tắc kinh nghiệm".
-- Phép tính (Python): 20 x 14,4 = 288W; 288 / 0,8 = 360W; 360 / 12 = 30A; 288 / 12 = 24A; 220 / 12 = 18,3; 360 / 220 = 1,64A; hao nhiệt LRS-350-12 đủ tải 348 / 0,85 - 348 = 61,4W, ở 80% (278,4W) là 49,1W, chênh 12,3W; chiều dài tối đa ở 0,36V và 0,6V theo bảng; 30A, 5 m, 6 mm²: 0,875V = 7,29%; 15A, 3 m, 6 mm²: 0,2625V = 2,19%; 24V 15A 6 mm² 3%: 8,23 m so với 12V 30A: 2,06 m; số mét LED dây = 0,8 x công suất / 14,4.
+- Phép tính (Python): 20 x 14,4 = 288W; 288 / 0,8 = 360W; 360 / 12 = 30A; 288 / 12 = 24A; 220 / 12 = 18,3; 360 / 220 = 1,64A; hao nhiệt LRS-350-12 đủ tải 348 / 0,85 - 348 = 61,4W, ở 80% (278,4W) là 49,1W, chênh 12,3W; chiều dài tối đa ở 0,36V và 0,6V theo bảng; 24A, 5 m, 6 mm²: 0,70V = 5,83%; 12A, 3 m, 6 mm²: 0,21V = 1,75%; tối đa 3% ở 24A, 6 mm²: 2,57 m; bảng dây làm tròn xuống một chữ số; 24V 15A 6 mm² 3%: 8,23 m so với 12V 30A: 2,06 m (ghi 2,0 m); số mét LED dây = 0,8 x công suất / 14,4 (làm tròn xuống: 6,6 m và 26,6 m); 550/320 = 1,7 và 617/320 = 1,9 lần.
 
 **4. Link từ bài cũ về bài mới (đề xuất, theo ghi chú nghiên cứu)**
 - Bài ID 5222 (nguồn 12V 30A) và 5225 (nguồn 12V 40A): thêm câu đầu bài dẫn về bài này, anchor "chọn nguồn 12V theo công suất và dây".
