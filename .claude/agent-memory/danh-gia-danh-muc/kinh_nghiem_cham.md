@@ -57,3 +57,4 @@ metadata:
 - Viết lại để hết trùng câu chữ (150w vòng 9, 23/12): hay sinh câu sai kiến thức ("số đèn không suy ra từ m²", "góc rộng đỡ chói", "ánh sáng vàng đỡ mỏi mắt"), câu dẫn bảng tả sai cột giá, đoạn 5 câu/1 câu; đọc từng câu mới.
 - Đếm câu bằng regex tách theo dấu ":" đếm thừa câu (định nghĩa "Độ rọi (lux) là...: ..."); đọc lại tay đoạn báo 4-5 câu.
 - Danh mục một model (300w, 23/12/2026): kiểm chú giải linh kiện ở FAQ (chấn lưu khác bộ kích), MF có khớp môi trường IP của đèn không, phép so hai công suất có chung tầm treo không (đối chiếu bảng trần DM 200w, 240w).
+- Viết lại hết trùng (200w vòng 9, 23/12): so câu mới với câu cũ trong `khac` để bắt thông tin bị rơi (ghi chú "tính từ số công bố", gợi ý trắng/vàng, môi trường ở danh sách gửi) và câu "mỗi model một mức" (kiểm trường cct trong san_pham.json).

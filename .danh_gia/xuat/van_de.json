@@ -8408,5 +8408,145 @@
   "bai": "DM_den-led-nha-xuong-300w",
   "vong": 2,
   "ten_tieu_chi": "Thương hiệu và giọng văn"
+ },
+ {
+  "nhan": "kien-thuc-chung-chua-chinh-xac",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 49: so den khong suy ra tu met vuong la sai, so den tinh tu dien tich va do roi",
+  "ma": "L201",
+  "bai": "DM_den-led-nha-xuong-150w",
+  "vong": 9,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 26: goc rong cho do choi sai ly do, goc rong de phu deu",
+  "ma": "L201",
+  "bai": "DM_den-led-nha-xuong-150w",
+  "vong": 9,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 45: anh sang vang do moi mat, khu nghi: chua nguon, lac nhu cau 150W",
+  "ma": "L201",
+  "bai": "DM_den-led-nha-xuong-150w",
+  "vong": 9,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "mo-ta-nguon-mau-thuan",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 53: moi o gia la khoang tu model thap den cao, sai voi dong mot model",
+  "ma": "L201",
+  "bai": "DM_den-led-nha-xuong-150w",
+  "vong": 9,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "vi-du-dien-nang-gay-nham",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 137: Xuong ... tieu thu 39 kWh doc thanh ca xuong, can ghi moi den",
+  "ma": "L201",
+  "bai": "DM_den-led-nha-xuong-150w",
+  "vong": 9,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "Cau tren 30 tu o dong 45 (32), 121 (34), 129 (32)",
+  "ma": "L201",
+  "bai": "DM_den-led-nha-xuong-150w",
+  "vong": 9,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "doan-mot-cau",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "Dong 26 thanh doan 5 cau; dong 129 thanh doan mot cau khi tach CTA",
+  "ma": "L201",
+  "bai": "DM_den-led-nha-xuong-150w",
+  "vong": 9,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "thong-so-ap-chung-ca-dong",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Câu mỗi model một mức nhiệt độ màu sai, 6 model Philips, Rạng Đông có 2-3 mức",
+  "ma": "L203",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 9,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "so-suy-ra-ghi-la-cong-bo",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "130, 110, 90 lm/W là số tự tính nhưng mất ghi chú tính từ thông số công bố",
+  "ma": "L203",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 9,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "ket-bai-mau-thuan-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Kết ghi chỉ chọn giữa 2 Philips, thân bài cho đặt cấp IP theo yêu cầu",
+  "ma": "L203",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 9,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "mau-anh-sang-chua-goi-y-chon",
+  "muc": "nen_sua",
+  "tieu_chi": "chon_mua",
+  "mo_ta": "Đoạn màu ánh sáng bỏ mất gợi ý khi nào chọn trắng, khi nào chọn vàng",
+  "ma": "L203",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 9,
+  "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "doan-mot-cau",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "Đoạn mở H2 chiều cao 1 câu, đoạn Ra và FAQ điện 5 câu",
+  "ma": "L203",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 9,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "Bốn đời BUFO không có căn cứ, số điện chưa nối với kWh",
+  "ma": "L203",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 9,
+  "ten_tieu_chi": "Thương hiệu và giọng văn"
+ },
+ {
+  "nhan": "cta-thieu-thong-tin-can-gui",
+  "muc": "nen_sua",
+  "tieu_chi": "cta",
+  "mo_ta": "Danh sách gửi báo giá thiếu mức bụi, nước để chọn cấp IP",
+  "ma": "L203",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 9,
+  "ten_tieu_chi": "CTA và chuyển đổi"
  }
 ]
