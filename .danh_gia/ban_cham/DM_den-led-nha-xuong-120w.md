@@ -7,7 +7,7 @@
 | Link danh mục | https://denlednhaxuongcaocap.com/den-led-nha-xuong-120w/ |
 | Focus keyword | đèn led nhà xưởng 120w |
 | SEO title | Đèn LED nhà xưởng 120w IP40 và IP65: xưởng bụi chọn mẫu nào? |
-| Meta description | Đèn LED nhà xưởng 120w: so sánh 11 model Philips, Rạng Đông, HLB, giá từ 1,5 triệu đồng, bảng chọn theo chiều cao trần. Xem và nhận báo giá theo số lượng. |
+| Meta description | Đèn LED nhà xưởng 120w: so sánh 11 model Philips, Rạng Đông, HLB theo quang thông, cấp IP, bảng chọn theo chiều cao trần. Xem và nhận báo giá số lượng. |
 
 # B. Nội dung danh mục
 
