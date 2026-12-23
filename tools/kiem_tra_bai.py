@@ -761,10 +761,14 @@ def check_seo(rep, seo, body):
 
 # SEO title va H1 (nguoi dung chot 28/10/2026): 55-65 ky tu, ca blog va danh muc
 TIEU_DE = (55, 65)
+# SEO title khong ghi gia cu the (nguoi dung chot 23/12/2026, Knowledge 9.4)
+GIA_TITLE = re.compile(r"\d[\d.,]*\s*(?:triệu|tr|nghìn|ngàn|đồng|đ|vnđ|vnd|k)(?!\w)", re.I)
 
 
 def check_do_dai(rep, no, ten, text):
     text = text.strip()
+    if ten == "SEO title" and GIA_TITLE.search(text):
+        rep.error(no, "SEO title ghi giá cụ thể \"%s\", bỏ giá (Knowledge 9.4)" % GIA_TITLE.search(text).group(0))
     if not TIEU_DE[0] <= len(text) <= TIEU_DE[1]:
         rep.error(no, "%s dài %d ký tự, cần %d-%d: %s" % (ten, len(text), TIEU_DE[0], TIEU_DE[1], text))
 

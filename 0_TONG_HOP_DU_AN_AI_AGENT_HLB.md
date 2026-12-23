@@ -82,6 +82,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **SEO title không ghi giá cụ thể (23/12/2026, người dùng chốt qua bình luận trên bảng):** sửa Knowledge 9.4, `cham_*`, `viet_*`, `kiem_tra_bai.py` báo LỖI; đổi title danh mục 150w, 180w, 200w.
 - **Gửi ảnh từ máy trên bảng (23/12/2026, người dùng chốt):** Agent báo thiếu ảnh và bảo "gửi ảnh thật" nhưng bảng chỉ nhận chữ. Nay khung "Agent dừng lại, cần bạn xử lý" và chỗ báo thiếu ảnh ở tab Kiểm duyệt hình ảnh có nút "Chọn ảnh từ máy", dán được bằng Ctrl+V. Bảng thu ảnh về tối đa 2400 px, ghi vào `tu_khoa.anh_gui`, chuyển từ khóa sang `cho_tao_anh`. Agent lấy ảnh bằng `bang.py lay-anh`, ảnh gốc chỉ ở `_goc/`, không lên GitHub. Quy trình: `quy_trinh/anh.md`.
 - **Bỏ mức tối thiểu 100 sản phẩm khi đặt theo yêu cầu (23/12/2026, người dùng chốt):** áp cho mọi yêu cầu (công suất, nhiệt độ màu, góc chiếu, IP, logo). Sửa Knowledge mục 1, `cham_chung.md`, file 3, 7 bài danh mục 50w đến 240w.
 - **Chuyển danh mục sản phẩm làm link 404 (23/12/2026):** thử chuyển B11-50 (ID 643) từ `cao-cap-100w` sang `cao-cap-50w` qua API: link mới báo 404, đã hoàn tác. Website lưu quy tắc link theo từng sản phẩm, đổi danh mục xong phải vào wp-admin, Cài đặt, Đường dẫn tĩnh, bấm Lưu bằng tài khoản quản trị. Agent không tự chuyển danh mục sản phẩm.

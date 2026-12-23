@@ -98,7 +98,7 @@ Rồi chạy `python tools/kiem_tra_bai.py DM_<slug>.md --truoc-cham` (tự ch�
 | Term ID | 70 |
 | Link danh mục | https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/ |
 | Focus keyword | <từ khóa chính> |
-| SEO title | <55-65 ký tự, có từ khóa chính> |
+| SEO title | <55-65 ký tự, có từ khóa chính, không ghi giá cụ thể> |
 | Meta description | <150-155 ký tự, từ khóa chính ở đầu> |
 
 # B. Nội dung danh mục
