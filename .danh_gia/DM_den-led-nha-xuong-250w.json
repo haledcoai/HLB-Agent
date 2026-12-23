@@ -1,14 +1,14 @@
 {
   "file": "DM_den-led-nha-xuong-250w.md",
-  "sha256": "91bb7f97b539d54811809666cdcb4484d4a78049d6af7d80b0d9aa013f267ea0",
-  "diem": 86,
+  "sha256": "039c48ea8c422e42bd29be54e624b37609ca284ab33aba26045be915b943ee77",
+  "diem": 98,
   "diem_cho_nguoi_dung": 0,
-  "diem_tinh": 86,
-  "loi_bat_buoc": 2,
+  "diem_tinh": 98,
+  "loi_bat_buoc": 0,
   "nguong": 95,
-  "ket_luan": "CAN_SUA",
-  "vong": 1,
-  "che_do": "du",
-  "thoi_gian": "2026-12-23T15:48:26+07:00",
-  "bao_cao": ".danh_gia/bao_cao/DM_den-led-nha-xuong-250w_202612231548_vong1.md"
+  "ket_luan": "DAT",
+  "vong": 2,
+  "che_do": "kiem-lai",
+  "thoi_gian": "2026-12-23T15:51:55+07:00",
+  "bao_cao": ".danh_gia/bao_cao/DM_den-led-nha-xuong-250w_202612231551_vong2.md"
 }

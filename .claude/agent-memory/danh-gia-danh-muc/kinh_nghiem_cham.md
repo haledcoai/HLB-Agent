@@ -58,5 +58,6 @@ metadata:
 - Đếm câu bằng regex tách theo dấu ":" đếm thừa câu (định nghĩa "Độ rọi (lux) là...: ..."); đọc lại tay đoạn báo 4-5 câu.
 - Danh mục một model (300w, 23/12/2026): kiểm chú giải linh kiện ở FAQ (chấn lưu khác bộ kích), MF có khớp môi trường IP của đèn không, phép so hai công suất có chung tầm treo không (đối chiếu bảng trần DM 200w, 240w).
 - Hay sót (DM 250w, 23/12): câu giải thích chênh giá hai model gán cho IP dù cả hai cùng IP; FAQ "dùng hai mẫu cho hai khu" ghép model khác tầm treo; cct B1/B2/B4 là 5000-6700K, các B khác 5500.
+- Vòng 2 (DM 250w): agent tách câu gợi ý gộp thành câu riêng làm đoạn 5 câu, rút câu dài chưa đủ 30 từ; đếm lại bằng Python. cct Philips/Rạng Đông không có trong CSV, curl trang tìm "\d{4}K".
 - Lấy thông số trang sản phẩm nhanh: script tải 10 trang, in dòng sau nhãn "Điện áp vào/Góc mở/Kích thước/Cân nặng" (giá trị ô nằm dòng kế).
 - Viết lại hết trùng (200w vòng 9, 23/12): so câu mới với câu cũ trong `khac` để bắt thông tin bị rơi (ghi chú "tính từ số công bố", gợi ý trắng/vàng, môi trường ở danh sách gửi) và câu "mỗi model một mức" (kiểm trường cct trong san_pham.json).
