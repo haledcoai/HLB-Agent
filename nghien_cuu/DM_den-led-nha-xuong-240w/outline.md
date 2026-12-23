@@ -11,7 +11,7 @@
 
 - Ý bắt buộc: thông số 240W (quang thông, IP, góc chiếu), giá hoặc nút báo giá, bảo hành, hotline.
 - Góc khác biệt 1: bảng chọn nhanh theo chiều cao lắp và góc chiếu 60/90/120 độ, nói rõ khi nào 240W thừa sáng hoặc chưa đủ. Trang top chưa có.
-- Góc khác biệt 2: nói rõ IP40 không hợp xưởng ẩm, bụi nhiều, ngoài trời; trang top chỉ liệt kê IP.
+- Góc khác biệt 2: nói rõ IP54 hợp xưởng bụi vừa, không hợp xưởng ẩm cao, bụi nhiều, ngoài trời; trang top chỉ liệt kê IP.
 
 ## 3. Khối trên
 
@@ -28,8 +28,8 @@ Không có H1. Câu dẫn 1-2 câu rồi các H2:
   - Bảng thông số một model; tùy chọn chip, nguồn, nhiệt độ màu theo dự án.
 - **H2: Giá đèn LED nhà xưởng 240w và cách nhận báo giá theo số lượng**
   - Giá tham khảo có ngày, khách gửi gì để nhận báo giá theo số lượng, chính sách chiết khấu dự án, đại lý.
-- **H2: Đèn nhà xưởng 240w IP40: xưởng nào không nên lắp**
-  - IP40 hợp xưởng khô, mái kín; không hợp ngoài trời, bụi nhiều, ẩm, tia nước; xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ.
+- **H2: Đèn nhà xưởng 240w IP54: xưởng nào hợp, xưởng nào không nên lắp**
+  - IP54 (người dùng xác nhận 23/12/2026) hợp xưởng có mái che, bụi vừa; không hợp ngoài trời, bụi nhiều, ẩm cao, tia nước; xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ.
 - **H2: Bảo hành, đổi trả và giao hàng đèn nhà xưởng 240w**
   - Chính sách Knowledge mục 1.1; bảo hành 24 tháng.
 - **H2: Chọn đèn LED nhà xưởng 240w cho xưởng của bạn** (kết, CTA)
@@ -41,7 +41,7 @@ Không có H1. Câu dẫn 1-2 câu rồi các H2:
 
 ## 5. Dữ liệu cần dùng
 
-- `san_pham.md` (1 sản phẩm, đọc 23/12/2026): BUFO1-240, 240W, 31.200 lm, IP40, Ra >70, góc 60/90/120 độ, bảo hành 24 tháng, giá 3.328.600 đồng; hiệu suất 130 lm/W tính từ 31.200/240.
+- `san_pham.md` (1 sản phẩm, đọc 23/12/2026): BUFO1-240, 240W, 31.200 lm, IP54 (người dùng xác nhận 23/12/2026, trang sản phẩm còn ghi lẫn IP40), Ra >70, góc 60/90/120 độ, bảo hành 24 tháng, giá 3.328.600 đồng; hiệu suất 130 lm/W tính từ 31.200/240.
 - Trang sản phẩm: treo cao 10-15 m, khoảng cách 8-10 m, nhiệt độ màu trắng, vàng, trung tính; kiểm lại khi viết.
 - Knowledge mục 1, 1.1, 6 (IP, góc chiếu).
 - Nội dung cũ ghi 240 chip, 85Ra, 65000 giờ, 12-15 m: trang sản phẩm ghi khác, dùng theo trang sản phẩm.
@@ -63,5 +63,5 @@ Không có H1. Câu dẫn 1-2 câu rồi các H2:
 - Chỗ ảnh mới (ảnh sản phẩm website BUFO1-240, model duy nhất đang bán, bài blog đã dùng 1 lần):
   - H2 chọn theo chiều cao trần: ảnh đèn BUFO1-240 góc chiếu 120 độ, nguồn ảnh sản phẩm website BUFO1-240.
   - H2 thông số, tùy chọn: ảnh kiểu dáng đèn BUFO1-240, nguồn ảnh sản phẩm website BUFO1-240.
-  - H2 IP40: ảnh tản nhiệt của BUFO1-240, nguồn ảnh sản phẩm website BUFO1-240.
+  - H2 IP54: ảnh tản nhiệt của BUFO1-240, nguồn ảnh sản phẩm website BUFO1-240.
 - H2 giá, bảo hành, kết, FAQ không đặt ảnh (một model chỉ cần 3 ảnh, tránh lặp).

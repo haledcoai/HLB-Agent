@@ -13,7 +13,7 @@
 
 [KHỐI TRÊN]
 
-Đèn LED nhà xưởng 240w trong danh mục này là model highbay (đèn treo trần cao) BUFO1-240 do HLB phân phối. Đèn có quang thông (lượng ánh sáng đèn phát ra) 31.200 lm và chọn được góc chiếu 60, 90 hoặc 120 độ. Đèn hợp xưởng sản xuất, nhà kho có trần cao khoảng 10-15 m, mái kín và khô ráo.
+Đèn LED nhà xưởng 240w trong danh mục này là model highbay (đèn treo trần cao) BUFO1-240 do HLB phân phối. Đèn có quang thông (lượng ánh sáng đèn phát ra) 31.200 lm và chọn được góc chiếu 60, 90 hoặc 120 độ. Đèn hợp xưởng sản xuất, nhà kho có trần cao khoảng 10-15 m, kể cả nơi có bụi vừa (cấp bảo vệ IP54).
 
 Bạn xem bảng chọn góc chiếu theo chiều cao trần ở phần dưới. Cần báo giá theo số lượng hoặc tư vấn cấu hình, gọi hotline 0967569588 (có Zalo).
 
@@ -50,7 +50,7 @@ Bảng dưới là thông số của BUFO1-240, đèn HLB phân phối, lắp r�
 | Hiệu suất phát quang | 130 lm/W |
 | Chỉ số hoàn màu Ra | Trên 70 |
 | Góc chiếu | 60, 90 hoặc 120 độ |
-| Cấp bảo vệ | IP40 |
+| Cấp bảo vệ | IP54 |
 | Bảo hành | 24 tháng |
 | Giá niêm yết | 3.328.600 đồng |
 
@@ -76,21 +76,21 @@ Giá niêm yết của BUFO1-240 khoảng 3,3 triệu đồng mỗi bộ, giá �
 - **Cấu hình:** hãng chip, hãng nguồn, nhiệt độ màu nếu có yêu cầu riêng.
 - **Số lượng và nơi giao hàng:** số bộ cần mua, tỉnh thành lắp đặt.
 
-HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu. Có giá rồi, bạn cần chốt tiếp xem cấp bảo vệ IP40 có hợp môi trường xưởng không.
+HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu. Có giá rồi, bạn cần chốt tiếp xem cấp bảo vệ IP54 có hợp môi trường xưởng không.
 
-## Đèn nhà xưởng 240w IP40: xưởng nào không nên lắp
+## Đèn nhà xưởng 240w IP54: xưởng nào hợp, xưởng nào không nên lắp
 
-Cấp bảo vệ IP gồm hai chữ số: số đầu là mức chống bụi, số sau là mức chống nước. IP40 chống được vật rắn lớn hơn 1 mm nhưng không chống nước. Cấp này đủ cho xưởng, kho khô, sạch, mái kín.
+Cấp bảo vệ IP gồm hai chữ số: số đầu là mức chống bụi, số sau là mức chống nước. **BUFO1-240 đạt IP54**: hạn chế bụi lọt vào thân đèn và chịu được nước bắn nhẹ từ mọi hướng. Cấp này hợp xưởng cơ khí, lắp ráp, nhà kho có bụi vừa, trong nhà có mái che.
 
 [ẢNH: Cánh tản nhiệt của đèn LED nhà xưởng BUFO1-240 | alt: Cánh tản nhiệt của đèn LED nhà xưởng 240w BUFO1-240 | tên file: den-led-nha-xuong-240w-bufo1-240-tan-nhiet.jpg]
 
-Không lắp đèn IP40 ở các chỗ sau:
+Không nên lắp đèn IP54 ở các chỗ sau:
 
-- **Ngoài trời hoặc mái hở:** đèn không chống nước, mưa tạt vào làm hỏng driver.
-- **Xưởng nhiều bụi, bụi mịn (gỗ, dệt, xi măng, bột):** bụi lọt vào thân, bám lên chip LED và driver, đèn nóng hơn, giảm sáng và nhanh hỏng.
-- **Xưởng ẩm cao, phải rửa nền bằng vòi:** hơi nước và tia nước vào được thân đèn.
+- **Ngoài trời hoặc mái hở:** mưa tạt lâu ngày vượt mức nước bắn nhẹ, dễ làm hỏng driver.
+- **Xưởng nhiều bụi mịn (gỗ, dệt, xi măng, bột):** IP54 chưa kín bụi hoàn toàn, bụi bám lên chip LED và driver làm đèn nóng hơn và giảm sáng.
+- **Xưởng ẩm cao hoặc rửa nền bằng vòi:** tia nước có áp lực vẫn vào được thân đèn.
 
-Xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ, loại này không thuộc danh mục. Xưởng rơi vào các trường hợp trên nên chọn theo môi trường: bụi vừa cần từ IP54, bụi nhiều hoặc ẩm cần IP65, rửa vòi áp lực hoặc ngoài trời cần IP65-IP66. Danh mục [đèn LED nhà xưởng 250w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/) có mẫu IP65 với quang thông gần bằng 240W, hoặc bạn gửi môi trường lắp để HLB gợi ý model.
+Bụi nhiều hoặc ẩm cao thì cần IP65, rửa vòi áp lực hoặc ngoài trời cần IP65-IP66. Danh mục [đèn LED nhà xưởng 250w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/) có mẫu IP65 với quang thông gần bằng 240W, hoặc bạn gửi môi trường lắp để HLB gợi ý model. Xưởng có khí hoặc bụi dễ cháy cần đèn chống cháy nổ, loại này không thuộc danh mục.
 
 ## Bảo hành, đổi trả và giao hàng đèn nhà xưởng 240w
 
@@ -105,7 +105,7 @@ HLB giao hàng toàn quốc từ kho Hà Nội, thời gian tùy khu vực. Đơ
 
 ## Chọn đèn LED nhà xưởng 240w cho xưởng của bạn
 
-Tóm lại, chọn đèn LED nhà xưởng 240w khi xưởng khô, mái kín và trần cao từ 10 m; góc chiếu quyết định theo chiều cao.
+Tóm lại, chọn đèn LED nhà xưởng 240w khi xưởng có mái che, bụi vừa trở xuống và trần cao từ 10 m; góc chiếu quyết định theo chiều cao.
 
 - **Trần 10-12 m:** BUFO1-240 góc 90 độ khi đèn đặt cách nhau 8-10 m, góc 60 độ khi cần độ rọi cao.
 - **Trần 12-15 m:** góc 60 độ để ánh sáng xuống tới sàn.
@@ -123,7 +123,7 @@ Gửi cho HLB kích thước xưởng (dài, rộng), chiều cao trần, độ 
 
 ### Có đặt góc chiếu hoặc cấu hình theo dự án không
 
-Có. Ngoài góc chiếu, hãng chip, hãng nguồn và nhiệt độ màu, bạn còn đặt được công suất, cấp IP hoặc in logo theo yêu cầu. Xưởng bụi hoặc ẩm có thể đặt cấp IP cao hơn mức tiêu chuẩn. Bạn gửi cấu hình cần đặt, môi trường lắp và số lượng dự kiến để HLB xác nhận.
+Có. Ngoài góc chiếu, hãng chip, hãng nguồn và nhiệt độ màu, bạn còn đặt được công suất, cấp IP hoặc in logo theo yêu cầu. Xưởng nhiều bụi hoặc ẩm cao có thể đặt cấp IP cao hơn mức IP54 tiêu chuẩn. Bạn gửi cấu hình cần đặt, môi trường lắp và số lượng dự kiến để HLB xác nhận.
 
 ### Một đèn 240w chiếu được bao nhiêu mét vuông
 
@@ -132,10 +132,10 @@ Có. Ngoài góc chiếu, hãng chip, hãng nguồn và nhiệt độ màu, bạ
 # C. Ghi chú cho người duyệt
 
 - **Nội dung cũ:**
-  - Giữ, viết lại: thông số công suất, quang thông 31.200 lm, 130 lm/W, IP40, chóa 90/120 độ, chọn góc theo mục đích, màu ánh sáng trắng và vàng, hotline, chính sách bảo hành, đổi trả, vận chuyển, link 250w.
+  - Giữ, viết lại: thông số công suất, quang thông 31.200 lm, 130 lm/W, chóa 90/120 độ, chọn góc theo mục đích, màu ánh sáng trắng và vàng, hotline, chính sách bảo hành, đổi trả, vận chuyển, link 250w.
   - Bỏ: "240 chip", "tản nhiệt tăng 3 lần", 65000 giờ, 85Ra, 12-15 m và khoảng cách 10-12 m (trang sản phẩm ghi 10-15 m, 8-10 m), chiết khấu 25-45%, bảng giá cũ (Epistar giá rẻ, loại cao cấp), "nhận sản xuất theo yêu cầu", link catalogue Google Drive, câu "không phải đơn vị nào cũng sản xuất, phân phối".
-- **Nguồn số liệu (đọc 23/12/2026):** `san_pham.md` (API cửa hàng, CSV 15/12/2026): BUFO1-240, 240W, 31.200 lm, IP40, Ra >70, bảo hành 24 tháng, giá 3.328.600 đồng. Trang sản phẩm bufo1-240 mở lại: góc 60/90/120 độ, treo cao 10-15 m, khoảng cách 8-10 m, nhiệt độ màu 2700-3500K, 5500-6700K, 4000-4500K theo yêu cầu. Chip và nguồn theo Knowledge mục 1 (người dùng xác nhận 22/12/2026). 130 lm/W = 31.200 / 240. Tính điện: 0,24 kW x 10 giờ x 26 ngày = 62,4 kWh, x 2.000 đồng = 124.800 đồng (đơn giá là giả định). Diện tích: 8 x 8 = 64, 10 x 10 = 100 m2 (ước tính từ khoảng cách lắp). Mốc chiều cao và góc chiếu trong bảng là kinh nghiệm phổ biến, đã nói rõ không phải tiêu chuẩn.
-- **Lưu ý dữ liệu:** trang sản phẩm ghi cấp IP không thống nhất (bảng thông số IP54, phần mô tả IP40, và nói đèn không chống nước, không dùng ngoài trời). Nội dung dùng IP40 theo `san_pham.md` và outline đã duyệt.
+- **Nguồn số liệu (đọc 23/12/2026):** `san_pham.md` (API cửa hàng, CSV 15/12/2026): BUFO1-240, 240W, 31.200 lm, Ra >70, bảo hành 24 tháng, giá 3.328.600 đồng. Trang sản phẩm bufo1-240 mở lại: góc 60/90/120 độ, treo cao 10-15 m, khoảng cách 8-10 m, nhiệt độ màu 2700-3500K, 5500-6700K, 4000-4500K theo yêu cầu. Chip và nguồn theo Knowledge mục 1 (người dùng xác nhận 22/12/2026). 130 lm/W = 31.200 / 240. Tính điện: 0,24 kW x 10 giờ x 26 ngày = 62,4 kWh, x 2.000 đồng = 124.800 đồng (đơn giá là giả định). Diện tích: 8 x 8 = 64, 10 x 10 = 100 m2 (ước tính từ khoảng cách lắp). Mốc chiều cao và góc chiếu trong bảng là kinh nghiệm phổ biến, đã nói rõ không phải tiêu chuẩn.
+- **Lưu ý dữ liệu:** trang sản phẩm ghi cấp IP không thống nhất (bảng thông số IP54, phần mô tả IP40, và nói đèn không chống nước, không dùng ngoài trời). Người dùng xác nhận IP54 ngày 23/12/2026, nội dung và outline đã sửa theo; CSV đã sửa, trang sản phẩm còn ghi IP40 ở ô Tiêu chuẩn và mô tả, cần sửa trên website.
 - **[CẦN BỔ SUNG] còn lại:** 0.
 - **Bài blog trùng intent:** không có bài blog cùng từ khóa "đèn led nhà xưởng 240w". Link sang bài cách chọn đèn và bài đèn highbay là gì để người đọc muốn tìm hiểu sâu thêm; danh mục giữ từ khóa chọn mua và báo giá.
 - **Danh mục khác nên nạp tiếp:** không có thêm.
@@ -143,4 +143,4 @@ Có. Ngoài góc chiếu, hãng chip, hãng nguồn và nhiệt độ màu, bạ
   - den-led-nha-xuong-240w-bufo1-240-mat-choa.jpg = ảnh sản phẩm website BUFO1-240
   - den-led-highbay-240w-bufo1-240-kieu-dang.jpg = ảnh sản phẩm website BUFO1-240
   - den-led-nha-xuong-240w-bufo1-240-tan-nhiet.jpg = ảnh sản phẩm website BUFO1-240
-- **Điểm cần người dùng quyết:** (1) Danh mục chỉ có 1 model nên trang viết cho một model, không có bảng so sánh nhiều model (câu hỏi mục 6 outline, chưa có trả lời, đã viết theo hướng một model). (2) Xác nhận cấp IP của BUFO1-240 là IP40 hay IP54 vì trang sản phẩm ghi không thống nhất.
+- **Điểm cần người dùng quyết:** Danh mục chỉ có 1 model nên trang viết cho một model, không có bảng so sánh nhiều model (câu hỏi mục 6 outline, chưa có trả lời, đã viết theo hướng một model).

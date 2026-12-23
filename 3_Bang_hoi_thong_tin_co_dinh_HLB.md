@@ -55,7 +55,7 @@ Các thông tin dưới đây được chọn vì ít thay đổi và lặp lạ
 | Quang thông | 130 x công suất (ví dụ 200W: 26.000 lm) | |
 | Tuổi thọ | 50.000-65.000 giờ | |
 | Chỉ số hoàn màu (Ra) | >70 | |
-| Cấp bảo vệ | BUFO1-BUFO4: IP54; các dòng còn lại: IP40 | BUFO1-240: bảng ghi IP54, ô Tiêu chuẩn và mô tả ghi IP40, chờ người dùng chốt |
+| Cấp bảo vệ | BUFO1-BUFO4: IP54; các dòng còn lại: IP40 | BUFO1-240 là IP54 (người dùng chốt 23/12/2026); trang sản phẩm còn ghi IP40 ở ô Tiêu chuẩn và mô tả |
 | Góc chiếu | BUFO: 60/90/120 độ; B-series: 90/120 độ; B8 DX: 120 độ | BUFO4-100, B4-120 ghi 90 độ |
 
 Điện áp, kích thước, cân nặng từng model: file `du_lieu_san_pham_HLB_*.csv` mới nhất và trang sản phẩm.
