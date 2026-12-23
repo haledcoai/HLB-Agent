@@ -4,7 +4,31 @@ Người tìm "đèn chiếu sáng nhà xưởng 250w" đã biết công suất,
 
 ## 2. Định dạng nội dung
 
-Top 8 mở ra đều là trang sản phẩm hoặc trang danh mục của hãng, đại lý (rangdong.com.vn, mpe.com.vn, nclighting.vn, duhal.com.vn, anlacphat.com, we-vn.com, thietbibenthanh.com và một trang danh mục của nhà phân phối khác); không có bài blog. Định dạng đúng là trang danh mục, nên viết lại nội dung danh mục, không viết blog. Trang top chủ yếu liệt kê thông số và giá; chưa trang nào chỉ rõ từng model 250W hợp độ cao lắp bao nhiêu hay khi nào không hợp.
+Đọc lại 8 trang top (lưu 23/12/2026 ở `serp/`), phân loại từng trang, không gộp chung:
+
+| Vị trí | Trang | Loại | Cấu trúc |
+|---|---|---|---|
+| 1 | rangdong.com.vn HB03 390/250W | Trang sản phẩm | Thông số, không bàn |
+| 2 | mpe.com.vn LHB-250T | Trang sản phẩm | Thông số, giá |
+| 3 | nclighting.vn XNC-16 | Trang sản phẩm | Thông số, chóa, khớp xoay |
+| 4 | duhal.com.vn SAPB513 | Trang sản phẩm | Không đọc được nội dung (20 từ) |
+| 5 | haledco.com/den-led/den-led-nha-xuong/250w-hlhb | **Trang danh mục** (1.908 từ) | Lưới sản phẩm có giá và bộ lọc hãng, giá đầu trang; mục lục 5 phần: 1 Bảng giá (model và khoảng giá, thêm bảng giá Rạng Đông, Philips), 2 Vì sao chọn nhà cung cấp (sản xuất theo yêu cầu, chính sách dự án, chất lượng, tư vấn), 3 Top 5 mẫu bán chạy (mỗi mẫu một đoạn ngắn kèm nút mua), 4 Tư vấn dùng theo không gian (nhà kho, bãi xe, nhà thi đấu), 5 Dự án nổi bật; hotline cuối |
+| 6 | anlacphat.com/den-led-nha-xuong | **Trang danh mục** chung mọi công suất (3.819 từ) | Lưới nhiều hãng đầu trang; giới thiệu dòng đèn, cấu tạo (thân, chóa, kính), ưu điểm, phân loại theo kiểu đèn, "Những thông số cần biết khi mua" (công suất, quang thông, lm/W, CRI, nhiệt độ màu, IP, góc chiếu, tuổi thọ, chip và driver), "Lợi ích khi mua tại" đại lý (chính hãng, giá, kho, công nợ, giao hàng, bảo hành), liên hệ nhiều chi nhánh |
+| 7 | we-vn.com/den-led-nha-xuong-250w | Trang danh mục (259 từ) | Chỉ lưới và một sản phẩm, gần như không có chữ |
+| 8 | thietbibenthanh.com/den-led-nha-xuong-250w | **Trang danh mục** (2.865 từ) | Lưới; ba ví dụ khách hàng ẩn danh (giảm 35-45% tiền điện); "250W có gì đặc biệt" (tiết kiệm, quang thông, tuổi thọ, IP65); mẹo kéo dài tuổi thọ; dự toán chi phí và hoàn vốn |
+
+Kết luận: 4 trong 8 trang là danh mục thật (số 5, 6, 7, 8); 4 trang còn lại là trang sản phẩm của hãng. Outline lần này dựa vào 4 trang danh mục này, không dựa vào trang sản phẩm. Không có bài blog trong top 8.
+
+Khuôn mục lặp lại ở các trang danh mục top:
+1. Lưới sản phẩm có giá và bộ lọc ở đầu trang (phần lưới do theme, không viết).
+2. Bảng giá theo model (số 5), có bảng giá hãng khác để so.
+3. Giới thiệu từng mẫu hoặc từng kiểu đèn, mỗi mẫu một đoạn ngắn (số 5, 6).
+4. Chọn theo khu vực hoặc kiểu đèn (số 5: kho xưởng, bãi xe, nhà thi đấu; số 6: phân loại theo kiểu).
+5. Thông số cần biết khi mua (số 6, 8).
+6. Vì sao mua tại đây: chính sách dự án, mẫu thử, bảo hành, giao hàng, tư vấn (số 5, 6).
+7. Liên hệ và hotline cuối trang.
+
+Khối chữ quanh lưới dài 1.900-3.800 từ ở các trang top, đa số là lời chung chung. Ba chỗ yếu các trang này đều mắc, outline mới tránh: số liệu không nguồn (tiết kiệm 35-60% điện, hoàn vốn 29 tháng, hiệu suất 130-150 lm/W), thông số chung cho cả dòng thay vì từng model, ví dụ khách hàng và dự án có tên hoặc tên viết tắt. Chưa trang nào chỉ rõ từng model 250W hợp độ cao treo nào, hay khi nào không hợp.
 
 ## 3. Gộp hay tách
 
@@ -16,7 +40,7 @@ Tìm "250w" trong mục Tư vấn chỉ ra bài về bóng đèn cao áp 250w v�
 
 ## 5. Phạm vi
 
-Thuộc chiếu sáng nhà xưởng, đúng phạm vi. Danh mục cha 250w có 10 sản phẩm đang bán: 1 Philips, 1 Rạng Đông, 8 dòng HLB (7 B-series, 1 BUFO2), đọc 23/12/2026. Người dùng đưa link danh mục cha nên làm danh mục cha, bảng so sánh theo dòng đèn; trang con theo hãng làm sau nếu cần.
+Thuộc chiếu sáng nhà xưởng, đúng phạm vi. Danh mục cha 250w có 10 sản phẩm đang bán: 1 Philips, 1 Rạng Đông, 8 dòng HLB (7 B-series, 1 BUFO2), đọc 23/12/2026. Người dùng đưa link danh mục cha nên làm danh mục cha, bảng và đoạn giới thiệu theo nhóm dòng đèn; trang con theo hãng làm sau nếu cần.
 
 ### Bảng Giữ/Bỏ nội dung cũ
 

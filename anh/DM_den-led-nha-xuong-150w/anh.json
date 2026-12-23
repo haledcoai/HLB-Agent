@@ -63,6 +63,27 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói chọn IP54 hoặc IP65 cho xưởng bụi ẩm; ảnh là model IP54 BUFO1-150 (đoạn liệt kê model IP65 của hãng khác)",
       "trang_thai": "cho_duyet"
+    },
+    {
+      "ten": "anh-ghep-4-canh-tran-cao-chon-den-nha-xuong-150w.jpg",
+      "file": "anh/DM_den-led-nha-xuong-150w/anh-ghep-4-canh-tran-cao-chon-den-nha-xuong-150w.jpg",
+      "nguon": "nguoi-dung",
+      "alt": "Bốn cảnh trần cao nhà xưởng và nhà kho có hệ đèn treo, ghép từ ảnh người dùng gửi",
+      "chu_thich": "Bốn cảnh trần cao đang bật đèn, xếp 2 x 2 trái sang phải, trên xuống: kho giá kệ cao, xưởng rộng trần mái tôn, kho giá kệ xanh, nhà xưởng giàn thép trắng.",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "Tiêu đề [ẢNH] nói nhà xưởng, nhà máy, nhà kho, nhà thi đấu nhưng 4 ảnh không có nhà thi đấu; ảnh 4 là đèn tuýp dài, không phải high bay; ảnh ghép không nêu tên công trình",
+      "mo_ta": "Bốn cảnh trần cao gồm nhà xưởng, nhà máy, nhà kho và nhà thi đấu",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh người dùng gửi từ máy (nguoi-dung-01..04), ghép bố cục 2x2, không ghi chữ",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "kieu": "ghep-anh-that",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Đoạn nói đèn 150W cho trần cao 6-10 m; ảnh cho thấy bốn không gian trần cao (kho, xưởng) đang sáng, không có cảnh nhà thi đấu",
+      "trang_thai": "cho_duyet"
     }
   ]
 }
