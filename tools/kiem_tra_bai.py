@@ -761,8 +761,9 @@ def check_seo(rep, seo, body):
 
 # SEO title va H1 (nguoi dung chot 28/10/2026): 55-65 ky tu, ca blog va danh muc
 TIEU_DE = (55, 65)
-# SEO title khong ghi gia cu the (nguoi dung chot 23/12/2026, Knowledge 9.4)
-GIA_TITLE = re.compile(r"\d[\d.,]*\s*(?:triệu|tr|nghìn|ngàn|đồng|đ|vnđ|vnd|k)(?!\w)", re.I)
+# SEO title va meta khong ghi gia cu the (nguoi dung chot 23/12/2026, Knowledge 9.4).
+# "k" chi tinh khi viet thuong va toi da 3 chu so, de khong bat nham nhiet do mau 6500K
+GIA_TITLE = re.compile(r"\d[\d.,]*\s*(?:triệu|tr|nghìn|ngàn|đồng|đ|vnđ|vnd)(?!\w)|(?<![\d.,])\d{1,3}(?-i:k)(?!\w)", re.I)
 
 
 def check_do_dai(rep, no, ten, text):
@@ -781,6 +782,8 @@ CTA_META = ("xem", "tham khảo", "tìm hiểu", "nhận", "liên hệ", "gọi"
 
 
 def check_meta(rep, no, meta, kwn):
+    if GIA_TITLE.search(meta):
+        rep.error(no, "Meta description ghi giá cụ thể \"%s\", bỏ giá (Knowledge 9.4)" % GIA_TITLE.search(meta).group(0))
     if not META_MIN <= len(meta) <= META_MAX:
         rep.error(no, "Meta description dài %d ký tự, cần %d-%d" % (len(meta), META_MIN, META_MAX))
     m = norm(meta)

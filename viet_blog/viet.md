@@ -110,7 +110,7 @@ Trả bài theo 3 phần: **A. Thông tin SEO**, **B. Nội dung bài viết** (
 |---|---|
 | Focus keyword | <từ khóa chính> |
 | SEO title | <phương án đã chốt, 55-65 ký tự, không dùng dấu gạch đứng> |
-| Meta description | <150-155 ký tự> |
+| Meta description | <150-155 ký tự, không ghi giá cụ thể> |
 | Slug | <slug> |
 | Category | Tư vấn |
 | Tag | <3-5 tag, cách nhau dấu phẩy> |
