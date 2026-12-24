@@ -24,7 +24,7 @@ Người dùng chốt 10/12/2026: gõ lệnh khi cần, chạy trên máy; kiể
 
 ## Ngưỡng và chuẩn
 
-- Chuẩn SEO lấy từ `tools/kiem_tra_bai.py` (title và H1 55-65 ký tự, meta 150-155, danh mục 2-6 link nội bộ). Đổi chuẩn thì sửa ở đó và file 1, không sửa trong `audit_web.py`.
+- Chuẩn SEO lấy từ `tools/kiem_tra_bai.py` và `tools/tieu_de.py` (title 50-60 ký tự, title đang có tới 65 không báo; H1 55-65, meta 150-155, danh mục 2-6 link nội bộ). Đổi chuẩn thì sửa ở đó và file 1, không sửa trong `audit_web.py`.
 - Ngưỡng so nghĩa ở đầu `tools/audit_web.py` (`TRUNG_NGHIA`, `GOI_Y_LINK`). Người dùng chốt ngưỡng mới thì sửa hằng số, ghi ngày chốt, đẩy GitHub.
 - Trang mồ côi chỉ xét khi quét toàn site; trang lưu trữ (`/tu-van/`, `/du-an/`) không quét nên bài chỉ có link từ trang lưu trữ vẫn tính là mồ côi.
 

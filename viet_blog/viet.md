@@ -103,6 +103,7 @@ Title là câu hỏi thì sapo phải trả lời hoặc nêu tiêu chí để t
 ### 2.2 Đoạn trả lời nhanh, ví dụ tính toán
 - Đoạn trả lời nhanh (Knowledge 8.1) đặt ngay sau sapo, hoặc gộp với sapo khi sapo đã trả lời thẳng câu hỏi chính.
 - Phần trước H2 đầu tiên chỉ có sapo, đoạn trả lời nhanh và ảnh đầu bài, không thêm đoạn dẫn link hay giới thiệu HLB (22/12/2026).
+- Video, khối trích dẫn (không bắt buộc) theo Knowledge 9.8; tác giả theo 9.9 (24/12/2026).
 - Ví dụ tính toán theo Knowledge 8.2 (MF theo môi trường, làm tròn số đèn lên).
 
 ### 2.3 Kết bài và FAQ
@@ -111,7 +112,7 @@ Title là câu hỏi thì sapo phải trả lời hoặc nêu tiêu chí để t
 
 ## 3. Chuẩn SEO on-page
 
-SEO title lấy phương án người dùng chọn ở outline mục 3, không chọn thì lấy phương án 1; bài viết xong mà không còn khớp title thì sửa bài cho đúng lời hứa, không tự đổi title. Áp dụng đầy đủ Knowledge mục 9 (từ khóa, heading, link, SEO title, meta, slug, ảnh, FAQ, schema) và CTA theo Knowledge 8.6. H1, SEO title ngoài 55-65 ký tự, H2, H3 quá 60 ký tự (câu hỏi FAQ quá 70) thì `kiem_tra_bai.py` báo LỖI.
+SEO title lấy phương án người dùng chọn ở outline mục 3, không chọn thì lấy phương án 1; bài viết xong mà không còn khớp title thì sửa bài cho đúng lời hứa, không tự đổi title. Áp dụng đầy đủ Knowledge mục 9 (từ khóa, heading, link, SEO title, meta, slug, ảnh, FAQ, schema) và CTA theo Knowledge 8.6. H1 ngoài 55-65 ký tự, SEO title ngoài 50-60 ký tự, H2, H3 quá 60 ký tự (câu hỏi FAQ quá 70) thì `kiem_tra_bai.py` báo LỖI.
 
 ## 4. Đầu ra
 
@@ -123,7 +124,7 @@ Trả bài theo 3 phần: **A. Thông tin SEO**, **B. Nội dung bài viết** (
 | Trường | Nội dung |
 |---|---|
 | Focus keyword | <từ khóa chính> |
-| SEO title | <phương án đã chốt, 55-65 ký tự, không dùng dấu gạch đứng> |
+| SEO title | <phương án đã chốt, 50-60 ký tự, không dùng dấu gạch đứng> |
 | Meta description | <150-155 ký tự, không ghi giá cụ thể> |
 | Slug | <slug> |
 | Category | Tư vấn |

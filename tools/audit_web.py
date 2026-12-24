@@ -11,7 +11,7 @@ Cach dung:
 Chi DOC website (REST API cong khai, Store API, HTML cong khai), khong ghi gi len website.
 Noi dung tung trang lay tu REST (bai: content, danh muc: description, san pham: description + short_description);
 the head (title, meta, canonical, robots, schema) va moi link tren trang lay tu HTML that.
-Chuan SEO dung lai hang so cua tools/kiem_tra_bai.py (title, H1 55-65 ky tu; meta 150-155; danh muc 2-6 link noi bo).
+Chuan SEO dung lai hang so cua tools/kiem_tra_bai.py (title 50-60, H1 55-65 ky tu; meta 150-155; danh muc 2-6 link noi bo).
 
 Ket qua: .audit/<yyyy-mm-dd>.json (moi loi mot dong, so voi lan truoc: moi / con / da_het).
 Dua len Bang dieu phoi: python dieu_phoi/audit_len_bang.py (tab Audit).
@@ -244,10 +244,11 @@ def kiem_seo(L, t, p, ndp):
     title = p.title
     if not title:
         L.them(t, "title_thieu", "seo", "cao", "Trang không có thẻ title.", "Điền SEO title trong Rank Math.")
-    elif not ktb.TIEU_DE[0] <= len(title) <= ktb.TIEU_DE[1]:
+    # Title dang co tren website toi 65 ky tu thi giu nguyen, chi bai moi can 50-60 (nguoi dung chot 24/12/2026)
+    elif not ktb.tieu_de.DO_DAI[0] <= len(title) <= ktb.tieu_de.DO_DAI_CU[1]:
         L.them(t, "title_do_dai", "seo", "thap" if sp else "vua",
-               "SEO title dài %d ký tự, chuẩn dự án %d-%d: %s" % (len(title), ktb.TIEU_DE[0], ktb.TIEU_DE[1], title),
-               "Sửa SEO title trong Rank Math cho vừa %d-%d ký tự, giữ từ khóa chính ở đầu." % ktb.TIEU_DE,
+               "SEO title dài %d ký tự, chuẩn dự án %d-%d: %s" % (len(title), *ktb.tieu_de.DO_DAI, title),
+               "Sửa SEO title trong Rank Math cho vừa %d-%d ký tự, giữ từ khóa chính ở đầu." % ktb.tieu_de.DO_DAI,
                giao_duoc=True)
     meta = p.meta
     if not meta:

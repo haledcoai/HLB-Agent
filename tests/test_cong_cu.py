@@ -336,6 +336,38 @@ def test_inline_url_va_placeholder():
     assert "_blank" in i("[x](https://denlednhaxuongcaocap.com.vn/a/)")
 
 
+def test_video_va_khoi_trich_dan():
+    """Knowledge 9.8 (nguoi dung chot 24/12/2026)."""
+    v = "[VIDEO: Cách treo đèn | link: https://www.youtube.com/watch?v=abcdefghijk | kênh: HLB]"
+    ra = wp_draft.md_to_html(["Đoạn.", "> **Lưu ý:** ngắt điện", "> trước khi lắp.", "Sau.", "", v])
+    assert ra.split("\n") == ["<p>Đoạn.</p>", "<blockquote><p><strong>Lưu ý:</strong> ngắt điện trước khi lắp.</p></blockquote>",
+                              "<p>Sau.</p>", "[embed]https://www.youtube.com/watch?v=abcdefghijk[/embed]",
+                              '<p style="text-align: center;"><em>Cách treo đèn (Video: kênh HLB)</em></p>']
+
+    def loi(dong, muc="LỖI"):
+        rep = k.Report()
+        b = k.tach_video_trich_dan(rep, list(enumerate(dong, 1)))
+        return b, [e for m in rep.items.values() for _, e in m]
+    b, e = loi([v, "> Lưu ý.", "Chữ."])
+    assert not e and [l for _, l in b] == ["", "Lưu ý.", "Chữ."]
+    assert loi([v, v])[1] and loi(["[VIDEO: a | link: https://vimeo.com/1 | kênh: b]"])[1]
+    assert loi(["> a", "", "> b", "", "> c"])[1] and loi(["> " + "từ " * 61])[1]
+
+
+def test_do_dai_seo_title():
+    """SEO title 50-60 ky tu, title cu toi 65; H1 van 55-65 (nguoi dung chot 24/12/2026)."""
+    def loi(ten, chu):
+        rep = k.Report()
+        k.check_do_dai(rep, 1, ten, chu)
+        return rep.items["LỖI"]
+    with open(k.tieu_de.TITLE_CU, encoding="utf-8") as f:
+        cu = [l.strip() for l in f if not l.startswith("#")]
+    assert cu and not any(loi("SEO title", c) for c in cu)
+    assert not loi("SEO title", "a" * 50) and not loi("SEO title", "a" * 60)
+    assert loi("SEO title", "a" * 49) and loi("SEO title", "a" * 61)
+    assert not loi("H1", "a" * 65) and loi("H1", "a" * 54)
+
+
 def test_cam_ket_khong_lam_duoc():
     def loi(c):
         rep = k.Report()

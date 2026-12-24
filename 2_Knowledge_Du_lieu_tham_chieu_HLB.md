@@ -20,6 +20,7 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
   - Hotline kỹ thuật và bảo hành: 02437 918 122. Dùng trong phần nói về bảo hành, sự cố, hỗ trợ kỹ thuật.
   - Email: denlednhaxuongcaocap@gmail.com.
 - **Mốc thời gian:** HALEDCO sản xuất đèn LED từ năm 2011; HLB phân phối đèn LED nhà xưởng từ năm 2018. Gắn mỗi mốc với đúng chủ thể. Không viết "HLB có kinh nghiệm từ 2011", không cộng gộp, không tự tính "X năm kinh nghiệm", ghi năm bắt đầu.
+- **Tác giả bài blog (người dùng cung cấp 24/12/2026):** Quốc Việt, kỹ sư hơn 9 năm kinh nghiệm trong lĩnh vực Điện - Điện tử. Số năm là của cá nhân tác giả, không gắn cho HLB hay HALEDCO, không ghi rộng hơn ("chuyên gia chiếu sáng", bằng cấp, công trình đã làm) khi chưa có thông tin. Cách dùng ở mục 9.9.
 - **Bảo hành, đổi trả, giao hàng:** mục 1.1.
 - **Chiết khấu:** được nhắc "có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu". Không nêu mức cụ thể.
 - **Dịch vụ:**
@@ -42,7 +43,7 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
 - Chứng nhận, kết quả thử nghiệm của từng model.
 - Giá đại lý, giá dự án.
 - Quy mô, năng lực sản xuất, thời gian giao hàng cụ thể.
-- Thông tin người viết, người duyệt kỹ thuật.
+- Người duyệt kỹ thuật.
 
 **Không dùng:** các câu ở mục 5.
 
@@ -351,14 +352,14 @@ Anchor text:
 - URL chưa kiểm tra thì dùng `[LINK: tên trang]`.
 
 ### 9.4 SEO title, meta description, slug
-- **SEO title** (blog và danh mục, người dùng chốt 22/12/2026): 55-65 ký tự, từ khóa chính càng gần đầu càng tốt, không từ tuyệt đối. Title là lời hứa để người tìm bấm vào, không phải mục lục của bài:
+- **SEO title** (blog và danh mục, người dùng chốt 22/12/2026): **50-60 ký tự** (người dùng chốt 24/12/2026, trước đó 55-65, để Google ít cắt đuôi; title 61-65 ký tự có trước ngày này trong `tools/title_cu.txt` giữ nguyên, rút khi viết lại bài). Chi tiết riêng quan trọng nhất đặt trong khoảng 50 ký tự đầu; từ khóa chính càng gần đầu càng tốt, không từ tuyệt đối. Title là lời hứa để người tìm bấm vào, không phải mục lục của bài:
   - **Có ít nhất một chi tiết riêng của bài:** con số (4 dòng chip, trần 6-8 m), tên lựa chọn cụ thể (HLG, ELG hay XLG), nỗi lo khi mua (hàng nhái, sai nhãn Ex) hoặc câu hỏi người tìm thật sự có. Chi tiết riêng là sự thật hoặc lựa chọn có tên của chính sản phẩm đó. Phép thử: chỉ đổi từ khóa sang sản phẩm cùng loại mà title vẫn đúng thì title còn chung chung ("thật hay giả, hồ sơ cần xin" đúng với mọi hãng chip), viết lại. Riêng nỗi lo cụ thể khi mua ("IP66 chưa chắc đã có nhãn Ex") được tính là chi tiết riêng khi chưa bài nào cùng loạt dùng.
   - **Không ghép nhãn mục lục:** "dòng chip, cách chọn", "thông số, cách chọn", "cấu tạo, phân loại" đứng một mình không nói được lợi ích.
   - **Bài phải trả lời đúng điều title hứa.** Không hứa giá khi bài không có giá. Con số trong title đúng phạm vi. Số chỉ đúng với một mã thì ghi "tới" hoặc nêu mã; không ghép số của hai sản phẩm khác nhau thành quan hệ trước, sau. Không có con số chắc chắn thì dùng tên lựa chọn hoặc nỗi lo cụ thể, không cố chèn số.
   - **Không ghi giá cụ thể trong SEO title (người dùng chốt 23/12/2026):** không "từ 2,01 triệu", "1,5-4,9 triệu", kể cả giá đúng, vì giá đổi mà title còn trên Google. Được viết "bảng giá", "giá theo hãng" khi bài có giá. Chi tiết riêng lấy từ số mẫu, chiều cao trần, cấp IP, tên lựa chọn. `kiem_tra_bai.py` báo LỖI.
   - **Không trùng khuôn với bài khác trên website:** các bài cùng loạt phải khác nhau ở phần sau từ khóa. Danh mục cũng vậy (người dùng chốt 23/12/2026): mỗi danh mục một kiểu lấy từ điểm riêng của nó, chỉ thay công suất hay con số vào cùng khuôn "bảng giá và cách chọn", "<n> mẫu cho trần <x> m" là trùng khuôn (blog và danh mục: `kiem_tra_bai.py`, `outline_len_bang.py` so với bài đã có).
-  - "- HLB" chỉ thêm khi title đã đủ chi tiết riêng mà còn chỗ, không dùng để lấp cho đủ 55 ký tự.
-  - Ví dụ: "Chip LED Luxeon cho đèn nhà xưởng: dòng chip, cách chọn - HLB" (sai, mục lục) thành "Chip LED Luxeon: 4 dòng hợp đèn nhà xưởng, cách kiểm hàng thật". "Nguồn Meanwell chính hãng: chọn nguồn đèn nhà xưởng - HLB" (sai, mơ hồ) thành "Nguồn Meanwell cho đèn nhà xưởng: chọn HLG, ELG hay XLG?"
+  - "- HLB" chỉ thêm khi title đã đủ chi tiết riêng mà còn chỗ, không dùng để lấp cho đủ 50 ký tự.
+  - Ví dụ: "Chip LED Luxeon cho đèn nhà xưởng: dòng chip, cách chọn - HLB" (sai, mục lục) thành "Chip LED Luxeon: 4 dòng cho đèn xưởng, cách kiểm hàng thật". "Nguồn Meanwell chính hãng: chọn nguồn đèn nhà xưởng - HLB" (sai, mơ hồ) thành "Nguồn Meanwell cho đèn nhà xưởng: chọn HLG, ELG hay XLG?"
 - **Meta description** (blog và danh mục): **150-155 ký tự**. Không ghi giá cụ thể như SEO title (người dùng chốt 23/12/2026); được viết "bảng giá", "nhận báo giá". `kiem_tra_bai.py` báo LỖI. Từ khóa chính trong 30 ký tự đầu, không lặp quá 2 lần. Trả lời theo 5W1H, chọn ý hợp intent. Có từ gợi hành động (xem, tham khảo, nhận báo giá, so sánh, liên hệ). Ví dụ: "Đèn LED nhà xưởng 150W: so sánh 6 mẫu UFO đang bán, quang thông, giá theo hãng và cách chọn theo chiều cao trần. Xem bảng chọn nhanh, nhận báo giá ngay."
 - **Slug:** không dấu, chữ thường, nối bằng hyphen, 3-6 từ, chứa từ khóa chính. Từ khóa dài hơn 6 từ thì lấy 3-6 từ lõi, giữ thứ tự (ví dụ "thay đèn cao áp nhà xưởng bằng đèn LED" dùng `thay-den-cao-ap-nha-xuong`). Không gắn năm vào slug.
 
@@ -383,6 +384,22 @@ Người viết chỉ đặt chỗ `[ẢNH]`; chọn, cắt, kích thước ản
 
 ### 9.7 Schema
 Đề xuất trong phần C: Article cho mọi bài. Không đề xuất FAQPage (24/12/2026): Google đã ngừng hiện kết quả FAQ trên trang tìm kiếm từ 07/05/2026; mục FAQ trong bài vẫn giữ cho người đọc. Không đề xuất schema chấm sao khi không có đánh giá thật. Không tự viết mã schema trừ khi người dùng yêu cầu.
+
+### 9.8 Video và khối trích dẫn (chỉ bài blog, người dùng chốt 24/12/2026)
+
+**Video** (không bắt buộc, tối đa 1 video mỗi bài):
+- Chỉ chèn khi có video YouTube khớp đúng nội dung một phần của bài (cách lắp, cách đo, cấu tạo thật). Không có thì thôi, không chèn cho đủ, không trừ điểm.
+- Phải xem nội dung hoặc phụ đề trước khi chọn. Ưu tiên kênh HLB, HALEDCO, rồi kênh hãng hoặc kênh kỹ thuật. Tránh video của đơn vị bán đèn khác, video có số điện thoại, giá, lời mời mua của bên khác, video nói trái nội dung bài.
+- Đề xuất ở mục Ảnh của outline (link, tên kênh, đặt ở heading nào) để người dùng duyệt; outline không có thì người viết không tự thêm.
+- Cách ghi, một dòng riêng sau đoạn văn liên quan: `[VIDEO: <video cho thấy gì> | link: https://www.youtube.com/watch?v=<ID> | kênh: <tên kênh>]`. Đoạn văn trước đó vẫn phải đủ ý khi người đọc không xem video. `wp_draft.py` tự chèn khung video và dòng tên kênh.
+
+**Khối trích dẫn** (blockquote, không bắt buộc, tối đa 2 khối mỗi bài):
+- Dùng cho lưu ý an toàn hoặc lời khuyên quan trọng nhất của một phần, 1-3 câu, tối đa 60 từ. Không dùng cho sapo, kết bài, CTA, FAQ, câu quảng cáo.
+- Là chỗ duy nhất nói ý đó, không chép lại câu của thân bài. Cách ghi: `> **Lưu ý:** ...`.
+
+### 9.9 Tác giả bài blog (24/12/2026)
+- Bài đứng tên tác giả ở mục 1, qua tài khoản WordPress của tác giả. Không dùng tác giả ảo, bút danh khác.
+- Người viết không chèn khung giới thiệu tác giả vào bài, không viết "tôi là kỹ sư..."; vẫn xưng "chúng tôi" hoặc "HLB". Trải nghiệm riêng của tác giả chỉ viết khi người dùng cung cấp.
 
 ---
 

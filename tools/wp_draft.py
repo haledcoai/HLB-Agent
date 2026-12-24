@@ -65,11 +65,16 @@ def inline(text):
     return re.sub("\0(\\d+)\0", lambda m: url[int(m.group(1))], out)
 
 
+# Video YouTube trong bai blog (nguoi dung chot 24/12/2026, Knowledge 9.8)
+VIDEO = re.compile(r"^\[VIDEO:\s*([^|\]]+?)\s*\|\s*link:\s*https://(?:www\.)?(?:youtube\.com/watch\?v=|youtu\.be/)([\w-]{11})[^|\]]*"
+                   r"\|\s*kênh:\s*([^|\]]+?)\s*\]$")
+
+
 def md_to_html(lines, headings=True, danh_so_h=False):
     """Markdown phan B -> HTML thuong (bai blog va danh muc; trinh soan thao cua website la Classic, 16/12/2026).
     headings=False: bien heading thanh doan in dam (khoi ghi chu cua Trang nhap danh muc).
     danh_so_h=True: danh so H2, H3 bai blog."""
-    out, para, items, list_tag, table = [], [], [], None, []
+    out, para, items, list_tag, table, quote = [], [], [], None, [], []
     dem = {"h2": 0, "h3": 0, "faq": False}  # danh so H2, H3 bai blog (nguoi dung chot 16/12/2026)
 
     def danh_so(level, text):
@@ -90,7 +95,10 @@ def md_to_html(lines, headings=True, danh_so_h=False):
         return "%d.%d. %s" % (dem["h2"], dem["h3"], text)
 
     def flush():
-        nonlocal para, items, list_tag, table
+        nonlocal para, items, list_tag, table, quote
+        if quote:
+            out.append("<blockquote><p>%s</p></blockquote>" % inline(" ".join(quote)))
+            quote = []
         if para:
             text = " ".join(para)
             out.append("<p>%s</p>" % inline(text))
@@ -110,7 +118,20 @@ def md_to_html(lines, headings=True, danh_so_h=False):
     for raw in lines:
         line = raw.rstrip()
         m = re.match(r"^(#{2,4}) (.+)$", line)
-        if not line.strip() or line.strip() == "---":
+        video = VIDEO.match(line.strip())
+        if quote and not line.startswith(">"):
+            flush()
+        if video:
+            flush()
+            out.append("[embed]https://www.youtube.com/watch?v=%s[/embed]" % video.group(2))
+            out.append('<p style="text-align: center;"><em>%s (Video: kênh %s)</em></p>'
+                       % (html.escape(video.group(1), quote=False), html.escape(video.group(3), quote=False)))
+        elif line.startswith(">"):
+            if not quote:
+                flush()
+            if line[1:].strip():
+                quote.append(line[1:].strip())
+        elif not line.strip() or line.strip() == "---":
             flush()
         elif m:
             flush()

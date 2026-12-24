@@ -115,6 +115,8 @@ def kiem_do_dai(muc_text, nhan, tu, den, bat_buoc):
     if not chu:
         loi.append("%s trống" % nhan)
         return
+    if tu is None:
+        tu, den = tieu_de.do_dai(chu)  # SEO title 50-60, title cu giu nguyen (24/12/2026)
     if not tu <= n <= den:
         loi.append("%s dài %d ký tự, cần %d-%d: %s" % (nhan, n, tu, den, chu))
     if ghi is not None and ghi != n:
@@ -168,7 +170,7 @@ if kiem_outline and outline:
             loi.append("Mục %d trống" % n)
     if la_dm:
         if 3 in muc:
-            kiem_do_dai(muc[3], "SEO title", 55, 65, True)
+            kiem_do_dai(muc[3], "SEO title", None, None, True)
             kiem_do_dai(muc[3], "Meta description", 150, 155, False)
         if 4 in muc and re.search(r"^\s*(?:[-*]\s+)?\**H1\b", muc[4], re.M):
             loi.append("Khối dưới có H1 (theme đã hiện tên danh mục làm H1)")
@@ -186,7 +188,7 @@ if kiem_outline and outline:
             if len(pa) < 3:
                 loi.append("Outline có %d phương án SEO title, cần 3 (dạng '- SEO title 1: ...')" % len(pa))
             for l in pa:
-                kiem_do_dai(l, "SEO title", 55, 65, True)
+                kiem_do_dai(l, "SEO title", None, None, True)
                 chu = lay_chuoi(l, "SEO title")[0]
                 for ten, t in tieu_de.trung_khuon(chu, p.stem):
                     loi.append("SEO title trùng khuôn với %s (\"%s\"): %s" % (ten, t, chu))

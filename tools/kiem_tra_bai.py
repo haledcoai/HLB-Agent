@@ -34,6 +34,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import duong_dan  # noqa: E402
 import tien_ich  # noqa: E402
 import nghien_cuu  # noqa: E402
+import wp_draft  # mau VIDEO
 import tieu_de  # noqa: E402
 import trung_noi_bo  # noqa: E402
 
@@ -283,6 +284,40 @@ def cau_gioi_thieu(body):
             if CAU_GIOI_THIEU.search(norm(c)):
                 return no, norm(c)
     return None, ""
+
+
+def tach_video_trich_dan(rep, body):
+    """Kiem dong [VIDEO: ...] va khoi "> " (Knowledge 9.8, 24/12/2026), tra ve phan B chi con chu de cac ham khac kiem."""
+    out, video, trich, dang = [], 0, [], False
+    for no, line in body:
+        s = line.strip()
+        if s.startswith("[VIDEO"):
+            video += 1
+            if DM:
+                rep.error(no, "Nội dung danh mục không chèn video (Knowledge 9.8)")
+            elif not wp_draft.VIDEO.match(s):
+                rep.error(no, "Dòng video sai dạng, cần [VIDEO: mô tả | link: https://www.youtube.com/watch?v=<ID> | kênh: <tên>]: " + short(line))
+            line = ""
+        la_trich = line.startswith(">")
+        if la_trich:
+            line = line[1:].strip()
+            if dang:
+                trich[-1][1] += " " + line
+            else:
+                trich.append([no, line])
+        dang = la_trich
+        out.append((no, line))
+    if video > 1:
+        rep.error(None, "Bài có %d video, tối đa 1 (Knowledge 9.8)" % video)
+    if DM and trich:
+        rep.error(trich[0][0], "Nội dung danh mục không dùng khối trích dẫn (Knowledge 9.8)")
+    elif len(trich) > 2:
+        rep.truoc_cham(trich[2][0], "Bài có %d khối trích dẫn, tối đa 2 (Knowledge 9.8)" % len(trich))
+    for no, t in trich:
+        n = len(norm(strip_markup(t)).split())
+        if n > 60:
+            rep.truoc_cham(no, "Khối trích dẫn %d từ, tối đa 60 (Knowledge 9.8)" % n)
+    return out
 
 
 def check_hau_truong(rep, body):
@@ -806,7 +841,7 @@ def check_seo(rep, seo, body):
         rep.error(None, "Từ khóa chính không có trong 100 chữ đầu bài")
 
 
-# SEO title va H1 (nguoi dung chot 28/10/2026): 55-65 ky tu, ca blog va danh muc
+# H1 (nguoi dung chot 28/10/2026): 55-65 ky tu. SEO title: 50-60 ky tu, tieu_de.do_dai (24/12/2026)
 TIEU_DE = (55, 65)
 # SEO title va meta khong ghi gia cu the (nguoi dung chot 23/12/2026, Knowledge 9.4).
 # "k" chi tinh khi viet thuong va toi da 3 chu so, de khong bat nham nhiet do mau 6500K
@@ -817,8 +852,9 @@ def check_do_dai(rep, no, ten, text):
     text = text.strip()
     if ten == "SEO title" and GIA_TITLE.search(text):
         rep.error(no, "SEO title ghi giá cụ thể \"%s\", bỏ giá (Knowledge 9.4)" % GIA_TITLE.search(text).group(0))
-    if not TIEU_DE[0] <= len(text) <= TIEU_DE[1]:
-        rep.error(no, "%s dài %d ký tự, cần %d-%d: %s" % (ten, len(text), TIEU_DE[0], TIEU_DE[1], text))
+    tu, den = tieu_de.do_dai(text) if ten == "SEO title" else TIEU_DE
+    if not tu <= len(text) <= den:
+        rep.error(no, "%s dài %d ký tự, cần %d-%d: %s" % (ten, len(text), tu, den, text))
 
 
 # Meta description (nguoi dung chot 28/10/2026, blog va danh muc): 150-155 ky tu, tu khoa chinh o dau,
@@ -1560,6 +1596,7 @@ def main():
         rep.error(dong, "File có chữ tiếng Việt dạng tổ hợp (NFD), từ dòng này. Chuẩn hóa cả file về NFC "
                         "(python -c \"import unicodedata,sys;p=sys.argv[1];t=open(p,encoding='utf-8').read();"
                         "open(p,'w',encoding='utf-8',newline='\\n').write(unicodedata.normalize('NFC',t))\" <file>)")
+    b = tach_video_trich_dan(rep, b)
     seo = seo_fields(a)
     if DM:
         LINK_DM = seo.get("Link danh mục", (None, ""))[1].strip("` ")

@@ -5,6 +5,7 @@ Dùng chung cho tools/kiem_tra_bai.py và dieu_phoi/outline_len_bang.py. Title: 
 """
 import difflib
 import pathlib
+import os
 import re
 import unicodedata
 
@@ -72,3 +73,17 @@ def sapo_giong(text, ten_bai):
             if difflib.SequenceMatcher(None, rieng, phan_rieng(c, f.stem), autojunk=False).ratio() >= NGUONG_SAPO:
                 out.append((f.stem, c))
     return out
+
+
+DO_DAI = (50, 60)     # SEO title blog, danh muc (nguoi dung chot 24/12/2026, Knowledge 9.4)
+DO_DAI_CU = (55, 65)  # muc truoc do, chi cho title co san trong title_cu.txt
+TITLE_CU = os.path.join(os.path.dirname(os.path.abspath(__file__)), "title_cu.txt")
+
+
+def do_dai(title):
+    """(tu, den) cho SEO title: title cu giu nguyen, sua khi viet lai bai."""
+    if os.path.isfile(TITLE_CU):
+        with open(TITLE_CU, encoding="utf-8") as f:
+            if title.strip() in {l.strip() for l in f if not l.startswith("#")}:
+                return DO_DAI_CU
+    return DO_DAI
