@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "Ảnh bài cũ media 2207, đã gỡ watermark, ảnh hơi mềm do phóng 1,37 lần; người dùng duyệt trên bảng",
       "mo_ta": "Sáu sợi xích mạ kẽm xếp cạnh nhau, mắt xích từ nhỏ đến lớn",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9321,
       "dai_dien": true,
       "ghi_chu": "Ảnh trong bài cũ của website HLB, media 2207, đã gỡ dấu tên website",
       "prompt": "",
@@ -20,7 +20,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn chọn chất liệu xích: cần ảnh xích mạ kẽm nhiều cỡ; ảnh cho thấy sáu sợi xích mạ kẽm cỡ tăng dần",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/xich-ma-kem-sau-co-mat-xich.jpg",
+      "sha_da_tai": "cbbcc6bc1825d4d5a7481ace5eb06780e94a0334c5ca8eeaeaa7ec6c2a58512f",
+      "chu_thich_da_ghi": "Xích treo đèn mạ kẽm có nhiều cỡ mắt xích, chọn theo môi trường xưởng và tải của đèn"
     },
     {
       "ten": "so-do-chieu-dai-xich-treo-den.jpg",
@@ -32,7 +36,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ chiều dài xích từ xà gồ đến đỉnh đèn trong xưởng trần 8 m",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9322,
       "dai_dien": false,
       "ghi_chu": "Sơ đồ Python, số theo bài",
       "prompt": "ve_so_do.py",
@@ -41,7 +45,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn tính xích 10 m trừ 9,3 m cộng 0,1 m = 0,8 m; sơ đồ ghi xà gồ 10 m, xích 0,8 m, đèn 0,8 m, đáy 8,5 m",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-chieu-dai-xich-treo-den.jpg",
+      "sha_da_tai": "af66c27e18201ece0bc43bad00d8c37ea60fe407d5fbe27e841758a6dd72b241",
+      "chu_thich_da_ghi": "Trần 10 m, đèn cao 0,8 m, đáy đèn 8,5 m thì xích treo đèn cần dài 0,8 m"
     },
     {
       "ten": "den-led-highbay-b3-150-nha-xuong.jpg",
@@ -53,7 +61,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn LED nhà xưởng Highbay B3-150",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9323,
       "dai_dien": false,
       "ghi_chu": "Ảnh ghép bố cục hai ảnh sản phẩm website HLB media 1115 và 1116, giữ watermark website HLB",
       "prompt": "",
@@ -62,7 +70,11 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói B3-150 nặng 6,4 kg; ảnh ghép hai ảnh thật của B3-150, ô trái thấy chóa, ô phải thấy thân tản nhiệt",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-led-highbay-b3-150-nha-xuong.jpg",
+      "sha_da_tai": "e43ab5337707e04229910f16bd361ee2548eaa1d249af8cee1a687aa83f47278",
+      "chu_thich_da_ghi": "Đèn LED Highbay B3-150 chất lượng nặng 6,4 kg, cần chọn xích theo cân nặng thực của đèn"
     },
     {
       "ten": "moc-chu-j-treo-den-highbay.jpg",
@@ -74,7 +86,7 @@
       "ghi_chu_duoi_anh": "Ảnh bài cũ media 2209, đã gỡ watermark; người dùng duyệt trên bảng",
       "mo_ta": "Đầu móc bắt vào giá treo của đèn highbay, nhìn từ trên",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9324,
       "dai_dien": false,
       "ghi_chu": "Ảnh trong bài cũ của website HLB, media 2209, đã gỡ dấu tên website",
       "prompt": "",
@@ -83,7 +95,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói đầu móc phía đèn bắt vào giá treo thân đèn; ảnh thấy móc chữ J gắn giá treo",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/moc-chu-j-treo-den-highbay.jpg",
+      "sha_da_tai": "0bc6751c626be659f9c667d084948fe7aed8729d65cc1d9b33d89edeb69a54e6",
+      "chu_thich_da_ghi": "Móc treo bắt vào giá treo của thân đèn, đầu còn lại nối với xích"
     }
   ]
 }
