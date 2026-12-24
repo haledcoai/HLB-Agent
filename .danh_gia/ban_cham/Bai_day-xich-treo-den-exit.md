@@ -14,7 +14,7 @@
 
 # Dây xích treo đèn exit: chọn cỡ xích đủ tải cho đèn thoát hiểm
 
-Dây xích treo đèn exit nên chọn theo tải của cả bộ đèn, kể cả pin. Chia tải cho hai sợi rồi nhân hệ số an toàn 5: đèn 2 kg cần tải phá hủy từ 5 kg mỗi sợi. Xích dài theo độ cao trần, để biển cách sàn 2 đến 2,7 m. Xưởng ẩm nên dùng inox 304.
+Dây xích treo đèn exit nên chọn theo khối lượng cả bộ đèn, kể cả pin. Chia tải cho hai sợi rồi nhân hệ số an toàn 5: đèn 2 kg cần mỗi sợi chịu từ 5 kg, thường là xích 1,6 đến 2 mm. Biển treo cách sàn 2 đến 2,7 m. Xưởng ẩm dùng inox 304.
 
 ## Đèn exit nào cần xích và xích gồm những gì
 
@@ -28,7 +28,7 @@ Một bộ xích gồm đoạn xích cắt theo độ cao trần, móc hoặc kh
 
 [ẢNH: Dây xích treo đèn exit hai mặt, hai sợi xích có móc vòng ở hai đầu | alt: Dây xích treo đèn exit hai mặt, hai sợi xích có móc vòng ở hai đầu | tên file: den-exit-hai-mat-treo-tran-hai-soi-xich.jpg]
 
-Biết đèn nào cần xích rồi, câu hỏi kế tiếp là xích của đèn exit khác xích dùng cho đèn nặng ở điểm nào.
+Xích của đèn exit không dùng chung được với xích treo đèn nặng, vì hai loại khác nhau về tải và đầu móc.
 
 ### Xích exit khác xích highbay ở tải và đầu móc
 
@@ -38,13 +38,13 @@ Cách treo đèn nặng có những yêu cầu riêng, xem thêm [3 cách treo �
 
 [ẢNH: Đèn exit nhìn từ mặt trước với hai vòng treo ở mép trên khung | alt: Đèn exit nhìn từ mặt trước với hai vòng treo ở mép trên khung | tên file: den-exit-hai-vong-treo-mep-tren-khung.jpg]
 
-Tách đúng loại xích xong, bạn còn phải chọn chất liệu hợp với không khí trong xưởng.
+Chất liệu xích quyết định xích gỉ sau bao lâu, nên chọn theo không khí trong xưởng trước khi tính cỡ.
 
 ## Chọn chất liệu xích theo môi trường xưởng
 
 Ba chất liệu hay gặp ở xích treo đèn exit khác nhau chủ yếu ở khả năng chống gỉ. **Inox 304** chứa crom và niken nên bề mặt ít gỉ trong không khí ẩm. **Inox 201** thay một phần niken bằng mangan, giá mềm hơn nhưng dễ ngả vàng và gỉ chấm khi gặp hơi ẩm, hơi hóa chất. **Thép mạ kẽm** có lớp kẽm phủ ngoài, lớp này trầy hoặc mòn thì thép bên trong bắt đầu gỉ.
 
-[ẢNH: Cuộn xích inox và bốn kiểu mắt xích khác nhau | alt: Cuộn xích inox và bốn kiểu mắt xích khác nhau | tên file: cuon-xich-inox-bon-kieu-mat-xich.jpg]
+[ẢNH: Cuộn xích kim loại và bốn kiểu mắt xích | alt: Cuộn xích treo đèn exit và bốn kiểu mắt xích | tên file: cuon-xich-bon-kieu-mat-xich.jpg]
 
 Theo môi trường xưởng, chúng tôi chọn như sau:
 
@@ -52,7 +52,9 @@ Theo môi trường xưởng, chúng tôi chọn như sau:
 - **Xưởng ẩm, rửa sàn bằng nước, thực phẩm, dược:** inox 304, vì hơi nước thường xuyên làm lớp mạ kẽm mòn nhanh.
 - **Xưởng có hơi axit, kiềm, clo hoặc muối** (xi mạ, hóa chất, gần biển): inox 316, loại có thêm molypden nên chịu clorua tốt hơn 304. Loại này không có trong báo giá phổ biến, cần hỏi giá riêng.
 
-Inox 201 chỉ hợp chỗ khô; nếu đã chấp nhận tiền inox thì lên hẳn 304. Có chất liệu rồi mới tính được cỡ xích theo khối lượng đèn.
+Inox 201 chỉ hợp chỗ khô; nếu đã chấp nhận tiền inox thì lên hẳn 304.
+
+Đèn exit thường treo ngay trên cửa ra vào hoặc cửa cuốn, nơi mưa hắt và gió lùa vào. Xích ở đó gỉ trước xích treo giữa xưởng, nên chọn chất liệu theo vị trí cửa, không chỉ theo loại xưởng.
 
 ## Chọn cỡ xích theo trọng lượng đèn exit
 
@@ -81,9 +83,11 @@ Giả định: đèn exit hai mặt nặng 2 kg tính cả pin (ước tính, đ
 3. Chọn xích có tải phá hủy từ 5 kg trở lên. Theo bảng trên, đèn 2 kg thuộc nhóm 1,6 đến 2 mm; xích không kèm bảng tải thì lấy 2 mm.
 4. Đèn 3 kg có pin lớn: 3 / 2 = 1,5 kg mỗi sợi, nhân 5 được 7,5 kg, lấy cỡ 2 mm trở lên.
 
-Hệ số 5 là giả định của chúng tôi, chừa cho lực giật khi treo, rung từ máy, mối hàn và lớp gỉ theo thời gian. Bảng xích inox của một nhà cung cấp Mỹ tính tải làm việc bằng một phần tư tải phá hủy. Bảng cũng ghi không dùng để nâng hạ trên cao, nên hệ số 5 còn chừa thêm. Kết quả chỉ để chọn cỡ ban đầu, không thay hồ sơ kỹ thuật của công trình.
+Hệ số 5 là giả định của chúng tôi, chừa cho lực giật khi treo, rung từ máy, mối hàn và lớp gỉ theo thời gian. Bảng xích inox của một nhà cung cấp Mỹ tính tải làm việc bằng một phần tư tải phá hủy.
 
-Có cỡ xích rồi, việc tiếp theo là cắt xích dài bao nhiêu và móc vào đâu.
+Bảng đó cũng không cho dùng xích để nâng hàng. Đèn treo cố định trên đầu người làm việc nên chúng tôi lấy dư lên 5. Kết quả chỉ để chọn cỡ ban đầu, không thay hồ sơ kỹ thuật của công trình.
+
+Cỡ xích chỉ đủ khi chiều dài cắt đúng và điểm treo chịu được tải, nên phần dưới tính cả hai.
 
 ## Chọn chiều dài xích và điểm treo trên trần xưởng
 
@@ -101,17 +105,17 @@ Ví dụ xưởng trần 6 m, biển cao 0,23 m (giả định, đo trên đèn 
 
 ### Móc, khóa nối và điểm treo trên xà gồ
 
-Đầu xích nên dùng khóa nối đóng kín hoặc móc chữ S đã bóp kín hẳn, vì móc hở dễ tuột khi đèn rung. Chọn móc và khóa nối cùng chất liệu với xích để không gỉ ở chỗ tiếp xúc hai kim loại.
+Điểm yếu của bộ treo exit thường là vòng treo trên vỏ đèn (nhựa hoặc tôn mỏng) chứ không phải xích. Kiểm cả hai vòng trước khi lắp và luôn treo bằng cả hai vòng, vì treo một vòng thì cả đèn dồn tải vào vòng đó. Đầu xích dùng khóa nối đóng kín, cùng chất liệu với xích để không gỉ ở chỗ tiếp xúc hai kim loại.
 
-Điểm treo là xà gồ thép, dầm hoặc kết cấu chịu lực khác của mái, không treo vào tấm lợp, trần thạch cao hay ống đi dây. Cạnh sắc của xà gồ làm mòn mắt xích, nên lồng khóa nối tròn quanh xà gồ thay vì kéo xích trực tiếp qua cạnh.
+Điểm treo là xà gồ thép, dầm hoặc kết cấu chịu lực khác của mái, không treo vào tấm lợp, trần thạch cao hay ống đi dây. Cạnh sắc của xà gồ làm mòn mắt xích, nên bắt xích vào kẹp xà gồ hoặc bu lông móc qua lỗ xà gồ, không vòng xích trực tiếp qua mép xà.
 
 [ẢNH: Dây xích treo trần cho đèn exit, phụ kiện P3205 của Paragon | alt: Dây xích treo trần P3205 dùng cho đèn exit | tên file: day-xich-treo-tran-den-exit-paragon-p3205.jpg]
 
-Điểm treo và chiều dài đã chốt, còn lại là chi phí cho cả bộ xích.
+Chi phí xích tính theo mét nhân với chiều dài vừa tính, nên giá mỗi đèn phụ thuộc cỡ xích và độ cao trần.
 
 ## Giá dây xích treo đèn exit theo cỡ và chất liệu
 
-Một đơn vị bán xích treo đèn báo giá theo mét như bảng dưới, đã gồm VAT 10%. Cùng một cỡ, xích mạ kẽm có giá mềm hơn xích inox, và giá đổi theo số lượng mua.
+Xích treo đèn bán theo mét, giá tăng nhanh theo cỡ. Bảng dưới là khoảng giá thị trường theo từng cỡ, đã gồm VAT 10%, chưa tách chất liệu, và giá đổi theo số lượng mua, thời điểm đặt hàng. Khi hỏi giá, nêu rõ inox 304, inox 201 hay mạ kẽm.
 
 | Cỡ xích | Giá một mét |
 |---|---|
@@ -123,15 +127,15 @@ Một đơn vị bán xích treo đèn báo giá theo mét như bảng dưới, 
 | 4,2 mm | 53.000-59.000 đồng |
 | 6 mm | 103.700-115.000 đồng |
 
-Áp vào ví dụ trần 6 m cần 6,8 m xích: cỡ 2 mm khoảng 147-184 nghìn đồng cho một đèn, cỡ 1,6 mm khoảng 72-102 nghìn đồng. Chênh giữa hai cỡ chỉ khoảng 75-82 nghìn đồng mỗi đèn, nhỏ so với chi phí khi biển thoát hiểm rơi.
+Áp vào ví dụ trần 6 m cần 6,8 m xích: cỡ 2 mm khoảng 147-184 nghìn đồng cho một đèn, cỡ 1,6 mm khoảng 72-102 nghìn đồng. Chênh giữa hai cỡ khoảng 75-82 nghìn đồng mỗi đèn. Xưởng có 6 lối thoát, mỗi lối một đèn thì chênh cả xưởng khoảng 449-490 nghìn đồng.
 
 Mua theo mét thì hỏi rõ giá đã gồm móc và khóa nối chưa. Nếu muốn phụ kiện đi cùng hãng đèn, Paragon bán dây xích treo trần P3205 cho đèn exit PEXM27U giá 666.000 đồng, đã gồm VAT.
 
-Nắm được chi phí, bạn có thể bắt tay vào treo.
+Trước khi lên giàn giáo, chuẩn bị đủ hai sợi cắt sẵn, khóa nối cùng chất liệu với xích và kìm bóp móc, rồi làm theo 5 bước dưới đây.
 
 ## Cách treo đèn exit bằng dây xích trong 5 bước
 
-1. **Ngắt điện đúng nhánh.** Ngắt nhánh cấp điện cho đèn exit và báo ban quản lý xưởng, vì đèn exit nối với nguồn thoát hiểm. Không ngắt điện cả xưởng. Đèn có pin sạc nên vẫn còn điện trong pin sau khi ngắt, hãy làm theo hướng dẫn của đèn về cách ngắt pin trước khi tháo dây.
+1. **Ngắt điện đúng nhánh.** Ngắt nhánh cấp điện cho đèn exit và báo ban quản lý xưởng, vì cắt mạch này là biển thoát hiểm tạm ngừng sáng, ban quản lý cần bố trí người trực lối thoát. Không ngắt điện cả xưởng. Đèn có pin sạc nên vẫn còn điện trong pin sau khi ngắt, hãy làm theo hướng dẫn của đèn về cách ngắt pin trước khi tháo dây.
 2. **Cố định xích vào khung đèn.** Luồn mắt xích qua hai vòng treo ở mép trên khung, đóng móc hoặc khóa nối.
 3. **Treo đầu kia vào điểm chịu lực.** Móc vào xà gồ hoặc dầm đã chọn, theo chiều dài đã tính.
 4. **Chỉnh độ cao.** Hai sợi dài bằng nhau, biển thẳng, mép dưới biển đúng độ cao đã chọn.
@@ -139,20 +143,20 @@ Nắm được chi phí, bạn có thể bắt tay vào treo.
 
 Làm việc trên trần cao thì dùng giàn giáo hoặc xe nâng người thay cho thang tựa, có người đứng giữ chân thang và đội mũ bảo hộ. Quy trình làm việc trên cao chung cho cả hệ đèn xưởng có ở bài [7 bước thi công đèn nhà xưởng](https://denlednhaxuongcaocap.com/tu-van/7-buoc-thi-cong-den-nha-xuong/).
 
-Treo xong chưa phải hết việc, vì những lỗi dưới đây thường chỉ lộ ra sau vài tuần.
+Đèn treo xong nằm trên cao nên khó kiểm lại; bốn lỗi dưới đây thường chỉ lộ ra sau vài tuần rung và chịu tải liên tục.
 
 ## Lỗi hay gặp khi treo đèn exit trong nhà xưởng
 
 - **Xích hở mắt:** mắt xích hàn không kín, kéo mạnh tay là mở ra. Kéo thử từng đoạn xích bằng hai tay trước khi treo và loại đoạn có mắt hở.
 - **Một sợi chịu hết tải:** hai sợi dài không bằng nhau thì sợi ngắn gánh gần hết đèn, phép chia hai ở trên mất tác dụng. Đo và cắt hai sợi cùng một lần.
-- **Treo gần cầu trục:** rung và va chạm khi móc hàng đi ngang làm đèn đung đưa, mắt xích mòn nhanh. Treo xa đường chạy của cầu trục và móc hàng.
+- **Mũi tên chỉ ngược hướng:** biển hai mặt có mũi tên chỉ lối, xoay biển 180 độ khi treo là mũi tên chỉ sai lối thoát. Đứng ở lối đi chính kiểm lại hướng mũi tên sau khi treo.
 - **Gió quạt làm đèn đung đưa:** biển hai mặt hứng gió quạt công nghiệp như cánh buồm, xoay lệch hướng chỉ lối. Dời biển ra khỏi luồng gió, hoặc dùng thanh gá cứng thay xích nếu không dời được.
 
-Tránh bốn lỗi này, phần còn lại là chọn bộ xích hợp xưởng của bạn.
+Cả bốn lỗi tránh được nếu kéo thử và đo kỹ trước khi treo; phần cuối gom lại cách chọn bộ xích cho xưởng của bạn.
 
 ## Chọn xích treo đèn exit cho xưởng của bạn
 
-Khi chọn dây xích treo đèn exit, hãy cân cả đèn lẫn pin trước khi nhìn giá. Xưởng khô, sạch, trần dưới 6 m và đèn dưới 2 kg: xích mạ kẽm cỡ 1,6 đến 2 mm là đủ. Xưởng ẩm, rửa sàn, làm thực phẩm, hoặc đèn nặng trên 3 kg: chọn inox 304 cỡ từ 2 đến 3 mm, đầu nối là khóa nối đóng kín.
+Khi chọn dây xích treo đèn exit, hãy cân cả đèn lẫn pin trước khi nhìn giá. Cỡ xích theo khối lượng: đèn 1 đến 3 kg dùng 1,6 đến 2 mm, nặng hơn 3 kg dùng 3 mm. Chất liệu theo không khí xưởng: khô, mái kín dùng mạ kẽm; ẩm, rửa sàn, thực phẩm dùng inox 304; có clo, axit thì hỏi inox 316.
 
 Gửi cho HLB chiều cao trần, kết cấu trần, môi trường xưởng (khô, ẩm, hóa chất) và loại đèn exit đang dùng. Chúng tôi tư vấn cỡ xích, cách treo và phương án chiếu sáng xưởng, ví dụ với [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/), qua hotline 0967569588.
 
@@ -191,7 +195,7 @@ Có, với cáp thép nhỏ: cáp cần đủ tải, có khóa kẹp cáp ở ha
 **5. Ảnh**
 - den-exit-hai-mat-treo-tran-hai-soi-xich.jpg = ảnh bài cũ media 2201
 - den-exit-hai-vong-treo-mep-tren-khung.jpg = ảnh bài cũ media 2200
-- cuon-xich-inox-bon-kieu-mat-xich.jpg = ảnh bài cũ media 2202
+- cuon-xich-bon-kieu-mat-xich.jpg = ảnh bài cũ media 2202
 - sau-soi-xich-mat-nho-den-lon.jpg = ảnh bài cũ media 2199
 - so-do-chieu-dai-xich-treo-den-exit-tran-6m.jpg = sơ đồ Python
 - day-xich-treo-tran-den-exit-paragon-p3205.jpg = ảnh trang hãng Paragon, hãng khác
@@ -231,8 +235,8 @@ Có, với cáp thép nhỏ: cáp cần đủ tải, có khóa kẹp cáp ở ha
 | Bảng cỡ dây theo khối lượng đèn, pin sạc | chọn dư tải; mối hàn mắt xích | Cỡ 1,2 đến 2 mm hợp đèn nặng bao nhiêu |
 | Chia hai sợi, hệ số an toàn 5, tải phá hủy | hệ số an toàn 5; tải phá hủy | Ví dụ tính tải cho đèn exit hai mặt |
 | Công thức chiều dài xích, độ cao biển 2 đến 2,7 m | độ cao 2 đến 2,7 m; L = H - h - b | Tính chiều dài xích theo độ cao trần |
-| Khóa nối đóng kín, điểm treo xà gồ, không treo tấm lợp | khóa nối đóng kín; không treo vào tấm lợp | Móc, khóa nối và điểm treo trên xà gồ |
+| Vòng treo trên vỏ đèn, điểm treo xà gồ, không treo tấm lợp | vòng treo trên vỏ đèn; không treo vào tấm lợp | Móc, khóa nối và điểm treo trên xà gồ |
 | Giá xích theo cỡ, phụ kiện Paragon P3205 | giá một mét; P3205 | Giá dây xích treo đèn exit theo cỡ và chất liệu |
 | Ngắt nhánh điện, pin sạc còn điện khi ngắt | ngắt nhánh cấp điện; còn điện trong pin | Cách treo đèn exit bằng dây xích trong 5 bước |
-| Xích hở mắt, một sợi gánh hết, cầu trục, gió quạt | mắt xích hàn không kín; gần cầu trục; gió quạt | Lỗi hay gặp khi treo đèn exit trong nhà xưởng |
+| Xích hở mắt, một sợi gánh hết, mũi tên ngược hướng, gió quạt | mắt xích hàn không kín; mũi tên chỉ sai; gió quạt | Lỗi hay gặp khi treo đèn exit trong nhà xưởng |
 | TCVN 13456:2022, thời gian hoạt động 120 phút | 120 phút; chuẩn PCCC | Câu hỏi thường gặp về xích treo đèn exit |

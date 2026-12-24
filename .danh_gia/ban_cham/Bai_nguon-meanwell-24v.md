@@ -14,23 +14,25 @@
 
 # Nguồn Meanwell 24V cho đèn LED: 7 mã từ 75W đến 350W theo dòng ra
 
-Nguồn Meanwell 24V chỉ cấp được cho tải điện áp không đổi như thanh, module LED 24V, không thay được driver dòng không đổi của đèn highbay. Chọn mã có công suất bằng tổng tải chia 0,8. Dây dài thì tính thêm sụt áp: tải 10A cách nguồn 10 m trên dây 2,5 mm2 mất gần 6% điện áp.
+Nguồn Meanwell 24V hợp thanh, module LED 24V; ELG, HLG cấp thêm cho tải dòng không đổi 12-24V nhưng không thay driver đèn highbay. Chọn mã có công suất bằng tổng tải chia 0,8, nơi bụi dùng vỏ kín. Dây 24V dài thì tính sụt áp: 10A cách nguồn 10 m trên dây 2,5 mm² mất gần 6% điện áp.
 
 ## Nguồn Meanwell 24V dùng cho tải LED nào
 
 Nguồn Meanwell 24V giữ điện áp ra cố định 24V cho tải thiết kế sẵn để chạy ở mức đó: thanh LED nhôm 24V, module LED, dải LED công nghiệp. Mỗi thanh hoặc module tự hạn dòng, nguồn chỉ giữ điện áp, nên cộng công suất trên nhãn các thanh là ra tổng tải.
 
-Đèn highbay và UFO thì khác. Chip trong đèn nối tiếp thành chuỗi, driver giữ dòng cố định còn điện áp ra tự thay đổi theo chuỗi chip. Vì vậy mỗi model đèn đi với [LED driver](https://denlednhaxuongcaocap.com/tu-van/led-driver-la-gi/) riêng, như các mẫu [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/) đang bán. Cấp 24V cố định vào đèn dòng không đổi thì dòng qua chip không còn được kiểm soát.
+Đèn highbay và UFO thì khác. Chip trong đèn nối tiếp thành chuỗi, driver giữ dòng cố định còn điện áp ra tự thay đổi theo chuỗi chip. Vì vậy mỗi model đèn đi với [LED driver](https://denlednhaxuongcaocap.com/tu-van/led-driver-la-gi/) riêng, như các mẫu [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/) đang bán. Cấp 24V cố định vào đèn dòng không đổi thì **dòng qua chip không còn được kiểm soát**.
 
 ELG và HLG là nguồn "điện áp không đổi cộng dòng không đổi". Ở mã 24V, nguồn giữ 24V khi tải bình thường; tải vượt dòng định mức thì nguồn chuyển sang giữ dòng, điện áp ra hạ dần trong vùng 12-24V.
 
 Nhờ đó chúng cấp được cho tải 24V và cả tải dòng không đổi có điện áp làm việc từ 12 đến 24V. Điện áp làm việc của đèn highbay cao hơn khoảng đó, nên mã 24V không thay được driver hỏng trong thân đèn.
 
-Xác định đúng loại tải xong, bạn có thể so 7 mã ở phần sau theo dòng ra.
+Tải đã là loại 24V điện áp không đổi thì 7 mã dưới đây khác nhau ở dòng ra, vỏ kín hay hở và thời hạn bảo hành.
 
 ## 7 nguồn Meanwell 24V cho đèn LED theo dòng ra
 
-Bảy mã dưới đây cùng cấp 24V, xếp theo dòng ra tăng dần. Hệ số công suất (PF) 0,95 nghĩa là nguồn lấy dòng gần cùng pha với điện áp lưới, ít gây hao tổn trên dây dẫn. IP65 là kín bụi và chịu tia nước, IP67 chịu được ngâm nước tạm thời; cả ELG lẫn HLG có bản IP65 hoặc IP67 tùy hậu tố mã đặt hàng.
+Bảy mã dưới đây cùng cấp 24V, xếp theo dòng ra tăng dần. Hệ số công suất (PF) 0,95 nghĩa là nguồn lấy dòng gần cùng pha với điện áp lưới, ít gây hao tổn trên dây dẫn.
+
+PFC là mạch nâng hệ số công suất bên trong nguồn; ELG, HLG có mạch này, LRS-350-24 thì không. IP65 là kín bụi và chịu tia nước, IP67 chịu được ngâm nước tạm thời; cả ELG lẫn HLG có bản IP65 hoặc IP67 tùy hậu tố mã đặt hàng.
 
 | Mã, dòng ra | Công suất, hiệu suất | Vào, IP | PF, bảo hành | Giá tham khảo (đồng) |
 |---|---|---|---|---|
@@ -58,7 +60,9 @@ Mã này nằm giữa ELG-150-24 và hai mã 240W, dành cho tải thực khoả
 
 ### ELG-240-24 hay HLG-240H-24 cùng 10A
 
-Cần nguồn Meanwell 24V 10A thì có hai mã cùng 240W, cùng chiều dài khoảng 244 mm. Hiệu suất HLG-240H-24 cao hơn 0,5 điểm phần trăm. Tuổi thọ điển hình của HLG là trên 62.000 giờ khi nhiệt độ vỏ từ 75 độ C trở xuống. Với ELG con số này là trên 50.000 giờ ở nhiệt độ vỏ từ 70 độ C trở xuống. HLG-240H-24 còn nhận điện vào từ 90VAC, thấp hơn mốc 100VAC của ELG.
+Cần nguồn Meanwell 24V 10A thì có hai mã cùng 240W, cùng chiều dài khoảng 244 mm. Hiệu suất HLG-240H-24 cao hơn 0,5 điểm phần trăm. HLG-240H-24 còn nhận điện vào từ 90VAC, thấp hơn mốc 100VAC của ELG.
+
+Tuổi thọ điển hình của HLG là trên 62.000 giờ khi nhiệt độ vỏ từ 75 độ C trở xuống. Với ELG con số này là trên 50.000 giờ ở nhiệt độ vỏ từ 70 độ C trở xuống.
 
 Chọn ELG-240-24 khi nguồn đặt chỗ thoáng mát, chạy một đến hai ca và bạn muốn tiết kiệm khoảng 0,4 triệu đồng mỗi bộ. Chọn HLG-240H-24 khi nguồn nằm sát mái tôn nóng, chạy ba ca hoặc khó lên bảo trì.
 
@@ -66,21 +70,21 @@ Chọn ELG-240-24 khi nguồn đặt chỗ thoáng mát, chạy một đến hai
 
 ### HLG-320H-24 cho tải trên 13A
 
-Một vỏ kín cho tải đến khoảng 250W thực tế, thay cho việc tách tải thành hai nguồn 10A. Dây ra của mã này là loại 14AWG, khoảng 2,1 mm2. Đoạn dây từ đầu ra đến tải nên có tiết diện không nhỏ hơn, vì dòng 13,34A dễ làm sụt áp trên dây mảnh. Hiệu suất 94% ở 230VAC là mức cao nhất trong 7 mã.
+Một vỏ kín cho tải đến khoảng 250W thực tế, thay cho việc tách tải thành hai nguồn 10A. Dây ra của mã này là loại 14AWG, khoảng 2,1 mm². Đoạn dây từ đầu ra đến tải nên có tiết diện không nhỏ hơn, vì dòng 13,34A dễ làm sụt áp trên dây mảnh. Hiệu suất 94% ở 230VAC là mức cao nhất trong 7 mã.
 
 ### LRS-350-24 nguồn tổ ong 14,6A
 
 Nguồn Meanwell 24V 350W này giá thấp nhất bảng nhưng khác hẳn các mã trên: không PFC, hiệu suất 88%, có quạt làm mát và vỏ lưới hở. Ở đầy tải, hao tổn của LRS-350-24 vào khoảng 48W, còn HLG-320H-24 khoảng 20W. Nhiều nguồn không PFC chung một lộ cũng kéo hệ số công suất của tủ xuống, có thể bị tính phạt công suất phản kháng tùy hợp đồng mua điện.
 
-Quạt hút không khí qua nguồn nên bụi cuốn vào bên trong. Vì vậy chỉ đặt trong tủ điện sạch có lọc bụi và thông gió, không treo trần xưởng gỗ, xi măng hay dệt. Trước khi cấp điện, gạt công tắc điện áp vào sang 230V; để nhầm nấc 115V thì nguồn hỏng ngay. Cần cỡ nguồn Meanwell 24V 15A thì LRS-350-24 với 14,6A là mã gần nhất trong bảng.
+Khoảng 48W hao tổn ở đầy tải tỏa ngay trong tủ, nên tủ đặt LRS-350-24 cần quạt hút có lưới lọc và khe thoát gió; tủ kín không quạt sẽ nóng dần theo ca. Trước khi cấp điện, gạt công tắc điện áp vào sang 230V; để nhầm nấc 115V thì nguồn hỏng ngay. Cần cỡ nguồn Meanwell 24V 15A thì LRS-350-24 với 14,6A là mã gần nhất trong bảng.
 
 [ẢNH: Nguồn tổ ong Meanwell dòng LRS-350 có quạt, cổng đấu dây vít | alt: Nguồn tổ ong Meanwell dòng LRS-350 có quạt, cổng đấu dây vít | tên file: nguon-to-ong-meanwell-lrs-350-quat.jpg]
 
-Chọn được mã theo dòng ra rồi, bước tiếp theo là cộng đúng công suất tải để biết cần mã nào.
+Mã nào vừa với xưởng phụ thuộc tổng công suất thanh LED đang lắp và phần dự phòng cho nguồn, nên cần cộng tải trước khi đặt hàng.
 
 ## Chọn nguồn 24V theo tổng công suất tải
 
-Cộng công suất ghi trên nhãn từng thanh hoặc module, chia cho 0,8, rồi chọn mã có công suất bằng hoặc lớn hơn kết quả. Biên 80% là quy ước thiết kế thường dùng: nguồn chạy mát hơn trong xưởng nóng và chừa chỗ để thêm thanh LED về sau.
+Cộng công suất ghi trên nhãn từng thanh hoặc module, **chia cho 0,8**, rồi chọn mã có công suất bằng hoặc lớn hơn kết quả. Biên 80% là quy ước thiết kế thường dùng: nguồn chạy mát hơn trong xưởng nóng và chừa chỗ để thêm thanh LED về sau.
 
 Ví dụ 8 thanh LED 24V, mỗi thanh 20W, lắp trên hai dãy kệ:
 
@@ -95,20 +99,26 @@ Công suất thực của thanh LED lấy theo nhãn, kết quả này để ư�
 
 Cùng 240W, ELG-240-24 lấy từ lưới 230V dòng khoảng 1,5A, nhưng phía 24V là 10A, gấp khoảng 6,7 lần. Dây vừa đủ cho dòng phía 230V có thể sụt áp đáng kể khi dùng ở phía 24V. Bảng dưới tính cho dòng 10A, dây đồng, gồm cả dây đi và dây về; chiều dài là khoảng cách từ nguồn đến tải.
 
-| Chiều dài | 2,5 mm2 | 4 mm2 | 6 mm2 | 10 mm2 |
+| Chiều dài | 2,5 mm² | 4 mm² | 6 mm² | 10 mm² |
 |---|---|---|---|---|
 | 5 m | 0,70V (2,9%) | 0,44V (1,8%) | 0,29V (1,2%) | 0,18V (0,7%) |
 | 10 m | 1,40V (5,8%) | 0,88V (3,6%) | 0,58V (2,4%) | 0,35V (1,5%) |
 | 20 m | 2,80V (11,7%) | 1,75V (7,3%) | 1,17V (4,9%) | 0,70V (2,9%) |
 | 30 m | 4,20V (17,5%) | 2,63V (10,9%) | 1,75V (7,3%) | 1,05V (4,4%) |
 
-Phần trăm là tỷ lệ so với điện áp 24V, tính với điện trở suất đồng 0,0175 ohm.mm2/m. Thanh LED cuối dây nhận điện áp thấp hơn nên tối hơn thanh đầu dây. Nâng điện áp ra của nguồn để bù không giải quyết được: thanh gần nguồn sẽ bị quá áp, trong khi bản nguồn có biến trở chỉ chỉnh được quanh 24V.
+Phần trăm là tỷ lệ so với điện áp 24V, tính với điện trở suất đồng 0,0175 Ω.mm²/m. Thanh LED cuối dây nhận điện áp thấp hơn nên tối hơn thanh đầu dây. Nâng điện áp ra của nguồn để bù không giải quyết được: thanh gần nguồn sẽ bị quá áp, trong khi bản nguồn có biến trở chỉ chỉnh được quanh 24V.
 
-Cách gọn hơn là đặt nguồn sát cụm tải, kéo dây 230V dài và giữ dây 24V ngắn, vì dây 230V chỉ mang dòng nhỏ.
+Cách gọn hơn là **đặt nguồn sát cụm tải**, kéo dây 230V dài và giữ dây 24V ngắn, vì dây 230V chỉ mang dòng nhỏ.
 
 ## Nhận báo giá nguồn Meanwell 24V cùng HLB
 
-Tóm lại, **nguồn Meanwell 24V cho đèn LED chọn theo tải**. ELG-75-24 hoặc ELG-150-24 hợp một cụm thanh LED nhỏ, HLG-185H-24 hợp tải khoảng 150W chạy liên tục. ELG-240-24 hợp chỗ mát, HLG-240H-24 hợp chỗ nóng, HLG-320H-24 cho tải đến khoảng 250W, còn LRS-350-24 chỉ khi có tủ điện sạch.
+Tóm lại, **nguồn Meanwell 24V cho đèn LED chọn theo tổng tải chia 0,8 và chỗ đặt nguồn**:
+
+- **Cụm thanh LED nhỏ:** ELG-75-24 hoặc ELG-150-24.
+- **Tải khoảng 150W chạy liên tục:** HLG-185H-24.
+- **Tải quanh 10A:** ELG-240-24 ở chỗ mát, HLG-240H-24 ở chỗ nóng hoặc khó lên bảo trì.
+- **Tải đến khoảng 250W:** HLG-320H-24.
+- **Có tủ điện sạch, cần giá thấp:** LRS-350-24.
 
 Gửi tổng công suất tải 24V, loại tải (thanh, module hay đèn), chiều dài dây và môi trường xưởng qua hotline 0967569588, HLB trả mã nguồn đề xuất. Cần thay cả đèn thì HLB kèm báo giá [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/).
 
@@ -116,11 +126,11 @@ Gửi tổng công suất tải 24V, loại tải (thanh, module hay đèn), chi
 
 ### Hai nguồn 24V đấu song song để tăng dòng được không?
 
-Không. Hai nguồn điện áp không đổi cùng nối vào một tải thì nguồn nào có điện áp ra cao hơn dù chỉ vài phần trăm sẽ gánh gần hết dòng và quá tải trước. Bảy mã trong bảng không có chức năng chia dòng cho việc đấu song song. Cách đúng là chia tải thành hai nhóm, mỗi nhóm một nguồn, hoặc chọn mã lớn hơn như HLG-320H-24.
+Không. ELG, HLG chuyển sang giữ dòng khi tải vượt định mức. Nguồn có điện áp ra cao hơn sẽ chạy kịch dòng định mức (10A với ELG-240-24) suốt ca, nguồn kia chỉ gánh phần dư, và nguồn chạy đầy tải liên tục nóng hơn hẳn. Bảy mã trong bảng không có chức năng chia dòng. Cần hơn 10A thì tách thanh LED thành hai cụm có nguồn riêng, hoặc lên HLG-320H-24.
 
 ### Nguồn 24V chỉnh xuống 12V cho LED 12V được không?
 
-Không. Biến trở chỉ chỉnh quanh mức 24V: 22,4-25,6V ở HLG-240H-24, 21,6-26,4V ở ELG-150-24 và 21,6-28,8V ở LRS-350-24; riêng ELG, HLG chỉ bản A, AB (HLG-240H thêm bản C) mới có biến trở. Tải 12V cần mã nguồn 12V, ví dụ ELG-150-12 hoặc LRS-350-12. Cấp 24V vào tải 12V sẽ làm hỏng tải.
+Không. Biến trở chỉ chỉnh quanh mức 24V: 22,4-25,6V ở HLG-240H-24, 21,6-26,4V ở ELG-150-24 và 21,6-28,8V ở LRS-350-24. Ở ELG, HLG không phải bản nào cũng có biến trở: ELG và HLG-185H có ở bản A, AB, HLG-240H ở bản A, AB, C, HLG-320H ở bản A, C. Tải 12V cần mã nguồn 12V, ví dụ ELG-150-12 hoặc LRS-350-12. Cấp 24V vào tải 12V sẽ làm hỏng tải.
 
 ### Mua nguồn Meanwell 24V chính hãng ở đâu?
 
@@ -131,7 +141,7 @@ Mua ở nhà phân phối được hãng ủy quyền và yêu cầu hóa đơn 
 **1. Placeholder:** không có `[CẦN BỔ SUNG]` trong bài.
 
 **2. Nguồn đã dùng (truy cập 23/12/2026)**
-- Datasheet ELG-75, ELG-150, ELG-240, HLG-185H, HLG-240H, HLG-320H, LRS-350 (công suất, dòng, hiệu suất, dải vào, PF, vùng dòng không đổi 12-24V, dải chỉnh áp, công suất theo điện áp vào của ELG-150-24, tuổi thọ điển hình, dây ra 14AWG của HLG-320H): meanwell.com/Upload/PDF/<dòng>/<dòng>-SPEC.PDF (pdftotext).
+- Datasheet ELG-75, ELG-150, ELG-240, HLG-185H, HLG-240H, HLG-320H, LRS-350 (công suất, dòng, hiệu suất, dải vào, PF, vùng dòng không đổi 12-24V, dải chỉnh áp, bản có biến trở của từng dòng, công suất theo điện áp vào của ELG-150-24, tuổi thọ điển hình, dây ra 14AWG của HLG-320H): meanwell.com/Upload/PDF/<dòng>/<dòng>-SPEC.PDF (pdftotext).
 - Bảo hành ELG 5 năm, HLG 7 năm, LRS "Non-PFC, most economical" và không nêu số năm: meanwell.com/productSeries.aspx?i=1.
 - Giá bán lẻ (587.000; 765.000; 1.107.000; 930.000; 1.305.000; 1.845.000; 561.000 đồng) lấy ở một đơn vị bán lẻ: gialuctech.com/?s=<mã>&post_type=product, một nơi bán nên bài ghi "giá tham khảo, thay đổi theo nơi bán".
 - Công thức sụt áp dây: U = I x rho x 2L / S, rho đồng 0,0175 ohm.mm2/m, tính bằng Python; không dùng ngưỡng sụt áp cho phép vì không tra được tiêu chuẩn cho mạch 24V DC.
@@ -185,8 +195,8 @@ H3 HLG-185H-24 và HLG-320H-24 không đặt ảnh riêng (cùng kiểu vỏ HLG
 | HLG không quạt, không bám bụi | không có quạt; không có chi tiết quay | HLG-185H-24 cho tải gần 190W |
 | Khác nhau ELG-240 và HLG-240H | 62.000 giờ; 375.000 đồng | ELG-240-24 hay HLG-240H-24 cùng 10A |
 | Dây ra 14AWG của HLG-320H | 14AWG | HLG-320H-24 cho tải trên 13A |
-| LRS có quạt, hở, công tắc 115V, không PFC | vỏ lưới hở; nấc 115V; công suất phản kháng | LRS-350-24 nguồn tổ ong 14,6A |
+| LRS hở, hao tổn 48W cần tủ có quạt hút, công tắc 115V, không PFC | khe thoát gió; nấc 115V; công suất phản kháng | LRS-350-24 nguồn tổ ong 14,6A |
 | Biên 80% công suất nguồn | chia cho 0,8; biên 80% | Chọn nguồn 24V theo tổng công suất tải |
 | Sụt áp dây và cách tránh | điện trở suất đồng; quá áp | Dây 24V dài: sụt áp và tiết diện dây |
-| Không đấu song song | chia dòng | Câu hỏi thường gặp về nguồn Meanwell 24V |
+| Không đấu song song | giữ dòng; nguồn kia chỉ gánh phần dư | Câu hỏi thường gặp về nguồn Meanwell 24V |
 | Không chỉnh 24V xuống 12V | mã nguồn 12V | Câu hỏi thường gặp về nguồn Meanwell 24V |
