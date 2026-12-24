@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ điện áp ở đầu dây và cuối dây 12V theo chiều dài dây",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9282,
       "dai_dien": true,
       "ghi_chu": "Tính theo công thức trong bài, dòng 10A, dây 2,5 mm², 0,14 V mỗi mét một chiều; script ve_so_do.py",
       "prompt": "",
@@ -20,7 +20,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói sụt áp, đèn cuối dây tối, công thức 2 x I x 0,0175 x L / S; biểu đồ cho thấy điện áp 12,0 / 11,3 / 10,6 / 9,2V ở 0, 5, 10, 20 m",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-sut-ap-day-12v-theo-chieu-dai.jpg",
+      "sha_da_tai": "905c6313f26bbdf4ca111d96a8c2aa940976d6fbfcfa1c0e1b03416c744fde7f",
+      "chu_thich_da_ghi": "Dây 12V càng dài điện áp tại tải càng tụt, ở 20 m đèn cuối tuyến chỉ nhận 9,2V"
     },
     {
       "ten": "nguon-to-ong-12v-nhan-ac-input-dc-output.jpg",
@@ -42,7 +46,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói nguồn tổ ong vỏ kim loại đục lỗ thông gió, hợp tủ kín hoặc xưởng sạch; ảnh cho thấy nguồn tổ ong vỏ lưới đục lỗ, cổng AC INPUT và DC OUTPUT",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "nguon-12v-10a-vo-luoi-tem-nhan.jpg",
@@ -64,7 +69,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói nguồn 5A và 10A hợp tải nhẹ; ảnh cho thấy nguồn vỏ lưới có tem 12V 10A",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "nguon-meanwell-hlg-120h-vo-kin-12v.jpg",
@@ -76,7 +82,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Nguồn Meanwell HLG-120H vỏ kim loại kín, dây ra hai đầu",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9283,
       "dai_dien": false,
       "ghi_chu": "Ảnh trong datasheet chính hãng Mean Well HLG-120H-spec.pdf, mẫu HLG-120H-12A (bài nêu HLG-120H-12); ảnh gốc 512 px phóng lên 740 px trên nền trắng, không logo bên trung gian",
       "prompt": "",
@@ -85,7 +91,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói nguồn kín vỏ kim loại liền, không lỗ thông gió, Meanwell HLG-120H-12; ảnh đúng nguồn HLG-120H-12A vỏ kín, dây ra hai đầu",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/nguon-meanwell-hlg-120h-vo-kin-12v.jpg",
+      "sha_da_tai": "84fe60a9db45ce9d66c3c30833612d619ba5ebecb223bba269920c8d038270e0",
+      "chu_thich_da_ghi": "Nguồn kín HLG-120H không lỗ thông gió, ngăn bụi và hơi nước vào bo mạch"
     }
   ]
 }

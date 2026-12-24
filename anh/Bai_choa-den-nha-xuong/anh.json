@@ -20,7 +20,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói BUFO1-50 dùng thấu kính, không có chóa; ảnh cho thấy mặt đèn BUFO1-50 nhiều chip dưới tấm che",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-highbay-cob-gan-choa-nhom-tron.jpg",
@@ -42,7 +44,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói nhóm đèn cần chóa rời; ảnh đèn highbay COB có chóa nhôm tròn",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "bang-6-goc-choa-den-nha-xuong-45-120-do.jpg",
@@ -64,7 +67,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước/sau nói cỡ chóa phổ biến và góc 45-120 độ; ảnh là bảng 6 chóa kèm góc, đường kính, chiều cao",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "choa-nhom-sau-hinh-non-cut-mat-trong-san.jpg",
@@ -86,7 +90,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói chóa nhôm mặt sần cho chùm mềm, đỡ lóa; ảnh chóa nhôm mặt trong sần",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "chao-nhua-ufo-trong-suot-ma-100-150-200.jpg",
@@ -108,7 +113,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói chao nhựa UFO mã 100/150/200; ảnh ba chao nhựa trong suốt có gân",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-led-cong-nghiep-b3-80-choa-nhom.jpg",
@@ -129,7 +135,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói B3-80 có chóa 90 và 120 độ tháo rời; ảnh B3-80 với chóa nhôm 90 độ",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     }
   ]
 }
