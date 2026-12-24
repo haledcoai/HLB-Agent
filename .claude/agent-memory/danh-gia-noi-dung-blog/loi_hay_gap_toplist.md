@@ -9,3 +9,4 @@ Bài toplist đèn chống cháy nổ (20W, 16/12/2026) sau khi sửa vẫn còn
 **Why:** agent viết sửa theo danh sách lỗi cũ, ít rà lại toàn bài theo file 1 mục 7.1.
 **How to apply:** khi chấm toplist, grep "trang", "hãng công bố", "Knowledge", "theo danh sách" trong phần B; đối chiếu kết bài với mô tả từng mục. Nguồn hãng (rangdong, hasoco, anlacphat, denledthienloc, zalaa) WebFetch đọc được; serp lưu sẵn trong nghien_cuu/<bài>/serp/.
 Bài 0.6m (16/12/2026, vòng 2): sửa G10 vẫn sót cụm "trong cùng một mô tả", "ở bảng thông số" (cả trong ô bảng); haledco.com, hasoco.vn, diennuocquocdung.com WebFetch được. cham_chung.md đang cũ (script báo) nhưng vòng 2 chỉ cần cham_blog.md.
+Bài máng đèn (24/12/2026): catalogue MPE 2026 PDF 155 MB curl tải được, pypdf đọc theo trang; datasheet Signify cần PYTHONIOENCODING=utf-8. Lỗi gặp: suy "không bóng" từ giá rẻ (Duhal), câu dẫn cấu trúc bài "phần sau đi từng mẫu" (G10), IP40 tối thiểu nhưng gợi ý mẫu IP20.
