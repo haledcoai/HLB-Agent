@@ -7,4 +7,5 @@
 - [Lỗi bài phụ kiện treo đèn](loi_hay_gap_bai_phu_kien.md) — độ cao lắp không phải đáy đèn, ngưỡng kg không nguồn, so chéo bài exit
 - [Lỗi bài phụ kiện treo đèn](loi_hay_gap_bai_phu_kien.md) — trùng ý bài xích highbay, bảng kg không nguồn xếp 2b, TCVN 13456 trên atld.vn
 - [Lỗi bài tủ điện](loi_hay_gap_bai_tu_dien.md) — giá tủ nguồn là tủ ngoài trời/đèn đường; giới hạn driver HLG áp cho B-series
+- [Lỗi bài nơi mua theo thành phố](loi_hay_gap_bai_dia_diem.md) — sapo đổi thành phố vẫn đúng, Zone gộp bụi, link 100W ngầm IP65
 - [Lỗi hay gặp ở toplist](loi_hay_gap_toplist.md) — G10 còn sót, lặp vế nhãn Ex, kết bài xếp sai loại đèn; nguồn hãng WebFetch được
