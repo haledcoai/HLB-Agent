@@ -31,10 +31,10 @@ H2: Top 5 đèn chiếu sáng khẩn cấp chống cháy nổ đáng cân nhắc
   - Giá thấp nhất nhóm, IP54; nhãn Ex ghi ngắn nên cần hỏi giấy chứng nhận.
 - H3: 3. PNE TEL870: đèn hai đầu 2x3W, pin NiCd
   - IP65, sáng hơn 2 giờ; nhãn ghi nhóm IIB nhưng mô tả IIC, cần đối chiếu.
-- H3: 4. Paragon EEW BPY1x36J: máng 20W có pin dự phòng
-  - Một bộ vừa chiếu sáng thường vừa dự phòng, hợp xưởng muốn gọn số đèn.
-- H3: 5. R. Stahl EXLUX PRO 6009: sáng tới 3 giờ
-  - Đèn nhập khẩu ATEX và IECEx Zone 1/21, thử pin tự động hằng tuần; phù hợp nhà máy lớn.
+- H3: 4. Paragon EEW BPY1x36XJ: máng 20W có pin dự phòng
+  - Đèn máng IP66 gắn thêm bộ nguồn sạc khẩn cấp, hợp xưởng muốn gọn số đèn; hỏi thời gian sáng theo bộ pin.
+- H3: 5. R. Stahl EXLUX 6009/4: sáng tới 3 giờ
+  - Đèn nhập khẩu ATEX và IECEx Zone 1, 2, 21, 22, tự thử chức năng hằng tuần; phù hợp nhà máy lớn.
 
 H2: Cách chọn đèn khẩn cấp chống cháy nổ theo vùng nguy hiểm
 - Chọn vùng và nhóm khí trước, thời gian sáng sau, giá cuối cùng.
@@ -44,7 +44,7 @@ H2: Cách chọn đèn khẩn cấp chống cháy nổ theo vùng nguy hiểm
   - Đặt ở lối ra, chỗ đổi hướng, cầu thang; chọn thời gian sáng theo thời gian sơ tán thực tế của xưởng.
 
 H2: Giá đèn khẩn cấp chống cháy nổ tham khảo
-- Khoảng giá theo từng mẫu; giá mỗi mẫu ghi một lần ở đây, nêu rõ có hay chưa gồm VAT.
+- Giá Paragon, Athaco theo mẫu, nêu rõ có hay chưa gồm VAT; mẫu cần báo giá riêng thì nói rõ; giá mỗi mẫu ghi một lần ở đây.
 
 H2: Lỗi hay gặp khi mua, lắp và bảo trì đèn khẩn cấp chống nổ
 - Không thử xả pin, bịt lỗ cáp thừa sai cách, tự làm hộp chống nổ, tin tem PCCC thay giấy chứng nhận Ex.
@@ -70,5 +70,5 @@ H2: Câu hỏi thường gặp về đèn khẩn cấp chống cháy nổ
 **6. Ảnh:**
 - Ảnh bài cũ dùng lại: media 7434 (https://denlednhaxuongcaocap.com/?attachment_id=7434), Paragon EEW ESL102 hai đầu, rõ sản phẩm, khớp ảnh trang Paragon; dùng ở H3 mẫu 1. Có chữ "DENLEDNHAXUONGCAOCAP" chìm trên ảnh, gỡ bằng `tools/xoa_watermark.py` nếu dùng (hoặc lấy ảnh trang Paragon không có chữ chìm). Bỏ 7 ảnh cũ.
 - Model đèn: không có model HLB (HLB không bán đèn chống cháy nổ); không áp luân phiên.
-- Chỗ ảnh mới: H3 Lizuvi SCCN120P (ảnh trang Lizuvi, hãng khác); H3 PNE TEL870 (ảnh trang nhà phân phối PNE, hãng khác); H3 Paragon BPY1x36J (ảnh trang Paragon); H3 R. Stahl EXLUX PRO 6009 (ảnh trang R. Stahl, hãng khác); H3 Khớp vùng, nhóm khí và cấp nhiệt độ (sơ đồ Python vùng 0/1/2 và đọc nhãn Ex, khó có ảnh thật).
+- Chỗ ảnh mới: H3 Lizuvi SCCN120P (ảnh trang Lizuvi, hãng khác); H3 PNE TEL870 (ảnh trang nhà phân phối PNE, hãng khác); H3 Paragon BPY1x36XJ (ảnh trang Paragon); H3 R. Stahl EXLUX 6009/4 (ảnh trang R. Stahl, hãng khác); H3 Khớp vùng, nhóm khí và cấp nhiệt độ (sơ đồ Python vùng 0/1/2 và đọc nhãn Ex, khó có ảnh thật).
 - Video: không có video khớp.
