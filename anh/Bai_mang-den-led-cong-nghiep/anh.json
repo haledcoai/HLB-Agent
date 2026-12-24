@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Máng đèn công nghiệp MPE MCN-120 dài 1,2 m",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9336,
       "dai_dien": false,
       "ghi_chu": "Ảnh trang MPE, đúng mã MCN-120, PNG nền trong ghép nền trắng, không logo bên trung gian",
       "prompt": "",
@@ -20,7 +20,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói MCN-120 là thân máng trần chóa sơn tĩnh điện; ảnh cận cảnh chóa và đui tuýp đúng mã",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/mang-den-cong-nghiep-mpe-mcn-120.jpg",
+      "sha_da_tai": "83506aa6c264536a68bb5139735426b399672cc4d06b6fb0e49cee52e2c12b5f",
+      "chu_thich_da_ghi": "Máng MPE MCN-120 là thân máng trần để bạn tự chọn tuýp, giá khoảng 0,2 triệu đồng"
     },
     {
       "ten": "den-batten-philips-bn012c-led20.jpg",
@@ -32,7 +36,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn batten Philips BN012C LED20",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9337,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Philips (Signify), đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang Signify, dòng BN012 L1200, chưa xác nhận đúng LED20 G3",
       "prompt": "",
@@ -41,7 +45,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói batten BN012C 20W thân PC nhẹ; ảnh là batten Philips BN012 L1200 trên nền trắng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-batten-philips-bn012c-led20.jpg",
+      "sha_da_tai": "5561d8d9c85e223e68785a22105bb6c60a344d64ad6bc7791ba8e3751a081faa",
+      "chu_thich_da_ghi": "Batten Philips BN012C 20W liền khối lắp nhanh và gọn, hợp xưởng sạch trần thấp"
     },
     {
       "ten": "den-highbay-b9-100-nha-xuong.jpg",
@@ -62,7 +70,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn đề xuất highbay B9-100 cho trần từ 6 m; ảnh sản phẩm B9-100 nền trắng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "bo-mang-led-tube-nhom-mpe-mlt-220.jpg",
@@ -74,7 +84,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Bộ máng đôi MPE MLT-220 kèm hai tuýp",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9338,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng MPE, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang MPE, mã MLT-220T (ánh sáng trắng); logo MPE in trên tuýp, bài viết về sản phẩm MPE",
       "prompt": "",
@@ -83,7 +93,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói bộ MLT-220 máng đôi kèm hai tuýp; ảnh cho thấy máng đôi với hai tuýp có logo MPE",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bo-mang-led-tube-nhom-mpe-mlt-220.jpg",
+      "sha_da_tai": "8cbdcfdee1c5a98a57c02bd4e7e374467c37e5e64cd022847d6126eaa8392de5",
+      "chu_thich_da_ghi": "Bộ máng đôi MPE MLT-220 kèm sẵn hai tuýp 20W nên mua một lần là lắp được"
     },
     {
       "ten": "mang-den-cong-nghiep-dien-quang-if01.jpg",
@@ -95,7 +109,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Máng đèn công nghiệp Điện Quang ĐQ IF01",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9339,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Điện Quang, đã cắt bỏ logo, chữ của bên trung gian. Ảnh bản 136GA (đơn, chóa nhôm), cùng dòng IF01; cắt bỏ banner chữ của shop; màu xanh do lớp màng bảo vệ chóa trong ảnh gốc",
       "prompt": "",
@@ -104,7 +118,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói máng IF01 đi kèm tăng phô từ; ảnh là máng chóa đơn mã 136GA từ trang hãng, không chữ",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/mang-den-cong-nghiep-dien-quang-if01.jpg",
+      "sha_da_tai": "92b98bf13459de5376dc37e36842772262bb9a90e6ddf501214cc950ddbb1cf6",
+      "chu_thich_da_ghi": "Máng Điện Quang ĐQ IF01 dài 1,2 m dùng tăng phô từ nên cần kiểm tuýp LED tương thích"
     },
     {
       "ten": "so-do-ba-kieu-mang-den-led.jpg",
@@ -116,7 +134,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ ba kiểu máng đèn LED: máng không kèm bóng, bộ máng có bóng, batten liền khối",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9340,
       "dai_dien": true,
       "ghi_chu": "Ảnh ghép bố cục từ ba ảnh thật trong bài: MPE MCN-120 (máng trần), MPE MLT-220 (bộ máng kèm tuýp), Philips BN012 (batten). Thay bảng so sánh Python theo góp ý người dùng",
       "prompt": "",
@@ -125,7 +143,35 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói ba kiểu máng; ảnh ghép ba ảnh sản phẩm thật theo thứ tự trên xuống: máng không kèm bóng, bộ máng có bóng, batten liền khối",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-ba-kieu-mang-den-led.jpg",
+      "sha_da_tai": "807bb5f7c67058e9507b361e8070271616d577157ec59c12471669eda9a42c29",
+      "chu_thich_da_ghi": "Máng trần, bộ máng kèm tuýp và batten liền khối là ba kiểu máng đèn LED công nghiệp cho xưởng"
+    },
+    {
+      "ten": "mang-den-chao-phan-quang-duhal-dlj120.jpg",
+      "nguon": "website",
+      "dai_dien": false,
+      "trang_thai": "loai_bo",
+      "ghi_chu_duyet": "Người dùng bỏ chỗ ảnh thiếu, chốt trong chat 24/12/2026",
+      "muc": "Duhal DLJ120: máng chóa phản quang"
+    },
+    {
+      "ten": "mang-tuyp-led-philips-bn011c.jpg",
+      "nguon": "website",
+      "dai_dien": false,
+      "trang_thai": "loai_bo",
+      "ghi_chu_duyet": "Người dùng bỏ chỗ ảnh thiếu, chốt trong chat 24/12/2026",
+      "muc": "Philips BN011C: máng hở cho tuýp LED"
+    },
+    {
+      "ten": "den-batten-rang-dong-m36-1200-50w.jpg",
+      "nguon": "website",
+      "dai_dien": false,
+      "trang_thai": "loai_bo",
+      "ghi_chu_duyet": "Người dùng bỏ chỗ ảnh thiếu, chốt trong chat 24/12/2026",
+      "muc": "Rạng Đông M36 1200/50W: batten công suất lớn"
     }
   ]
 }
