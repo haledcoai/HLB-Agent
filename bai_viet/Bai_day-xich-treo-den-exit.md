@@ -14,7 +14,7 @@
 
 # Dây xích treo đèn exit: chọn cỡ xích đủ tải cho đèn thoát hiểm
 
-Dây xích treo đèn exit nên chọn theo khối lượng cả bộ đèn, kể cả pin. Chúng tôi chia tải cho hai sợi rồi nhân hệ số an toàn 5: đèn 2 kg cần mỗi sợi có tải phá hủy từ 5 kg, thường là xích 1,6 đến 2 mm. Xích dài theo độ cao trần, để biển cách sàn 2 đến 2,7 m. Xưởng ẩm nên dùng inox 304.
+Dây xích treo đèn exit nên chọn theo khối lượng cả bộ đèn, kể cả pin. Chia tải cho hai sợi rồi nhân hệ số an toàn 5: đèn 2 kg cần mỗi sợi chịu từ 5 kg, thường là xích 1,6 đến 2 mm. Biển treo cách sàn 2 đến 2,7 m. Xưởng ẩm dùng inox 304.
 
 ## Đèn exit nào cần xích và xích gồm những gì
 
@@ -83,7 +83,9 @@ Giả định: đèn exit hai mặt nặng 2 kg tính cả pin (ước tính, đ
 3. Chọn xích có tải phá hủy từ 5 kg trở lên. Theo bảng trên, đèn 2 kg thuộc nhóm 1,6 đến 2 mm; xích không kèm bảng tải thì lấy 2 mm.
 4. Đèn 3 kg có pin lớn: 3 / 2 = 1,5 kg mỗi sợi, nhân 5 được 7,5 kg, lấy cỡ 2 mm trở lên.
 
-Hệ số 5 là giả định của chúng tôi, chừa cho lực giật khi treo, rung từ máy, mối hàn và lớp gỉ theo thời gian. Bảng xích inox của một nhà cung cấp Mỹ tính tải làm việc bằng một phần tư tải phá hủy. Bảng đó cũng không cho dùng xích để nâng hàng. Đèn treo cố định trên đầu người làm việc nên chúng tôi lấy dư lên 5. Kết quả chỉ để chọn cỡ ban đầu, không thay hồ sơ kỹ thuật của công trình.
+Hệ số 5 là giả định của chúng tôi, chừa cho lực giật khi treo, rung từ máy, mối hàn và lớp gỉ theo thời gian. Bảng xích inox của một nhà cung cấp Mỹ tính tải làm việc bằng một phần tư tải phá hủy.
+
+Bảng đó cũng không cho dùng xích để nâng hàng. Đèn treo cố định trên đầu người làm việc nên chúng tôi lấy dư lên 5. Kết quả chỉ để chọn cỡ ban đầu, không thay hồ sơ kỹ thuật của công trình.
 
 Cỡ xích chỉ đủ khi chiều dài cắt đúng và điểm treo chịu được tải, nên phần dưới tính cả hai.
 
@@ -141,7 +143,7 @@ Trước khi lên giàn giáo, chuẩn bị đủ hai sợi cắt sẵn, khóa n
 
 Làm việc trên trần cao thì dùng giàn giáo hoặc xe nâng người thay cho thang tựa, có người đứng giữ chân thang và đội mũ bảo hộ. Quy trình làm việc trên cao chung cho cả hệ đèn xưởng có ở bài [7 bước thi công đèn nhà xưởng](https://denlednhaxuongcaocap.com/tu-van/7-buoc-thi-cong-den-nha-xuong/).
 
-Phần lớn lỗi dưới đây chỉ lộ ra sau vài tuần, khi đèn đã rung và xích đã chịu tải liên tục.
+Đèn treo xong nằm trên cao nên khó kiểm lại; bốn lỗi dưới đây thường chỉ lộ ra sau vài tuần rung và chịu tải liên tục.
 
 ## Lỗi hay gặp khi treo đèn exit trong nhà xưởng
 
@@ -149,6 +151,8 @@ Phần lớn lỗi dưới đây chỉ lộ ra sau vài tuần, khi đèn đã r
 - **Một sợi chịu hết tải:** hai sợi dài không bằng nhau thì sợi ngắn gánh gần hết đèn, phép chia hai ở trên mất tác dụng. Đo và cắt hai sợi cùng một lần.
 - **Mũi tên chỉ ngược hướng:** biển hai mặt có mũi tên chỉ lối, xoay biển 180 độ khi treo là mũi tên chỉ sai lối thoát. Đứng ở lối đi chính kiểm lại hướng mũi tên sau khi treo.
 - **Gió quạt làm đèn đung đưa:** biển hai mặt hứng gió quạt công nghiệp như cánh buồm, xoay lệch hướng chỉ lối. Dời biển ra khỏi luồng gió, hoặc dùng thanh gá cứng thay xích nếu không dời được.
+
+Cả bốn lỗi tránh được nếu kéo thử và đo kỹ trước khi treo; phần cuối gom lại cách chọn bộ xích cho xưởng của bạn.
 
 ## Chọn xích treo đèn exit cho xưởng của bạn
 
