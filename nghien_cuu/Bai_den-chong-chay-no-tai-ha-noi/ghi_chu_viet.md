@@ -31,7 +31,8 @@ Chưa đọc được: trang soholighting.vn, facebook (chỉ lấy tiêu đề)
 - Địa chỉ HLB: văn phòng Xuân Đỉnh, Hà Nội (Knowledge 1); không nêu địa chỉ khác của HALEDCO nếu không có trong Knowledge.
 - Không viết "Haledco đạt IEC/ATEX" nếu không đọc được chứng nhận cụ thể trên trang model.
 - Outline lần 2 (24/12/2026): bài là hướng dẫn chọn nơi mua theo ý định bài cũ. Phân loại nơi bán (hãng, đại lý, cửa hàng đèn, nhà thầu) viết theo kinh nghiệm chung, không nêu tên hay địa chỉ đơn vị nào ngoài 4 hãng và HLB; không bịa địa chỉ. Địa chỉ HLB lấy Knowledge mục 1.
-- Cấm lặp: nhãn Ex giải thích một lần ở H3 nhận biết nhãn; 8 câu hỏi người bán ở H2 câu hỏi là nơi duy nhất nói hồ sơ; "lỗi hay gặp" không nhắc lại hồ sơ.
+- Outline lần 3 (24/12/2026): địa chỉ là phần chính, H2 đầu. H3 "Điểm bán chính hãng": tra trang hãng (HALEDCO, Philips, Rạng Đông, Điện Quang) mục hệ thống phân phối; chỉ nêu địa chỉ khi trang hãng công bố, không tra ra thì chỉ ghi cách tra hoặc bỏ. H3 "Đơn vị bán khác": chỉ viết khi người dùng chọn phương án 2 hoặc 3 (câu hỏi 2); bỏ H3 này nếu chọn phương án 1. Dữ liệu SERP có sẵn cho phương án 2 (phải mở lại website chính thức của từng đơn vị để kiểm địa chỉ, không chép từ SERP): congtydenled.com.vn (Trụ sở Hà Nội: 3D2 KĐT Cầu Diễn, Bắc Từ Liêm; gắn tên HALED STORE), hasoco.vn (208A CT6a KĐT Xa La, Hà Đông), Athaco qua dailydenled.vn (Ngõ 3 Cầu Bươu, Thanh Trì). Không link, không khen chê, không "uy tín nhất".
+- Cấm lặp: địa chỉ HLB chỉ ở H3 địa chỉ; H2 giao hàng bảo hành không nhắc lại địa chỉ. Nhãn Ex giải thích một lần ở H3 nhận biết nhãn; 8 câu hỏi người bán ở H2 câu hỏi là nơi duy nhất nói hồ sơ; "lỗi hay gặp" không nhắc lại hồ sơ.
 - Bảng nhóm khí và bụi (IIA/IIB/IIC, IIIA/IIIB/IIIC) tra từ IEC 60079; ghi nguồn ở phần C.
 
 ## Bài cũ ID 4103
