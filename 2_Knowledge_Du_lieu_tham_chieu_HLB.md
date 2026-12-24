@@ -20,7 +20,7 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
   - Hotline kỹ thuật và bảo hành: 02437 918 122. Dùng trong phần nói về bảo hành, sự cố, hỗ trợ kỹ thuật.
   - Email: denlednhaxuongcaocap@gmail.com.
 - **Mốc thời gian:** HALEDCO sản xuất đèn LED từ năm 2011; HLB phân phối đèn LED nhà xưởng từ năm 2018. Gắn mỗi mốc với đúng chủ thể. Không viết "HLB có kinh nghiệm từ 2011", không cộng gộp, không tự tính "X năm kinh nghiệm", ghi năm bắt đầu.
-- **Người kiểm duyệt nội dung bài blog (người dùng cung cấp 24/12/2026):** Quốc Việt, kỹ sư hơn 9 năm kinh nghiệm trong lĩnh vực Điện - Điện tử. Số năm là của cá nhân, không gắn cho HLB hay HALEDCO, không ghi rộng hơn ("chuyên gia chiếu sáng", bằng cấp, công trình đã làm) khi chưa có thông tin. Cách dùng ở mục 9.9.
+- **Kỹ sư được nhắc trong bài blog kỹ thuật (người dùng cung cấp 24/12/2026):** Quốc Việt, kỹ sư hơn 9 năm kinh nghiệm trong lĩnh vực Điện - Điện tử. Số năm là của cá nhân, không gắn cho HLB hay HALEDCO, không ghi rộng hơn ("chuyên gia chiếu sáng", bằng cấp, công trình đã làm) khi chưa có thông tin. Cách dùng ở mục 9.9.
 - **Bảo hành, đổi trả, giao hàng:** mục 1.1.
 - **Chiết khấu:** được nhắc "có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu". Không nêu mức cụ thể.
 - **Dịch vụ:**
@@ -397,10 +397,13 @@ Người viết chỉ đặt chỗ `[ẢNH]`; chọn, cắt, kích thước ản
 - Dùng cho lưu ý an toàn hoặc lời khuyên quan trọng nhất của một phần, 1-3 câu, tối đa 60 từ. Không dùng cho sapo, kết bài, CTA, FAQ, câu quảng cáo.
 - Là chỗ duy nhất nói ý đó, không chép lại câu của thân bài. Cách ghi: `> **Lưu ý:** ...`.
 
-### 9.9 Người kiểm duyệt bài blog (24/12/2026)
-- Cuối mỗi bài blog, sau FAQ, có một dòng: "Nội dung bài viết được kiểm duyệt bởi Quốc Việt, kỹ sư hơn 9 năm kinh nghiệm trong lĩnh vực Điện - Điện tử." `wp_draft.py` tự thêm khi đẩy bản nháp; người viết không gõ vào file bài. Tài khoản đứng tên bài trên WordPress không bắt buộc phải đổi.
-- Quốc Việt đọc bản nháp trước khi đăng công khai, để dòng này đúng sự thật.
-- Người viết không chèn khung giới thiệu, không viết "tôi là kỹ sư..."; vẫn xưng "chúng tôi" hoặc "HLB". Ý kiến, trải nghiệm riêng của Quốc Việt chỉ viết khi người dùng cung cấp.
+### 9.9 Nhắc kỹ sư Quốc Việt trong bài blog (người dùng chốt 24/12/2026)
+- **Chỉ bài có nhiều yếu tố kỹ thuật:** phần chính của bài hướng dẫn đấu nối, chọn nguồn, tính tải, tính dòng, sụt áp, tản nhiệt, chống sét, chống cháy nổ, lắp đặt, xử lý sự cố. Bài bảng giá, so sánh mẫu, giới thiệu hãng, giới thiệu sản phẩm thì không nhắc.
+- **Mỗi bài một lần,** đặt ngay chỗ có lời khuyên kỹ thuật, không đặt thành dòng lặp lại ở cuối bài. Câu viết theo ngữ cảnh từng bài, không dùng một câu mẫu cho mọi bài. Hai cách:
+  - Gắn với một lời khuyên cụ thể: "Theo kinh nghiệm của kỹ sư Quốc Việt (hơn 9 năm trong lĩnh vực Điện - Điện tử), <lời khuyên>". Đặt được trong khối trích dẫn ở mục 9.8.
+  - Gắn với cả một phần: "Phần tính tải dưới đây có tham khảo ý kiến kỹ sư Quốc Việt, ...".
+- **Lời khuyên phải là của Quốc Việt:** agent nghiên cứu đề xuất ý định gắn tên ở mục 4 của outline (nguyên câu, heading đặt), người dùng xác nhận hoặc sửa rồi người viết mới dùng. Chưa được xác nhận thì vẫn viết nội dung đó theo nguồn, không nhắc tên. Không bịa lời nói, công trình, tình huống của Quốc Việt; không gắn tên vào số liệu lấy từ hãng hay tiêu chuẩn.
+- Không chèn khung giới thiệu tác giả, không viết "tôi là kỹ sư..."; bài vẫn xưng "chúng tôi" hoặc "HLB".
 
 ---
 
