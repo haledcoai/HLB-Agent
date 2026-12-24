@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "Ảnh model ELG-200-24A cùng dòng, không phải đúng ELG-150-24",
       "mo_ta": "Nguồn Meanwell ELG-150-24 cho tải LED điện áp không đổi 24V",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9302,
       "dai_dien": true,
       "ghi_chu": "Ảnh từ trang hãng Mean Well, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang hãng Mean Well, ảnh dòng ELG (nhãn ELG-200-24A), không có đúng ELG-150-24",
       "prompt": "",
@@ -20,7 +20,11 @@
       "kieu": "",
       "ly_do_doi_ten": "Gợi ý ghi ELG-150-24 nhưng ảnh trên nhãn là ELG-200-24A cùng dòng",
       "khop_ngu_canh": "Đoạn nói ELG-150-24 cho tải nhỏ; ảnh là nguồn cùng dòng ELG, vỏ kim loại, dây vào ra",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/nguon-meanwell-24v-elg-ip65.jpg",
+      "sha_da_tai": "ed2818b8dd45873df12a785f76e1089a31fcb2313a44cdabc596fb3fbfdd694f",
+      "chu_thich_da_ghi": "Nguồn Meanwell 24V dòng ELG vỏ kim loại IP65, phù hợp tải LED điện áp không đổi ngoài trời"
     },
     {
       "ten": "nguon-to-ong-meanwell-lrs-350-quat.jpg",
@@ -32,7 +36,7 @@
       "ghi_chu_duoi_anh": "Ảnh LRS-150 cùng dòng, không phải LRS-350 và không có quạt",
       "mo_ta": "Nguồn tổ ong Meanwell dòng LRS-350 có quạt, cổng đấu dây vít",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9303,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Mean Well, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang hãng Mean Well, dòng LRS (nhãn LRS-150-48)",
       "prompt": "",
@@ -41,7 +45,11 @@
       "kieu": "",
       "ly_do_doi_ten": "Ảnh là LRS cùng dòng không thấy quạt nên bỏ 350 và quat",
       "khop_ngu_canh": "Đoạn nói LRS-350-24 tổ ong, tủ cần quạt; ảnh là nguồn tổ ong LRS cùng dòng (không phải mã 350, không thấy quạt), thấy lưới tản nhiệt và cổng vít",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/nguon-to-ong-meanwell-lrs-cong-dau-day.jpg",
+      "sha_da_tai": "ab955ce39206c10beea5f243ef1a5af42444846ca463d85eadfc2b28b9a26f82",
+      "chu_thich_da_ghi": "Nguồn tổ ong Meanwell dòng LRS có lưới tản nhiệt, cổng đấu dây vít, cần tủ thoáng gió"
     },
     {
       "ten": "nguon-meanwell-hlg-240h-24.jpg",
@@ -53,7 +61,7 @@
       "ghi_chu_duoi_anh": "Nhãn thật trên ảnh ghi HLG-240H-24B (biến thể B), không phải đúng mã HLG-240H-24; ảnh nhỏ nên đặt trên nền trắng",
       "mo_ta": "Nguồn Meanwell HLG-240H-24 240W cho tải LED 24V",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9304,
       "dai_dien": false,
       "ghi_chu": "Ảnh người dùng gửi từ máy (image.png 500x500), đặt trên nền trắng 820x615, không phóng to. Nhãn trên ảnh ghi HLG-240H-24B (biến thể B), cùng dòng HLG-240H-24.",
       "prompt": "",
@@ -62,7 +70,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn so sánh ELG-240-24 và HLG-240H-24 cần ảnh nguồn HLG-240H-24; ảnh thật cho thấy nguồn Meanwell HLG-240H-24B vỏ nhôm, dây vào ra, IP67",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/nguon-meanwell-hlg-240h-24.jpg",
+      "sha_da_tai": "1bd9af48d479980bb59d49ea08146ad848a7004a2aac07c903a74024f899dd2d",
+      "chu_thich_da_ghi": "Nguồn Meanwell HLG-240H-24 240W nhận điện vào từ 90VAC, hợp tải LED 24V đặt sát mái tôn nóng"
     }
   ]
 }
