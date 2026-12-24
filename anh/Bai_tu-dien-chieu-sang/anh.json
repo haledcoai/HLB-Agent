@@ -20,7 +20,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói tủ gồm mạch động lực và mạch điều khiển; ảnh thật cho thấy ruột tủ có aptomat, contactor, rơ le, cầu đấu",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "bo-tri-ro-le-thoi-gian-contactor-cau-dau.jpg",
@@ -41,7 +43,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục sơ đồ nguyên lý tủ một xưởng; ảnh là bản vẽ bố trí ổn áp, rơ le thời gian, chuyển mạch, contactor K1 K2, cầu chì, cầu đấu",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-led-nha-xuong-b6-150-150w.jpg",
@@ -62,7 +66,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nêu giả định 80 đèn B6-150 150W; ảnh thật đèn B6-150 trên trang sản phẩm HLB",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "so-do-mot-soi-tu-dien-chieu-sang-4-nhanh.jpg",
@@ -83,7 +89,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói tủ chia 4 nhánh mỗi nhánh một aptomat và contactor; ảnh là sơ đồ một sợi đúng như vậy",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     }
   ]
 }

@@ -20,7 +20,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói bộ xích hai sợi nối vòng treo khung đèn với điểm treo trần; ảnh cho thấy đèn exit treo bằng hai sợi xích từ thanh trên",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-exit-hai-vong-treo-mep-tren-khung.jpg",
@@ -32,7 +34,7 @@
       "ghi_chu_duoi_anh": "Ảnh gốc 512 px phóng to nên hơi mềm; đã xóa logo hãng khác trên khung, giữ watermark website HLB",
       "mo_ta": "Đèn exit nhìn từ mặt trước với hai vòng treo ở mép trên khung",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9290,
       "dai_dien": false,
       "ghi_chu": "Ảnh bài cũ media 2200, người dùng chọn ở outline; đã xóa logo hãng nhỏ in trên khung (hãng HLB không bán), phóng to 1,6 lần từ 512 px",
       "prompt": "",
@@ -41,7 +43,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói đèn exit có hai vòng treo ở mép trên khung cài xích; ảnh cho thấy mặt trước đèn exit với hai vòng kim loại ở mép trên",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-exit-hai-vong-treo-mep-tren-khung.jpg",
+      "sha_da_tai": "b68f8cb88e68830d47c2f96bcce125fd6a21b32da9506e6a58a77c55f6071fe0",
+      "chu_thich_da_ghi": "Hai vòng treo ở mép trên khung là chỗ cài móc xích của đèn exit"
     },
     {
       "ten": "cuon-xich-bon-kieu-mat-xich.jpg",
@@ -62,7 +68,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn so sánh inox 304, inox 201, thép mạ kẽm theo chống gỉ; ảnh cho thấy cuộn xích kim loại và bốn kiểu mắt xích",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "sau-soi-xich-mat-nho-den-lon.jpg",
@@ -83,7 +91,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn chọn cỡ xích 1,2-2 mm theo khối lượng đèn; ảnh cho thấy sáu sợi xích có mắt từ nhỏ đến lớn",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "so-do-chieu-dai-xich-treo-den-exit-tran-6m.jpg",
@@ -95,7 +105,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ tính chiều dài xích treo đèn exit cho trần 6 m",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9291,
       "dai_dien": false,
       "ghi_chu": "Vẽ bằng ve_so_do.py, số lấy từ bài (3,37 làm tròn 3,4 m)",
       "prompt": "",
@@ -104,7 +114,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn ví dụ trần 6 m, biển 0,23 m, mép dưới 2,4 m, xích 3,4 m; sơ đồ mặt cắt thể hiện đúng các số đó",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-chieu-dai-xich-treo-den-exit-tran-6m.jpg",
+      "sha_da_tai": "751a59239af4e6553a1046aeeaf4a91e36c484866ea93e482e2a678256936d86",
+      "chu_thich_da_ghi": "Trần 6 m, biển cao 0,23 m, mép dưới cách sàn 2,4 m thì mỗi sợi xích dài 3,4 m"
     },
     {
       "ten": "day-xich-treo-tran-den-exit-paragon-p3205.jpg",
@@ -116,7 +130,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Dây xích treo trần cho đèn exit, phụ kiện P3205 của Paragon",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9292,
       "dai_dien": false,
       "ghi_chu": "Ảnh trang hãng Paragon, đúng mã P3205, cắt 4:3, không logo trung gian",
       "prompt": "",
@@ -125,7 +139,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói phụ kiện Paragon P3205 cho PEXM27U; ảnh cho thấy đúng sản phẩm P3205, hai sợi xích gắn thanh kim loại",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/day-xich-treo-tran-den-exit-paragon-p3205.jpg",
+      "sha_da_tai": "18dee226c8b2e4c65e6afa05138e8cfa193e3e820ea5fab9920050db0401aa6c",
+      "chu_thich_da_ghi": "Dây xích treo trần P3205 của Paragon cho đèn exit PEXM27U, giá 666.000 đồng đã gồm VAT"
     }
   ]
 }

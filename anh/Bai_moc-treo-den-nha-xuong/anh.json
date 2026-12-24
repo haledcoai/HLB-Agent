@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Móc có ống nối ren ở đầu dùng treo đèn highbay",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9294,
       "dai_dien": false,
       "ghi_chu": "Ảnh bài cũ media 2215 (người dùng chọn), đã xóa watermark, đặt trên nền trắng 820x615",
       "prompt": "",
@@ -20,7 +20,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn liệt kê kiểu móc có ống nối ren; ảnh cho thấy móc có ống nối ren ở đầu trên, nền trắng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/moc-ong-noi-ren-treo-highbay.jpg",
+      "sha_da_tai": "bd83981b59522ff3a00a13d7c19bd109eb7b825c3d3c8fff3796063520950c6a",
+      "chu_thich_da_ghi": "Móc có ống nối ren ở đầu, nối với ty hoặc đầu ren chờ để treo đèn highbay"
     },
     {
       "ten": "den-highbay-b3-150-gia-treo.jpg",
@@ -41,7 +45,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói đèn B3-150 trở lên nên dùng bu lông mắt hoặc móc kín; ảnh là đèn B3-150 trên website HLB, thấy xích treo ở đầu thân đèn",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "moc-de-chu-thap-bat-vao-tran.jpg",
@@ -53,7 +59,7 @@
       "ghi_chu_duoi_anh": "Ảnh gốc 600 px phóng lên 820 px nên hơi mềm",
       "mo_ta": "Móc có đế chữ thập bắt vào trần để treo đèn",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9295,
       "dai_dien": false,
       "ghi_chu": "Ảnh trong bài cũ của website HLB (media 2214, người dùng chọn ở outline), đã gỡ dấu tên website bằng tools/xoa_watermark.py",
       "prompt": "",
@@ -62,7 +68,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn bắt móc vào xà gồ, bê tông, trần thạch cao; ảnh cho thấy móc đế chữ thập có các lỗ bắt vít",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/moc-de-chu-thap-bat-vao-tran.jpg",
+      "sha_da_tai": "ea389e3556acd484694304a287d81922dc19e99337a875352ba09ac3e35c2af5",
+      "chu_thich_da_ghi": "Móc đế chữ thập có lỗ bắt vít, bắt vào kết cấu chịu lực của trần để treo đèn"
     },
     {
       "ten": "moc-ong-noi-ren-gan-gia-treo-den.jpg",
@@ -74,7 +84,7 @@
       "ghi_chu_duoi_anh": "Ảnh gốc 337 px phóng lên nên hơi mềm; hai bên thêm nền trắng",
       "mo_ta": "Móc ống nối ren gắn vào giá treo trên thân đèn highbay",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9296,
       "dai_dien": false,
       "ghi_chu": "Ảnh trong bài cũ của website HLB (media 2216, người dùng chọn ở outline), đã gỡ dấu tên website bằng tools/xoa_watermark.py",
       "prompt": "",
@@ -83,7 +93,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn lắp móc và thử tải trước khi treo đèn; ảnh cho thấy móc có ống nối ren gắn vào giá treo trên thân đèn highbay",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/moc-ong-noi-ren-gan-gia-treo-den.jpg",
+      "sha_da_tai": "1981a9ffa5a3fe7ade7553636405bd2839f3331b2dbc36764746b5e926236516",
+      "chu_thich_da_ghi": "Móc ống nối ren lắp vào giá treo trên thân đèn highbay, cần thử tải trước khi treo đèn thật"
     },
     {
       "ten": "moc-chu-j-mot-dau-ren-treo-den.jpg",
@@ -95,7 +109,7 @@
       "ghi_chu_duoi_anh": "Ảnh gốc 600 px phóng lên 820 px nên hơi mềm",
       "mo_ta": "Móc chữ J một đầu có ren, dùng treo đèn nhà xưởng",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9297,
       "dai_dien": true,
       "ghi_chu": "Ảnh trong bài cũ của website HLB (media 2217, người dùng chọn ở outline), đã gỡ dấu tên website bằng tools/xoa_watermark.py",
       "prompt": "",
@@ -104,7 +118,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn liệt kê các kiểu móc, móc chữ J một đầu có ren; ảnh cho thấy đúng một móc chữ J có ren ở đầu trên",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/moc-chu-j-mot-dau-ren-treo-den.jpg",
+      "sha_da_tai": "98ceb9772a3cb7cc87a4105d5a9e43ba17068606995237a68d40e83c9e3487ac",
+      "chu_thich_da_ghi": "Móc treo đèn nhà xưởng chữ J, đầu ren vặn vào điểm treo, đầu móc hở giữ xích"
     },
     {
       "ten": "so-do-luc-keo-thang-keo-lech-len-moc.jpg",
@@ -116,7 +134,7 @@
       "ghi_chu_duoi_anh": "Số chỉ áp cho bu lông mắt DIN 580 vặn kín ren đủ sâu, không áp cho mọi móc (đã nói trong bài)",
       "mo_ta": "Sơ đồ lực kéo thẳng và kéo lệch lên móc, bu lông mắt M10 DIN 580 chịu 230 kg khi kéo thẳng và khoảng 115 kg khi kéo ngang",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9298,
       "dai_dien": false,
       "ghi_chu": "Số liệu bài: M10 kéo thẳng 230 kg, kéo ngang 90 độ khoảng 115 kg; script anh/Bai_moc-treo-den-nha-xuong/ve_so_do.py",
       "prompt": "",
@@ -125,7 +143,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói tải làm việc bu lông mắt M10 230 kg kéo thẳng và khoảng 115 kg kéo ngang; sơ đồ hai hướng kéo với đúng hai số đó",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-luc-keo-thang-keo-lech-len-moc.jpg",
+      "sha_da_tai": "b25e5af22828ad934f0fe5fe16678cafebd0d3f76e86a11d852d0b156af4fd82",
+      "chu_thich_da_ghi": "Bu lông mắt M10 kéo ngang 90 độ chỉ chịu khoảng 115 kg, một nửa 230 kg khi kéo thẳng"
     }
   ]
 }

@@ -42,6 +42,27 @@
       "ly_do_doi_ten": "Ảnh là LRS cùng dòng không thấy quạt nên bỏ 350 và quat",
       "khop_ngu_canh": "Đoạn nói LRS-350-24 tổ ong, tủ cần quạt; ảnh là nguồn tổ ong LRS cùng dòng (không phải mã 350, không thấy quạt), thấy lưới tản nhiệt và cổng vít",
       "trang_thai": "cho_duyet"
+    },
+    {
+      "ten": "nguon-meanwell-hlg-240h-24.jpg",
+      "file": "anh/Bai_nguon-meanwell-24v/nguon-meanwell-hlg-240h-24.jpg",
+      "nguon": "nguoi-dung",
+      "alt": "Nguồn Meanwell HLG-240H-24 vỏ nhôm kín nước cho tải LED 24V",
+      "chu_thich": "Nguồn Meanwell HLG-240H-24 240W nhận điện vào từ 90VAC, hợp tải LED 24V đặt sát mái tôn nóng",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "Nhãn thật trên ảnh ghi HLG-240H-24B (biến thể B), không phải đúng mã HLG-240H-24; ảnh nhỏ nên đặt trên nền trắng",
+      "mo_ta": "Nguồn Meanwell HLG-240H-24 240W cho tải LED 24V",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh người dùng gửi từ máy (image.png 500x500), đặt trên nền trắng 820x615, không phóng to. Nhãn trên ảnh ghi HLG-240H-24B (biến thể B), cùng dòng HLG-240H-24.",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "kieu": "",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Đoạn so sánh ELG-240-24 và HLG-240H-24 cần ảnh nguồn HLG-240H-24; ảnh thật cho thấy nguồn Meanwell HLG-240H-24B vỏ nhôm, dây vào ra, IP67",
+      "trang_thai": "cho_duyet"
     }
   ]
 }
