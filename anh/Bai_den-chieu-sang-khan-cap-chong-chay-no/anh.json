@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn khẩn cấp chống nổ hai đầu Paragon EEW ESL102 gắn tường",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9346,
       "dai_dien": true,
       "ghi_chu": "Ảnh trang hãng Paragon, đúng model ESL102, không có logo bên trung gian",
       "prompt": "",
@@ -20,7 +20,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục 1 nói ESL102 là đèn hai đầu gắn tường; ảnh cho thấy đèn hai đầu LED có nhãn Ex",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-khan-cap-chong-no-esl102-gan-tuong.jpg",
+      "sha_da_tai": "435ec4c12da09f36e9eba1da817ac31b220a5d9fe0c4d3d1d3558def640f6bcc",
+      "chu_thich_da_ghi": "Đèn khẩn cấp chống cháy nổ ESL102 hai đầu, gắn tường cho khu hơi khí và bụi"
     },
     {
       "ten": "den-su-co-chong-no-lizuvi-sccn120p.jpg",
@@ -32,7 +36,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn sự cố chống nổ hai đầu Lizuvi SCCN120P",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9348,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Lizuvi, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang Lizuvi, đúng model SCCN120P; tem trên đèn ghi LILANG, chữ Trung Quốc in trên thân",
       "prompt": "",
@@ -41,7 +45,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục 2 nói SCCN120P hai đầu LED, nhãn Exd II BT; ảnh cho thấy đèn hai đầu, nhãn ghi model LL-SCCN120P",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-su-co-chong-no-lizuvi-sccn120p.jpg",
+      "sha_da_tai": "8a806ff9992c7a74760c663b5f9900443df0ed95e8c2b463e314d0f2daef3ced",
+      "chu_thich_da_ghi": "Đèn sự cố chống nổ SCCN120P hai đầu LED, sáng 120 phút khi mất điện"
     },
     {
       "ten": "den-khan-cap-chong-no-pne-tel870.jpg",
@@ -53,7 +61,7 @@
       "ghi_chu_duoi_anh": "Ảnh gốc trang PNE chỉ 340 px, đặt trên nền trắng, hơi mềm; tên file gốc ghi tel-780",
       "mo_ta": "Đèn khẩn cấp chống nổ hai đầu PNE TEL870",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9351,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng PNE, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang PNE (nhà phân phối Quang Minh PNE), ảnh duy nhất của model, độ phân giải thấp",
       "prompt": "",
@@ -62,7 +70,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục 3 nói TEL870 đèn hai đầu LED; ảnh cho thấy đèn hai đầu",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-khan-cap-chong-no-pne-tel870.jpg",
+      "sha_da_tai": "ad61f887ef79f088277d78fce83c6c47facbe8b419ea9f399857764f3a46dd08",
+      "chu_thich_da_ghi": "Đèn khẩn cấp chống nổ TEL870 hai đầu LED, sáng hơn 2 giờ khi mất điện"
     },
     {
       "ten": "den-may-chong-no-paragon-bpy1x36xj.jpg",
@@ -74,7 +86,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn máng chống nổ Paragon EEW BPY1x36XJ",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9353,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Paragon, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang hãng Paragon, đúng model",
       "prompt": "",
@@ -83,7 +95,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục 4 nói máng 20W bóng T8 IP66; ảnh cho thấy đèn máng chống nổ lồng bảo vệ",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-may-chong-no-paragon-bpy1x36xj.jpg",
+      "sha_da_tai": "af1ac61884ac1e46a9d590609cd690f743f6ab950ed1a82904e377d9f8dc0fc3",
+      "chu_thich_da_ghi": "Đèn máng chống nổ BPY1x36XJ 20W, IP66, có bộ nguồn sạc dự phòng"
     },
     {
       "ten": "so-do-phan-vung-zone-doc-nhan-ex.jpg",
@@ -95,7 +111,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ vùng Zone 0, 1, 2 và các phần của nhãn Ex",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9355,
       "dai_dien": false,
       "ghi_chu": "Số liệu theo bài (IEC 60079-10-1, IEC 60079-0); vẽ bằng ve_so_do.py",
       "prompt": "",
@@ -104,7 +120,19 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục đọc nhãn Ex giải thích Zone, nhóm khí IIA-IIC, T1-T6; bảng tóm tắt đúng số liệu bài",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-phan-vung-zone-doc-nhan-ex.jpg",
+      "sha_da_tai": "868dd7a91b8a640eb11616d3560c53b4ab4baa885819c2f1340fffbb0c445b10",
+      "chu_thich_da_ghi": "Nhãn Ex cần khớp ba phần: vùng Zone, nhóm khí và cấp nhiệt độ của khu"
+    },
+    {
+      "ten": "den-khan-cap-atex-r-stahl-exlux-6009.jpg",
+      "nguon": "website",
+      "dai_dien": false,
+      "trang_thai": "loai_bo",
+      "ghi_chu_duyet": "Người dùng chốt trong chat 24/12/2026: bỏ 3 ảnh thiếu",
+      "muc": "5. R. Stahl EXLUX 6009/4: sáng tới 3 giờ"
     }
   ]
 }

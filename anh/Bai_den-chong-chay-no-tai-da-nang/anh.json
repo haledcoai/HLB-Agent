@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "Ảnh bài cũ media 4159, chưa xác nhận mã Ex; ảnh phóng 1,23 lần hơi mềm",
       "mo_ta": "Đèn chống nổ dạng máng 1m2 có hộp đấu nối",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9344,
       "dai_dien": false,
       "ghi_chu": "Ảnh trong bài cũ của website HLB, media 4159, đã gỡ dấu tên website",
       "prompt": "",
@@ -20,7 +20,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn cuối mục câu hỏi cho nhà bán; ảnh cho thấy đèn máng chống nổ 1m2 có hộp đấu nối",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-chong-no-dang-mang-1m2-hop-dau-noi.jpg",
+      "sha_da_tai": "cf442902b6dbc3769a578f7b0322a3081e656bee4349e44b143154f3cdc6b4eb",
+      "chu_thich_da_ghi": "Đèn chống nổ dạng máng 1m2 cần hỏi rõ hồ sơ Ex và bảo hành trước khi mua"
     },
     {
       "ten": "den-chong-no-tron-treo-tran-bon-goc-nhin.jpg",
@@ -32,7 +36,7 @@
       "ghi_chu_duoi_anh": "Ảnh bài cũ media 4158, kiểu dáng chung, chưa xác nhận mã Ex; ảnh phóng 1,07 lần hơi mềm",
       "mo_ta": "Đèn chống nổ tròn treo trần nhìn từ bốn góc",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9347,
       "dai_dien": true,
       "ghi_chu": "Ảnh trong bài cũ của website HLB, media 4158, đã gỡ dấu tên website",
       "prompt": "",
@@ -41,7 +45,19 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn cuối mục câu hỏi cho nhà bán đèn chống nổ; ảnh cho thấy các kiểu đèn chống nổ tròn treo trần",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-chong-no-tron-treo-tran-bon-goc-nhin.jpg",
+      "sha_da_tai": "f3943da090a14ef7dbd119f156d28e475a8984405490d5518099dff3ca8c70a0",
+      "chu_thich_da_ghi": "Đèn chống nổ dạng tròn treo trần cần hồ sơ Ex cấp đúng mã đèn trước khi đặt hàng"
+    },
+    {
+      "ten": "tem-nhan-ex-tren-than-den-chong-no.jpg",
+      "nguon": "website",
+      "dai_dien": false,
+      "trang_thai": "loai_bo",
+      "ghi_chu_duyet": "Người dùng chốt trong chat 24/12/2026: bỏ 3 ảnh thiếu",
+      "muc": "Câu hỏi nên hỏi nhà bán trước khi đặt hàng"
     }
   ]
 }
