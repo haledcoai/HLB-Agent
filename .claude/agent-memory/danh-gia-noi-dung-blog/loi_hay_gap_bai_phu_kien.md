@@ -1,15 +1,14 @@
 ---
 name: loi-hay-gap-bai-phu-kien
-description: Lỗi hay gặp ở bài phụ kiện treo đèn (xích, móc) và cách tra nhanh cân nặng, độ cao lắp trên trang sản phẩm
+description: Lỗi hay gặp ở bài phụ kiện treo đèn (xích exit, xích highbay) và cách kiểm TCVN 13456 trên atld.vn
 metadata:
   type: project
 ---
 
-- CSV không có cân nặng, kích thước, độ cao lắp: curl trang sản phẩm rồi regex "Cân nặng", "Kích thước", "độ cao" (cắt trước "Sản phẩm liên quan").
-- Trang ghi "không gian nhà xưởng với độ cao khoảng X-Y m" là độ cao xưởng, không phải độ cao đáy đèn; cùng công suất khác model thì khác (B3-100 5-6 m, B7-100 6-8 m). Bắt lỗi áp theo công suất.
-- Bài xích highbay và bài xích exit cùng loạt: so chéo số cỡ xích và trùng ý (chất liệu, móc, lỗi hay gặp, FAQ cáp) bằng `trung_noi_bo.py --cung-loat`.
-- Ngưỡng cỡ xích theo kg mà phần C ghi "kinh nghiệm người viết" là khẳng định không nguồn (BB); gợi ý thay bằng cột tải ước tính x hệ số.
-- Báo câu khái quát mâu thuẫn (vd chóa nhựa "công suất nhỏ" vs chao UFO 200W): grep cả bài, nhất là kết bài, liệt kê đủ vị trí ở vòng 1 (bài chóa đèn vòng 2 còn sót kết bài).
+- Bài xích exit và bài xích highbay (`Bai_xich-treo-den.md`) cùng khuôn H2 (chất liệu, móc/xà gồ, giá, lỗi): luôn chạy `trung_noi_bo.py --cung-loat` và so mốc cỡ xích theo kg giữa hai bài (23/12/2026 lệch: exit 1-3 kg dùng 1,6-2 mm, highbay dưới 3 kg dùng 4 mm).
+- Bảng cỡ xích theo kg không có nguồn tải, agent viết tự đề xuất "chúng tôi chọn dư tải": xếp 2b.
+- Kết bài hay gộp khối lượng đèn vào lý do chọn inox, lệch bảng cỡ.
+- TCVN 13456:2022 đọc được bằng curl https://www.atld.vn/law/969/content (mục 4.5: 120 min; 5.2.8: 2-2,7 m). Python `-I` bỏ qua PYTHONIOENCODING, in tiếng Việt ra console lỗi cp1252: ghi ra file rồi Read.
 
-**Why:** chấm bài xích treo đèn 23/12/2026 gặp đủ 4 điểm này.
-**How to apply:** bài phụ kiện, lắp đặt có số tải, độ cao, cỡ.
+**Why:** vòng 1 bài xích exit 23/12/2026.
+**How to apply:** khi chấm bài phụ kiện, treo đèn, đèn sự cố.
