@@ -12,7 +12,7 @@
   - SEO title 1: Mua đèn chống cháy nổ tại Đà Nẵng: 3 kênh, 6 câu cần hỏi (56 ký tự)
   - SEO title 2: Mua đèn chống cháy nổ Đà Nẵng: cửa hàng, đại lý hay đặt xa? (59 ký tự)
   - SEO title 3: Đèn chống cháy nổ Đà Nẵng: tránh hàng thiếu hồ sơ Ex (52 ký tự)
-  - Sapo: câu đầu có từ khóa chính; trả lời nhanh: chọn nhà bán theo hồ sơ Ex từng mã và bảo hành xử lý được ở Đà Nẵng, không theo giá.
+  - Sapo: câu đầu có từ khóa chính; trả lời nhanh: chọn nhà bán theo hồ sơ Ex từng mã và bảo hành, không theo giá.
   - H2: Đèn chống cháy nổ tại Đà Nẵng: mua ở đâu cho đúng
     - Bảng 3 kênh: cửa hàng, đại lý tại chỗ; nhà phân phối ngoài tỉnh giao hàng; sàn, nhóm mạng. So tồn kho, hồ sơ, bảo hành, rủi ro.
   - H2: Tiêu chí chọn nhà cung cấp đèn chống cháy nổ
@@ -56,5 +56,4 @@
 
 | Heading | Ảnh cần cho thấy gì | Nguồn dự kiến |
 |---|---|---|
-| Mua ở đâu cho đúng | Bảng so ba kênh mua | Sơ đồ Python |
 | Câu hỏi nên hỏi nhà bán | Tem nhãn Ex trên đèn thật, tô mã Ex, nhóm khí, cấp T, IP | Ảnh sản phẩm trang hãng có nhãn Ex (hãng khác), khó có ảnh thật HLB |

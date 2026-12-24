@@ -1,6 +1,6 @@
 **Bước 1: Nghiên cứu SERP** (24/12/2026; Google Việt Nam qua SerpApi, truy vấn "đèn chống cháy nổ tại đà nẵng"; viết lại bài cũ ID 4157, đăng bằng `--update 4157`, giữ URL)
 
-**Lưu ý trước khi duyệt:** (1) Trang cũ 4157 trùng từ khóa này, nhưng là bài "Top 3 nơi bán" quảng bá Haledco, Rạng Đông, Philips, không nên giữ. (2) HLB không bán đèn chống cháy nổ và không có điểm bán ở Đà Nẵng (giao từ kho Hà Nội), nên bài không làm được vai "nơi bán tại Đà Nẵng" như top. (3) Đề xuất viết lại thành bài hướng dẫn cho xưởng ở Đà Nẵng: chọn theo khu lắp, điều kiện ẩm mặn, kiểm hồ sơ khi mua từ xa.
+**Lưu ý trước khi duyệt:** (1) Trang cũ 4157 trùng từ khóa này, là bài "Top 3 nơi bán" Haledco, Rạng Đông, Philips; ý định bài (gợi ý nơi mua tại Đà Nẵng) đúng với SERP nên giữ, nhưng nội dung cũ có nhiều câu không kiểm chứng. (2) HLB không đăng bán đèn chống cháy nổ và không có điểm bán ở Đà Nẵng (giao từ kho Hà Nội), nên bài không nêu địa chỉ cửa hàng không có nguồn; giúp người mua chọn kênh mua và nhà bán. (3) Đề xuất viết lại thành bài hướng dẫn chọn nơi mua cho xưởng ở Đà Nẵng: 3 kênh mua, tiêu chí chọn nhà bán, câu hỏi, so báo giá, lỗi hay gặp.
 
 ## 1. Search intent
 
@@ -8,7 +8,7 @@ Tìm nơi mua đèn chống nổ ở Đà Nẵng (cửa hàng, đại lý, báo 
 
 ## 2. Định dạng nội dung
 
-Top 9 Google Việt Nam: 0 bài blog riêng cho Đà Nẵng; phần lớn là danh mục hoặc trang sản phẩm của đại lý (ledxanh.vn, hoangphatlighting.vn, anlacphat.com, paragonmall.vn, rangdongstore.vn, hasoco.vn), 1 bài kiến thức chung (dailydenled.vn), 1 bài đăng nhóm Facebook, 1 gian hàng Shopee. Chỉ 1/9 trang nhắc Đà Nẵng (cửa hàng Paragon, hai địa chỉ ghi không khớp); các trang còn lại là hàng toàn quốc. `danh_muc.py tim` trả KHÔNG KHỚP (24/12/2026) và HLB không đăng bán đèn chống cháy nổ, nên không chuyển danh mục. Làm blog được, nhưng không cạnh tranh được ở vai điểm bán; giá trị bài là hướng dẫn chọn và kiểm hàng cho người mua xa.
+Top 9 Google Việt Nam: 0 bài blog riêng cho Đà Nẵng; phần lớn là danh mục hoặc trang sản phẩm của đại lý (ledxanh.vn, hoangphatlighting.vn, anlacphat.com, paragonmall.vn, rangdongstore.vn, hasoco.vn), 1 bài kiến thức chung (dailydenled.vn), 1 bài đăng nhóm Facebook, 1 gian hàng Shopee. Chỉ 1/9 trang nhắc Đà Nẵng (cửa hàng Paragon, hai địa chỉ ghi không khớp); các trang còn lại là hàng toàn quốc. `danh_muc.py tim` trả KHÔNG KHỚP (24/12/2026) và HLB không đăng bán đèn chống cháy nổ, nên không chuyển danh mục. Làm blog được: bài kinh nghiệm chọn nơi mua, không phải trang bán hàng nên không cạnh tranh trực tiếp với các trang đại lý; giá trị bài là giúp người mua ở Đà Nẵng chọn kênh và nhà bán.
 
 ## 3. Gộp hay tách
 
