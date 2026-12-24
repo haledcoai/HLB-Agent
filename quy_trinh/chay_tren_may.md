@@ -14,4 +14,6 @@ Giờ Việt Nam lấy bằng `TZ=UTC-7 date -Iseconds` (chạy đúng cả Git 
 
 Biến môi trường (`WP_USER`, `WP_APP_PASSWORD`, `SERPAPI_KEY`) đặt làm biến môi trường người dùng của Windows (`setx TEN "giá trị"`, mở lại Claude Code sau khi đặt). Các script đọc `os.environ`, không đọc file `.env`.
 
+Gỡ watermark ảnh bài cũ (`tools/xoa_watermark.py`, chốt 24/12/2026) cần `python -m pip install opencv-python-headless numpy pillow`.
+
 Ảnh cắt từ video (`tools/anh_video.py`, chốt 30/11/2026) cần `python -m pip install -U yt-dlp imageio-ffmpeg` (imageio-ffmpeg kèm sẵn ffmpeg). Cập nhật yt-dlp khi YouTube đổi cách chặn. YouTube có thể đòi đăng nhập xác nhận không phải bot hoặc trả HTTP 429 (thường gặp trên cloud): tool báo lỗi để agent chuyển sang nền tảng khác; agent không dùng cookie hay tài khoản của người dùng.

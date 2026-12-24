@@ -784,6 +784,27 @@ def test_do_dai_heading():
     assert [no for no, _ in rep.items["LỖI"]] == [1]
 
 
+def test_xoa_watermark():
+    """Dong watermark HLB len anh gia, go lai phai gan dung anh goc; anh khong co watermark thi ty le tren nguong."""
+    try:
+        import cv2
+        import numpy as np
+    except ImportError:
+        return  # cloud chua cai opencv
+    import xoa_watermark as x
+    rng = np.random.default_rng(1)
+    for w in (600, 337):
+        goc = cv2.GaussianBlur(rng.integers(0, 255, (400, w, 3)).astype(np.float32), (0, 0), 6)
+        goc = np.clip((goc - goc.mean()) * 4 + 128, 0, 255)
+        s, b = x.lop(400, w, 0, 0)
+        dau = np.clip(goc * s[..., None] + b[..., None], 0, 255).astype(np.uint8)
+        sach, ty_le = x.go(dau)
+        y = slice(180, 220)
+        assert ty_le < x.CHUA_CO
+        assert np.abs(sach[y] - goc[y]).mean() < np.abs(dau[y] - goc[y]).mean() / 4
+        assert x.go(goc.astype(np.uint8))[1] > x.CHUA_CO
+
+
 def load_tests(_loader, _tests, _pattern):
     """De python -m unittest discover -s tests chay duoc cac ham test_ o tren."""
     return unittest.TestSuite(unittest.FunctionTestCase(v) for n, v in sorted(globals().items()) if n.startswith("test_"))

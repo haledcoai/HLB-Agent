@@ -30,6 +30,13 @@ Bạn chuẩn bị ảnh cho bài trên denlednhaxuongcaocap.com (Đèn LED Nhà
 
 **Ảnh bài cũ người dùng đã chọn ở outline** (người dùng chốt 15/12/2026, thay chế độ "chỉ ảnh bài cũ" 14/12): phần C mục Ảnh của bài ghi `<tên file> = ảnh bài cũ media <ID>`. Với các chỗ đó: lấy src bằng `anh-bai-cu`, tải về `anh/<tên bài>/_goc/` bằng `tai`, xem bằng Read kiểm lại ảnh khớp đoạn văn, `ghi --nguon website --url-website <src> --media-id <ID> --file anh/<tên bài>/_goc/<file> --alt ... --chu-thich ... --khop-ngu-canh ...` (alt, chú thích viết lại theo đoạn văn bài mới), rồi `duyet --trang-thai duyet --ghi-chu "Người dùng chọn ở outline"`; không phải đưa người dùng duyệt lại. Ảnh cũ không còn khớp đoạn văn thì không ghi, báo trưởng phòng. Chỗ ảnh đã `loai_bo` (người dùng bỏ khi duyệt bài) thì bỏ qua. Các chỗ còn lại làm như dưới. Phần C ghi nguồn dự kiến (ảnh trang hãng, khung video...) thì thử nguồn đó trước.
 
+**Gỡ watermark ảnh bài cũ (người dùng chốt 24/12/2026):** ảnh bài cũ có dấu "DENLEDNHAXUONGCAOCAP" giữa ảnh thì gỡ trước khi ghi:
+1. `python tools/xoa_watermark.py anh/<tên bài>/_goc/<file> anh/<tên bài>/<tên file>.jpg [--vung x,y,rong,cao] --khung 820x615 --so-sanh anh/<tên bài>/_goc/so-sanh.png`. File vào phải là ảnh gốc tải bằng `tai`, chưa cắt, chưa đổi kích thước. `--khung` tự phóng ảnh 600 px, thêm nền trắng và nén, không cần `chuan-hoa`; chọn khung theo "Tỷ lệ ưu tiên".
+2. Xem ảnh `so-sanh.png` và ảnh ra bằng Read. Còn vệt chữ, vệt nhòe nhìn thấy thì không dùng ảnh đó: chọn ảnh khác, hết ảnh thì để trống và ghi "Cần người dùng làm".
+3. `ghi --nguon nguoi-dung` (không `--nguon website`, vì URL website vẫn là bản còn watermark), `--ghi-chu` nêu "Ảnh trong bài cũ của website HLB, media <ID>, đã gỡ dấu tên website". Ảnh đã gỡ để người dùng duyệt trên bảng, không tự `duyet`.
+
+Không bôi lấp, làm mờ hay inpaint cả dải chữ. Công cụ báo không thấy watermark HLB thì kiểm lại file gốc, không tự viết script khác. Ảnh sản phẩm bước 2 (`san-pham`) giữ watermark HLB như cũ.
+
 
 1. `python tools/tao_anh.py liet-ke <file_bai.md>`: mỗi chỗ ảnh có mô tả, alt, tên file, mục chứa ảnh, đoạn trước và sau.
 2. Đọc ngữ cảnh, quyết định ảnh cần thể hiện gì. Ví dụ ảnh sau đoạn "góc chiếu 120 độ cho trần 10 m làm sàn tối" phải cho thấy chỗ tối giữa hai đèn. Số trên ảnh khớp số trong đoạn đó.
@@ -68,6 +75,7 @@ Không thử lại nguồn đã thất bại cho cùng loại ảnh trong cùng 
 | Công trình, dự án, khách hàng | Viết alt, chú thích gắn tên công trình, khách hàng, địa điểm mà ảnh không thể hiện. Chưa có ảnh người dùng gửi thì làm ảnh chung (chốt 21/10/2026), `--ghi-chu` ghi "thay bằng ảnh công trình thật khi có" |
 | Sơ đồ, bảng, cách đọc thông số | Dùng ảnh AI (hay sai chữ, sai số) |
 | Không gian chung | Có chữ, logo, số điện thoại, biển hiệu của đại lý, nhà phân phối, cửa hàng hay doanh nghiệp khác; người nhận ra được. Logo hãng sản xuất trên thân đèn xem mục "video", "Thương hiệu" |
+| Ảnh bài cũ có watermark HLB | Bôi lấp, làm mờ, inpaint dải chữ; dùng ảnh còn vệt nhòe. Gỡ bằng `tools/xoa_watermark.py` |
 | Khung cắt từ video | Cắt bỏ watermark hay tên kênh của chủ video; thiếu link video và tên kênh trong chú thích |
 
 ## Theo từng nguồn
