@@ -1,54 +1,60 @@
-**Bước 2: Outline** (24/12/2026; viết lại bài cũ ID 4157, đăng bằng `--update 4157`, giữ URL)
+**Bước 2: Outline** (24/12/2026, làm lại lần 2 theo góp ý "bài gợi ý nơi mua tại Đà Nẵng"; viết lại bài cũ ID 4157, đăng bằng `--update 4157`, giữ URL)
 
-**1. Loại bài và góc khác biệt:** Hướng dẫn chọn và kiểm hàng, dành cho chủ xưởng, kỹ sư an toàn ở Đà Nẵng mua đèn chống cháy nổ từ nhà cung cấp ở xa. Góc: (1) chọn đèn theo khu lắp (khí, hơi hay bụi) và điều kiện ẩm mặn ven biển; (2) bộ hồ sơ cần xin và cách đối chiếu khi không xem hàng trực tiếp. Khác bài HLB cùng loạt: các bài 1m2, 0.6m, 20W đến 250W, highbay, Philips (3865, 3821, 4069...) chia theo công suất, kích thước, hãng; bài này trả lời xưởng ở Đà Nẵng chọn loại nào và kiểm giấy tờ gì khi mua xa, dựa trên tiêu chuẩn Ex và điều kiện khí hậu địa phương; thông số từng model dẫn link, không lặp.
+**1. Loại bài và góc khác biệt:** Hướng dẫn chọn nơi mua (kinh nghiệm), cho chủ xưởng, kỹ sư an toàn, nhà thầu cơ điện ở Đà Nẵng đang tìm chỗ mua đèn chống cháy nổ. Góc: (1) so ba kênh mua (cửa hàng, đại lý tại chỗ; nhà phân phối ngoài tỉnh giao hàng; sàn và nhóm mạng) theo hồ sơ, bảo hành, tồn kho, giao hàng; (2) bộ câu hỏi và bảng so báo giá cùng điều kiện để người mua tự chọn nhà bán, không cần danh sách địa chỉ. Khác bài HLB cùng loạt: các bài 1m2, 0.6m, 20W đến 250W, highbay, Philips (3865, 3821, 4069...) chia theo công suất, kích thước, hãng và dẫn model; bài này trả lời xưởng ở Đà Nẵng nên mua ở kênh nào, hỏi nhà bán gì, so báo giá ra sao; thông số từng model dẫn link, không lặp.
 
 **2. Từ khóa phụ:**
-- Giữ trong bài: "đèn chống nổ tại đà nẵng", "mua đèn chống cháy nổ đà nẵng", "đèn led chống cháy nổ" (cùng ý định mua).
+- Giữ trong bài: "đèn chống nổ tại đà nẵng", "mua đèn chống cháy nổ đà nẵng", "đèn led chống cháy nổ" (cùng ý định tìm nơi mua).
 - Tách bài riêng: "đèn chống cháy nổ rạng đông" (hãng, chưa có bài); "giá đèn chống cháy nổ" (intent tra giá).
 - Bỏ: "đèn chống nổ paragon" (hướng sản phẩm hãng khác).
 
 **3. Outline**
-- H1: Đèn chống cháy nổ tại Đà Nẵng: chọn đúng khu và kiểm hàng từ xa (63 ký tự)
-  - SEO title 1: Đèn chống cháy nổ tại Đà Nẵng: chọn đúng khu, kiểm đủ hồ sơ (59 ký tự)
-  - SEO title 2: Mua đèn chống cháy nổ tại Đà Nẵng: 5 bước kiểm hàng từ xa (57 ký tự)
-  - SEO title 3: Xưởng ở Đà Nẵng mua đèn chống cháy nổ từ xa, cần kiểm gì (56 ký tự)
-  - Sapo: câu đầu có từ khóa chính; trả lời nhanh: chọn theo khu có khí, hơi hay bụi, kiểm nhãn Ex trước khi trả tiền.
-  - H2: Đèn chống cháy nổ tại Đà Nẵng: khu nào cần loại nào
-    - Bảng chọn theo khu lắp: khí hoặc hơi dung môi, bụi gỗ, bụi bột, kho hóa chất; nhóm Ex gợi ý. Ô thiếu để "-".
-  - H2: Ẩm, mặn ven biển ảnh hưởng đèn thế nào
-    - Ăn mòn vỏ, gioăng, ốc vít, ngưng tụ hơi nước trong hộp đấu nối; chọn IP, vật liệu theo khoảng cách tới biển.
-  - H2: Kiểm nhãn Ex và hồ sơ khi mua từ xa
-    - H3: Đọc nhãn Ex trên thân đèn
-      - Mã Ex, nhóm khí, cấp T, IP; nhận ra nhãn không khớp khu lắp.
-    - H3: Hồ sơ cần xin trước khi chuyển tiền
-      - Chứng nhận, CO, CQ, ảnh tem trên đèn thật, hóa đơn.
-  - H2: Lỗi hay gặp khi mua và lắp đèn chống nổ
-    - Chỉ lỗi chưa nói ở trên: nhầm đèn IP65 thường với chống nổ, bóng LED thay vào chụp cũ, lắp xong không nghiệm thu.
-  - H2: Giao hàng, lắp đặt và nghiệm thu cho xưởng ở Đà Nẵng
-    - Giao từ kho Hà Nội toàn quốc theo chính sách HLB; kiểm hàng khi nhận; thợ điện có chứng chỉ, biên bản nghiệm thu khu Ex.
-  - H2: Chọn đèn chống cháy nổ tại Đà Nẵng theo từng trường hợp
-    - Kết bài "chọn A khi..., chọn B khi...", HLB nói đúng vai trò (phân phối đèn nhà xưởng thường, tư vấn phân loại khu), CTA.
+- H1: Đèn chống cháy nổ tại Đà Nẵng: 3 kênh mua và cách chọn nhà bán (62 ký tự)
+  - SEO title 1: Mua đèn chống cháy nổ tại Đà Nẵng: 3 kênh, 6 câu cần hỏi (56 ký tự)
+  - SEO title 2: Mua đèn chống cháy nổ Đà Nẵng: cửa hàng, đại lý hay đặt xa? (59 ký tự)
+  - SEO title 3: Đèn chống cháy nổ Đà Nẵng: tránh hàng thiếu hồ sơ Ex (52 ký tự)
+  - Sapo: câu đầu có từ khóa chính; trả lời nhanh: chọn nhà bán theo hồ sơ Ex từng mã và bảo hành xử lý được ở Đà Nẵng, không theo giá.
+  - H2: Đèn chống cháy nổ tại Đà Nẵng: mua ở đâu cho đúng
+    - Bảng 3 kênh: cửa hàng, đại lý tại chỗ; nhà phân phối ngoài tỉnh giao hàng; sàn, nhóm mạng. So tồn kho, hồ sơ, bảo hành, rủi ro.
+  - H2: Tiêu chí chọn nhà cung cấp đèn chống cháy nổ
+    - Hồ sơ Ex theo từng mã, bảo hành ai xử lý tại Đà Nẵng, tồn kho và tiến độ, hóa đơn cho dự án.
+  - H2: Câu hỏi nên hỏi nhà bán trước khi đặt hàng
+    - 6 câu gửi qua Zalo hoặc email: khu lắp, mã Ex, nhóm khí và cấp T, tem trên đèn thật, CO CQ, bảo hành.
+  - H2: So sánh báo giá đèn chống cháy nổ cùng điều kiện
+    - Bảng mục phải có trong báo giá: mã, hãng, Ex, IP, phụ kiện đấu nối, vận chuyển, VAT; vì sao hai báo giá chênh nhau.
+  - H2: Lỗi hay gặp khi mua đèn chống cháy nổ
+    - Chỉ lỗi chưa nói ở trên: nhầm IP65 với chống nổ, thay bóng LED vào chụp cũ, không giữ hồ sơ cho nghiệm thu.
+  - H2: HLB giao hàng và hỗ trợ xưởng ở Đà Nẵng thế nào
+    - Giao toàn quốc từ kho Hà Nội, chính sách HLB (Knowledge 1.1); nói đúng vai trò với đèn Ex và đèn nhà xưởng thường (chờ câu hỏi 2).
+  - H2: Chọn nơi mua đèn chống cháy nổ theo từng trường hợp
+    - Kết bài "chọn A khi..., chọn B khi..." theo quy mô đơn, tiến độ, dự án; CTA.
   - H2: Câu hỏi thường gặp (FAQ)
     - H3: Đèn nhà xưởng IP65 dùng được ở kho sơn không?
       - Không: IP không thay nhãn Ex.
-    - H3: Đèn chống nổ cần kiểm định lại sau bao lâu?
-      - Theo quy định hiện hành; tra không ra thì bỏ câu này.
+    - H3: Xưởng gần biển ở Đà Nẵng cần lưu ý gì khi chọn đèn?
+      - Vật liệu vỏ, gioăng, IP; tra không ra nguồn công khai thì bỏ câu này.
     - H3: HLB có bán đèn chống cháy nổ tại Đà Nẵng không?
-      - Không đăng bán; tư vấn phân loại khu, giao toàn quốc từ Hà Nội.
+      - Trả lời theo câu hỏi 2: HLB không đăng bán trên website, giao toàn quốc từ Hà Nội.
 
 **4. Câu hỏi cho người dùng:**
-1. Trang cũ 4157 quảng bá nhiều hãng; HLB không bán đèn chống cháy nổ. Đồng ý viết lại thành hướng dẫn chọn và kiểm hàng như outline, bỏ toàn bộ nội dung "top 3 nơi bán" cũ?
-2. HLB có kết nối được nhà cung cấp đèn chống cháy nổ chính hãng để báo giá cho khách Đà Nẵng không? Có thì CTA gửi yêu cầu báo giá; không thì CTA chỉ tư vấn phân loại khu và hồ sơ.
-3. Kỹ sư Quốc Việt có khuyên như sau không: "Mua xa thì xin ảnh tem Ex chụp trên đèn thật và đối chiếu mã với hồ sơ chứng nhận trước khi chuyển tiền" (đặt ở H3 Hồ sơ cần xin trước khi chuyển tiền)?
+1. Bài cũ nêu tên 3 hãng (Haledco, Rạng Đông, Philips) và đại lý. Không có nguồn địa chỉ cửa hàng ở Đà Nẵng, nên outline chỉ so ba kênh mua, không nêu tên hay địa chỉ cửa hàng. Giữ như vậy, hay muốn nêu hệ thống bán lẻ của hãng (ví dụ Paragon, Rạng Đông) kèm địa chỉ lấy từ website hãng? Mặt hạn chế phương án nêu tên: địa chỉ dễ lỗi thời, hai nguồn đã ghi không khớp, người đọc dễ hiểu là HLB giới thiệu bán hàng cho đối thủ.
+2. Website HLB không đăng bán đèn chống cháy nổ, nhưng các bài 1m2, 0.6m có mục "hãng HLB phân phối" (HALEDCO, Rạng Đông, Philips, Điện Quang). Với khách Đà Nẵng, HLB có nhận báo giá đèn chống cháy nổ không? Có thì CTA gửi yêu cầu báo giá và H2 "HLB giao hàng và hỗ trợ" viết HLB là một nguồn mua; không thì HLB chỉ tư vấn chọn nhà bán, phân loại khu và hồ sơ.
+3. Kỹ sư Quốc Việt có khuyên như sau không: "Mua xa thì xin ảnh tem Ex chụp trên đèn thật và đối chiếu mã với hồ sơ chứng nhận trước khi chuyển tiền" (đặt ở H2 Câu hỏi nên hỏi nhà bán trước khi đặt hàng)?
 
-**5. CTA:** Bạn gửi loại hơi, khí hoặc bụi trong khu lắp, kích thước và chiều cao lắp; chúng tôi giúp phân loại khu, nêu loại đèn và danh sách hồ sơ cần xin (nếu có nhà cung cấp, kèm báo giá theo câu hỏi 2).
+**5. CTA:** Bạn gửi loại hơi, khí hoặc bụi trong khu lắp, kích thước và chiều cao lắp; chúng tôi giúp phân loại khu, nêu loại đèn và danh sách hồ sơ cần xin (kèm báo giá nếu câu hỏi 2 được đồng ý).
 
 **6. Ảnh:**
-- **Ảnh bài cũ dùng lại** (ID 4157, ảnh đại diện media 4158): 3 ảnh (4158, 4159, 4160), `tao_anh.py anh-bai-cu 4157` ghi alt gán theo hãng Haledco, Rạng Đông, Philips, chưa xem từng ảnh. Bỏ cả 3 (gắn nhãn hãng không xác nhận được, trang cũ 2020), xem từng ảnh khi viết nếu cần.
-- **Model đèn:** HLB không bán đèn chống cháy nổ, không chọn model HLB. Ảnh sản phẩm lấy từ trang hãng có nhãn Ex (ghi "hãng khác" để người dùng quyết).
+- **Ảnh bài cũ dùng lại** (ID 4157, đã xem cả 3 ảnh): dùng 2 ảnh, viết lại alt không gắn hãng (alt cũ gắn Haledco, Philips không xác nhận được):
+
+| Media | Link xem | Ảnh cho thấy gì | Heading dùng |
+|---|---|---|---|
+| 4158 | https://denlednhaxuongcaocap.com/?attachment_id=4158 | Bốn góc nhìn đèn chống nổ tròn treo trần, vỏ vàng, 1-4 chip | Câu hỏi nên hỏi nhà bán trước khi đặt hàng |
+| 4159 | https://denlednhaxuongcaocap.com/?attachment_id=4159 | Đèn chống nổ dạng máng 1m2, hộp đấu nối xanh | Câu hỏi nên hỏi nhà bán trước khi đặt hàng |
+
+  Bỏ 1 ảnh cũ. Cả hai ảnh giữ có chữ mờ denlednhaxuongcaocap, không dùng làm ảnh mô tả tem Ex.
+- **Model đèn:** HLB không đăng bán đèn chống cháy nổ, không chọn model HLB. Ảnh mới lấy từ trang hãng có nhãn Ex (ghi "hãng khác" để người dùng quyết).
 - **Chỗ ảnh mới:**
 
 | Heading | Ảnh cần cho thấy gì | Nguồn dự kiến |
 |---|---|---|
-| Kiểm nhãn Ex trên thân đèn | Tem nhãn Ex trên đèn thật, tô các trường mã Ex, nhóm khí, cấp T, IP | Ảnh sản phẩm trang hãng có nhãn Ex (hãng khác), khó có ảnh thật HLB |
-| Khu nào cần loại nào | Bảng chọn theo khu lắp | Sơ đồ Python |
+| Mua ở đâu cho đúng | Bảng so ba kênh mua | Sơ đồ Python |
+| Câu hỏi nên hỏi nhà bán | Tem nhãn Ex trên đèn thật, tô mã Ex, nhóm khí, cấp T, IP | Ảnh sản phẩm trang hãng có nhãn Ex (hãng khác), khó có ảnh thật HLB |

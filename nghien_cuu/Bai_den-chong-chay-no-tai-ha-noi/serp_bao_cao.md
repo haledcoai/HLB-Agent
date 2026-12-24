@@ -4,7 +4,7 @@ Người tìm đang ở khâu chọn nơi mua: cần đèn chống cháy nổ gi
 
 ## 2. Định dạng nội dung
 
-Top 9 kết quả: 4 trang danh mục hoặc trang sản phẩm của đơn vị bán (ledxanh, congtydenled, hasoco, rangdongstore, soholighting), 2 bài blog của đơn vị bán (dailydenled, denhoanggia), 1 trang sản phẩm đèn sự cố, 1 bài đăng Facebook. Bài blog trong top đều dạng "địa chỉ mua + kiến thức chung", gắn địa chỉ văn phòng ở Hà Nội. Website HLB không có danh mục đèn chống cháy nổ (`danh_muc.py tim` không khớp), nên không chuyển danh mục. Loại phù hợp: bài blog hướng dẫn mua tại Hà Nội, không xếp hạng "top nơi bán".
+Top 9 kết quả: 4 trang danh mục hoặc trang sản phẩm của đơn vị bán (ledxanh, congtydenled, hasoco, rangdongstore, soholighting), 2 bài blog của đơn vị bán (dailydenled, denhoanggia), 1 trang sản phẩm đèn sự cố, 1 bài đăng Facebook. Bài blog trong top đều dạng "địa chỉ mua + kiến thức chung", gắn địa chỉ văn phòng ở Hà Nội. Website HLB không có danh mục đèn chống cháy nổ (`danh_muc.py tim` không khớp), nên không chuyển danh mục. Loại phù hợp: bài blog hướng dẫn chọn nơi mua tại Hà Nội (giữ ý định bài cũ "nơi mua"), không xếp hạng "top nơi bán".
 
 ## 3. Gộp hay tách
 
@@ -26,10 +26,10 @@ Giữ 5 ý:
 
 | Ý giữ | Dùng ở heading |
 |---|---|
-| Các hãng Rạng Đông, Philips, Điện Quang, HALEDCO có đèn chống cháy nổ | Các hãng đèn chống cháy nổ HLB cung cấp |
-| Khoảng công suất đèn HALEDCO (15W đến 200W) | Các hãng đèn chống cháy nổ HLB cung cấp |
-| Philips có máng 1m2 huỳnh quang và tuýp LED chống nổ | Các hãng đèn chống cháy nổ HLB cung cấp |
-| Bảo hành 24 tháng (HALEDCO; Rạng Đông, Điện Quang theo trang hãng) | Giao hàng, bảo hành và khảo sát cho khách Hà Nội |
-| Khu vực Zone 1, Zone 2 | Đèn chống cháy nổ tại Hà Nội: chọn loại nào cho từng khu vực |
+| Các hãng Rạng Đông, Philips, Điện Quang, HALEDCO có đèn chống cháy nổ | Hãng đèn chống cháy nổ mua được tại Hà Nội |
+| Khoảng công suất đèn HALEDCO (15W đến 200W) | Hãng đèn chống cháy nổ mua được tại Hà Nội |
+| Philips có máng 1m2 huỳnh quang và tuýp LED chống nổ | Hãng đèn chống cháy nổ mua được tại Hà Nội |
+| Bảo hành 24 tháng (HALEDCO; Rạng Đông, Điện Quang theo trang hãng) | HLB giao hàng, bảo hành và khảo sát tại Hà Nội |
+| Khu vực Zone 1, Zone 2 | Thông tin gửi người bán để được tư vấn đúng loại đèn |
 
 Bỏ 9 ý: 6 chưa kiểm chứng hoặc là câu quảng cáo ("uy tín nhất", "chất lượng ánh sáng vượt trội", "chính sách đảm bảo" không nguồn), 3 ngoài trọng tâm (mô tả chung từng hãng, hotline hãng khác). Chi tiết ở `ghi_chu_viet.md`.
