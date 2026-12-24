@@ -214,7 +214,7 @@ Mục đích: người đọc có câu trả lời ngay, Google và công cụ A
 - **Hình thức theo loại truy vấn:**
   - "... là gì": 1-2 câu định nghĩa bằng lời thường, kèm công dụng chính.
   - "... bao nhiêu", "... mấy W": con số hoặc khoảng, kèm điều kiện (diện tích, chiều cao, độ rọi).
-  - "giá ...": khoảng giá theo thương hiệu hoặc phân khúc, kèm ngày kiểm tra.
+  - "giá ...": khoảng giá theo thương hiệu hoặc phân khúc, kèm yếu tố làm giá chênh; không gắn ngày vào giá (mục 3.2, 23/12/2026).
   - "cách chọn ...": 3-5 tiêu chí dạng gạch đầu dòng, mỗi dòng một câu.
   - "so sánh ...", "... hay ...": câu "Chọn A khi ..., chọn B khi ...".
 - **Không:** mở bằng "Câu trả lời là", lặp nguyên văn H1, nói "tùy nhu cầu" mà không nói tùy yếu tố nào.

@@ -83,6 +83,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **Bỏ nốt yêu cầu ghi giá kèm ngày (24/12/2026, người dùng chốt trong chat):** ba chỗ còn sót trái quy tắc 23/12/2026 (không gắn ngày vào giá): Knowledge 8.1, `cham_chung.md` (đoạn trả lời nhanh), `viet_danh_muc.md` Bước 4. Từ khóa giá nay ghi khoảng giá kèm yếu tố làm giá chênh.
 - **Lượt điều phối nhận thêm việc khi còn suất trống (23/12/2026, người dùng chốt trong chat):** người dùng duyệt 5 outline liền nhau, bảng gọi lượt ngay ở bài đầu, lượt đọc bảng khi mới thấy một bài rồi chỉ làm bài đó, 8 việc khác chờ dù còn 4 suất. Nay đọc lại bảng ngay sau khi giao Agent con lần đầu và mỗi khi một Agent con báo xong. `DIEU_PHOI.md` mục 4 bước 3a, 5, 8.
 
 - **Giới hạn độ dài H2, H3 (23/12/2026, người dùng chốt trong chat):** trước đó chỉ ghi "heading ngắn" nên không ai bắt lỗi. H2, H3 nên dưới 50 ký tự, tối đa 60, câu hỏi FAQ tối đa 70; H1 giữ 55-65. Knowledge 9.2 (bản gốc), `viet_*`, `cham_*`, hai agent viết; `outline_len_bang.py`, `kiem_tra_bai.py` báo LỖI. Bài và outline có trước không phải sửa, heading dài cũ nằm ở `tools/heading_cu.txt`.
