@@ -1,14 +1,14 @@
 {
   "file": "Bai_mang-den-led-cong-nghiep.md",
-  "sha256": "7aa6987ddb579cbbb02558e19bee4154fd14b433d4fcf34889b4d7f20d6c58ee",
-  "diem": 96,
+  "sha256": "b3e047407b62a083b09661560bc47e764e8f268969aa9e6bbd7b666bfa71dcca",
+  "diem": 99,
   "diem_cho_nguoi_dung": 0,
-  "diem_tinh": 96,
-  "loi_bat_buoc": 2,
+  "diem_tinh": 99,
+  "loi_bat_buoc": 0,
   "nguong": 95,
-  "ket_luan": "CAN_SUA",
-  "vong": 2,
+  "ket_luan": "DAT",
+  "vong": 3,
   "che_do": "kiem-lai",
-  "thoi_gian": "2026-12-24T09:38:33+07:00",
-  "bao_cao": ".danh_gia/bao_cao/Bai_mang-den-led-cong-nghiep_202612240938_vong2.md"
+  "thoi_gian": "2026-12-24T13:19:42+07:00",
+  "bao_cao": ".danh_gia/bao_cao/Bai_mang-den-led-cong-nghiep_202612241319_vong3.md"
 }

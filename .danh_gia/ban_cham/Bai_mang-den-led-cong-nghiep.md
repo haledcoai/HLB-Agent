@@ -45,7 +45,7 @@ Năm mẫu máng chưa có nguồn sáng nên sáng bao nhiêu tùy tuýp lắp,
 | Mẫu (hãng) | Kiểu máng | Công suất, quang thông | Kích thước (mm) | Giá bán lẻ (đồng) |
 |---|---|---|---|---|
 | MCN-120, MCN-220 (MPE) | Máng không bóng, đơn và đôi | Tùy tuýp lắp | 1230 x 170; 1230 x 182 | 189.900-208.100 |
-| DLJ120 (Duhal) | Máng chóa phản quang, không bóng | Tùy tuýp lắp | - | 115.000 |
+| DLJ120 (Duhal) | Máng chóa phản quang | Tùy tuýp lắp | - | 115.000 |
 | BN011C (Philips) | Máng hở, đơn hoặc đôi, có hoặc không chóa | Tùy tuýp T8 | Cho tuýp 1,2 m | 174.000-327.000 |
 | ĐQ IF01 (Điện Quang) | Máng chóa, đơn hoặc đôi | Tùy tuýp lắp | Dài 1,2 m | 140.000-320.000 |
 | MLT-220 (MPE) | Bộ máng đôi nhôm kèm 2 tuýp | 2 x 20W | Dài 1.200 | 559.200 |
@@ -76,7 +76,7 @@ Giá khoảng 0,1 triệu đồng là mức thấp nhất trong bảng; hỏi n�
 
 Máng hở dùng tuýp LED T8 dài 1,2 m, có bản không chóa và bản có chóa (ký hiệu 2R), mỗi bản chia thành một tuýp hoặc hai tuýp. Bản có chóa đắt hơn bản không chóa khoảng 0,1 triệu đồng, đổi lại ánh sáng được hướng xuống nền. Mẫu này hợp xưởng sáng muốn dùng cùng hãng cho cả máng lẫn tuýp để đồng bộ nhiệt độ màu.
 
-Là máng hở, mẫu này chỉ hợp khu khô, ít bụi (giới hạn bụi xem ở mục chọn theo loại xưởng bên dưới).
+Là máng hở, mẫu này chỉ hợp khu khô, ít bụi.
 
 [ẢNH: Máng tuýp LED Philips BN011C cho tuýp T8 | alt: Máng tuýp LED Philips BN011C cho tuýp T8 dài 1,2 m | tên file: mang-tuyp-led-philips-bn011c.jpg]
 
