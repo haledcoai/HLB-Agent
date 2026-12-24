@@ -20,7 +20,7 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
   - Hotline kỹ thuật và bảo hành: 02437 918 122. Dùng trong phần nói về bảo hành, sự cố, hỗ trợ kỹ thuật.
   - Email: denlednhaxuongcaocap@gmail.com.
 - **Mốc thời gian:** HALEDCO sản xuất đèn LED từ năm 2011; HLB phân phối đèn LED nhà xưởng từ năm 2018. Gắn mỗi mốc với đúng chủ thể. Không viết "HLB có kinh nghiệm từ 2011", không cộng gộp, không tự tính "X năm kinh nghiệm", ghi năm bắt đầu.
-- **Tác giả bài blog (người dùng cung cấp 24/12/2026):** Quốc Việt, kỹ sư hơn 9 năm kinh nghiệm trong lĩnh vực Điện - Điện tử. Số năm là của cá nhân tác giả, không gắn cho HLB hay HALEDCO, không ghi rộng hơn ("chuyên gia chiếu sáng", bằng cấp, công trình đã làm) khi chưa có thông tin. Cách dùng ở mục 9.9.
+- **Người kiểm duyệt nội dung bài blog (người dùng cung cấp 24/12/2026):** Quốc Việt, kỹ sư hơn 9 năm kinh nghiệm trong lĩnh vực Điện - Điện tử. Số năm là của cá nhân, không gắn cho HLB hay HALEDCO, không ghi rộng hơn ("chuyên gia chiếu sáng", bằng cấp, công trình đã làm) khi chưa có thông tin. Cách dùng ở mục 9.9.
 - **Bảo hành, đổi trả, giao hàng:** mục 1.1.
 - **Chiết khấu:** được nhắc "có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu". Không nêu mức cụ thể.
 - **Dịch vụ:**
@@ -397,9 +397,10 @@ Người viết chỉ đặt chỗ `[ẢNH]`; chọn, cắt, kích thước ản
 - Dùng cho lưu ý an toàn hoặc lời khuyên quan trọng nhất của một phần, 1-3 câu, tối đa 60 từ. Không dùng cho sapo, kết bài, CTA, FAQ, câu quảng cáo.
 - Là chỗ duy nhất nói ý đó, không chép lại câu của thân bài. Cách ghi: `> **Lưu ý:** ...`.
 
-### 9.9 Tác giả bài blog (24/12/2026)
-- Bài đứng tên tác giả ở mục 1, qua tài khoản WordPress của tác giả. Không dùng tác giả ảo, bút danh khác.
-- Người viết không chèn khung giới thiệu tác giả vào bài, không viết "tôi là kỹ sư..."; vẫn xưng "chúng tôi" hoặc "HLB". Trải nghiệm riêng của tác giả chỉ viết khi người dùng cung cấp.
+### 9.9 Người kiểm duyệt bài blog (24/12/2026)
+- Cuối mỗi bài blog, sau FAQ, có một dòng: "Nội dung bài viết được kiểm duyệt bởi Quốc Việt, kỹ sư hơn 9 năm kinh nghiệm trong lĩnh vực Điện - Điện tử." `wp_draft.py` tự thêm khi đẩy bản nháp; người viết không gõ vào file bài. Tài khoản đứng tên bài trên WordPress không bắt buộc phải đổi.
+- Quốc Việt đọc bản nháp trước khi đăng công khai, để dòng này đúng sự thật.
+- Người viết không chèn khung giới thiệu, không viết "tôi là kỹ sư..."; vẫn xưng "chúng tôi" hoặc "HLB". Ý kiến, trải nghiệm riêng của Quốc Việt chỉ viết khi người dùng cung cấp.
 
 ---
 

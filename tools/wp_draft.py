@@ -474,12 +474,17 @@ def len_media(a, auth, luu):
 
 # ---------- Ghep noi dung ban nhap ----------
 
+# Dong cuoi bai blog (nguoi dung chot 24/12/2026, Knowledge 9.9)
+KIEM_DUYET = ("Nội dung bài viết được kiểm duyệt bởi <strong>Quốc Việt</strong>, kỹ sư hơn 9 năm kinh nghiệm "
+              "trong lĩnh vực Điện - Điện tử.")
+
+
 def build(seo, title, body_lines, notes_lines, mode, original):
     """Noi dung ban nhap chi gom phan B (nguoi dung chot 08/12/2026: bo khoi ghi chu bien tap phia tren,
     chi giu noi dung bai dang). SEO title, meta, focus keyword da dien vao Rank Math; phan C o file bai va Bang dieu phoi.
     Xuat HTML thuong (khong comment khoi <!-- wp:... -->, nguoi dung chot 16/12/2026: trinh soan thao la Classic nen
     comment khoi hien thanh ma thua); anh chen sau bang [caption] can giua."""
-    return md_to_html(body_lines, danh_so_h=True)
+    return md_to_html(body_lines, danh_so_h=True) + "\n<p><em>%s</em></p>" % KIEM_DUYET
 
 
 def fill_rank_math(post_id, seo, auth):

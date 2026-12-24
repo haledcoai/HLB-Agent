@@ -354,6 +354,11 @@ def test_video_va_khoi_trich_dan():
     assert loi(["> a", "", "> b", "", "> c"])[1] and loi(["> " + "từ " * 61])[1]
 
 
+def test_dong_kiem_duyet_cuoi_bai():
+    ra = wp_draft.build({}, "T", ["## Câu hỏi thường gặp", "", "Đáp."], [], "new", None)
+    assert ra.endswith("<p><em>%s</em></p>" % wp_draft.KIEM_DUYET) and ra.count("Quốc Việt") == 1
+
+
 def test_do_dai_seo_title():
     """SEO title 50-60 ky tu, title cu toi 65; H1 van 55-65 (nguoi dung chot 24/12/2026)."""
     def loi(ten, chu):
