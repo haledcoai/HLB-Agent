@@ -14,7 +14,7 @@
 
 # Đèn chống cháy nổ tại Đà Nẵng: 3 kênh mua và cách chọn nhà bán
 
-Mua đèn chống cháy nổ tại Đà Nẵng, rủi ro lớn nhất là nhận đèn thiếu hồ sơ Ex đúng mã đã đặt. Hồ sơ Ex là chứng nhận đèn dùng được ở khu có hơi, khí, bụi cháy. Hãy chọn nhà bán theo hồ sơ từng mã và người xử lý bảo hành, không chọn theo giá. Bài viết này giúp bạn chọn kênh mua, gửi sáu câu hỏi và so báo giá cùng điều kiện.
+Mua đèn chống cháy nổ tại Đà Nẵng, rủi ro lớn nhất là nhận đèn thiếu hồ sơ Ex đúng mã, nhất là mã đặt từ ngoài tỉnh. Hồ sơ Ex là chứng nhận đèn dùng được ở khu có hơi, khí, bụi cháy. Hãy chọn nhà bán theo hồ sơ từng mã, không theo giá. Sáu câu hỏi gửi trước khi chuyển tiền giúp bạn nhận đúng đèn có hồ sơ, dù mua tại chỗ hay đặt xa.
 
 ## Đèn chống cháy nổ tại Đà Nẵng: mua ở đâu cho đúng
 
@@ -22,7 +22,7 @@ Xưởng ở Đà Nẵng thường mua đèn Ex qua ba kênh: cửa hàng hoặc
 
 | Kênh | Tồn kho và giao hàng | Hồ sơ và bảo hành | Rủi ro chính |
 |---|---|---|---|
-| Cửa hàng, đại lý tại chỗ | Xem được đèn thật, lấy ngay mã có sẵn; mã Ex đặc thù thường phải đặt | Gặp trực tiếp khi có sự cố; hồ sơ tùy đại lý nhập từ nguồn nào | Hồ sơ của lô hàng này không khớp mã đang bán |
+| Cửa hàng, đại lý tại chỗ | Xem được đèn thật, lấy ngay mã có sẵn; mã Ex đặc thù thường phải đặt | Gặp trực tiếp khi có sự cố; hồ sơ tùy đại lý nhập từ nguồn nào | Hồ sơ đưa ra không khớp mã của lô hàng giao |
 | Nhà phân phối ngoài tỉnh | Nhiều mã hơn, giao theo đơn; mất thời gian vận chuyển | Hồ sơ theo hãng, xuất hóa đơn VAT cho dự án; bảo hành qua vận chuyển | Không xem được đèn trước khi nhận |
 | Sàn thương mại, nhóm mạng | Hàng sẵn, nhiều người bán; không kiểm được kho | Thường không kèm hồ sơ; khó truy người bán khi lỗi | Ảnh minh họa không phải mã giao thật |
 
@@ -33,7 +33,7 @@ Xưởng ở Đà Nẵng thường mua đèn Ex qua ba kênh: cửa hàng hoặc
 Bốn tiêu chí dưới đây quyết định nhà bán có đáng đặt hàng hay không, quan trọng hơn mức giá.
 
 - **Hồ sơ Ex cấp theo từng mã:** giấy chứng nhận Ex gắn với một mã đèn cụ thể, không áp cho cả dòng. Đèn cùng dòng nhưng khác công suất hay khác nhóm khí có thể có hồ sơ riêng, nên nhà bán phải chỉ ra hồ sơ của đúng mã bạn đặt.
-- **Ai xử lý bảo hành tại Đà Nẵng:** đèn Ex hỏng ở khu nguy hiểm không tự thay được bằng người không có chuyên môn. Cần biết nhà bán hay hãng nhận đèn lỗi, ai tháo lắp và mất bao lâu.
+- **Ai xử lý bảo hành tại Đà Nẵng:** đèn Ex hỏng ở khu nguy hiểm phải do người có chuyên môn tháo lắp, xưởng không tự thay. Cần biết nhà bán hay hãng nhận đèn lỗi, ai tháo lắp và mất bao lâu.
 - **Tồn kho và tiến độ:** mã có sẵn giao nhanh, mã phải đặt cần thời gian cụ thể bằng văn bản. Tiến độ trễ làm trễ cả lịch nghiệm thu khu lắp.
 - **Hóa đơn cho dự án:** xưởng hạch toán hoặc dự án có chủ đầu tư cần hóa đơn VAT khớp mã, số lượng ghi trong hợp đồng.
 
@@ -43,9 +43,9 @@ Nhà bán trả lời rõ cả bốn mục thì mới nên chuyển sang bước
 
 Gửi sáu câu này qua Zalo hoặc email để có câu trả lời bằng chữ, dùng làm căn cứ khi có tranh chấp.
 
-1. **Khu lắp:** loại hơi, khí hoặc bụi cháy trong khu là gì, khu thuộc Zone 1 (khí có thể xuất hiện thỉnh thoảng khi vận hành bình thường) hay Zone 2 (chỉ xuất hiện hiếm và trong thời gian ngắn)?
+1. **Khu lắp:** trong khu có hơi, khí hay bụi cháy gì, và hồ sơ phân vùng của cơ sở xếp khu vào vùng nào. Với khí, Zone 1 là khí có thể xuất hiện thỉnh thoảng khi vận hành bình thường, Zone 2 là chỉ xuất hiện hiếm và trong thời gian ngắn.
 2. **Mã Ex đầy đủ:** nhà bán gửi chuỗi ký hiệu Ex của đúng mã đèn kèm số giấy chứng nhận.
-3. **Nhóm khí và cấp T:** đèn thuộc nhóm IIA, IIB hay IIC và cấp nhiệt độ T nào, có phù hợp chất cháy trong khu không. Bài [tiêu chuẩn đèn chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/tieu-chuan-den-chong-chay-no/) giải thích cách đọc từng ký hiệu.
+3. **Nhóm khí và cấp T:** với khu có khí, đèn thuộc nhóm IIA, IIB hay IIC và cấp nhiệt độ T nào, có phù hợp chất cháy trong khu không. Bài [tiêu chuẩn đèn chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/tieu-chuan-den-chong-chay-no/) giải thích cách đọc từng ký hiệu.
 4. **Tem trên đèn thật:** xin ảnh tem Ex chụp trên chính chiếc đèn sẽ giao, rồi đối chiếu mã với hồ sơ chứng nhận trước khi chuyển tiền. Ảnh catalogue hoặc ảnh lấy từ hãng không thay được ảnh này.
 5. **CO CQ:** có giấy chứng nhận xuất xứ (CO) và chất lượng (CQ) kèm hóa đơn không.
 6. **Bảo hành:** thời hạn, phạm vi, ai nhận đèn lỗi, thời gian xử lý và ai chịu chi phí vận chuyển.
@@ -78,11 +78,11 @@ Ba lỗi dưới đây thường chỉ lộ ra khi đã nhận hàng hoặc đã
 
 **Nhầm IP65 với chống nổ.** Cấp IP (theo IEC 60529, TCVN 4255) chỉ nói đèn kín bụi và chịu nước ở mức nào. IP không cho biết đèn có gây bắt cháy hơi, khí hay bụi cháy hay không, nên đèn IP65 vẫn không thay được đèn có nhãn Ex.
 
-**Thay bóng LED vào chụp cũ.** Nhiều xưởng giữ chụp chống nổ cũ và thay bóng LED để tiết kiệm. Hồ sơ chứng nhận thường cấp cho cả bộ đèn cùng nguồn sáng ghi trong hồ sơ, nên đổi nguồn sáng khác thì nhãn Ex trên chụp không còn đủ căn cứ.
+**Mua bóng LED rời cho chụp cũ.** Có nhà bán chào bóng LED "lắp vừa chụp cũ" với giá thấp hơn bộ đèn. Dấu hiệu nhận ra là báo giá chỉ ghi bóng, không ghi mã bộ đèn và số giấy chứng nhận. Hãy hỏi lại bằng chữ: giấy chứng nhận có ghi đúng bóng này cho chụp đang dùng không, vì hồ sơ thường cấp cho cả bộ đèn cùng nguồn sáng ghi trong hồ sơ.
 
 **Không giữ hồ sơ cho nghiệm thu.** Giấy chứng nhận, CO CQ, ảnh tem, hóa đơn và biên bản bàn giao nên lưu thành một bộ theo từng khu. Khi chủ đầu tư hoặc đơn vị kiểm tra an toàn hỏi, bộ hồ sơ này là căn cứ để chứng minh đèn đúng loại.
 
-Biết các lỗi trên rồi, câu hỏi còn lại là nếu đặt từ Hà Nội thì HLB hỗ trợ xưởng ở Đà Nẵng đến đâu.
+Ba lỗi này đều tránh được nếu bộ hồ sơ được đòi đủ trước khi nhận hàng, kể cả khi đặt từ một nhà bán ở xa như HLB tại Hà Nội.
 
 ## HLB giao hàng và hỗ trợ xưởng ở Đà Nẵng thế nào
 
@@ -98,23 +98,25 @@ Chọn kênh theo quy mô và tiến độ trước, rồi mới xét giá. Đơ
 
 Đơn nhiều bộ, mã riêng hoặc có nghiệm thu thì chọn nhà phân phối ngoài tỉnh có hồ sơ theo hãng, hóa đơn VAT và lịch giao bằng văn bản. Sàn thương mại và nhóm mạng chỉ nên dùng khi người bán trả lời đủ sáu câu hỏi bằng chữ.
 
-Dạng đèn cũng quyết định nơi mua, vì mỗi kênh có sẵn một số kiểu. Cần đèn dạng máng thì xem [đèn chống cháy nổ 1m2](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-1m2/), cần treo cao thì xem [đèn LED highbay chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-chong-chay-no/).
+Trước khi hỏi nhà bán, chốt dạng đèn để báo giá cùng mã. Khu cần đèn dạng máng thì xem [đèn chống cháy nổ 1m2](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-1m2/), khu trần cao thì xem [đèn LED highbay chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-chong-chay-no/).
 
-Với đèn chống cháy nổ tại Đà Nẵng, bạn gửi cho HLB loại hơi, khí hoặc bụi trong khu lắp cùng kích thước và chiều cao lắp. Chúng tôi gợi ý loại đèn và danh sách hồ sơ cần xin nhà bán, liên hệ qua Zalo hoặc hotline 0967569588.
+Với đèn chống cháy nổ tại Đà Nẵng, bạn gửi cho HLB loại hơi, khí hoặc bụi trong khu lắp cùng kích thước và chiều cao lắp. Chúng tôi gợi ý loại đèn và danh sách hồ sơ cần xin nhà bán; bạn liên hệ qua Zalo hoặc hotline 0967569588.
 
 ## Câu hỏi thường gặp (FAQ)
 
 ### Đèn nhà xưởng IP65 dùng được ở kho sơn không?
 
-Không. Hơi dung môi và bụi sơn có thể bắt cháy, còn IP65 không có nhãn Ex. Khu nào là vùng nguy hiểm do chủ cơ sở hoặc đơn vị an toàn xác định, xem thêm bài [đèn chống cháy nổ là gì](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-la-gi/). Khu không có hơi, bụi cháy thì đèn IP65 vẫn hợp, ví dụ [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/).
+Không, nếu kho sơn được xác định là vùng nguy hiểm do hơi dung môi và bụi sơn. Khi đó cần đèn có nhãn Ex hợp nhóm khí và cấp T của dung môi, không chỉ đèn kín bụi nước. Vùng nguy hiểm do chủ cơ sở hoặc đơn vị an toàn xác định, xem bài [đèn chống cháy nổ là gì](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-la-gi/).
+
+Khu không có hơi, bụi cháy thì dùng đèn nhà xưởng thường, chọn cấp IP theo bụi và ẩm của khu. Các mẫu ở danh mục [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/) có cả IP40, IP54 và IP65.
 
 ### Xưởng gần biển ở Đà Nẵng cần lưu ý gì khi chọn đèn?
 
-Cần hỏi nhà bán thêm vật liệu vỏ, gioăng và ốc vít, vì hơi muối ăn mòn vỏ đèn và làm hỏng gioăng theo thời gian. Cấp IP chỉ nói về bụi và nước, không nói đèn chịu muối đến đâu. Nhà bán nên nêu rõ vật liệu vỏ và hãng nào có thử nghiệm chống muối thì gửi kèm.
+Cần hỏi nhà bán thêm vật liệu vỏ, gioăng và ốc vít, vì hơi muối ăn mòn vỏ và ốc vít kim loại theo thời gian. Cấp IP chỉ nói về bụi và nước, không nói đèn chịu muối đến đâu. Hãng nào có kết quả thử nghiệm chống ăn mòn thì xin gửi kèm hồ sơ Ex.
 
 ### HLB có bán đèn chống cháy nổ tại Đà Nẵng không?
 
-Website HLB hiện không đăng bán đèn chống cháy nổ, chỉ đăng đèn nhà xưởng thường. Hàng giao từ kho Hà Nội, và HLB không có điểm bán tại Đà Nẵng. Cần tư vấn trước khi đặt hàng thì bạn gọi hotline 0967569588.
+Website HLB hiện không đăng bán đèn chống cháy nổ, chỉ đăng đèn nhà xưởng thường. HLB không có điểm bán tại Đà Nẵng. Cần tư vấn trước khi đặt hàng thì bạn gọi hotline 0967569588.
 
 # C. Ghi chú cho người duyệt
 
@@ -163,6 +165,8 @@ Bỏ 12 ý. Sai hoặc không kiểm chứng (8): "IECEx, ATEX" không kèm hồ
 | Thay bóng LED vào chụp cũ | chụp chống nổ cũ; nguồn sáng ghi trong hồ sơ | Lỗi hay gặp khi mua đèn chống cháy nổ |
 | Giữ hồ sơ cho nghiệm thu | bộ hồ sơ; biên bản bàn giao | Lỗi hay gặp khi mua đèn chống cháy nổ |
 | So báo giá cùng điều kiện | chênh nhau vì; phụ kiện đấu nối | So sánh báo giá đèn chống cháy nổ cùng điều kiện |
-| HLB giao từ kho Hà Nội | kho Hà Nội; HLB bán và giao hàng toàn quốc | HLB giao hàng và hỗ trợ xưởng ở Đà Nẵng thế nào |
+| HLB giao từ kho Hà Nội | kho Hà Nội; HLB bán và giao hàng toàn quốc | HLB giao hàng và hỗ trợ xưởng ở Đà Nẵng thế nào (chỉ ở đây; FAQ 3 không nhắc lại kho) |
+| Bóng LED rời cho chụp cũ: báo giá chỉ ghi bóng | báo giá chỉ ghi bóng; bóng LED rời | Lỗi hay gặp khi mua đèn chống cháy nổ |
+| Kho sơn cần đèn Ex, không chỉ kín bụi nước | nhóm khí và cấp T của dung môi | Câu hỏi thường gặp (FAQ), IP65 và kho sơn |
 | Phân vùng nguy hiểm do chủ cơ sở xác định | phân vùng nguy hiểm; đơn vị an toàn xác định | Chọn nơi mua đèn chống cháy nổ theo từng trường hợp |
 | Ven biển, hơi muối | hơi muối; gioăng | Câu hỏi thường gặp (FAQ) |

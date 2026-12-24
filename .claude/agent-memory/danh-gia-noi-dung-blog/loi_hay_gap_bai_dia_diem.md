@@ -10,4 +10,5 @@ metadata:
 - Hay gộp "hơi, khí hoặc bụi" với Zone 1/2 và nhóm IIA-IIC (chỉ cho khí); vùng bụi chưa có trong tieu_chuan_da_kiem.csv, không gợi ý mã.
 - Link danh mục công suất làm "ví dụ đèn IP65": danh mục 100W có IP40, IP54, IP65; kiểm bằng curl đếm "IP[0-9][0-9]" trên trang danh mục.
 - Ý "thay bóng LED vào chụp cũ" đã có ở bài Philips dòng 170; bài chống nổ khác nhắc lại là trùng ý D13.
+- Gợi ý câu nhắc HLB trong bài Ex: không viết "nhà bán ở xa như HLB" (ngầm HLB bán đèn Ex khi 2b báo giá còn chờ). Vòng 2 đếm lại từ FAQ đã sửa (dễ lệch 40-80).
 - In tiếng Việt từ Python trên máy: dùng `python -X utf8` và `sys.stdout.reconfigure(encoding='utf-8')`, ghi ra file rồi cat.
