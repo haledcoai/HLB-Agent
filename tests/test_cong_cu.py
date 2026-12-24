@@ -7,6 +7,7 @@ import contextlib
 import io
 import json
 import os
+import re
 import runpy
 import subprocess
 import sys
@@ -685,6 +686,23 @@ def test_hook_nhac_cham_bo_qua_bao_cao():
                 chay(p.da_sua, tool_input={"file_path": path})
                 ra = chay(p.stop)
                 assert '"block"' in ra and "Bai_x.md" in ra, ra
+
+
+def test_sapo_cau_gioi_thieu():
+    def loi(sapo, than="Nội dung."):
+        body = list(enumerate(["# Tiêu đề", "", sapo, "", "## Mục", "", than], 1))
+        rep = k.Report()
+        k.check_text(rep, body, k.cau_gioi_thieu(body))
+        k.check_hau_truong(rep, body)
+        k.check_trinh_bay(rep, body, "đèn nhà xưởng")
+        return [e for _, e in rep.items["LỖI"] if re.search("hậu trường|văn mẫu|sapo", e)]
+    dau = "Chọn đèn nhà xưởng sai thì nền tối. "
+    assert not loi(dau + "Bài viết này giúp bạn tính đúng số đèn.")
+    assert not loi(dau + "Bài viết dưới đây sẽ giúp bạn tính đúng số đèn.")
+    assert loi(dau + "Bài so các dòng và chỉ cách chọn.")
+    assert loi(dau + "Bài viết này giúp bạn tính đèn. Bài viết này hướng dẫn bạn lắp.")
+    assert loi(dau, "Bài viết này giúp bạn tính đúng số đèn.")
+    assert loi("Chủ xưởng " + "rất " * 40 + "cần đèn nhà xưởng.")
 
 
 def test_trung_noi_bo():

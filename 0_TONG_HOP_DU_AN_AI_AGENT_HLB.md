@@ -83,6 +83,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **Bổ sung quy tắc sapo bài blog (24/12/2026, người dùng chốt trong chat):** sapo tóm lược ý cốt lõi, khơi tò mò, trả lời 3 câu hỏi (viết cho ai, giúp thế nào, lợi ích gì); từ khóa chính trong 150 ký tự đầu; cho phép tối đa một câu "Bài viết này giúp bạn..." nêu cách làm và lợi ích, câu liệt kê mục lục vẫn cấm. `viet.md` 2.1 (bản gốc), file 1 mục 7.1, Knowledge 8.4, `cham_blog.md` I2, I6, I7, `cham_chung.md`, `agent-blog.md`, `kiem_tra_bai.py`. Script cũng sửa giới hạn đoạn gộp sapo và trả lời nhanh thành 40-80 từ cho khớp Knowledge 8.1. Chưa áp cho danh mục.
 - **Bỏ nốt yêu cầu ghi giá kèm ngày (24/12/2026, người dùng chốt trong chat):** ba chỗ còn sót trái quy tắc 23/12/2026 (không gắn ngày vào giá): Knowledge 8.1, `cham_chung.md` (đoạn trả lời nhanh), `viet_danh_muc.md` Bước 4. Từ khóa giá nay ghi khoảng giá kèm yếu tố làm giá chênh.
 - **Lượt điều phối nhận thêm việc khi còn suất trống (23/12/2026, người dùng chốt trong chat):** người dùng duyệt 5 outline liền nhau, bảng gọi lượt ngay ở bài đầu, lượt đọc bảng khi mới thấy một bài rồi chỉ làm bài đó, 8 việc khác chờ dù còn 4 suất. Nay đọc lại bảng ngay sau khi giao Agent con lần đầu và mỗi khi một Agent con báo xong. `DIEU_PHOI.md` mục 4 bước 3a, 5, 8.
 

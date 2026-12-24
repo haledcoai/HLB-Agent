@@ -255,9 +255,39 @@ HAU_TRUONG = {
 }
 
 
+# Mot cau gioi thieu bai duoc phep trong sapo blog (nguoi dung chot 24/12/2026, viet.md muc 2.1).
+# Cau muc luc (neu, so, gom, liet ke...) khong nam trong mau nay nen van la LOI
+CAU_GIOI_THIEU = re.compile(r"\bbài(?: viết)?(?: này| dưới đây| sau đây)?(?: sẽ)? (?:giúp|chỉ|hướng dẫn|giới thiệu|cung cấp|"
+                            r"giải thích|phân tích)\b|\btrong bài viết này\b")
+CUM_GIOI_THIEU = ("bài viết dưới đây sẽ giúp", "trong bài viết này")
+
+
+def cau_gioi_thieu(body):
+    """(dong, cau) gioi thieu bai dau tien trong doan sapo, khong co thi (None, "")."""
+    if DM:
+        return None, ""
+    trong_sapo = False
+    for no, line in body:
+        s = line.strip()
+        if s.startswith("## "):
+            break
+        if not s or s.startswith("# ") or IMAGE.fullmatch(s) or PLACEHOLDER.fullmatch(s):
+            if trong_sapo:
+                break
+            continue
+        trong_sapo = True
+        for c in cau(s):
+            if CAU_GIOI_THIEU.search(norm(c)):
+                return no, norm(c)
+    return None, ""
+
+
 def check_hau_truong(rep, body):
+    no_gt, cau_gt = cau_gioi_thieu(body)
     for no, line in body:
         text = norm(strip_markup(IMAGE.sub("", line)))
+        if no == no_gt:
+            text = norm(text.replace(cau_gt, "", 1))
         text = re.sub(r"^(?:[-+]|\d+\.) ", "", text)
         for loai, mau in HAU_TRUONG.items():
             m = mau.search(text)
@@ -266,7 +296,7 @@ def check_hau_truong(rep, body):
                               "(file 1 mục 7.1): %s" % (loai, m.group(0).strip(" .,:;!?"), short(line)))
 
 
-def check_text(rep, lines):
+def check_text(rep, lines, gioi_thieu=(None, "")):
     """Dau gach, emoji, tu cam, thuat ngu, so dien thoai. Ap dung cho phan A va B."""
     for no, line in lines:
         if "—" in line or "–" in line:
@@ -279,7 +309,10 @@ def check_text(rep, lines):
             if m:
                 rep.error(no, "Từ tuyệt đối \"%s\": %s" % (m.group(0), short(line)))
         for pat in AI_PHRASES:
-            m = re.search(pat, text)
+            if pat in CUM_GIOI_THIEU and no == gioi_thieu[0]:
+                m = re.search(pat, norm(strip_markup(line)).replace(gioi_thieu[1], "", 1))
+            else:
+                m = re.search(pat, text)
             if m:
                 rep.error(no, "Cụm văn mẫu kiểu AI \"%s\": %s" % (m.group(0).strip(" .!?"), short(line)))
         # Viet nhu bai tu van, khong nhu ban tong hop nguon (nguoi dung chot 11/12/2026, file 1 muc 7.1)
@@ -390,6 +423,7 @@ def check_structure(rep, body):
 
 CAU_DAI = 35       # cau tot nhat khoang 20 tu, tu 35 tu canh bao
 DOAN_TOI_DA = 80   # doan tot nhat 2,5-3 dong (khoang 50-70 tu), toi da 4 dong (khoang 80 tu)
+SAPO_KY_TU = 150
 SAPO = (40, 80)    # doan mo dau 2,5-3 dong
 FAQ_H = re.compile(r"câu hỏi thường gặp|hỏi đáp|\bfaq\b", re.I)
 
@@ -476,6 +510,12 @@ def check_trinh_bay(rep, body, kw, muc_anh=None):
         dau = cau(text)[:1]
         if dau and kwn not in norm(dau[0]):
             rep.error(no, "Câu đầu tiên của đoạn mở đầu (sapo) phải có từ khóa chính \"%s\"" % kw)
+        elif dau and not DM:
+            # Tu khoa nam tron trong 150 ky tu dau (nguoi dung chot 24/12/2026, viet.md muc 2.1)
+            het = norm(strip_markup(text)).find(kwn) + len(kwn)
+            if het > SAPO_KY_TU:
+                rep.error(no, "Từ khóa chính \"%s\" kết thúc ở ký tự %d của sapo, phải nằm trong %d ký tự đầu "
+                              "(viet.md mục 2.1)" % (kw, het, SAPO_KY_TU))
         n = len(norm(strip_markup(text)).split())
         if not SAPO[0] <= n <= SAPO[1]:
             rep.warn(no, "Đoạn mở đầu (sapo) có %d từ, tốt nhất 2,5-3 dòng (khoảng %d-%d từ)" % (n, SAPO[0], SAPO[1]))
@@ -1045,8 +1085,9 @@ def check_quick_answer(rep, body):
     qa = blocks[-1]
     n = len(norm(strip_markup(" ".join(s for _, s in qa))).split())
     gop = " (gộp với mở bài)" if len(blocks) == 1 else ""
-    if not 40 <= n <= 60:
-        rep.truoc_cham(qa[0][0], "Đoạn trả lời nhanh%s có %d từ, cần 40-60 (Knowledge 8.1)" % (gop, n))
+    tran = SAPO[1] if len(blocks) == 1 else 60  # doan gop theo do dai sapo (Knowledge 8.1)
+    if not 40 <= n <= tran:
+        rep.truoc_cham(qa[0][0], "Đoạn trả lời nhanh%s có %d từ, cần 40-%d (Knowledge 8.1)" % (gop, n, tran))
     else:
         rep.info(qa[0][0], "Đoạn trả lời nhanh%s %d từ" % (gop, n))
 
@@ -1525,7 +1566,7 @@ def main():
             muc_ip = set(re.findall(r"\bIP\s?-?(\d{2})\b", dong_h, re.I)) if re.match(r"#{2,4} ", dong_h) else set()
             if len(muc_ip) == 1 and "ip%s" % list(muc_ip)[0] not in tu_khoa_dm.replace(" ", ""):
                 rep.error(no_h, "Heading gắn một mức IP%s, viết \"chọn cấp IP nào\" hoặc nêu từ hai mức (Knowledge mục 1)" % list(muc_ip)[0])
-    check_text(rep, a + b)
+    check_text(rep, a + b, cau_gioi_thieu(b))
     check_hau_truong(rep, b)
     no_title, title = seo.get("SEO title", (None, ""))
     for ten, t in tieu_de.trung_khuon(title, os.path.splitext(os.path.basename(args.article))[0]):

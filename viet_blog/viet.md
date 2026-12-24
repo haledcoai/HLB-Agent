@@ -43,8 +43,8 @@ Phiên bản: 22/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trư
 2. **Câu kết H2 rỗng:** câu kết phải chốt một ý cụ thể của phần đó rồi mới gợi sang H2 sau (file 1 mục 7).
 3. **Khẳng định chưa có nguồn:** mỗi con số, khẳng định về hãng, về HLB phải có nguồn và đúng phạm vi cột "Đúng cho" của `ghi_chu_viet.md`; không so hoặc trừ hai số khác phạm vi. Không có nguồn thì bỏ.
 4. **Diễn đạt kỹ thuật chưa chặt:** đúng tên đại lượng, điều kiện đo, chiều tăng giảm; hai mục không nói trái nhau.
-5. **Lộ hậu trường nghiên cứu:** đọc từng câu phần B theo phép thử ở file 1 mục 7.1; câu nói về bài viết, việc tra cứu, trang khác hay từ khóa thì bỏ hoặc viết lại.
-6. **Title và sapo yếu:** đọc riêng SEO title và sapo như người vừa tìm trên Google. Title theo Knowledge 9.4, sapo theo mục 2.1. Sapo còn dùng được nguyên cho sản phẩm khác khi thay từ khóa, hoặc bỏ đi không mất gì, thì viết lại.
+5. **Lộ hậu trường nghiên cứu:** đọc từng câu phần B theo phép thử ở file 1 mục 7.1; câu nói về bài viết (trừ một câu giới thiệu bài trong sapo, mục 2.1), việc tra cứu, trang khác hay từ khóa thì bỏ hoặc viết lại.
+6. **Title và sapo yếu:** đọc riêng SEO title và sapo như người vừa tìm trên Google. Title theo Knowledge 9.4, sapo theo mục 2.1 (đủ 3 câu hỏi: viết cho ai, giúp thế nào, lợi ích gì). Sapo còn dùng được nguyên cho sản phẩm khác khi thay từ khóa, hoặc bỏ đi không mất gì, thì viết lại.
 
 Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md --truoc-cham` tới khi 0 LỖI và hết dòng `[SỬA TRƯỚC KHI CHẤM]` (câu từ 35 từ, đoạn quá 80 từ, đoạn trả lời nhanh ngoài 40-60 từ, CTA quá 2 câu, ý lặp theo bảng ý; 22/12/2026). Cảnh báo bảng ý ("Ý ... nằm ở N H2") phải xử lý hết như lỗi: xóa bản thừa hoặc rút thành nửa câu dẫn không chứa cụm nhận diện (chốt 08/12/2026). Không in checklist ra, chỉ báo ở phần C những điểm còn cần người dùng xử lý.
 
@@ -52,12 +52,22 @@ Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md --truoc-cham` tới khi
 
 ### 2.1 Đoạn mở đầu (sapo)
 
-Người dùng chốt 22/12/2026, thay bản cũ. Sapo có một việc: làm người vừa bấm vào thấy đúng chuyện của mình và nhận được ngay một điều dùng được. Sapo không phải mục lục, định nghĩa hay bảng thông số.
+Người dùng chốt 22/12/2026, bổ sung 24/12/2026. Sapo nằm ngay dưới tiêu đề, là đoạn cần viết chỉn chu nhất bài: tóm lược thông tin cốt lõi của bài, làm người vừa bấm vào thấy đúng chuyện của mình, nhận được ngay một điều dùng được và muốn đọc tiếp.
 
-**Cấu trúc**, 2-4 câu, 40-80 từ:
-1. **Câu đầu, có từ khóa chính** (thiếu là LỖI): vào thẳng quyết định, rủi ro hoặc câu trả lời, theo bảng dưới.
-2. **Câu giữa:** điều quan trọng nhất của bài, có con số hoặc tiêu chí kèm điều kiện, để người chỉ đọc sapo vẫn làm được một việc đúng.
-3. **Câu cuối:** điều còn phải quyết hoặc dễ sai tiếp theo, tự nhiên kéo người đọc xuống dưới. Chủ ngữ là người đọc, cái đèn hoặc cái xưởng, **không phải "Bài"**.
+**Sapo trả lời 3 câu hỏi** (24/12/2026):
+
+| Câu hỏi | Viết gì |
+|---|---|
+| Viết cho ai? (vấn đề) | Chỉ ra người đọc (chủ xưởng, nhà thầu, người phụ trách điện...) và nỗi lo hoặc nhu cầu của họ. Không bắt buộc gọi tên, miễn đọc tình huống là họ nhận ra mình |
+| Giúp họ như thế nào? (giải pháp) | Tóm lược điều cốt lõi: cách làm hoặc tiêu chí giải quyết vấn đề đó, có con số hoặc điều kiện cụ thể |
+| Mang lại lợi ích gì? (kết quả) | Kết quả cụ thể người đọc có được: chọn đúng công suất, tính được số đèn, tránh mua thừa. Chỉ hứa điều thân bài làm được |
+
+**Cấu trúc**, 2-4 câu, 2,5-3 dòng (40-80 từ):
+1. **Câu đầu, có từ khóa chính, nằm trọn trong 150 ký tự đầu của sapo** (khoảng 1,5 dòng; thiếu hoặc quá là LỖI): nêu vấn đề của người đọc, vào thẳng quyết định, rủi ro hoặc câu trả lời, theo bảng dưới.
+2. **Câu giữa:** giải pháp, là điều quan trọng nhất của bài kèm con số hoặc điều kiện, để người chỉ đọc sapo vẫn làm được một việc đúng.
+3. **Câu cuối:** lợi ích và điều còn phải quyết hoặc dễ sai tiếp theo, khơi tò mò để người đọc kéo xuống.
+
+**Câu giới thiệu bài** (24/12/2026): sapo được có **tối đa một câu** kiểu "Bài viết này giúp bạn/hướng dẫn bạn...", khi câu đó nêu cả cách làm và lợi ích cụ thể. Không bắt buộc; bài cùng loạt đã dùng thì diễn đạt khác để không trùng khuôn. Chỉ áp cho đoạn sapo, thân bài vẫn cấm (file 1 mục 7.1).
 
 | Từ khóa | Câu đầu mở bằng |
 |---|---|
@@ -70,11 +80,12 @@ Người dùng chốt 22/12/2026, thay bản cũ. Sapo có một việc: làm ng
 Title là câu hỏi thì sapo phải trả lời hoặc nêu tiêu chí để trả lời. Câu đầu chỉ nêu công dụng chung ("hợp kho, xưởng...") không tính là đúng kiểu trong bảng.
 
 **Không viết:**
-- "Bài nêu/so/gom/chia/hướng dẫn...", "Qua bài, bạn sẽ..." (script báo LỖI).
+- Câu chỉ liệt kê mục lục: "Bài nêu/so/gom/chia/liệt kê..." (script báo LỖI).
 - Câu đầu kiểu "X là chip của hãng Y" khi người tìm không hỏi "là gì" hay "của nước nào".
 - Chuỗi mã model, thông số dồn liền nhau. Chỉ giữ con số giúp người đọc quyết định.
 - Giới thiệu chung về đèn LED, giới thiệu HLB, câu "Nếu chưa rõ khái niệm nền, bạn xem trước..." ở phần mở đầu. Link kiến thức nền đặt trong thân bài, đúng chỗ nhắc khái niệm.
 - Tình huống phổ thông đúng với mọi sản phẩm cùng loại ("báo giá chỉ ghi tên hãng, không có mã"). Bài hãng nào thì mở bằng điều chỉ đúng với hãng đó.
+- Khơi tò mò bằng giật tít, úp mở, hứa quá điều bài làm được; cụm ở Knowledge 8.4 ("bí quyết", "khám phá", "bạn đang băn khoăn"...) vẫn cấm.
 - Tình huống dọa quá mức hoặc số liệu, trải nghiệm không có nguồn.
 
 **Thuật ngữ:** sapo chỉ dùng thuật ngữ bắt buộc phải có. Thuật ngữ là trọng tâm của bài (nhãn Ex) thì giải thích vài chữ ngay tại đó; thuật ngữ phổ biến (IP, lm/W, W, lux) được giải thích ở lần đầu trong thân bài, không tính lỗi. Title không cần giải thích.
@@ -86,6 +97,8 @@ Title là câu hỏi thì sapo phải trả lời hoặc nêu tiêu chí để t
 **Ví dụ đúng** (học cách nghĩ, không chép khuôn câu; script cảnh báo khi câu đầu sapo giống bài khác):
 - "Đèn highbay là đèn LED công suất lớn, thường từ 100W, treo ở trần cao từ khoảng 6 m trong nhà xưởng, nhà kho. Trần thấp hơn mức đó mà vẫn dùng highbay thì dễ chói. Vì vậy hãy đo chiều cao lắp trước, rồi mới chọn công suất và góc chiếu." (từ khóa "là gì")
 - "Chọn nguồn Meanwell vừa khít công suất đèn thì nguồn phải chạy đầy tải giữa xưởng mái tôn nóng. Đèn 100W nên đi với nguồn từ 125W, đèn 150W nên lên loại 240W. Chọn đúng công suất rồi, bạn còn phải tránh hàng nhái, vì chính hãng cũng cảnh báo có nguồn giả trên thị trường."
+
+- "Chọn công suất đèn nhà xưởng theo cảm tính, chủ xưởng dễ gặp cảnh trần cao mà nền vẫn tối, hoặc trần thấp mà đèn chói. Nên chốt chiều cao lắp trước, rồi mới tính theo diện tích và độ rọi cần có. Bài viết này hướng dẫn bạn tính từ ba số đo đó, để biết cần mua bao nhiêu đèn trước khi xin báo giá." (có câu giới thiệu bài, đủ vấn đề, giải pháp, lợi ích)
 
 ### 2.2 Đoạn trả lời nhanh, ví dụ tính toán
 - Đoạn trả lời nhanh (Knowledge 8.1) đặt ngay sau sapo, hoặc gộp với sapo khi sapo đã trả lời thẳng câu hỏi chính.

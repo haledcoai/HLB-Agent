@@ -143,7 +143,7 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 
   | Loại | Ví dụ sai | Cách viết đúng |
   |---|---|---|
-  | Nói về chính bài viết | "bài viết theo góc người chọn đèn", "Bài gom 6 model", "số thứ tự không phải xếp hạng" | Bỏ, vào thẳng nội dung |
+  | Nói về chính bài viết | "bài viết theo góc người chọn đèn", "Bài gom 6 model", "số thứ tự không phải xếp hạng" | Bỏ, vào thẳng nội dung. Riêng sapo bài blog được có một câu "Bài viết này giúp bạn..." nêu cách làm và lợi ích (`viet_blog/viet.md` 2.1, 24/12/2026) |
   | Kể việc tra cứu | "Chúng tôi đã rà website hãng ngày 30/10", "đọc ngày 08/12", "tại ngày viết", "website HLB chưa có trang cho mẫu này" | Viết thẳng kết quả, hoặc bỏ. Ngày và URL để phần C |
   | Đáp lại trang khác | "Cách nói 'chip Luxeon của Philips' trên nhiều trang bán hàng đã lỗi thời", "nhiều nguồn mô tả là..." | Nói sự thật: "Lumileds tách khỏi Philips từ năm 2017, nên đèn chip Luxeon không đi kèm bảo hành Philips" |
   | Nói về từ khóa, Google | "nhiều người tìm bằng cụm...", "câu trả lời cho 'chip của nước nào' là" | Dùng cụm đó tự nhiên trong câu, không nhắc tới việc tìm kiếm |
