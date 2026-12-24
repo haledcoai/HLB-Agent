@@ -12,6 +12,8 @@
 | Phân loại timer, cảm biến, PLC; dimming 0-10V, DALI; lưu ý dòng xung khởi động, MCB đường cong C, sóng hài bậc 3 trên dây trung tính, cân tải 3 pha | https://btb-electric.com/vi/tu-dien-chieu-sang-la-gi/ (tóm tắt qua WebFetch) | Ý tham khảo; số liệu cụ thể (độ lớn dòng xung) phải tra datasheet driver hoặc hãng aptomat, không tra được thì chỉ viết định tính |
 | IEC 61439-1 (tổ hợp đóng cắt và điều khiển hạ áp, thay IEC 60439-1; bản mới nhất IEC 61439-1:2020) | https://webstore.iec.ch/en/publication/5457 | Tiêu chuẩn tủ điện hạ áp nói chung; chưa có trong `tieu_chuan_da_kiem.csv`, chưa tìm ra mã TCVN tương ứng: nếu dùng thì thêm dòng IEC vào file kèm nguồn, không ghi mã TCVN |
 | Cấp IP theo TCVN 4255:2025 (IEC 60529:2013), Knowledge mục 6 | `tieu_chuan_da_kiem.csv` | Giải thích số IP, dùng cho vỏ tủ |
+| Meanwell HLG-150H: dòng xung bật nguội 65A (425 µs, 230 VAC); tối đa 4 driver trên MCB B 16A, 7 driver trên MCB C 16A; rò dưới 0,75 mA; chịu xung L-PE 4 kV, L-L 2 kV; PF 0,95 | https://www.meanwell.com/Upload/PDF/HLG-150H/HLG-150H-SPEC.PDF (đọc 24/12/2026) | Riêng driver HLG-150H, ví dụ về driver 150W; không khẳng định B6-150 dùng driver này |
+| IEC 61439-1:2020 | https://webstore.iec.ch/en/publication/32338, đã thêm vào `tieu_chuan_da_kiem.csv` 24/12/2026 | Tiêu chuẩn tủ hạ áp nói chung |
 
 Chưa đọc được: btb-electric.com (bản lưu `serp/06` chỉ có 15 từ, đã đọc bằng WebFetch, bản tóm tắt); codienhanoi.vn, haledco.com mục tủ đèn đường (chỉ xem tiêu đề SERP, không cần cho bài). Giá thật của aptomat, contactor, timer từng hãng và độ lớn dòng khởi động driver B6-150 chưa tra.
 
