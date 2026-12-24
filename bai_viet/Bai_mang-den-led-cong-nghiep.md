@@ -40,7 +40,7 @@ Biết kiểu máng và cách bố trí rồi, điều còn lại là mỗi hãn
 
 ## Bảng so sánh nhanh 7 mẫu máng đèn nhiều hãng
 
-Năm mẫu máng chưa có nguồn sáng nên sáng bao nhiêu tùy tuýp lắp, chỉ hai batten có quang thông cố định. Cách đọc lm/W, Ra và PF xem thêm ở bài [11 thông số đèn LED](https://denlednhaxuongcaocap.com/tu-van/11-thong-so-den-led/). Ô dấu "-" là chưa có số để so.
+Bốn mẫu máng trần chưa có nguồn sáng nên sáng bao nhiêu tùy tuýp lắp, chỉ hai batten có quang thông cố định. Cách đọc lm/W, Ra và PF xem thêm ở bài [11 thông số đèn LED](https://denlednhaxuongcaocap.com/tu-van/11-thong-so-den-led/). Ô dấu "-" là chưa có số để so.
 
 | Mẫu (hãng) | Kiểu máng | Công suất, quang thông | Kích thước (mm) | Giá bán lẻ (đồng) |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ Năm mẫu máng chưa có nguồn sáng nên sáng bao nhiêu tùy tuýp lắp,
 | BN012C 20W (Philips) | Batten liền khối | 20W; 1.900-2.000 lm | 1174 x 28 x 36 | - |
 | M36 1200/50W (Rạng Đông) | Batten liền khối | 50W; 5.250-5.750 lm | 1184 x 68 x 36 | - |
 
-Giá bán lẻ thực tế thay đổi theo đại lý, số lượng và thời điểm mua. Hai batten cho sẵn quang thông, còn năm mẫu đầu chỉ sáng bằng tuýp bạn lắp vào, nên với máng trần hãy tính quang thông theo tuýp định mua.
+Giá bán lẻ thực tế thay đổi theo đại lý, số lượng và thời điểm mua. Hai batten cho sẵn quang thông, còn bốn mẫu máng trần chỉ sáng bằng tuýp bạn lắp vào, nên với máng trần hãy tính quang thông theo tuýp định mua.
 
 ## 7 mẫu máng đèn LED công nghiệp đáng cân nhắc
 
