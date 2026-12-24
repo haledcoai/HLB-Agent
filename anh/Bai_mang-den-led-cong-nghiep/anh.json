@@ -65,27 +65,6 @@
       "trang_thai": "cho_duyet"
     },
     {
-      "ten": "so-do-ba-kieu-mang-den-led.jpg",
-      "file": "anh/Bai_mang-den-led-cong-nghiep/so-do-ba-kieu-mang-den-led.jpg",
-      "nguon": "python",
-      "alt": "Bảng so sánh ba kiểu máng đèn LED công nghiệp cho nhà xưởng",
-      "chu_thich": "Ba kiểu máng khác nhau ở tuýp, cách tính giá và việc phải thay khi hỏng",
-      "mo_ta_media": "",
-      "ghi_chu_duoi_anh": "",
-      "mo_ta": "Sơ đồ ba kiểu máng đèn LED: máng không kèm bóng, bộ máng có bóng, batten liền khối",
-      "url_website": null,
-      "media_id": null,
-      "dai_dien": true,
-      "ghi_chu": "Vẽ Python từ nội dung mục H2 của bài, script ve_so_do.py",
-      "prompt": "",
-      "tac_gia": "",
-      "url_nguon": "",
-      "kieu": "so-do",
-      "ly_do_doi_ten": "",
-      "khop_ngu_canh": "Đoạn nói ba kiểu máng; ảnh là bảng 3 cột tóm tắt thành phần, tuýp, giá, khi hỏng, nơi hợp",
-      "trang_thai": "cho_duyet"
-    },
-    {
       "ten": "bo-mang-led-tube-nhom-mpe-mlt-220.jpg",
       "file": "anh/Bai_mang-den-led-cong-nghiep/bo-mang-led-tube-nhom-mpe-mlt-220.jpg",
       "nguon": "nha-san-xuat",
@@ -125,6 +104,27 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói máng IF01 đi kèm tăng phô từ; ảnh là máng chóa đơn mã 136GA từ trang hãng, không chữ",
+      "trang_thai": "cho_duyet"
+    },
+    {
+      "ten": "so-do-ba-kieu-mang-den-led.jpg",
+      "file": "anh/Bai_mang-den-led-cong-nghiep/so-do-ba-kieu-mang-den-led.jpg",
+      "nguon": "python",
+      "alt": "Ba kiểu máng đèn LED công nghiệp: máng trần, bộ máng đôi kèm tuýp, batten liền khối",
+      "chu_thich": "Máng trần, bộ máng kèm tuýp và batten liền khối là ba kiểu máng đèn LED công nghiệp cho xưởng",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "",
+      "mo_ta": "Sơ đồ ba kiểu máng đèn LED: máng không kèm bóng, bộ máng có bóng, batten liền khối",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": true,
+      "ghi_chu": "Ảnh ghép bố cục từ ba ảnh thật trong bài: MPE MCN-120 (máng trần), MPE MLT-220 (bộ máng kèm tuýp), Philips BN012 (batten). Thay bảng so sánh Python theo góp ý người dùng",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "kieu": "ghep-anh-that",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Đoạn nói ba kiểu máng; ảnh ghép ba ảnh sản phẩm thật theo thứ tự trên xuống: máng không kèm bóng, bộ máng có bóng, batten liền khối",
       "trang_thai": "cho_duyet"
     }
   ]
