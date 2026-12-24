@@ -1,14 +1,14 @@
 {
   "file": "Bai_den-sac-chong-chay-no.md",
-  "sha256": "dd3d7ebbabb962bfd81d2efa8e242ab2b073b5015989bd397a66f76ec0e001ec",
-  "diem": 78,
+  "sha256": "dc17aa4726109e1f301bd0ba9ebddda2a895b925461e2840164644223e6b1c30",
+  "diem": 91,
   "diem_cho_nguoi_dung": 6,
-  "diem_tinh": 84,
-  "loi_bat_buoc": 3,
+  "diem_tinh": 97,
+  "loi_bat_buoc": 0,
   "nguong": 95,
-  "ket_luan": "CAN_SUA",
-  "vong": 1,
-  "che_do": "du",
-  "thoi_gian": "2026-12-24T10:24:13+07:00",
-  "bao_cao": ".danh_gia/bao_cao/Bai_den-sac-chong-chay-no_202612241024_vong1.md"
+  "ket_luan": "DAT",
+  "vong": 2,
+  "che_do": "kiem-lai",
+  "thoi_gian": "2026-12-24T13:14:18+07:00",
+  "bao_cao": ".danh_gia/bao_cao/Bai_den-sac-chong-chay-no_202612241314_vong2.md"
 }
