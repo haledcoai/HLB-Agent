@@ -327,11 +327,22 @@ def test_trao_so_giua_hai_model():
 
 def test_inline_url_va_placeholder():
     i = wp_draft.inline
-    assert i("[a](https://e.com/a**b) và **đậm**") == '<a href="https://e.com/a**b">a</a> và <strong>đậm</strong>'
+    assert i("[a](https://e.com/a**b) và **đậm**") == '<a href="https://e.com/a**b" target="_blank" rel="noopener">a</a> và <strong>đậm</strong>'
     assert i("**[CẦN BỔ SUNG: giá]**") == "<strong>[CẦN BỔ SUNG: giá]</strong>"
     assert i("**Giá [CẦN BỔ SUNG: giá] đồng** [LINK: x]") == \
         "<strong>Giá [CẦN BỔ SUNG: giá] đồng</strong> <strong>[LINK: x]</strong>"
-    assert i("**[x](https://a.vn/?a=1&b=2)**") == '<strong><a href="https://a.vn/?a=1&amp;b=2">x</a></strong>'
+    assert i("**[x](https://a.vn/?a=1&b=2)**") == '<strong><a href="https://a.vn/?a=1&amp;b=2" target="_blank" rel="noopener">x</a></strong>'
+    assert i("[x](https://denlednhaxuongcaocap.com/a/)") == '<a href="https://denlednhaxuongcaocap.com/a/">x</a>'
+    assert "_blank" in i("[x](https://denlednhaxuongcaocap.com.vn/a/)")
+
+
+def test_cam_ket_khong_lam_duoc():
+    def loi(c):
+        rep = k.Report()
+        k.check_text(rep, [(1, c)])
+        return [e for _, e in rep.items["LỖI"] if "Cam kết" in e]
+    assert loi("Đèn được bảo hành trọn đời.") and loi("Đèn không bao giờ hỏng.")
+    assert not loi("Đèn được bảo hành 2 năm, quá nhiệt lâu ngày làm chip hỏng vĩnh viễn.")
 
 
 def test_tai_anh_loi_giua_chung_khong_tai_trung():

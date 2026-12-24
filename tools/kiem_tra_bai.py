@@ -71,6 +71,9 @@ GENERIC_ANCHOR = ("tại đây", "xem thêm", "click", "bấm vào", "link này"
 ABSOLUTE = ["100%", "duy nhất", r"số 1(?![\d.,])", "hoàn hảo", "tốt nhất", "rẻ nhất", "hot nhất",
             "hàng đầu", "vượt trội", "siêu sáng", "đứng đầu"]
 
+# Cam ket khong lam duoc (nguoi dung chot 24/12/2026, file 1 muc 6.3)
+CAM_KET = re.compile(r"bảo hành (?:trọn đời|vĩnh viễn)|không bao giờ (?:bị )?(?:hỏng|hư|cháy)")
+
 # Cum van mau kieu AI (Knowledge 8.4)
 AI_PHRASES = [
     "trong thời đại công nghệ", r"(^|[.!?]\s+)ngày nay", r"hiện nay,.*ngày càng phổ biến",
@@ -308,6 +311,9 @@ def check_text(rep, lines, gioi_thieu=(None, "")):
             m = re.search(pat, text)
             if m:
                 rep.error(no, "Từ tuyệt đối \"%s\": %s" % (m.group(0), short(line)))
+        m = CAM_KET.search(text)
+        if m:
+            rep.error(no, "Cam kết không làm được \"%s\" (file 1 mục 6.3): %s" % (m.group(0), short(line)))
         for pat in AI_PHRASES:
             if pat in CUM_GIOI_THIEU and no == gioi_thieu[0]:
                 m = re.search(pat, norm(strip_markup(line)).replace(gioi_thieu[1], "", 1))

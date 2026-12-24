@@ -112,6 +112,7 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 - Em dash (—), en dash (–). Cần dấu nối thì chỉ dùng hyphen (-); ưu tiên dấu phẩy, dấu chấm.
 - Emoji.
 - Khẳng định tuyệt đối: "100%", "duy nhất", "số 1", "hoàn hảo", "tốt nhất", "rẻ nhất", "HOT nhất", "hàng đầu thị trường", "vượt trội", "siêu sáng". Áp cho cả HLB lẫn hãng khác, kể cả trong tiêu đề.
+- Cam kết không làm được (24/12/2026): "bảo hành trọn đời", "bảo hành vĩnh viễn", "không bao giờ hỏng". Thời hạn bảo hành theo Knowledge mục 1.1.
 - Câu quảng cáo chưa kiểm chứng trên website (Knowledge mục 5).
 - Câu nối "Điều này", "Ngoài ra", "Bên cạnh đó", "Việc...", "Không chỉ... mà còn": mỗi kiểu tối đa 1-2 lần. "nhưng", "tuy nhiên", "vì vậy" không giới hạn.
 - Cụm văn mẫu kiểu AI (Knowledge 8.4), kể cả câu mở sáo rỗng "Trong thời đại ngày nay...", "Không thể phủ nhận...". Từ 08/12/2026 được dùng "Tóm lại", "Nhìn chung" ở kết và câu dẫn "Hãy cùng tìm hiểu ở phần tiếp theo" cuối H2.
@@ -153,7 +154,7 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 - **Trình bày chuyên nghiệp phần giới thiệu sản phẩm, model (người dùng chốt 11/12/2026):** thông số dồn vào bảng; đoạn văn của mỗi model chỉ nói điều bảng không nói được: điểm khác biệt chính, hợp công trình nào và vì sao, lưu ý khi chọn, 2-3 câu liền mạch, không mở bằng chuỗi thông số sau dấu hai chấm, không gắn vế "nên hợp..." rập khuôn cho đủ. Giá trong câu viết gọn theo triệu đồng một chữ số thập phân ("khoảng 2,6-4,8 triệu đồng"), giá đầy đủ đến đồng để trong bảng giá (model, giá, ghi chú VAT).
 
 ### 7.2 Câu, đoạn và định dạng
-- **Câu:** câu khẳng định, tốt nhất 15-30 từ. Từ 35 từ trở lên thì ngắt.
+- **Câu:** câu khẳng định, đủ chủ ngữ và vị ngữ, đúng chính tả, ngữ pháp (24/12/2026; mục gạch đầu dòng, ô bảng, heading, chú thích ảnh được viết dạng cụm từ), tốt nhất 15-30 từ. Từ 35 từ trở lên thì ngắt.
 - **Đoạn:** 2-4 câu, tốt nhất 2,5-3 dòng (khoảng 50-70 từ), không quá 4 dòng (khoảng 80 từ). Giữa các đoạn có khoảng cách.
 - **Quan hệ từ** nối mạch câu, đoạn (nhưng, tuy nhiên, mặc dù, vì vậy, trong khi, dựa theo...). Dùng đa dạng, giới hạn số lần theo mục 6.3.
 - **Gạch đầu dòng** khi liệt kê từ 3 ý ngắn. Gạch đầu dòng mô tả nhiều mục thì viết **tên mục in đậm + dấu hai chấm**, rồi đến mô tả.

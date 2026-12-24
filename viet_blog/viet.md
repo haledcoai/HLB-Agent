@@ -42,7 +42,7 @@ Phiên bản: 22/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trư
 1. **Lặp ý:** mỗi ý chính còn giải thích ở heading khác, mục "Lỗi hay gặp" hay FAQ thì xóa bản thừa, giữ bản ở heading đúng phạm vi.
 2. **Câu kết H2 rỗng:** câu kết phải chốt một ý cụ thể của phần đó rồi mới gợi sang H2 sau (file 1 mục 7).
 3. **Khẳng định chưa có nguồn:** mỗi con số, khẳng định về hãng, về HLB phải có nguồn và đúng phạm vi cột "Đúng cho" của `ghi_chu_viet.md`; không so hoặc trừ hai số khác phạm vi. Không có nguồn thì bỏ.
-4. **Diễn đạt kỹ thuật chưa chặt:** đúng tên đại lượng, điều kiện đo, chiều tăng giảm; hai mục không nói trái nhau.
+4. **Diễn đạt kỹ thuật chưa chặt:** đúng tên đại lượng, điều kiện đo, chiều tăng giảm; hai mục không nói trái nhau. Câu văn đủ chủ ngữ, vị ngữ, đúng chính tả (file 1 mục 7.2).
 5. **Lộ hậu trường nghiên cứu:** đọc từng câu phần B theo phép thử ở file 1 mục 7.1; câu nói về bài viết (trừ một câu giới thiệu bài trong sapo, mục 2.1), việc tra cứu, trang khác hay từ khóa thì bỏ hoặc viết lại.
 6. **Title và sapo yếu:** đọc riêng SEO title và sapo như người vừa tìm trên Google. Title theo Knowledge 9.4, sapo theo mục 2.1 (đủ 3 câu hỏi: viết cho ai, giúp thế nào, lợi ích gì). Sapo còn dùng được nguyên cho sản phẩm khác khi thay từ khóa, hoặc bỏ đi không mất gì, thì viết lại.
 

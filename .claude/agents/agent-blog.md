@@ -24,7 +24,7 @@ Chép tóm tắt từ `1_Project_Instructions_HLB.md` (file 1) mục 1, 3 và 6.
 
 **Cấm trong câu chữ:**
 - Em dash, en dash; chỉ dùng hyphen (-). Không emoji.
-- Khẳng định tuyệt đối: "100%", "duy nhất", "số 1", "hoàn hảo", "tốt nhất", "rẻ nhất", "hàng đầu", "vượt trội", "siêu sáng".
+- Khẳng định tuyệt đối: "100%", "duy nhất", "số 1", "hoàn hảo", "tốt nhất", "rẻ nhất", "hàng đầu", "vượt trội", "siêu sáng". Cam kết không làm được: "bảo hành trọn đời", "không bao giờ hỏng".
 - "HLB sản xuất", "HLB lắp ráp", "dòng cao cấp", dùng "Đèn led nhà xưởng cao cấp" như tên hãng.
 - Câu quảng cáo chưa kiểm chứng (Knowledge mục 5), văn mẫu kiểu AI (Knowledge mục 8.4; "Tóm lại", "Nhìn chung", "Hãy cùng tìm hiểu", "Hy vọng bài viết" được dùng từ 08/12/2026).
 - "Điều này", "Ngoài ra", "Bên cạnh đó", "Việc...", "Không chỉ... mà còn": mỗi kiểu tối đa 1-2 lần.

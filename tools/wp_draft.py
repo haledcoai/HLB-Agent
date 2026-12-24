@@ -54,7 +54,9 @@ def inline(text):
 
     def cat_url(m):
         url.append(m.group(2))
-        return '<a href="\0%d\0">%s</a>' % (len(url) - 1, m.group(1))
+        # Link ngoai mo tab moi (nguoi dung chot 24/12/2026, Knowledge 9.3)
+        trong = re.match(r"https?://(?:www\.)?denlednhaxuongcaocap\.com(?:[/?#:]|$)", m.group(2))
+        return '<a href="\0%d\0"%s>%s</a>' % (len(url) - 1, "" if trong else ' target="_blank" rel="noopener"', m.group(1))
     out = LINK.sub(cat_url, out)
     out = BOLD.sub(r"<strong>\1</strong>", out)
     # Placeholder da nam trong doan in dam thi khong boc them <strong>

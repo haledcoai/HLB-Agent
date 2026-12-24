@@ -300,6 +300,11 @@ Tiền điện = công suất (kW) x số giờ dùng mỗi ngày x số ngày x
 Quy tắc so sánh thương hiệu (nguồn, cùng điều kiện, công bằng, "Chọn A khi ..., chọn B khi ...", tối đa 5 cột): `1_Project_Instructions_HLB.md` mục 5. Riêng theo loại bài:
 
 - **Toplist:** mỗi mục cùng cấu trúc (thông số chính, giá tham khảo, hợp loại nhà xưởng nào, lưu ý khi chọn). Không chấm điểm, không xếp hạng kiểu "tốt nhất", "đứng đầu"; số thứ tự chỉ để đánh mục. Vị trí các dòng BUFO, B-series trong danh sách: hỏi người dùng ở Bước 2. Cuối bài hướng dẫn chọn theo nhu cầu.
+- **Đánh giá (review) một sản phẩm** (24/12/2026):
+  - Nêu trước 3-5 tiêu chí quyết định với loại đèn đó (quang thông, góc chiếu theo chiều cao trần, cấp IP, driver, bảo hành), rồi đánh giá theo đúng các tiêu chí ấy bằng số liệu có nguồn.
+  - Giải thích lựa chọn thiết kế (chip, driver, vỏ tản nhiệt, chóa) ảnh hưởng gì tới người dùng, không chỉ chép bảng thông số của hãng. Có phiên bản trước thì nêu điểm thay đổi khi có nguồn.
+  - Nêu cả lợi ích và hạn chế, so với mẫu tương đương cùng công suất, kết bằng "hợp với xưởng nào, không hợp khi nào".
+  - Có ảnh thật của sản phẩm. Chưa đo hay dùng thử thì không viết như đã thử; không bịa trải nghiệm, kết quả đo.
 - **Báo giá:** giá lấy từ trang sản phẩm, không ghi ngày kiểm tra trong bài (23/12/2026, ngày chỉ ghi ở phần C); nói rõ giá đổi theo số lượng, thời điểm và cấu hình (hãng chip, driver với model HLB, HALEDCO, mục 1); bảng giá nhóm theo công suất hoặc thương hiệu.
 - **So sánh công nghệ** (LED và đèn cao áp, COB và SMD, UFO và highbay chuông): nêu công bằng ưu, nhược của từng phương án, kể cả phương án website không bán.
 
@@ -312,7 +317,8 @@ Nội dung chốt ở Bước 2 mục CTA (blog mục 5), cách viết ở `1_Pr
 ## 9. Chuẩn SEO on-page
 
 ### 9.1 Từ khóa
-- Từ khóa chính có trong: SEO title, H1, câu đầu tiên của sapo, 100 chữ đầu, ít nhất một H2, meta description (ở phần đầu), slug, và nên có ở kết bài.
+- Từ khóa chính có trong: SEO title, H1, câu đầu tiên của sapo, 100 chữ đầu, ít nhất một H2 (ưu tiên H2 đầu tiên), meta description (ở phần đầu), slug, và nên có ở kết bài.
+- **H2 đầu tiên** (24/12/2026): khi lập outline, ưu tiên cho H2 đầu chứa từ khóa chính hoặc biến thể gần. Đọc gượng, hoặc làm H2 trùng khuôn bài cùng loạt thì đặt ở H2 khác. Outline đã duyệt thì giữ nguyên heading.
 - Không đặt tỷ lệ mật độ. Đọc thành tiếng thấy lặp thì bỏ bớt.
 - Từ khóa phụ (tối đa 5, đã chốt ở Bước 2) đặt ở H2, H3 hoặc đoạn văn có nội dung liên quan, không ép vào câu.
 - Website có nhiều trang danh mục nhắm "đèn LED nhà xưởng [công suất]". Bài blog không nhắm trùng các từ khóa này, trừ khi intent khác rõ (ví dụ "giá", "cách chọn"), để tránh cạnh tranh với trang danh mục.
@@ -330,7 +336,13 @@ Ba loại link, dùng đúng tên gọi này trong mọi bước:
 
 - **Link nội bộ trong bài mới:** 3-5 link tới trang khác trên denlednhaxuongcaocap.com, trong đó 1-3 link về trang danh mục sản phẩm (mục 2.1, 2.2), còn lại tới bài Tư vấn (mục 2.4) hoặc trang chung (mục 2.5).
 - **Link ngoài trong bài mới:** 0-3 link, chỉ tới nguồn có thẩm quyền: cơ quan nhà nước, tổ chức tiêu chuẩn, hiệp hội ngành, nhà sản xuất chip hoặc driver. **Không link haledco.com**, không link website hãng đèn, không link cửa hàng khác.
-- **Link từ bài cũ về bài mới:** 3-5 đề xuất, mỗi đề xuất ghi URL bài cũ, câu đặt link và anchor text. Đưa vào phần C.
+- **Link từ bài cũ về bài mới:** 3-5 đề xuất (ít nhất 3, để bài mới không bị cô lập; website chưa đủ bài liên quan thì ghi rõ số có được), mỗi đề xuất ghi URL bài cũ, câu đặt link và anchor text. Đưa vào phần C.
+
+**Liên kết theo cụm chủ đề** (24/12/2026): cụm là các trang cùng một chủ đề lớn, ví dụ chip LED, đèn chống cháy nổ, phụ kiện treo đèn.
+- Trang chính của cụm (danh mục, hoặc bài tổng quan khi không có danh mục) nhận nhiều link nhất: mỗi bài trong cụm có một link về trang đó.
+- Link tới bài Tư vấn thì chọn bài cùng cụm trước, khác cụm chỉ khi câu văn thật sự cần. Đề xuất link từ bài cũ cũng lấy bài cùng cụm trước.
+- Xem bài cùng cụm bằng `python tools/trung_noi_bo.py --cung-loat <file bài>` và API bài viết (mục 2.4). Trang chính chưa có thì ghi vào "Chủ đề nên viết bài riêng" của `ghi_chu_viet.md`.
+- Link ngoài: `wp_draft.py` tự thêm mở tab mới, người viết không gõ HTML.
 
 Anchor text:
 - Mô tả đúng trang đích, ví dụ "đèn LED nhà xưởng 150W", "cách tính độ rọi". Không dùng "tại đây", "xem thêm".
@@ -370,7 +382,7 @@ Người viết chỉ đặt chỗ `[ẢNH]`; chọn, cắt, kích thước ản
 - Vị trí: **cuối bài, sau kết bài**.
 
 ### 9.7 Schema
-Đề xuất trong phần C: Article cho mọi bài, FAQPage khi có FAQ. Không tự viết mã schema trừ khi người dùng yêu cầu.
+Đề xuất trong phần C: Article cho mọi bài. Không đề xuất FAQPage (24/12/2026): Google đã ngừng hiện kết quả FAQ trên trang tìm kiếm từ 07/05/2026; mục FAQ trong bài vẫn giữ cho người đọc. Không đề xuất schema chấm sao khi không có đánh giá thật. Không tự viết mã schema trừ khi người dùng yêu cầu.
 
 ---
 

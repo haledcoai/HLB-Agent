@@ -68,7 +68,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 - **Gợi ý chọn đèn có điều kiện:** công suất đi với chiều cao lắp và diện tích, góc chiếu đi với chiều cao trần, cấp IP đi với môi trường (file 1 mục 5.3); không đưa một con số cho mọi xưởng. Nói rõ khi nào một dòng đèn KHÔNG hợp (xưởng nóng, trần thấp, nhiều bụi) để khách tự loại.
 - **Nội dung độc nhất** (người dùng chốt 23/12/2026, file 1 mục 7.1): lời tư vấn, tình huống xưởng, ví dụ, FAQ, kết là của riêng danh mục này; đổi số W sang danh mục khác mà đoạn vẫn đúng nguyên thì thay hoặc bỏ. Chính sách bảo hành, đổi trả, giao hàng được giống nhau, viết gọn. `kiem_tra_bai.py` báo "Trùng câu chữ" thì thay ý hoặc link, không đổi từ đồng nghĩa cho qua.
 - **Số đếm** ("21 mẫu", "4 thương hiệu", "từ ... đến ... lm"): đếm bằng script trên `san_pham.json`, không đếm bằng mắt.
-- **Từ khóa, link, định dạng:** ít nhất một H2 có từ khóa chính hoặc biến thể gần; từ khóa phụ đã chốt có mặt tự nhiên trong chữ. Link nội bộ theo mục 7 của outline (2-6), link ngoài tối đa 2. Không chèn shortcode, script, HTML.
+- **Từ khóa, link, định dạng:** ít nhất một H2 có từ khóa chính hoặc biến thể gần, ưu tiên H2 đầu tiên (Knowledge 9.1); từ khóa phụ đã chốt có mặt tự nhiên trong chữ. Link nội bộ theo mục 7 của outline (2-6), link ngoài tối đa 2. Không chèn shortcode, script, HTML.
 - **FAQ:** hỏi thắc mắc trước khi mua (giá theo số lượng, bảo hành, giao hàng, chọn công suất), câu đầu trả lời thẳng.
 - Phần giải thích dài (cách tính số đèn, tiêu chuẩn độ rọi) tóm 1-2 câu rồi link sang bài blog, không chép lại bài blog.
 - Mỗi H2 khối dưới (trừ FAQ, kết) có câu kết chốt ý, dẫn sang H2 sau (file 1 mục 7.2).
