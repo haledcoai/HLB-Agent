@@ -1,0 +1,47 @@
+{
+  "bai": "Bai_nguon-meanwell-24v.md",
+  "anh": [
+    {
+      "ten": "nguon-meanwell-24v-elg-150-24.jpg",
+      "file": "anh/Bai_nguon-meanwell-24v/nguon-meanwell-24v-elg-ip65.jpg",
+      "nguon": "nha-san-xuat",
+      "alt": "Nguồn Meanwell 24V dòng ELG vỏ kim loại chống nước cho tải LED",
+      "chu_thich": "Nguồn Meanwell 24V dòng ELG vỏ kim loại IP65, phù hợp tải LED điện áp không đổi ngoài trời",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "Ảnh model ELG-200-24A cùng dòng, không phải đúng ELG-150-24",
+      "mo_ta": "Nguồn Meanwell ELG-150-24 cho tải LED điện áp không đổi 24V",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": true,
+      "ghi_chu": "Ảnh từ trang hãng Mean Well, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang hãng Mean Well, ảnh dòng ELG (nhãn ELG-200-24A), không có đúng ELG-150-24",
+      "prompt": "",
+      "tac_gia": "Mean Well",
+      "url_nguon": "https://www.meanwell.com/productSeries.aspx?i=ELG-150",
+      "kieu": "",
+      "ly_do_doi_ten": "Gợi ý ghi ELG-150-24 nhưng ảnh trên nhãn là ELG-200-24A cùng dòng",
+      "khop_ngu_canh": "Đoạn nói ELG-150-24 cho tải nhỏ; ảnh là nguồn cùng dòng ELG, vỏ kim loại, dây vào ra",
+      "trang_thai": "cho_duyet"
+    },
+    {
+      "ten": "nguon-to-ong-meanwell-lrs-350-quat.jpg",
+      "file": "anh/Bai_nguon-meanwell-24v/nguon-to-ong-meanwell-lrs-cong-dau-day.jpg",
+      "nguon": "nha-san-xuat",
+      "alt": "Nguồn tổ ong Meanwell dòng LRS lưới tản nhiệt, cổng đấu dây vít",
+      "chu_thich": "Nguồn tổ ong Meanwell dòng LRS có lưới tản nhiệt, cổng đấu dây vít, cần tủ thoáng gió",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "Ảnh LRS-150 cùng dòng, không phải LRS-350 và không có quạt",
+      "mo_ta": "Nguồn tổ ong Meanwell dòng LRS-350 có quạt, cổng đấu dây vít",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh từ trang hãng Mean Well, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang hãng Mean Well, dòng LRS (nhãn LRS-150-48)",
+      "prompt": "",
+      "tac_gia": "Mean Well",
+      "url_nguon": "https://www.meanwell.com/productSeries.aspx?i=LRS-350",
+      "kieu": "",
+      "ly_do_doi_ten": "Ảnh là LRS cùng dòng không thấy quạt nên bỏ 350 và quat",
+      "khop_ngu_canh": "Đoạn nói LRS-350-24 tổ ong, tủ cần quạt; ảnh là nguồn tổ ong LRS cùng dòng (không phải mã 350, không thấy quạt), thấy lưới tản nhiệt và cổng vít",
+      "trang_thai": "cho_duyet"
+    }
+  ]
+}
