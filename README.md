@@ -39,7 +39,7 @@ Mô hình phòng ban: người dùng giao việc qua Bảng điều phối, **Ag
 | `agent-danh-muc` | Nội dung danh mục: `nghien-cuu` (outline 8 mục), `viet`, `sua` | sonnet |
 | `danh-gia-noi-dung-blog` | Chấm bài blog 100 điểm, ngưỡng ĐẠT 95, ghi phiếu, không sửa bài | opus |
 | `danh-gia-danh-muc` | Chấm nội dung danh mục, ngưỡng ĐẠT 95 (dùng opus vì nội dung lên công khai ngay) | opus |
-| `tao-anh` | Ảnh: ảnh sản phẩm thật, khung cắt từ video, sơ đồ vẽ Python; tự viết alt, chú thích | sonnet |
+| `tao-anh` | Ảnh: ảnh sản phẩm thật, khung cắt từ video, biểu đồ, sơ đồ, nhãn thông số, cách đọc IP, Ex vẽ Python (không vẽ bảng); tự viết alt, chú thích | sonnet |
 
 Mỗi agent có `memory: project`, ghi nhớ ở `.claude/agent-memory/<tên>/`. Phiên không gọi được agent theo tên thì gọi `general-purpose`, yêu cầu đọc và làm đúng `.claude/agents/<tên>.md`, truyền `model` đúng như file.
 
@@ -99,7 +99,7 @@ Trên Windows đặt bằng `setx TEN "giá trị"`, rồi mở lại Claude Cod
 | `python tools/wp_draft.py <file.md> --new` hoặc `--update <ID>` | Xem trước bản nháp; thêm `--post` để đưa lên WordPress (chỉ khi có phiếu ĐẠT) |
 | `python tools/danh_muc.py ds, tim, doc, nhap, ap-dung` | Đọc danh mục, đưa Trang nháp (`ap-dung` chỉ in phần cần chép, không ghi lên danh mục) |
 | `python tools/tao_anh.py ...` | Liệt kê chỗ [ẢNH], lấy ảnh sản phẩm, chuẩn hóa JPG (rộng 800-850 px, cao 400-800 px, tối đa 200 KB), ghi `anh.json`, kiểm đủ ảnh |
-| `tools/mau_anh.py` | Thư viện mẫu sơ đồ dùng chung |
+| `tools/mau_anh.py` | Thư viện mẫu biểu đồ, sơ đồ, cách đọc IP, Ex dùng chung |
 | `python tools/lam_moi_csv.py` | Làm mới CSV sản phẩm từ website |
 
 ## Quy tắc chính

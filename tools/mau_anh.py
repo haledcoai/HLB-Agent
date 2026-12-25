@@ -4,6 +4,7 @@ goi mau voi so lieu cua bai, roi luu(). Xem mau o anh/Bai_cach-chon-den-led-nha-
 Mau co san:
   luoi_bo_tri(dai, rong, so_cot, so_hang, ...)   so do bo tri den tren mat bang
   bang_ip(cap="54", ...)                         cach doc cap bao ve IP
+  doc_ky_hieu([(ky hieu, y nghia), ...], tieu_de)  cach doc nhan thong so, ky hieu Ex
   bieu_do_cot(nhan, gia_tri, don_vi, ...)        so sanh dien nang, chi phi, lumen
   mat_cat_lap_dat(chieu_cao, goc_chieu, khoang_cach, ...)  chieu cao treo, goc chieu, vung sang tren san
   cac_buoc(buoc, ...)                            quy trinh 3-6 buoc, buoc co rui ro co canh bao an toan
@@ -225,6 +226,34 @@ def bang_ip(cap="54", tieu_de_anh="Cách đọc cấp bảo vệ IP của đèn 
     bang(61, "Số thứ hai (nước)", AMBER_TIEU_DE, nuoc)
     if ghi_chu:
         chan_trang(fig, ghi_chu)  # bao loi: khong ghi chu trong anh (chot 02/12/2026)
+    return fig
+
+
+def doc_ky_hieu(phan, tieu_de_anh, rong_o=0.3):
+    """Cach doc nhan thong so, ky hieu Ex: phan la 2-8 cap (ky hieu, y nghia). Nhan mau de giai thich, khong dung giong
+    nhan that cua mot model. Khong dung de ve bang so sanh model, thuong hieu (nguoi dung chot 25/12/2026)."""
+    if not 2 <= len(phan) <= 8 or any(len(p) != 2 for p in phan):
+        raise SystemExit("Hình đọc ký hiệu cần 2-8 cặp (ký hiệu, ý nghĩa)")
+    trai, phai, ho = 0.4, RONG_IN - 0.4, 0.14
+    rong_kh = (phai - trai) * rong_o
+    x_nghia = trai + rong_kh + 0.25
+    o = [(xuong_dong(k, rong_kh - 0.3, 13), xuong_dong(n, phai - x_nghia - 0.15, 12)) for k, n in phan]
+    cao = [max(0.56, 0.26 + 0.23 * max(k.count("\n"), n.count("\n")) + 0.23) for k, n in o]
+    tong = sum(cao) + ho * (len(cao) - 1)
+    fig = hinh(max(MIN_CAO_IN, 0.95 + tong + 0.35))
+    h = fig.get_figheight()
+    ax = fig.add_axes([0, 0, 1, 1])
+    ax.set_xlim(0, RONG_IN)
+    ax.set_ylim(0, h)
+    ax.axis("off")
+    y = h - 0.95 - max(0, (h - 1.3 - tong) / 2)
+    for i, ((k, n), c) in enumerate(zip(o, cao)):
+        ax.add_patch(Rectangle((trai, y - c), phai - trai, c, fc=LIGHT, ec="none"))
+        ax.add_patch(Rectangle((trai, y - c), rong_kh, c, fc=NAVY, ec="none"))
+        ax.text(trai + rong_kh / 2, y - c / 2, k, ha="center", va="center", fontsize=13, weight="bold", color="white")
+        ax.text(x_nghia, y - c / 2, n, va="center", fontsize=12, color=CHU, linespacing=1.3)
+        y -= c + ho
+    tieu_de(fig, tieu_de_anh)
     return fig
 
 

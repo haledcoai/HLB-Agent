@@ -296,7 +296,7 @@ def media_description(a):
     elif a.get("tac_gia"):
         desc += " Ảnh: %s." % a["tac_gia"]
     elif a["nguon"] == "python" and a.get("kieu") != "ghep-anh-that":
-        desc += " Sơ đồ minh họa theo số liệu trong bài."
+        desc += " Hình minh họa theo số liệu trong bài."
     return desc
 
 

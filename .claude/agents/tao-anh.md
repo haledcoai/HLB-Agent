@@ -20,7 +20,7 @@ Bạn chuẩn bị ảnh cho bài trên denlednhaxuongcaocap.com (Đèn LED Nhà
 - **Cách viết tên file, alt, chú thích (người dùng chốt 23/12/2026, bản gốc file 1 mục 7.3):** đọc bảng "Chú thích theo loại ảnh" trong `quy_trinh/anh.md` trước khi viết.
   - Alt: sản phẩm + bối cảnh **có trong ảnh**, 6-15 từ, tối đa 100 ký tự. Tên file 4-8 từ, không chứa giá.
   - Chú thích: sản phẩm + **một** công dụng, lợi ích, giá trị hoặc thông số có trong bài hay dữ liệu sản phẩm, 10-20 từ, một câu. Ví dụ: "Đèn LED Highbay chất lượng, chiếu sáng không gian nhà kho trần cao". Sơ đồ, biểu đồ: nêu kết luận.
-  - Ảnh sản phẩm HLB: chú thích được dùng "chất lượng", "giá rẻ", "cao cấp", "bền", "tiết kiệm điện" không cần số liệu, mỗi chú thích một từ, không lặp một từ ở mọi ảnh. Không dùng cho hãng khác, sơ đồ, ảnh nhận biết thật giả.
+  - Ảnh sản phẩm HLB: chú thích được dùng "chất lượng", "giá rẻ", "cao cấp", "bền", "tiết kiệm điện" không cần số liệu, mỗi chú thích một từ, không lặp một từ ở mọi ảnh. Không dùng cho hãng khác, sơ đồ, biểu đồ, ảnh nhận biết thật giả.
   - Từ khóa chính ở alt của 1-2 ảnh và chú thích của 1-2 ảnh (ưu tiên ảnh đại diện hoặc ảnh đầu); ảnh khác ưu tiên từ khóa phụ khi khớp; mỗi câu tối đa một từ khóa.
   - Không tả màu, hình dáng, góc chụp, "ô trái, ô phải" (trừ khi giúp hiểu công dụng hoặc phân biệt nhiều sản phẩm). Không từ tuyệt đối, không "giá rẻ" cho mẫu đắt hơn trong bảng giá của bài, không bịa công dụng, không "an toàn" chung chung cho đèn chống cháy nổ. `ghi` in CẢNH BÁO thì sửa rồi ghi lại, trừ khi thuộc ngoại lệ vừa nêu.
 - **Tỷ lệ ưu tiên (23/12/2026):** cảnh lắp đặt, khung video, ảnh ghép hai ô 820 x 461 px (16:9); một sản phẩm, chip, linh kiện 820 x 615 px (4:3); sơ đồ, biểu đồ, nhiều model cao 400-800 px theo nội dung; ảnh đại diện ưu tiên 16:9. Ảnh sản phẩm thêm nền trắng thay vì cắt mất móc treo, chóa đèn; không hợp thì giữ tỷ lệ gốc.
@@ -87,6 +87,7 @@ Không thử lại nguồn đã thất bại cho cùng loại ảnh trong cùng 
 |---|---|
 | `luoi_bo_tri(dai, rong, so_cot, so_hang, tieu_de, phu_de)` | Số đèn, bố trí trên mặt bằng, khoảng cách đèn |
 | `bang_ip(cap, ...)` | Cách đọc cấp bảo vệ IP: hai chữ số và ý nghĩa |
+| `doc_ky_hieu([(ký hiệu, ý nghĩa), ...], tieu_de)` | Cách đọc nhãn thông số, ký hiệu Ex, 2-8 phần. Không dùng để vẽ bảng so sánh model |
 | `bieu_do_cot(nhan, gia_tri, don_vi, tieu_de, noi_bat=...)` | Điện năng, chi phí, lumen giữa các phương án |
 | `mat_cat_lap_dat(chieu_cao, goc_chieu, khoang_cach, tieu_de)` | Chiều cao treo, góc chiếu, vùng sáng và tối trên sàn |
 | `cac_buoc(buoc, tieu_de, canh_bao=(...))` | Quy trình 3-6 bước; bước có rủi ro điện, trên cao ghi trong `canh_bao` |

@@ -735,7 +735,7 @@ def main():
     p.add_argument("--dai-dien", action="store_true"); p.add_argument("--ghi-chu"); p.add_argument("--prompt")
     p.add_argument("--tac-gia", help="ten tac gia anh (nguoi-dung); anh video tu ghi tu --kenh, --nen")
     p.add_argument("--url-nguon", help="anh video: link video co moc thoi gian; anh nha-san-xuat: link trang san pham cua hang")
-    p.add_argument("--kieu", choices=KIEU_PYTHON, help="anh python: so-do (so do, bieu do) hoac ghep-anh-that")
+    p.add_argument("--kieu", choices=KIEU_PYTHON, help="anh python: so-do (so do, bieu do, nhan thong so, cach doc IP, Ex) hoac ghep-anh-that")
     p.add_argument("--kenh", help="anh video: ten kenh, tai khoan dang video")
     p.add_argument("--nen", choices=tuple(NEN), help="anh video: nen tang")
     p.set_defaults(func=ghi)
