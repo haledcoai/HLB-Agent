@@ -63,6 +63,27 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói hoàn vốn 3,6-6,6 năm ở 24 giờ/ngày và 8,8-16,0 năm ở 12 giờ/ngày. Biểu đồ có hai đường tiền điện tiết kiệm tích lũy cắt hai mức giá bộ",
       "trang_thai": "cho_duyet"
+    },
+    {
+      "ten": "mang-huynh-quang-chong-chay-no-ong-doi-long-thep.jpg",
+      "file": "anh/Bai_den-huynh-quang-chong-chay-no/mang-huynh-quang-chong-chay-no-ong-doi-long-thep.jpg",
+      "nguon": "nguoi-dung",
+      "alt": "Đèn huỳnh quang chống cháy nổ ống đôi có lồng thép và hộp đấu dây ở đầu máng",
+      "chu_thich": "Máng huỳnh quang chống cháy nổ ống đôi, lồng thép bảo vệ hai ống, hộp đấu dây ở đầu máng",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "Ảnh có vẻ là hình dựng 3D (render) của máng ống đôi, không phải ảnh chụp; có biểu tượng Ex chung ở góc phải trên, không logo hãng. Người dùng xem và quyết định.",
+      "mo_ta": "Máng đèn huỳnh quang chống cháy nổ ống đôi có lồng thép bảo vệ và hộp đấu dây ở đầu máng",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh người dùng gửi (nguoi-dung-01, tên gốc image.png 1600x1600), cắt 1600x1560 rồi chuẩn hóa 820x800",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "kieu": "",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Đoạn văn nói máng ống đôi có lồng thép bảo vệ và hộp đấu dây ở đầu máng; ảnh cho thấy đúng máng hai ống, lồng thép, hộp đấu dây",
+      "trang_thai": "cho_duyet"
     }
   ]
 }
