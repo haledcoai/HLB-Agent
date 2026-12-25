@@ -379,7 +379,7 @@ Người viết chỉ đặt chỗ `[ẢNH]`; chọn, cắt, kích thước ản
 ### 9.6 FAQ
 - 3-5 câu, ít hơn nếu không đủ câu có giá trị.
 - Lấy từ câu hỏi thật (mục "Mọi người cũng hỏi" trên Google, truy vấn mở rộng).
-- Chỉ chọn câu hỏi thân bài chưa trả lời. Mỗi câu trả lời 40-80 từ, trả lời thẳng ở câu đầu.
+- Chỉ chọn câu hỏi thân bài chưa trả lời. Mỗi câu trả lời đi thẳng vào ý ở câu đầu, đủ ý, không giới hạn số từ (người dùng chốt 25/12/2026).
 - Vị trí: **cuối bài, sau kết bài**.
 
 ### 9.7 Schema
