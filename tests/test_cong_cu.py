@@ -537,6 +537,15 @@ def test_cta_qua_dai():
     assert not k.cta_qua_dai([(5, "Đoạn một. Đoạn hai. Đoạn ba. Không có số điện thoại.")])
 
 
+def test_python_chi_ve_so_do_bieu_do():
+    """Nguoi dung chot 25/12/2026: Python chi ve bieu do, so do; bang, nhan, san pham khong duoc."""
+    import tao_anh
+    ok = lambda mo_ta, alt="": tao_anh.la_cho_so_do({"mo_ta": mo_ta, "alt": alt})
+    assert ok("Sơ đồ bố trí 3 đèn") and ok("Biểu đồ điện năng") and ok("Các bước đấu nối")
+    assert not ok("Bảng so sánh sáu đèn") and not ok("Bảng chọn chip", "Sơ đồ chọn chip")
+    assert not ok("Nhãn đèn có ký hiệu Ex") and not ok("So sánh ba mẫu đèn") and not ok("Đèn tròn treo trần")
+
+
 def test_truoc_cham_thoat_ma_1():
     """--truoc-cham chan khi khoi trich dan qua 60 tu; cau dai, doan qua 4 cau chi nhac, khong chan (25/12/2026)."""
     goc = k.ghi_da_kiem, k.Report.error, k.MANG

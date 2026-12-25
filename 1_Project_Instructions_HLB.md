@@ -163,7 +163,7 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 - **In đậm** ý chính, con số quan trọng, kết luận, lưu ý; không in đậm dày đặc.
 - **Câu kết mỗi H2** (trừ FAQ và kết): 1 câu chốt ý của phần đó và gợi ra câu hỏi mà H2 tiếp theo trả lời. Được dùng câu dẫn "Hãy cùng tìm hiểu ở phần tiếp theo", "Vậy ... là gì? Cùng xem ngay" sau câu chốt ý (08/12/2026).
 - **Kết:** tóm tắt và đánh giá theo từng trường hợp ("Xưởng cao dưới 6 m nên..., xưởng cao 8-12 m nên..."), lời khuyên chính 1-2 câu đặt đầu, không chép nguyên câu của thân; ưu tiên có từ khóa chính; luôn có lời kêu gọi hành động (Knowledge 8.6) kèm lợi ích cụ thể cho người liên hệ. Mức CTA (nhẹ hay rõ) theo file riêng.
-- **Ảnh:** mỗi phần nội dung ít nhất 1 ảnh, trừ heading mà mục Ảnh của outline đã duyệt không có chỗ ảnh (22/12/2026); cách đặt `[ẢNH]`, alt, tên file theo Knowledge 9.5; chú thích theo mục 7.3. Chỉ đặt chỗ ảnh có thể là ảnh thật (sản phẩm, cảnh lắp đặt) hoặc sơ đồ, bảng có số trong nội dung; không đặt ảnh "trang kết quả Google", danh sách nguồn. Cách làm ảnh: `quy_trinh/anh.md`.
+- **Ảnh:** mỗi phần nội dung ít nhất 1 ảnh, trừ heading mà mục Ảnh của outline đã duyệt không có chỗ ảnh (22/12/2026); cách đặt `[ẢNH]`, alt, tên file theo Knowledge 9.5; chú thích theo mục 7.3. Chỉ đặt chỗ ảnh có thể là ảnh thật (sản phẩm, cảnh lắp đặt) hoặc sơ đồ, biểu đồ có số trong nội dung (Python chỉ được vẽ hai loại này, 25/12/2026); bảng viết thành bảng chữ, không đặt ảnh bảng; không đặt ảnh "trang kết quả Google", danh sách nguồn. Cách làm ảnh: `quy_trinh/anh.md`.
 
 ### 7.2.1 Diễn đạt liền mạch (người dùng chốt 25/12/2026)
 
@@ -192,7 +192,7 @@ Ví dụ chỉ để thấy cách nối ý, không chép thành khuôn câu cho 
 | Alt | Sản phẩm + bối cảnh có trong ảnh | 6-15 từ, tối đa 100 ký tự (người dùng chốt 23/12/2026); ảnh chỉ có một sản phẩm được ngắn hơn | Đèn LED Highbay chiếu sáng nhà kho có trần cao |
 | Chú thích | Sản phẩm + một công dụng, lợi ích, giá trị hoặc thông số có trong bài, dữ liệu sản phẩm | 10-20 từ, một câu | Đèn LED Highbay chất lượng, chiếu sáng không gian nhà kho trần cao |
 
-- **Từ quảng cáo trong chú thích ảnh sản phẩm HLB:** được dùng "chất lượng", "giá rẻ", "cao cấp", "bền", "tiết kiệm điện" không cần số liệu kèm theo. Mỗi chú thích một từ, không lặp cùng một từ ở mọi ảnh trong bài. Không dùng cho ảnh sản phẩm hãng khác, sơ đồ, bảng, ảnh nhận biết hàng thật giả.
+- **Từ quảng cáo trong chú thích ảnh sản phẩm HLB:** được dùng "chất lượng", "giá rẻ", "cao cấp", "bền", "tiết kiệm điện" không cần số liệu kèm theo. Mỗi chú thích một từ, không lặp cùng một từ ở mọi ảnh trong bài. Không dùng cho ảnh sản phẩm hãng khác, sơ đồ, biểu đồ, ảnh nhận biết hàng thật giả.
 - **Từ khóa:** từ khóa chính ở alt của 1-2 ảnh và chú thích của 1-2 ảnh mỗi bài, ưu tiên ảnh đại diện hoặc ảnh đầu. Các ảnh còn lại ưu tiên từ khóa phụ khi khớp ảnh. Mỗi alt, chú thích tối đa một từ khóa; không khớp thì không chèn; không dùng một từ khóa cho mọi ảnh.
 - **Không:** tả màu, hình dáng, góc chụp, "ô trái, ô phải" (trừ khi giúp hiểu công dụng hoặc phân biệt nhiều sản phẩm); từ tuyệt đối ở mục 6.3; "giá rẻ" cho mẫu mà bảng giá trong bài cho thấy đắt hơn; bịa công dụng, thông số, tên công trình; "an toàn" chung chung cho đèn chống cháy nổ.
 - **Mỗi ảnh một ý khác nhau.** Ảnh chưa rõ viết gì thì hỏi lần lượt: dùng cho đâu, giúp được gì, thông số nào đáng chú ý, người đọc cần nhìn vào đâu; lấy câu trả lời đầu tiên có căn cứ. Không trả lời được thì chỉ ghi tên sản phẩm.
