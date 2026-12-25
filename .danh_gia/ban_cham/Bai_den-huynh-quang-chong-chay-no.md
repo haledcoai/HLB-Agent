@@ -14,7 +14,7 @@
 
 # Đèn huỳnh quang chống cháy nổ: giữ máng cũ hay thay tuýp LED?
 
-Đèn huỳnh quang chống cháy nổ ở kho hóa chất, trạm xăng còn dùng được khi máng đạt năm mục kiểm, trước hết là nhãn Ex (ký hiệu chống nổ) khớp giấy chứng nhận. Nhãn không khớp hoặc vỏ hỏng mà hết phụ tùng thì thay cả bộ bằng tuýp LED chống nổ, không lắp bóng LED vào máng cũ. Bài viết này hướng dẫn bạn kiểm năm mục và tính chi phí một bộ 36W.
+Đèn huỳnh quang chống cháy nổ ở kho hóa chất, trạm xăng còn dùng được khi máng đạt năm mục kiểm, trước hết là nhãn Ex (ký hiệu chống nổ) khớp giấy chứng nhận. Nhãn không khớp hoặc vỏ hỏng mà hết phụ tùng thì thay cả bộ bằng tuýp LED chống nổ, không lắp bóng LED vào máng cũ. Bài viết này hướng dẫn bạn kiểm năm mục, tính chi phí một bộ 36W để chọn giữ hay thay.
 
 ## Đèn huỳnh quang chống cháy nổ: cấu tạo và loại đang dùng
 
@@ -69,7 +69,9 @@ Quyết định thay kéo theo câu hỏi bạn sẽ gặp ngay: thay bằng gì
 
 ## Thay tuýp LED chống nổ: thay cả bộ, không thay riêng bóng
 
-Máng trượt mục nhãn Ex, vỏ hỏng hết phụ tùng, hoặc ống và chấn lưu khó mua thì thay cả bộ sang [đèn tuýp LED chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-tuyp-led-chong-chay-no/) có chứng nhận Ex. Bộ mới có hồ sơ chứng nhận riêng cho cấu hình LED, khác với việc lắp thêm một nguồn sáng lạ vào vỏ cũ.
+Máng trượt mục nhãn Ex, vỏ hỏng mà hết phụ tùng, hoặc ống và chấn lưu khó mua thì thay cả bộ sang [đèn tuýp LED chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-tuyp-led-chong-chay-no/) có chứng nhận Ex. Bộ mới có hồ sơ chứng nhận riêng cho cấu hình LED, khác với việc lắp thêm một nguồn sáng lạ vào vỏ cũ.
+
+> **Lưu ý:** Theo kinh nghiệm của kỹ sư Quốc Việt (hơn 9 năm trong lĩnh vực Điện - Điện tử), máng còn nguyên vỏ và nhãn thì cứ dùng đến khi hết bóng. Khi bóng hoặc chấn lưu khó mua thì thay cả bộ sang LED chống nổ có chứng nhận, không lắp bóng LED vào máng cũ.
 
 ### Vì sao không lắp bóng LED vào máng huỳnh quang cũ
 
@@ -135,7 +137,7 @@ Tóm lại, giữ hay thay đèn huỳnh quang chống cháy nổ tùy tình tr�
 
 - **Máng đạt cả năm mục, bóng dự phòng còn đủ:** giữ máng, dùng đến khi hết ống rồi tính lại.
 - **Máng mất hoặc sai nhãn Ex, vỏ hỏng mà hết phụ tùng, hoặc ống và chấn lưu khó mua:** thay cả bộ bằng tuýp LED có nhãn Ex, không đổi riêng bóng.
-- **Bộ chạy gần 24 giờ mỗi ngày:** nên tính thay sớm kể cả khi máng còn đạt, vì ống phải thay khoảng mỗi năm một lần (theo giả định 10.000 giờ) và tiền điện hoàn vốn trong 3,6-6,6 năm, sớm hơn tuổi thọ bộ (5,7-7,4 năm) khi mua được giá gần mức thấp.
+- **Bộ chạy gần 24 giờ mỗi ngày:** nên tính thay sớm kể cả khi máng còn đạt, vì ống phải thay khoảng mỗi năm một lần (theo giả định 10.000 giờ). Thay bằng bộ 18W như TL3-18 thì tiền điện hoàn vốn trong 3,6-6,6 năm, sớm hơn tuổi thọ bộ (5,7-7,4 năm) khi mua được giá gần mức thấp.
 
 Gửi ảnh nhãn trên máng đang dùng, số bộ và chất nguy hiểm trong khu (xăng, dung môi, bụi) qua hotline 0967569588 hoặc Zalo cùng số. HLB tư vấn giữ hay thay, chọn bộ LED có nhãn Ex phù hợp và báo giá theo đơn.
 
@@ -161,12 +163,12 @@ Có, nhưng chỉ khi nhãn khớp khu mới. Nhãn phải phù hợp vùng nguy
 - HLEP TL3-36 (36W, 4.680 lm, 1.200 mm, IP66, Ex de II CT6 Gb, Zone 1 và 2, 85-265 VAC, PF trên 0,95, Ra trên 70, 120 độ, 50.000-65.000 giờ, bảo hành 2 năm, giá lẻ đề xuất 1.459.425-2.653.500 đồng): haledco.com/den-led/den-led-chong-chay-no/hlep-tl3-36.html. Bỏ phần "Chứng nhận: Exd II, IEC, ISO" (ISO là hệ thống quản lý, không dùng; nhãn dùng đúng chữ "Ex de II CT6 Gb", bảng thông số chỗ khác ghi "Exd II").
 - HLEP TL3-18 (18W, 2.340 lm, 1.295 mm, giá lẻ đề xuất 1.137.345-2.067.900 đồng): haledco.com/den-led/den-led-chong-chay-no/hlep-tl3-18.html.
 - Mốc Công ước Minamata (ống thẳng chiếu sáng thông dụng: halophosphate 2026, triband 2027; không sản xuất, nhập khẩu, xuất khẩu sau mốc): Phụ lục A, Quyết định UNEP/MC/COP.5/Dec.4 trong thông báo lưu chiểu Liên Hợp Quốc CN.138.2024 (treaties.un.org/doc/Publication/CN/2024/CN.138.2024-Eng.pdf, đọc ở bước nghiên cứu); tóm tắt báo chí CLASP chỉ nêu "by 2027" chung cho ống thẳng, không chia theo loại phốt pho. Việt Nam ký Công ước năm 2013 (ghi_chu_viet.md). Không nêu ngày hiệu lực, QCVN 02A và Thông tư 37/2026/TT-BCT trong bài vì chưa mở lại được văn bản trong phiên này.
-- Xử lý ống vỡ: epa.gov/mercury/cleaning-broken-cfl (mở được 25/12/2026; áp cho cả ống huỳnh quang thẳng): thông gió 5-10 phút, không hút bụi, bìa cứng, băng dính, hộp kín nắp kim loại hoặc túi kín. Câu "máy thường không phải thiết bị chống nổ" là hiểu biết chung, không có trong nguồn EPA.
+- Xử lý ống vỡ: epa.gov/mercury/cleaning-broken-cfl (mở được 25/12/2026; áp cho cả ống huỳnh quang thẳng): thông gió 5-10 phút, không hút bụi, bìa cứng, băng dính, lọ thủy tinh nắp kim loại, không có thì túi kín. Câu "máy thường không phải thiết bị chống nổ" là hiểu biết chung, không có trong nguồn EPA.
 - Kiểm tra định kỳ, thay bóng theo khuyến cáo của hãng, nước ngưng trong vỏ: HSE (Anh) infosheet IS1/2011 (hse.gov.uk/offshore/infosheets/is1-2011.htm, đọc ở bước nghiên cứu).
 - Cấu hình chứng nhận và nhiệt khi đổi nguồn sáng: FAQ chuyển ống huỳnh quang sang LED của Signify (bản 12/09/2025; URL chưa ghi lại được trong phiên này) và blog R-Stahl về LED trong khu nguy hiểm (r-stahl.com trả 403, chỉ đọc qua tóm tắt tìm kiếm); bài viết theo dạng "có thể được coi là sản phẩm mới", không viết "vô hiệu chứng nhận".
 - Nhãn khí Gb, nhãn bụi Db và Ex t: IEC 60079-0, IEC 60079-31 trong `tieu_chuan_da_kiem.csv` (đã có dòng, không nêu số điều); cấp nhiệt T theo dòng IEC 60079-0 của file đó.
-- Cấu tạo máng, loại T8 18/36/58W, T5 28W: bài cũ 3941 (ý giữ), makgil.com (Alloy DNGV, Ex d IIB T6 Gb; URL chưa ghi lại được); kích thước ống T8 26 mm, T5 16 mm và chiều dài ống là kiến thức chung của ngành.
-- Quang thông bộ cũ 2.800 lm: giả định lấy từ bộ 1 ống 36W của một trang đại lý (BPY1x40, 2.800 lm; URL chưa ghi lại được), nêu trong bài là "giả sử". Tuổi thọ ống 10.000 giờ là giả định ví dụ (số đã ghi ở ghi_chu_viet.md, chưa lấy được datasheet Philips MASTER TL-D 36W vì link trả 404 ngày 25/12/2026). Đơn giá điện 2.000 đồng/kWh là giả định, chưa tra biểu giá EVN.
+- Cấu tạo máng, loại T8 18/36/58W, T5 28W: bài cũ 3941 (ý giữ), makgil.com (Alloy DNGV, Ex d IIB T6 Gb; makgil.com/san-pham-thuong-hieu/dngv-series-den-huynh-quang-chong-chay-no-explosion-proof-flourescent-lighting-fixture-hang-alloythailand); kích thước ống T8 26 mm, T5 16 mm và chiều dài ống là kiến thức chung của ngành.
+- Quang thông bộ cũ 2.800 lm: giả định lấy từ bộ 1 ống 36W của bộ BPY1x40 (2.800 lm) trên haledco.com/ung-dung-den-led/den-huynh-quang-chong-chay-no.html, nêu trong bài là "giả sử". Tuổi thọ ống 10.000 giờ là giả định ví dụ (số đã ghi ở ghi_chu_viet.md, chưa lấy được datasheet Philips MASTER TL-D 36W vì link trả 404 ngày 25/12/2026). Đơn giá điện 2.000 đồng/kWh là giả định, chưa tra biểu giá EVN.
 - Phép tính: tính lại bằng Python ngày 25/12/2026 (129,6 / 64,8 kWh; 315,4 / 157,7 kWh; hoàn vốn 8,8-16,0 và 3,6-6,6 năm; 2,78 và 1,14 năm; 13,9-18,1 và 5,7-7,4 năm; 2.340/2.800 = 84%, 4.680/2.800 = 167%).
 
 **3. Link chưa xác minh:** không có (5 link nội bộ trả 200 ngày 25/12/2026).
@@ -196,7 +198,7 @@ H2 "Ống huỳnh quang sau mốc 2027" không đặt ảnh theo outline đã du
 **7. Chênh lệch giữa các trang:** trang TL3-36 ghi nhãn "Ex de II CT6 Gb" ở mô tả và "Exd II" ở bảng chứng nhận; bài dùng dạng đầy đủ. Trang không nói bộ là đơn hay đôi, có mấy tuýp, và ghi vật liệu hai chỗ không thống nhất: bài không nêu. TL3-18 dài 1.295 mm trong khi TL3-36 dài 1.200 mm theo trang model.
 
 **8. Điểm cần người dùng quyết định:**
-1. Câu 1 mục 4 outline (lời khuyên gắn tên kỹ sư Quốc Việt) chưa được xác nhận nên bài không nhắc tên; nội dung "thay cả bộ khi ống và chấn lưu khó mua, không lắp bóng LED vào máng cũ" viết theo nguồn Signify, HSE và Minamata.
+1. Câu 1 mục 4 outline (lời khuyên kỹ sư Quốc Việt) đã được người dùng xác nhận 25/12/2026; bài ghi tên trong khối trích dẫn ở H2 Thay tuýp LED chống nổ (đúng Knowledge 9.9, một lần).
 2. Câu 2 mục 4: CTA và ví dụ TL3-36 viết theo cách các bài chống nổ trước (HLB phân phối model HALEDCO HLEP, giá báo theo đơn); không nêu hotline hay tên website HALEDCO.
 3. Mốc Công ước: bài nêu 2026 cho halophosphate và 2027 cho triband theo bước nghiên cứu (đọc bảng "Mercury-added products" của CN.138.2024); tóm tắt CLASP chỉ nêu "2027" chung. Nếu muốn chắc hơn có thể bỏ vế 2026, chỉ giữ mốc 2027.
 4. Model làm ví dụ: HLEP TL3-36 (0 bài đã dùng), TL3-18 nhắc để so quang thông (đã dùng ở 1 bài).

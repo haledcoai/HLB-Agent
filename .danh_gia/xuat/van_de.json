@@ -11288,5 +11288,165 @@
   "bai": "den-huynh-quang-chong-chay-no",
   "vong": 2,
   "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9 G2 Dong 135 den tron don sang xuong mot diem, lech dong 81 toa sang; lap y khoang toi dong 83",
+  "ma": "L240",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "khuyen-nghi-thieu-dieu-kien",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D11 Dong 69 bao hoi hang dong dien thuc, trang Rang Dong da ghi toi da 0,23 A",
+  "ma": "L240",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "muc-toplist-khong-dong-deu",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T9 Muc Zalaa thieu noi phu hop, 5 muc con lai deu co",
+  "ma": "L240",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "cau-mo-thieu-chu-ngu",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G12 Cau thieu chu ngu hoac ghep sai o dong 59, 75, 138, 156",
+  "ma": "L240",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ghep-kho-hieu",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G13 Doan con coc, roi rac o dong 29, 171, 195",
+  "ma": "L240",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cum-tu-lap-trong-cau",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G1 Cum chua phai moc cua HLB lap 5 lan, nguoi doc kho hieu",
+  "ma": "L240",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "slug-thieu-tu-khoa-chinh",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S3 Slug giu den-chong-chay-no-20w de giu URL 4069",
+  "ma": "L240",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "toplist-thieu-gia-tham-khao",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T9 Toplist chua co gia tham khao, gia HALEDCO cho nguoi dung",
+  "ma": "L240",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "bai-cu-cap-nhat-hay-dang-moi",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "intent",
+  "mo_ta": "D13 Trung khung Bai_den-chong-chay-no-20w cung ID 4069, chi dang mot",
+  "ma": "L240",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9 Dong 59 bao xin so lieu trong cho ca 4 mau, mang Thien Loc khong kem bong nen khong co quang thong",
+  "ma": "L241",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "doan-mot-cau",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G5 Dong 112 doan Zalaa chi co mot cau",
+  "ma": "L241",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "slug-thieu-tu-khoa-chinh",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S3 Slug giu den-chong-chay-no-20w de giu URL 4069",
+  "ma": "L241",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "toplist-thieu-gia-tham-khao",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T9 Toplist chua co gia tham khao, gia HALEDCO cho nguoi dung",
+  "ma": "L241",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "bai-cu-cap-nhat-hay-dang-moi",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "intent",
+  "mo_ta": "D13 Trung khung Bai_den-chong-chay-no-20w cung ID 4069, chi dang mot",
+  "ma": "L241",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Khoi trich dan ky su lap ve ong chan luu kho mua thi thay ca bo cua dong 72",
+  "ma": "L242",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 3,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "title-trung-khuon-cung-loat",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Title cung khuon voi bai den cao ap, nguoi dung da chot giu phuong an a",
+  "ma": "L242",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 3,
+  "ten_tieu_chi": "Cấu trúc và SEO"
  }
 ]

@@ -1,14 +1,14 @@
 {
   "file": "Bai_den-huynh-quang-chong-chay-no.md",
-  "sha256": "5a163f313df2269c552c42318291181398b6430e27aba9eee128e2e999a22da5",
-  "diem": 94,
+  "sha256": "cd6e202b1cf8d683cec9ce0f1ecd23cb050b78e3c6217fb7ded0106253d0072d",
+  "diem": 98,
   "diem_cho_nguoi_dung": 1,
-  "diem_tinh": 95,
-  "loi_bat_buoc": 1,
+  "diem_tinh": 99,
+  "loi_bat_buoc": 0,
   "nguong": 95,
-  "ket_luan": "CAN_SUA",
-  "vong": 2,
+  "ket_luan": "DAT",
+  "vong": 3,
   "che_do": "kiem-lai",
-  "thoi_gian": "2026-12-25T09:42:28+07:00",
-  "bao_cao": ".danh_gia/bao_cao/Bai_den-huynh-quang-chong-chay-no_202612250942_vong2.md"
+  "thoi_gian": "2026-12-25T10:17:13+07:00",
+  "bao_cao": ".danh_gia/bao_cao/Bai_den-huynh-quang-chong-chay-no_202612251017_vong3.md"
 }
