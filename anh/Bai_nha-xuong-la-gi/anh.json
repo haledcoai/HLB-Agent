@@ -71,6 +71,56 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nhà xưởng tiền chế dùng cột, kèo thép và xà gồ; ảnh cho thấy đúng cột, kèo, xà gồ lộ ra",
       "trang_thai": "cho_duyet"
+    },
+    {
+      "ten": "ben-trong-nha-xuong-khung-thep-nen-sang.jpg",
+      "file": "anh/Bai_nha-xuong-la-gi/ben-trong-nha-xuong-khung-thep-nen-sang.jpg",
+      "nguon": "nguoi-dung",
+      "alt": "Nhà xưởng khung thép mặt bằng rộng, trần cao, có người đứng giữa",
+      "chu_thich": "Nhà xưởng công nghiệp có mặt bằng rộng và trần cao hơn nhiều so với nhà ở",
+      "mo_ta_media": "Bên trong nhà xưởng khung thép chưa lắp thiết bị, kèo thép lộ trên mái, tường tôn và một người mặc áo phản quang đứng giữa nền xưởng.",
+      "ghi_chu_duoi_anh": "",
+      "mo_ta": "Không gian bên trong nhà xưởng khung thép, nền sáng và có người đứng giữa",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh người dùng gửi từ máy, ảnh minh họa chung, không gắn công trình",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "nguon_video": [],
+      "anh_goc": [
+        "nguoi-dung-01"
+      ],
+      "kieu": "",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Đoạn nói nhà xưởng mặt bằng rộng, trần cao; ảnh cho thấy xưởng khung thép rỗng, tường tôn, một người đứng giữa",
+      "trang_thai": "cho_duyet"
+    },
+    {
+      "ten": "den-treo-tren-keo-thep-trong-nha-xuong.jpg",
+      "file": "anh/Bai_nha-xuong-la-gi/den-treo-tren-keo-thep-trong-nha-xuong.jpg",
+      "nguon": "nguoi-dung",
+      "alt": "Nhiều đèn highbay treo trên kèo thép trong nhà xưởng, kho hàng bên dưới",
+      "chu_thich": "Đèn highbay treo trên kèo thép theo từng hàng, chiếu sáng xuống sàn nhà xưởng cao",
+      "mo_ta_media": "Hàng đèn highbay đang sáng treo dọc kèo thép của nhà xưởng cao, bên dưới là khu để hàng và sàn bê tông.",
+      "ghi_chu_duoi_anh": "Ảnh gốc 719 px, đã cắt và phóng khoảng 14% lên 820 px, hơi mềm",
+      "mo_ta": "Bên trong xưởng khung thép cao với nhiều đèn treo trên kèo",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh người dùng gửi từ máy, ảnh minh họa chung, không gắn công trình",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "nguon_video": [],
+      "anh_goc": [
+        "nguoi-dung-02"
+      ],
+      "kieu": "",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Đoạn nói điểm treo đèn highbay trên kèo, xà gồ; ảnh cho thấy nhiều đèn sáng treo trên kèo thép, kho hàng bên dưới",
+      "trang_thai": "cho_duyet"
     }
   ]
 }
