@@ -14,13 +14,13 @@
 
 # Đèn huỳnh quang chống cháy nổ: giữ máng cũ hay thay tuýp LED?
 
-Đèn huỳnh quang chống cháy nổ ở kho hóa chất, trạm xăng còn dùng được khi máng đạt năm mục kiểm, gồm nhãn Ex (ký hiệu chống nổ) khớp giấy chứng nhận. Trượt mục nào thì thay cả bộ bằng tuýp LED có chứng nhận Ex, không lắp riêng bóng LED vào máng cũ. Bài viết này hướng dẫn bạn kiểm năm mục đó và tính một bộ 36W, để chọn giữ hay thay trước khi mua thêm ống.
+Đèn huỳnh quang chống cháy nổ ở kho hóa chất, trạm xăng còn dùng được khi máng đạt năm mục kiểm, trước hết là nhãn Ex (ký hiệu chống nổ) khớp giấy chứng nhận. Nhãn không khớp hoặc vỏ hỏng mà hết phụ tùng thì thay cả bộ bằng tuýp LED chống nổ, không lắp bóng LED vào máng cũ. Bài viết này hướng dẫn bạn kiểm năm mục và tính chi phí một bộ 36W.
 
 ## Đèn huỳnh quang chống cháy nổ: cấu tạo và loại đang dùng
 
 Máng huỳnh quang chống nổ gồm ống thủy tinh, chấn lưu, đui đèn, hộp đấu dây và lưới thép bảo vệ ống. Chấn lưu và đầu dây nằm trong khoang chịu nổ (ký hiệu Ex d), loại vỏ chịu được vụ nổ bên trong và không để lửa lan ra ngoài qua mối ghép.
 
-Nguyên tắc của [đèn chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-la-gi/) là giữ nguồn đánh lửa trong lớp vỏ đã được kiểm chứng, nên máng huỳnh quang chỉ khác các loại đèn còn lại ở nguồn sáng.
+[Đèn chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-la-gi/) được thiết kế để tia lửa và bề mặt nóng của đèn không làm cháy khí, bụi xung quanh. Ở máng huỳnh quang, phần cần bảo vệ là ống, chấn lưu và chỗ đấu dây.
 
 [ẢNH: Máng đèn huỳnh quang chống cháy nổ ống đôi có lồng thép bảo vệ và hộp đấu dây ở đầu máng | alt: Máng đèn huỳnh quang chống cháy nổ ống đôi có lồng thép | tên file: mang-huynh-quang-chong-chay-no-ong-doi-long-thep.jpg]
 
@@ -37,7 +37,9 @@ Máng loại đơn dùng một ống, loại đôi dùng hai ống. Ống T8 (đ
 
 ## Kiểm máng huỳnh quang chống nổ cũ trước khi quyết định
 
-Đèn chống nổ lắp ở nơi ẩm hay bị nước ngưng đọng trong vỏ, và gioăng, mối ghép xuống cấp sớm hơn ống. Năm mục dưới đây do kỹ thuật viên được đào tạo về thiết bị chống nổ thực hiện, hoặc đơn vị bảo trì làm theo hướng dẫn của hãng. Họ chỉ kiểm khi đã ngắt điện và khu vực được xác nhận an toàn. Không tự mở vỏ khi máng còn điện.
+Đèn chống nổ thường lắp ở nơi ẩm, có hơi hóa chất hoặc bụi, nên vỏ, gioăng và đầu cáp cần được kiểm định kỳ chứ không chỉ khi ống hỏng.
+
+Năm mục dưới đây do kỹ thuật viên được đào tạo về thiết bị chống nổ thực hiện, hoặc đơn vị bảo trì làm theo hướng dẫn của hãng. Họ chỉ kiểm khi đã ngắt điện và khu vực được xác nhận an toàn. Không tự mở vỏ khi máng còn điện.
 
 [ẢNH: Máng huỳnh quang chống nổ ống đơn nhìn nghiêng, chỗ cần soi là lồng thép, ống và hộp đấu dây | alt: Máng huỳnh quang chống nổ ống đơn có lồng thép bảo vệ ống | tên file: mang-huynh-quang-chong-no-ong-don-hop-dau-day.jpg]
 
@@ -47,9 +49,9 @@ Máng loại đơn dùng một ống, loại đôi dùng hai ống. Ống T8 (đ
 - **Đầu cáp đúng loại Ex:** cáp phải vào máng qua đầu cáp chống nổ, siết đúng và kín. Đầu cáp thường, hoặc lỗ chờ không dùng mà bịt bằng nút thường, phá nguyên tắc vỏ kín.
 - **Bóng và chấn lưu đúng nhãn:** ống thay và chấn lưu thay phải đúng loại, đúng công suất ghi trên nhãn hoặc hướng dẫn của hãng. Ống "tương đương" khác công suất làm máng chạy sai điều kiện đã được chứng nhận.
 
-Đạt cả năm mục thì máng còn dùng được và giữ là hợp lý, vì vốn đã bỏ ra và công trình chưa cần dừng; thay khi hết ống.
+Đạt cả năm mục thì giữ máng là hợp lý: chưa phải bỏ vốn mua bộ mới và dừng khu để thay. Chỉ cần chuẩn bị ống, chấn lưu đúng nhãn cho lần thay tới.
 
-Trượt mục nhãn Ex thì không nên sửa tại chỗ, vì không có hồ sơ khớp thì không có căn cứ coi máng là thiết bị chống nổ. Trượt mục mối ghép, gioăng hoặc đầu cáp thì sửa theo hướng dẫn của hãng, và thay cả bộ khi hãng không còn phụ tùng.
+Trượt mục nhãn Ex thì thay cả bộ, vì không có hồ sơ khớp thì không có căn cứ coi máng là thiết bị chống nổ. Trượt mục mối ghép, gioăng hoặc đầu cáp thì sửa bằng phụ tùng theo hướng dẫn của hãng, hết phụ tùng thì thay cả bộ. Trượt mục bóng và chấn lưu thì thay lại đúng loại ghi trên nhãn.
 
 Máng đạt cả năm mục vẫn phụ thuộc vào nguồn ống và chấn lưu thay thế, và nguồn này đang thu hẹp theo lộ trình quốc tế.
 
@@ -67,7 +69,7 @@ Quyết định thay kéo theo câu hỏi bạn sẽ gặp ngay: thay bằng gì
 
 ## Thay tuýp LED chống nổ: thay cả bộ, không thay riêng bóng
 
-Máng không qua được các mục kiểm, hoặc ống và chấn lưu thay đã khó mua, thì thay cả bộ sang [đèn tuýp LED chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-tuyp-led-chong-chay-no/) có chứng nhận Ex. Bộ mới có hồ sơ chứng nhận riêng cho cấu hình LED, khác với việc lắp thêm một nguồn sáng lạ vào vỏ cũ.
+Máng trượt mục nhãn Ex, vỏ hỏng hết phụ tùng, hoặc ống và chấn lưu khó mua thì thay cả bộ sang [đèn tuýp LED chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-tuyp-led-chong-chay-no/) có chứng nhận Ex. Bộ mới có hồ sơ chứng nhận riêng cho cấu hình LED, khác với việc lắp thêm một nguồn sáng lạ vào vỏ cũ.
 
 ### Vì sao không lắp bóng LED vào máng huỳnh quang cũ
 
@@ -90,7 +92,7 @@ Với máng một ống 36W dài 1,2 m, ví dụ là HALEDCO HLEP TL3-36, dòng 
 | Vùng nguy hiểm | Zone 1 và Zone 2 |
 | Điện áp vào, PF, Ra | 85-265 VAC, trên 0,95, trên 70 |
 
-[ẢNH: Đèn tuýp LED chống cháy nổ HLEP TL3-36 dài 1,2 m dùng thay máng huỳnh quang một ống | alt: Đèn tuýp LED chống cháy nổ HLEP TL3-36 dài 1,2 m | tên file: den-tuyp-led-chong-chay-no-hlep-tl3-36-dai-1m2.jpg]
+[ẢNH: Đèn tuýp LED chống cháy nổ HLEP TL3-36 nhìn toàn thân, hai đầu đèn và ống | alt: Đèn tuýp LED chống cháy nổ HLEP TL3-36 dài 1,2 m | tên file: den-tuyp-led-chong-chay-no-hlep-tl3-36-dai-1m2.jpg]
 
 Vùng 1 là nơi khí cháy có thể xuất hiện khi vận hành bình thường, vùng 2 là nơi khí chỉ xuất hiện hiếm và trong thời gian ngắn. Đối chiếu nhãn với phân vùng do đơn vị thiết kế xác định cho khu của bạn, không tự suy ra từ loại chất đang chứa.
 
@@ -123,7 +125,7 @@ Tiền điện đơn thuần chỉ thuyết phục khi bộ chạy gần liên t
 
 Lý do thay ở bộ chạy ít giờ nằm ở số lần can thiệp. Trong thời gian một bộ LED hoạt động, bộ cũ cần khoảng 5-6 lần thay ống (50.000-65.000 giờ chia 10.000 giờ). Mỗi lần là một lần mua ống, kiểm chấn lưu và dừng khu nguy hiểm để làm việc, chưa kể chấn lưu hỏng giữa chừng.
 
-Thay bằng TL3-36 cùng 36W thì tiền điện không giảm. Lợi ích là sáng hơn bộ cũ, nên chỉ chọn khi khu đang thiếu độ rọi. Kết quả trên là ước tính cho một bộ. Tổn hao chấn lưu làm tiền điện thực của bộ cũ nhỉnh hơn, và độ rọi sau thay cần tính bằng DIALux theo mặt bằng thực tế.
+Thay bằng TL3-36 cùng 36W thì tiền điện không giảm. Lợi ích là sáng hơn bộ cũ, nên chỉ chọn khi khu đang thiếu độ rọi. Kết quả trên là ước tính cho một bộ. Tổn hao chấn lưu làm tiền điện thực của bộ cũ nhỉnh hơn.
 
 Số liệu của từng khu khác nhau, nên bước cuối là đối chiếu với tình trạng máng, chất nguy hiểm và số giờ chạy của chính bạn.
 
@@ -132,8 +134,8 @@ Số liệu của từng khu khác nhau, nên bước cuối là đối chiếu 
 Tóm lại, giữ hay thay đèn huỳnh quang chống cháy nổ tùy tình trạng máng và số giờ chạy:
 
 - **Máng đạt cả năm mục, bóng dự phòng còn đủ:** giữ máng, dùng đến khi hết ống rồi tính lại.
-- **Máng trượt mục kiểm, hoặc ống và chấn lưu khó mua:** thay cả bộ bằng tuýp LED có nhãn Ex, không đổi riêng bóng.
-- **Bộ chạy gần 24 giờ mỗi ngày:** thay sớm để có lợi cả tiền điện lẫn số lần dừng khu.
+- **Máng mất hoặc sai nhãn Ex, vỏ hỏng mà hết phụ tùng, hoặc ống và chấn lưu khó mua:** thay cả bộ bằng tuýp LED có nhãn Ex, không đổi riêng bóng.
+- **Bộ chạy gần 24 giờ mỗi ngày:** nên tính thay sớm kể cả khi máng còn đạt, vì ống phải thay khoảng mỗi năm một lần (theo giả định 10.000 giờ) và tiền điện hoàn vốn trong 3,6-6,6 năm, sớm hơn tuổi thọ bộ (5,7-7,4 năm) khi mua được giá gần mức thấp.
 
 Gửi ảnh nhãn trên máng đang dùng, số bộ và chất nguy hiểm trong khu (xăng, dung môi, bụi) qua hotline 0967569588 hoặc Zalo cùng số. HLB tư vấn giữ hay thay, chọn bộ LED có nhãn Ex phù hợp và báo giá theo đơn.
 
@@ -141,11 +143,11 @@ Gửi ảnh nhãn trên máng đang dùng, số bộ và chất nguy hiểm tron
 
 ### Ống huỳnh quang vỡ trong khu chống nổ xử lý thế nào?
 
-Cho mọi người rời khu ngay vì thủy ngân trong ống bay hơi khi vỡ, rồi báo người phụ trách an toàn. Mở cửa thông gió 5-10 phút rồi mới vào dọn. Không dùng máy hút bụi, vì máy thường không phải thiết bị chống nổ. Gom mảnh vỡ bằng bìa cứng và băng dính, cho vào hộp kín nắp kim loại hoặc túi kín rồi mang ra ngoài khu.
+Cho mọi người rời khu ngay vì thủy ngân trong ống bay hơi khi vỡ, rồi báo người phụ trách an toàn. Mở cửa thông gió 5-10 phút rồi mới vào dọn. Không dùng máy hút bụi, vì máy thường không phải thiết bị chống nổ. Gom mảnh vỡ bằng bìa cứng và băng dính, cho vào lọ thủy tinh nắp kim loại, không có thì dùng túi kín, rồi mang ra ngoài khu.
 
 ### Khu có bụi cháy dùng máng huỳnh quang chống nổ được không?
 
-Không, nếu nhãn của máng chỉ ghi cho khí. Nhãn khí (kết thúc bằng Gb) và nhãn bụi (kết thúc bằng Db, theo IEC 60079-31 thường kèm ký hiệu Ex t) là hai loại riêng. Máng chỉ có nhãn khí không dùng cho khu bụi bột, bụi gỗ hay hạt cháy được. Khu có cả hơi và bụi cần bộ đèn ghi đủ hai loại nhãn.
+Không, nếu nhãn của máng chỉ ghi cho khí. Nhãn khí có chữ G ở mức bảo vệ cuối nhãn (ví dụ Gb), nhãn bụi có chữ D (ví dụ Db) và theo IEC 60079-31 thường kèm ký hiệu Ex t. Hai loại nhãn này riêng nhau. Máng chỉ có nhãn khí không dùng cho khu bụi bột, bụi gỗ hay hạt cháy được. Khu có cả hơi và bụi cần bộ đèn ghi đủ hai loại nhãn.
 
 ### Máng huỳnh quang chống nổ cũ chuyển sang khu khác được không?
 
@@ -156,16 +158,18 @@ Có, nhưng chỉ khi nhãn khớp khu mới. Nhãn phải phù hợp vùng nguy
 **1. Placeholder:** không có `[CẦN BỔ SUNG]` hay `[CẦN KIỂM TRA]` trong bài.
 
 **2. Nguồn đã dùng (truy cập 25/12/2026)**
-- HLEP TL3-36 (36W, 4.680 lm, 1.200 mm, IP66, Ex de II CT6 Gb, Zone 1 và 2, 85-265 VAC, PF trên 0,95, Ra trên 70, 120 độ, 50.000-65.000 giờ, bảo hành 2 năm, giá lẻ đề xuất 1.459.425-2.653.500 đồng): trang model TL3-36 trên website HALEDCO. Bỏ phần "Chứng nhận: Exd II, IEC, ISO" (ISO là hệ thống quản lý, không dùng; nhãn dùng đúng chữ "Ex de II CT6 Gb", bảng thông số chỗ khác ghi "Exd II").
-- HLEP TL3-18 (18W, 2.340 lm, 1.295 mm, giá lẻ đề xuất 1.137.345-2.067.900 đồng): trang model TL3-18 trên website HALEDCO.
+- HLEP TL3-36 (36W, 4.680 lm, 1.200 mm, IP66, Ex de II CT6 Gb, Zone 1 và 2, 85-265 VAC, PF trên 0,95, Ra trên 70, 120 độ, 50.000-65.000 giờ, bảo hành 2 năm, giá lẻ đề xuất 1.459.425-2.653.500 đồng): haledco.com/den-led/den-led-chong-chay-no/hlep-tl3-36.html. Bỏ phần "Chứng nhận: Exd II, IEC, ISO" (ISO là hệ thống quản lý, không dùng; nhãn dùng đúng chữ "Ex de II CT6 Gb", bảng thông số chỗ khác ghi "Exd II").
+- HLEP TL3-18 (18W, 2.340 lm, 1.295 mm, giá lẻ đề xuất 1.137.345-2.067.900 đồng): haledco.com/den-led/den-led-chong-chay-no/hlep-tl3-18.html.
 - Mốc Công ước Minamata (ống thẳng chiếu sáng thông dụng: halophosphate 2026, triband 2027; không sản xuất, nhập khẩu, xuất khẩu sau mốc): Phụ lục A, Quyết định UNEP/MC/COP.5/Dec.4 trong thông báo lưu chiểu Liên Hợp Quốc CN.138.2024 (treaties.un.org/doc/Publication/CN/2024/CN.138.2024-Eng.pdf, đọc ở bước nghiên cứu); tóm tắt báo chí CLASP chỉ nêu "by 2027" chung cho ống thẳng, không chia theo loại phốt pho. Việt Nam ký Công ước năm 2013 (ghi_chu_viet.md). Không nêu ngày hiệu lực, QCVN 02A và Thông tư 37/2026/TT-BCT trong bài vì chưa mở lại được văn bản trong phiên này.
 - Xử lý ống vỡ: epa.gov/mercury/cleaning-broken-cfl (mở được 25/12/2026; áp cho cả ống huỳnh quang thẳng): thông gió 5-10 phút, không hút bụi, bìa cứng, băng dính, hộp kín nắp kim loại hoặc túi kín. Câu "máy thường không phải thiết bị chống nổ" là hiểu biết chung, không có trong nguồn EPA.
 - Kiểm tra định kỳ, thay bóng theo khuyến cáo của hãng, nước ngưng trong vỏ: HSE (Anh) infosheet IS1/2011 (hse.gov.uk/offshore/infosheets/is1-2011.htm, đọc ở bước nghiên cứu).
-- Cấu hình chứng nhận và nhiệt khi đổi nguồn sáng: FAQ chuyển ống huỳnh quang sang LED của Signify (bản 12/09/2025) và blog R-Stahl về LED trong khu nguy hiểm (r-stahl.com trả 403, chỉ đọc qua tóm tắt tìm kiếm); bài viết theo dạng "có thể được coi là sản phẩm mới", không viết "vô hiệu chứng nhận".
+- Cấu hình chứng nhận và nhiệt khi đổi nguồn sáng: FAQ chuyển ống huỳnh quang sang LED của Signify (bản 12/09/2025; URL chưa ghi lại được trong phiên này) và blog R-Stahl về LED trong khu nguy hiểm (r-stahl.com trả 403, chỉ đọc qua tóm tắt tìm kiếm); bài viết theo dạng "có thể được coi là sản phẩm mới", không viết "vô hiệu chứng nhận".
 - Nhãn khí Gb, nhãn bụi Db và Ex t: IEC 60079-0, IEC 60079-31 trong `tieu_chuan_da_kiem.csv` (đã có dòng, không nêu số điều); cấp nhiệt T theo dòng IEC 60079-0 của file đó.
-- Cấu tạo máng, loại T8 18/36/58W, T5 28W: bài cũ 3941 (ý giữ), makgil.com (Alloy DNGV, Ex d IIB T6 Gb); kích thước ống T8 26 mm, T5 16 mm và chiều dài ống là kiến thức chung của ngành.
-- Quang thông bộ cũ 2.800 lm: giả định lấy từ bộ 1 ống 36W của một trang đại lý (BPY1x40, 2.800 lm), nêu trong bài là "giả sử". Tuổi thọ ống 10.000 giờ là giả định ví dụ (số đã ghi ở ghi_chu_viet.md, chưa lấy được datasheet Philips MASTER TL-D 36W vì link trả 404 ngày 25/12/2026). Đơn giá điện 2.000 đồng/kWh là giả định, chưa tra biểu giá EVN.
+- Cấu tạo máng, loại T8 18/36/58W, T5 28W: bài cũ 3941 (ý giữ), makgil.com (Alloy DNGV, Ex d IIB T6 Gb; URL chưa ghi lại được); kích thước ống T8 26 mm, T5 16 mm và chiều dài ống là kiến thức chung của ngành.
+- Quang thông bộ cũ 2.800 lm: giả định lấy từ bộ 1 ống 36W của một trang đại lý (BPY1x40, 2.800 lm; URL chưa ghi lại được), nêu trong bài là "giả sử". Tuổi thọ ống 10.000 giờ là giả định ví dụ (số đã ghi ở ghi_chu_viet.md, chưa lấy được datasheet Philips MASTER TL-D 36W vì link trả 404 ngày 25/12/2026). Đơn giá điện 2.000 đồng/kWh là giả định, chưa tra biểu giá EVN.
 - Phép tính: tính lại bằng Python ngày 25/12/2026 (129,6 / 64,8 kWh; 315,4 / 157,7 kWh; hoàn vốn 8,8-16,0 và 3,6-6,6 năm; 2,78 và 1,14 năm; 13,9-18,1 và 5,7-7,4 năm; 2.340/2.800 = 84%, 4.680/2.800 = 167%).
+
+**3. Link chưa xác minh:** không có (5 link nội bộ trả 200 ngày 25/12/2026).
 
 **4. Đề xuất link từ bài cũ về bài mới**
 
@@ -209,6 +213,8 @@ H2 "Ống huỳnh quang sau mốc 2027" không đặt ảnh theo outline đã du
 |---|---|---|
 | Nhãn Ex phải khớp giấy chứng nhận | khớp giấy chứng nhận; nhãn Ex khớp | Kiểm máng huỳnh quang chống nổ cũ trước khi quyết định |
 | Thay ống, chấn lưu đúng loại và công suất | ống thay và chấn lưu thay; khác công suất | Kiểm máng huỳnh quang chống nổ cũ trước khi quyết định |
+| Nước ngưng trong vỏ là hư hỏng cần soi | nước ngưng đọng trong vỏ | Kiểm máng huỳnh quang chống nổ cũ trước khi quyết định |
+| Tính lại độ rọi bằng DIALux | phần mềm như DIALux | Chọn bộ LED thay máng 1,2 m: ví dụ HLEP TL3-36 |
 | Mốc Minamata, nguồn ống thu hẹp | Công ước Minamata; không sản xuất, nhập khẩu | Ống huỳnh quang sau mốc 2027: bóng thay còn mua được không |
 | Không lắp bóng LED vào máng cũ vì đổi cấu hình chứng nhận | đổi cấu hình; sản phẩm mới | Vì sao không lắp bóng LED vào máng huỳnh quang cũ |
 | Giá bộ LED hai mức | giá bán lẻ đề xuất; tùy số lượng | Chọn bộ LED thay máng 1,2 m: ví dụ HLEP TL3-36 |

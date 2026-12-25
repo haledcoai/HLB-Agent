@@ -10848,5 +10848,445 @@
   "bai": "den-cao-ap-chong-chay-no",
   "vong": 2,
   "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "phan-loai-den-sai-nguon",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1 Zalaa la bo den co than, chup, long thep, bai ghi bulb roi dung trong chup co san",
+  "ma": "L235",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "chung-nhan-ap-chung-nhieu-model",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9 Ket bai xep Rang Dong CN01 vao nhom co chung nhan tron goi, nguon khong ghi nhan Ex",
+  "ma": "L235",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "cau-noi-ve-chinh-trang",
+  "muc": "bat_buoc",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G10 S12 Cau noi ve chinh bai o dong 19, 44, 59, 63, 117, 182",
+  "ma": "L235",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "thong-so-lam-tron-lech-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1 Rang Dong ghi Ra tu 80, trang hang ghi Ra lon hon hoac bang 82",
+  "ma": "L235",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "khuyen-nghi-thieu-dieu-kien",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9 Cam doi len 30W 40W viet chung, Paragon cho bong toi 200W",
+  "ma": "L235",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "tra-loi-nhanh-lech-intent",
+  "muc": "nen_sua",
+  "tieu_chi": "intent",
+  "mo_ta": "I3 Doan tra loi nhanh ve so den phong 24 m2, khong tra loi thay bulb hay doi bo",
+  "ma": "L235",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "cau-ghep-kho-hieu",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G12 Dong 164 nen muc do nen chuyen, chu ngu sai",
+  "ma": "L235",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "alt-thieu-tu-khoa-chinh",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S7 Khong alt anh nao co tu khoa chinh",
+  "ma": "L235",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "faq-tra-loi-qua-ngan",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S8 FAQ IP ngoai troi 39 tu, duoi 40",
+  "ma": "L235",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "phan-c-thieu-chi-tiet",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S10 Phan C thieu muc schema de xuat",
+  "ma": "L235",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "slug-thieu-tu-khoa-chinh",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S3 Slug giu den-chong-chay-no-20w de giu URL 4069, chua co tu khoa chinh",
+  "ma": "L235",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "toplist-thieu-gia-tham-khao",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T9 Toplist khong co gia tham khao, gia HALEDCO cho nguoi dung bo sung",
+  "ma": "L235",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "bai-cu-cap-nhat-hay-dang-moi",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "intent",
+  "mo_ta": "D13 Trung khung Bai_den-chong-chay-no-20w cung ID 4069, chi dang mot",
+  "ma": "L235",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "bat_buoc",
+  "tieu_chi": "intent",
+  "mo_ta": "Sapo, H2 kiem mang, ket bai noi truot muc nao cung thay ca bo, dong 52 noi sua theo hang",
+  "ma": "L236",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "kien-thuc-chung-chua-chinh-xac",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Khai quat nguyen tac chong no (dong 23), nhan khi chi Gb (148), hop kin thay lo thuy tinh (144)",
+  "ma": "L236",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "khuyen-nghi-thieu-ly-do",
+  "muc": "nen_sua",
+  "tieu_chi": "eeat",
+  "mo_ta": "Ly do giu mang la von da bo ra (chi phi chim), cum thay khi het ong mo ho (dong 50)",
+  "ma": "L236",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chuyên môn và EEAT"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Nuoc ngung trong vo lap dong 40 va 46; luu y DIALux lap dong 99 va 126",
+  "ma": "L236",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "ket-bai-mau-thuan-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Ket bai noi bo 24 gio co loi ca tien dien, than bai noi gia bo quyet dinh lai lo",
+  "ma": "L236",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "mo-ta-anh-ghi-dieu-khong-thay",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Anh TL3-36 ghi dung thay mang huynh quang mot ong, khong nhin thay duoc",
+  "ma": "L236",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "phan-c-thieu-chi-tiet",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Phan C thieu URL nguon HALEDCO, Signify, makgil, trang dai ly; thieu muc 3",
+  "ma": "L236",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "title-trung-khuon-cung-loat",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Title cung khuon giu hay thay LED voi bai den cao ap chong chay no",
+  "ma": "L236",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "phan-loai-den-sai-nguon",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1 Zalaa la bo den co than, chup, long thep, bai ghi bulb roi dung trong chup co san",
+  "ma": "L237",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "chung-nhan-ap-chung-nhieu-model",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9 Ket bai xep Rang Dong CN01 vao nhom co chung nhan tron goi, nguon khong ghi nhan Ex",
+  "ma": "L237",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "cau-noi-ve-chinh-trang",
+  "muc": "bat_buoc",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G10 Cau noi ve chinh bai o dong 19 va dong 63",
+  "ma": "L237",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S12 Dong 182 chi la cau dan, H2 cach chon thieu cau chot y",
+  "ma": "L237",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "thong-so-lam-tron-lech-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1 Rang Dong ghi Ra tu 80, trang hang ghi Ra lon hon hoac bang 82",
+  "ma": "L237",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "khuyen-nghi-thieu-dieu-kien",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9 Cam doi len 30W 40W viet chung, Paragon cho bong toi 200W",
+  "ma": "L237",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "tra-loi-nhanh-lech-intent",
+  "muc": "nen_sua",
+  "tieu_chi": "intent",
+  "mo_ta": "I3 Doan tra loi nhanh ve so den phong 24 m2, khong tra loi thay bulb hay doi bo",
+  "ma": "L237",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "cau-ghep-kho-hieu",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G12 Dong 164 nen muc do nen chuyen, chu ngu sai",
+  "ma": "L237",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "alt-thieu-tu-khoa-chinh",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S7 Khong alt anh nao co tu khoa chinh",
+  "ma": "L237",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "faq-tra-loi-qua-ngan",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S8 FAQ IP ngoai troi 39 tu, duoi 40",
+  "ma": "L237",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "phan-c-thieu-chi-tiet",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S10 Phan C thieu muc schema de xuat",
+  "ma": "L237",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "slug-thieu-tu-khoa-chinh",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S3 Slug giu den-chong-chay-no-20w de giu URL 4069, chua co tu khoa chinh",
+  "ma": "L237",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "toplist-thieu-gia-tham-khao",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T9 Toplist khong co gia tham khao, gia HALEDCO cho nguoi dung bo sung",
+  "ma": "L237",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "bai-cu-cap-nhat-hay-dang-moi",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "intent",
+  "mo_ta": "D13 Trung khung Bai_den-chong-chay-no-20w cung ID 4069, chi dang mot",
+  "ma": "L237",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1 Dong 121 Zalaa can hang xac nhan bong thay, trang hang ghi thay bong E27 de, lech dong 190",
+  "ma": "L238",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "slug-thieu-tu-khoa-chinh",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S3 Slug giu den-chong-chay-no-20w de giu URL 4069",
+  "ma": "L238",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "toplist-thieu-gia-tham-khao",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T9 Toplist chua co gia tham khao, gia HALEDCO cho nguoi dung",
+  "ma": "L238",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "bai-cu-cap-nhat-hay-dang-moi",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "intent",
+  "mo_ta": "D13 Trung khung Bai_den-chong-chay-no-20w cung ID 4069, chi dang mot",
+  "ma": "L238",
+  "bai": "bong-den-led-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "sapo-thieu-loi-ich",
+  "muc": "bat_buoc",
+  "tieu_chi": "intent",
+  "mo_ta": "Cau Bai viet nay huong dan chi liet ke hai viec, mat loi ich chon giu hay thay",
+  "ma": "L239",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "ket-bai-mau-thuan-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Gach 24 gio neu hoan von ma khong noi chi bo 18W, cau 47 tu",
+  "ma": "L239",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "cau-ghep-kho-hieu",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Dong 72 vo hong het phu tung thieu chu ma, de doc thanh vo hong het",
+  "ma": "L239",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "phan-c-thieu-chi-tiet",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "URL makgil, trang BPY1x40 co san o serp van ghi chua ghi lai; dong EPA lech bai",
+  "ma": "L239",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "title-trung-khuon-cung-loat",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Title cung khuon giu hay thay LED voi bai den cao ap chong chay no",
+  "ma": "L239",
+  "bai": "den-huynh-quang-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
  }
 ]
