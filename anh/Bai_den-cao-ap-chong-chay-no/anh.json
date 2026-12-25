@@ -11,8 +11,8 @@
       "ghi_chu_duoi_anh": "Ảnh gốc nhỏ phóng 1,12 lần",
       "mo_ta": "Đèn LED vỏ chống nổ treo trần, có vòng đỏ và nhãn Ex",
       "url_website": null,
-      "media_id": null,
-      "dai_dien": false,
+      "media_id": 9400,
+      "dai_dien": true,
       "ghi_chu": "Ảnh trong bài cũ của website HLB, media 3986, đã gỡ dấu tên website",
       "prompt": "",
       "tac_gia": "",
@@ -20,7 +20,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói đèn LED chống nổ là bộ nguyên khối; ảnh cho thấy đèn LED thân nhôm tản nhiệt, vòng đỏ có chữ Ex",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-led-chong-no-treo-tran-nhan-ex.jpg",
+      "sha_da_tai": "e3c9f61ac2cb61fda7100b0faba423bc39d8c4a06b7ec5c225415b759526bcd3",
+      "chu_thich_da_ghi": "Đèn LED chống nổ nguyên khối, chip LED và nguồn điện nằm chung một thân chịu nổ"
     },
     {
       "ten": "den-led-chong-no-haledco-hlep2-150.jpg",
@@ -32,7 +36,7 @@
       "ghi_chu_duoi_anh": "Ảnh lấy từ CDN hãng, mã HLEP2-150 theo tên file; slug san-pham chưa tra được trong Media HLB",
       "mo_ta": "Đèn HALEDCO HLEP2-150 nhìn từ phía trước",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9401,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng HALEDCO, đã cắt bỏ logo, chữ của bên trung gian. Ảnh haledco.com images.haledco.com/san-pham-den-chong-chay-no/HLEP2-150/kieu-dang-cua-den-led-chong-chay-no-hlep2-150.jpg.webp, nền trắng thêm",
       "prompt": "",
@@ -41,7 +45,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói model HLEP2-150; ảnh là đèn LED chống nổ thân tròn cánh tản nhiệt, chưa đối chiếu đúng mã",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-led-chong-no-haledco-hlep2-150.jpg",
+      "sha_da_tai": "cfdd137f0dad8c4005ca455324b98c756a7e49572f94bab71f979aaba2425b93",
+      "chu_thich_da_ghi": "HALEDCO HLEP2-150 là đèn LED chống nổ 150W, quang thông 19.500 lm, chống bụi nước IP66"
     },
     {
       "ten": "bieu-do-dien-nang-bo-cao-ap-va-den-led-chong-no.jpg",
@@ -53,7 +61,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Biểu đồ cột điện năng mỗi tháng của 6 bộ metal halide 400W (702 kWh) và 10 đèn LED 150W (390 kWh)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9402,
       "dai_dien": false,
       "ghi_chu": "Số theo bài: 6 bộ x 450W x 260 giờ = 702 kWh; 10 x 150W x 260 giờ = 390 kWh",
       "prompt": "",
@@ -62,7 +70,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước nói biểu đồ so điện năng hai phương án; ảnh có 2 cột 702 và 390 kWh",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bieu-do-dien-nang-bo-cao-ap-va-den-led-chong-no.jpg",
+      "sha_da_tai": "fca7c9a9efe121d863e9fa958149aea7c2e17fc4fb58e1cfedddc891728781fa",
+      "chu_thich_da_ghi": "Đèn LED 150W dùng 390 kWh mỗi tháng, thấp hơn 702 kWh của bộ metal halide 400W"
     },
     {
       "ten": "so-do-bo-tri-10-den-led-chong-no-kho-15x30m.jpg",
@@ -74,7 +86,7 @@
       "ghi_chu_duoi_anh": "Kết quả ước lượng, vị trí chính xác cần tính bằng DIALux (đã có trong đoạn văn)",
       "mo_ta": "Sơ đồ bố trí 10 bộ đèn LED 150W theo 2 hàng x 5 bộ trong kho 15 x 30 m",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9403,
       "dai_dien": false,
       "ghi_chu": "Số theo bài",
       "prompt": "",
@@ -83,7 +95,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Ví dụ thay đèn cho kho 15 x 30 m; sơ đồ 10 đèn 2 hàng x 5",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-bo-tri-10-den-led-chong-no-kho-15x30m.jpg",
+      "sha_da_tai": "6010e285060c46e821958bbde32f558f8b975c417beb95c7a120e086ef3af21c",
+      "chu_thich_da_ghi": "Mười đèn LED 150W xếp 2 hàng 5 bộ cho kho 15 x 30 m, cách nhau 6 m"
     },
     {
       "ten": "bo-den-cao-ap-chong-no-chup-kinh-long-bao-ve.jpg",
@@ -95,7 +111,7 @@
       "ghi_chu_duoi_anh": "Ảnh gốc 600 px phóng 1,37 lần nên hơi mềm",
       "mo_ta": "Bộ đèn cao áp bóng tròn có chụp kính và lồng bảo vệ, kèm bản vẽ kích thước",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9404,
       "dai_dien": false,
       "ghi_chu": "Ảnh trong bài cũ của website HLB, media 3987, đã gỡ dấu tên website",
       "prompt": "",
@@ -104,7 +120,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn mô tả cấu tạo bộ đèn: vỏ chịu nổ, chụp kính, lồng bảo vệ; ảnh cho thấy đúng bộ đèn và bản vẽ kích thước",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bo-den-cao-ap-chong-no-chup-kinh-long-bao-ve.jpg",
+      "sha_da_tai": "588420cf5267bb9a1989cf0b7c72d4c53150693cd9e86715a1fc944a54566b1b",
+      "chu_thich_da_ghi": "Bộ đèn cao áp chống nổ gồm vỏ chịu nổ, chụp kính chịu nhiệt, lồng bảo vệ, kèm kích thước"
     },
     {
       "ten": "bo-den-cao-ap-vo-vang-chup-kinh-long-bao-ve.jpg",
@@ -116,7 +136,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Bộ đèn vỏ vàng, chụp kính sọc và lồng bảo vệ, nhìn hai phía",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9405,
       "dai_dien": false,
       "ghi_chu": "Ảnh trong bài cũ của website HLB, media 3988, đã gỡ dấu tên website",
       "prompt": "",
@@ -125,7 +145,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói bộ đèn cao áp còn vỏ nguyên thì giữ, mất giấy tờ thì thay LED; ảnh là bộ đèn vỏ vàng hai góc nhìn",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bo-den-cao-ap-vo-vang-chup-kinh-long-bao-ve.jpg",
+      "sha_da_tai": "a269db247e71cbf5f83bb7eddb2a85a411bfc690bd698e2f1db9f2bb5e864c63",
+      "chu_thich_da_ghi": "Bộ đèn cao áp chống nổ vỏ còn nguyên, đủ giấy tờ thì giữ, ngược lại thay LED"
     },
     {
       "ten": "bo-den-chong-no-lap-tai-tram-xang.jpg",
@@ -137,7 +161,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Bộ đèn chống nổ dùng bóng lắp trên nền trạm xăng",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9406,
       "dai_dien": false,
       "ghi_chu": "Ảnh người dùng gửi (nguoi-dung-02). Người dùng cho giữ logo Shell (25/12/2026). Đèn trong ảnh là đèn LED tròn âm trần, không phải đèn cao áp chống nổ; không phải sản phẩm HLB. Tên file giữ theo bài nhưng tả đèn chống nổ mà ảnh không cho thấy; đề nghị đổi dòng [ẢNH] thành tên như tram-xang-khu-vuc-tru-bom.jpg",
       "prompt": "",
@@ -150,7 +174,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục Trạm xăng và kho xăng dầu cần ảnh khu vực trạm xăng; ảnh cho thấy mái che và trụ bơm xăng dầu, đèn trên mái là đèn tròn âm trần, không phải bộ đèn chống nổ",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bo-den-chong-no-lap-tai-tram-xang.jpg",
+      "sha_da_tai": "8b55dae8d8fc23fe3330e7cbd8aa42c0cba91eb4327e66a15faad5a6f7d142e1",
+      "chu_thich_da_ghi": "Khu trụ bơm trạm xăng có hơi nhiên liệu, thuộc nơi nguy cơ cháy nổ nên cần đèn chống nổ"
     }
   ]
 }
