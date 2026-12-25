@@ -158,6 +158,11 @@ def main():
         al = alpha[..., None]
         xanh = np.full_like(mau, (90, 150, 40))
         cv2.imencode(".png", np.hstack([goc, mau * al + xanh * (1 - al)]).astype(np.uint8))[1].tofile(a.xem_tach)
+    mep = {"trên": alpha[0], "dưới": alpha[-1], "trái": alpha[:, 0], "phải": alpha[:, -1]}
+    cham = ["%s (%d px)" % (k, (v > 0.5).sum()) for k, v in mep.items() if (v > 0.5).sum() >= 3]
+    if cham:
+        print("CẢNH BÁO: sản phẩm chạm mép ảnh gốc ở phía %s, dây hoặc thân đèn có thể bị cắt cụt. Xem ảnh gốc: "
+              "bị cụt thì chọn ảnh khác" % ", ".join(cham))
     o = np.s_[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
     mau, alpha = mau[o], alpha[o]
     h, w = alpha.shape

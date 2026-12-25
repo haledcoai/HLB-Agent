@@ -45,6 +45,8 @@ Việc của trưởng phòng. Agent viết đặt `[ẢNH]` theo Knowledge 9.5,
 
 **Nguồn video (người dùng chốt 25/12/2026):** ảnh ghép có phần cắt từ video (nền hoặc một ô) cũng phải có tên kênh dưới ảnh như ảnh video thường: ghi `--nguon-video "<link>|<tên kênh>"`, mỗi video một lần; `wp_draft.py` tự thêm "(Nguồn ảnh: <kênh>)". Thiếu thì `ghi`, `kiem` báo lỗi.
 
+**Ảnh gốc (người dùng chốt 25/12/2026):** ảnh ghép ghi `--anh-goc` cho từng ảnh đã dùng (link, media ID, ảnh người dùng gửi) để khi người dùng bấm "Làm lại" thì lấy lại đúng ảnh cũ. Ảnh đèn bị cắt cụt dây, thân ở mép thì không đem ghép.
+
 Cả hai kiểu ghi `--nguon python --kieu ghep-anh-that`, không nhãn, không chữ trong ảnh. Dự phòng cho kiểu 2: không tách được nền đèn thì đặt ảnh đèn cạnh ảnh không gian, tách hai ô (`san_pham_va_khong_gian`, `bo_cuc="doi"`).
 
 ### Chú thích theo loại ảnh (người dùng chốt 23/12/2026)

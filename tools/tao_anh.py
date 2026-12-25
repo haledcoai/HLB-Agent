@@ -60,7 +60,11 @@ NGUON = ("python", "website", "nguoi-dung", "video", "nha-san-xuat")
 KIEU_PYTHON = ("so-do", "ghep-anh-that")
 # Cho anh noi ve san pham: goi y nguon nha-san-xuat khi website HLB khong co model
 SAN_PHAM = re.compile(r"model|mẫu đèn|HALEDCO|Rạng Đông|Philips|Điện Quang|Paragon|bóng|bộ đèn|máng đèn|đèn tròn|đèn thẳng|chụp|đầu cáp", re.I)
-CHO_SO_DO = re.compile(r"sơ đồ|biểu đồ|các bước|quy trình|mặt cắt|nhãn|cách đọc|ký hiệu", re.I)
+# Cho anh Python duoc ve (siet lai 25/12/2026): chu "nhan", "ky hieu", "quy trinh" dung mot minh chua du, vi "nhan hieu Philips",
+# "nhan tren than den", "quy trinh lap den" can anh that. Nhan chi ve khi mo ta la nhan mau de giai thich.
+CHO_SO_DO = re.compile(r"sơ đồ|biểu đồ|cách đọc|(?:ý nghĩa|giải thích|chú thích)[^.|]*(?:ký hiệu|nhãn|\bIP|\bEx\b|thông số)", re.I)
+NHAN_MAU = re.compile(r"^\s*(?:ảnh )?(?:tem )?nhãn (?:mẫu|thông số|đèn|Ex\b|ký hiệu)", re.I)
+ANH_CHUP = re.compile(r"trên thân|in trên|dán|gắn|chụp|cận cảnh", re.I)
 CHO_BANG = re.compile(r"^\s*(?:ảnh )?bảng\b", re.I)  # bang viet thanh bang chu trong bai, khong lam anh (25/12/2026)
 # Nguoi dung chot 30/11/2026: bo han lay anh kho (Unsplash, Pixabay, Pexels). Nguon "kho-anh" chi con o anh.json cu,
 # kiem va wp_draft.py van doc duoc; khong ghi anh kho moi, khong dung lai anh kho qua thu-vien.
@@ -81,7 +85,6 @@ TU_TUYET_DOI = re.compile(r"100%|duy nhất|số 1(?![\d.,])|hoàn hảo|tốt n
                           r"đứng đầu|an toàn tuyệt đối", re.I)
 # Goi y nguon theo mo ta, thu tu uu tien tu tren xuong
 GOI_Y = (("nguoi-dung", re.compile(r"công trình|dự án|thực tế|khách hàng|lắp đặt tại|đội thi công", re.I)),
-         ("python", CHO_SO_DO),
          # Anh khong gian chung: thu vien da duyet, roi khung video (anh_video.py, chot 30/11/2026)
          ("thu-vien, video", re.compile(r"toàn cảnh|không gian|nhà xưởng|nhà kho|kho hàng|xưởng|nhà máy", re.I)))
 
@@ -272,7 +275,9 @@ def liet_ke(args):
         print("Bỏ qua %d chỗ ảnh người dùng đã loại bỏ, không tạo ảnh thay thế: %s\n" % (len(bo), ", ".join(sorted(bo))))
     for i, c in enumerate(cho_can_anh(args.article), 1):
         a = m.get(c["ten"])
-        status = "CHƯA CÓ" if not a else "%s (%s)" % (a["file"], a["nguon"])
+        status = "CHƯA CÓ" if not a else "%s (%s)" % (a.get("file"), a["nguon"])
+        if a and a.get("anh_goc"):
+            status += "\n   ảnh gốc đã ghép: " + "; ".join(a["anh_goc"])
         print("%d. %s\n   alt: %s\n   tên file: %s\n   thuộc mục: %s\n   đoạn trước: %s\n   đoạn sau: %s\n   trạng thái: %s"
               % (i, c["mo_ta"], c["alt"], c["ten"], c["heading"], c["doan_truoc"], c["doan_sau"], status))
 
@@ -284,7 +289,10 @@ def la_anh_bang(c):
 
 def la_cho_so_do(c):
     """Cho [ANH] duoc ve bang Python: so do, bieu do, nhan thong so, cach doc IP, Ex; khong phai bang."""
-    return bool(CHO_SO_DO.search(c["mo_ta"] + " " + c["alt"])) and not la_anh_bang(c)
+    if la_anh_bang(c):
+        return False
+    chu = c["mo_ta"] + " | " + c["alt"]
+    return bool(CHO_SO_DO.search(chu) or (NHAN_MAU.search(c["mo_ta"]) and not ANH_CHUP.search(chu)))
 
 
 def phan_loai(args):
@@ -296,7 +304,9 @@ def phan_loai(args):
             nguon, ly_do = "để trống", "ảnh bảng: không vẽ, đề nghị bỏ dòng [ẢNH] và dùng bảng chữ trong bài"
         elif khop:
             nguon, ly_do = "website", "có model %s trong CSV" % ", ".join(sorted({x[2] for x in khop}))
-        elif SAN_PHAM.search(chu) and not GOI_Y[1][1].search(chu):
+        elif la_cho_so_do(c):
+            nguon, ly_do = "python", "sơ đồ, biểu đồ, nhãn mẫu hoặc cách đọc ký hiệu"
+        elif SAN_PHAM.search(chu):
             nguon, ly_do = "nha-san-xuat", "nói về sản phẩm, website HLB không có: lấy ảnh trang hãng, cắt bỏ logo bên trung gian"
         else:
             nguon, ly_do = "thu-vien, video", "không khớp mẫu nào, mặc định ảnh không gian chung"
@@ -460,6 +470,12 @@ def ghi(args):
     if args.kieu == "ghep-anh-that" and not nguon_video and CO_VIDEO.search(ghi_chu + " " + (args.ghi_chu_duoi_anh or "")):
         sys.exit("Ảnh ghép có phần cắt từ video phải ghi --nguon-video \"<link video>|<tên kênh>\" (mỗi video một lần) "
                  "để dưới ảnh có tên kênh")
+    anh_goc = [x.strip() for x in args.anh_goc or [] if x.strip()]
+    if args.kieu == "ghep-anh-that":  # _goc/ bi xoa khi du anh: giu link de lam lai dung anh cu (nguoi dung chot 25/12/2026)
+        sai = [x for x in anh_goc if not re.match(r"https://\S+|media \d+$|nguoi-dung-\d+", x)]
+        if sai or not anh_goc:
+            sys.exit("Ảnh ghép phải ghi --anh-goc cho từng ảnh gốc: link https (ảnh, trang hãng, video kèm mốc thời gian), "
+                     "\"media <ID>\" hoặc \"nguoi-dung-<số>\"%s" % (". Sai: " + ", ".join(sai) if sai else ""))
     ly_do_doi_ten = (args.ly_do_doi_ten or "").strip()
     if args.nguon != "website" and os.path.basename(path) != args.ten:
         # Ten goi y trong bai ta dieu anh khong the hien (vi du "lap-kin-dung-cach", "than-mang" khi anh la than tron):
@@ -491,6 +507,7 @@ def ghi(args):
         "tac_gia": args.tac_gia or "",
         "url_nguon": args.url_nguon or "",
         "nguon_video": nguon_video,
+        "anh_goc": anh_goc,
         "kieu": args.kieu or "",
         "ly_do_doi_ten": ly_do_doi_ten,
         "khop_ngu_canh": args.khop_ngu_canh.strip(),
@@ -749,6 +766,8 @@ def main():
     p.add_argument("--chu-thich", required=True, help="chu thich hien duoi anh, dung noi dung anh va ngu canh doan van")
     p.add_argument("--mo-ta-media", required=True, help="mo ta trong thu vien Media, 1-2 cau chi tiet hon chu thich "
                    "(bat buoc tu 25/12/2026: Media phai du ten, alt, chu thich, mo ta)")
+    p.add_argument("--anh-goc", action="append", help="bat buoc voi anh ghep, moi anh goc mot lan: link https, \"media <ID>\" "
+                   "hoac \"nguoi-dung-<so>\"")
     p.add_argument("--nguon-video", action="append", help="anh ghep co phan cat tu video: \"<link>|<ten kenh>\", moi video mot lan")
     p.add_argument("--ghi-chu-duoi-anh", help="luu y cho nguoi dung ve anh (nguon, ngay lay so lieu, nghi van). Khong vao "
                    "ban nhap: wp_draft in o muc LUU Y truoc khi dang (chot 08/12/2026). Khong viet ghi chu vao trong anh")

@@ -8,8 +8,8 @@ Mau co san:
   bieu_do_cot(nhan, gia_tri, don_vi, ...)        so sanh dien nang, chi phi, lumen
   mat_cat_lap_dat(chieu_cao, goc_chieu, khoang_cach, ...)  chieu cao treo, goc chieu, vung sang tren san
   cac_buoc(buoc, ...)                            quy trinh 3-6 buoc, buoc co rui ro co canh bao an toan
-  san_pham_va_khong_gian(anh_sp, anh_nen, ...)   ghep bo cuc: anh san pham that + anh khong gian, co nhan,
-                                                 khong ghep nhu that (khong dat den vao canh)
+  san_pham_va_khong_gian(anh_sp, anh_nen, ...)   anh san pham that canh anh khong gian, tach hai o, khong nhan; chi du phong
+                                                 khi tools/ghep_san_pham.py khong tach duoc nen den
   luoi_san_pham(anh, nhan=None, ...)             luoi 2-9 anh san pham that, khong nhan (ten model o chu thich)
 
 Khong phu de, chan trang, ghi chu, ten model trong anh (nguoi dung chot 02/12/2026): truyen phu_de, ghi_chu, nhan, nhan_nen, ten_sp
@@ -427,9 +427,9 @@ def _dat_anh(fig, im, x, y, rong, cao, vua=False):
 def san_pham_va_khong_gian(anh_sp, anh_nen, ten_sp, tieu_de_anh, phu_de=None, nhan_nen=None,
                            bo_cuc="doi", ghi_chu=None):
     """Ghep bo cuc anh san pham that (anh website, nen trang) voi anh khong gian (thu vien, khung video).
-    Hai anh luon tach o ro rang, co nhan; khong dat den vao canh cho giong anh lap that.
-    bo_cuc="doi": san pham trai, khong gian phai.  bo_cuc="goc": khong gian ca khung, o san pham goc phai duoi.
-    ten_sp: ten model dung nhu trang san pham. nhan_nen: mo ta ngan khong gian (vd "Kho hóa chất trần cao").
+    Du phong khi tools/ghep_san_pham.py khong tach duoc nen den. Hai anh tach o ro rang, khong chu trong anh.
+    bo_cuc="doi": san pham trai, khong gian phai. bo_cuc="goc" chi con cho script cu cua bai da lam, khong dung cho anh moi.
+    ten_sp, nhan_nen: luon None (nguoi dung chot 02/12/2026), ten model va khong gian ghi o --chu-thich.
     Mac dinh khong ghi chu tren anh (nguoi dung chot 30/11/2026); "anh ghep bo cuc" ghi o --ghi-chu khi tao_anh.py ghi."""
     if ten_sp:
         raise SystemExit("Không ghi tên model trong ảnh (người dùng chốt 02/12/2026): truyền ten_sp=None, tên model ghi ở --chu-thich")
