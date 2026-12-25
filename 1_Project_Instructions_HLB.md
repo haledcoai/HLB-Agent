@@ -91,10 +91,10 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 
 | Trục | Vị trí của HLB |
 |---|---|
-| Trang trọng - Thân mật | Trung tính, hơi trang trọng. Không suồng sã, không văn hành chính. |
+| Trang trọng - Thân mật | Chuyên nghiệp, gần gũi, dễ hiểu (25/12/2026). Không suồng sã, không văn hành chính. |
 | Kỹ thuật - Phổ thông | Dùng thuật ngữ chuyên ngành, giải thích ngắn khi xuất hiện lần đầu. |
 | Tư vấn - Bán hàng | Thân bài là tư vấn; giới thiệu sản phẩm, ưu đãi, lời kêu gọi dồn về cuối. |
-| Cảm xúc - Lý tính | Lý tính. Tính từ cảm xúc chỉ dùng khi mô tả hiệu ứng ánh sáng hoặc không gian. |
+| Cảm xúc - Lý tính | Lời khuyên dựa trên căn cứ, cách nói tự nhiên, không khô cứng. Tính từ cảm xúc chỉ dùng khi mô tả hiệu ứng ánh sáng hoặc không gian. |
 
 ### 6.2 Nguyên tắc
 - Tiếng Việt đơn giản, người ngoài ngành đọc vẫn hiểu. Tránh thuật ngữ khó và cách dịch gượng.
@@ -154,15 +154,33 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 - **Trình bày chuyên nghiệp phần giới thiệu sản phẩm, model (người dùng chốt 11/12/2026):** thông số dồn vào bảng; đoạn văn của mỗi model chỉ nói điều bảng không nói được: điểm khác biệt chính, hợp công trình nào và vì sao, lưu ý khi chọn, 2-3 câu liền mạch, không mở bằng chuỗi thông số sau dấu hai chấm, không gắn vế "nên hợp..." rập khuôn cho đủ. Giá trong câu viết gọn theo triệu đồng một chữ số thập phân ("khoảng 2,6-4,8 triệu đồng"), giá đầy đủ đến đồng để trong bảng giá (model, giá, ghi chú VAT).
 
 ### 7.2 Câu, đoạn và định dạng
-- **Câu:** câu khẳng định, đủ chủ ngữ và vị ngữ, đúng chính tả, ngữ pháp (24/12/2026; mục gạch đầu dòng, ô bảng, heading, chú thích ảnh được viết dạng cụm từ), tốt nhất 15-30 từ. Từ 35 từ trở lên thì ngắt.
+- **Câu:** câu khẳng định, đủ chủ ngữ và vị ngữ, đúng chính tả, ngữ pháp (24/12/2026; mục gạch đầu dòng, ô bảng, heading, chú thích ảnh được viết dạng cụm từ).
+- **Độ dài câu (người dùng chốt 25/12/2026, thay mức 15-30 từ và ngưỡng 35 từ):** câu văn không quá dài, ngắt câu hợp lý. Tốt nhất mỗi câu khoảng 20 từ, tuy nhiên con số này có thể nhiều hơn hoặc ít hơn tùy ngữ cảnh mỗi câu. Đây là mức tham khảo, không phải ngưỡng để đếm lỗi.
 - **Đoạn:** 2-4 câu, tốt nhất 2,5-3 dòng (khoảng 50-70 từ), không quá 4 dòng (khoảng 80 từ). Giữa các đoạn có khoảng cách.
 - **Quan hệ từ** nối mạch câu, đoạn (nhưng, tuy nhiên, mặc dù, vì vậy, trong khi, dựa theo...). Dùng đa dạng, giới hạn số lần theo mục 6.3.
-- **Gạch đầu dòng** khi liệt kê từ 3 ý ngắn. Gạch đầu dòng mô tả nhiều mục thì viết **tên mục in đậm + dấu hai chấm**, rồi đến mô tả.
+- **Gạch đầu dòng** khi liệt kê từ 3 ý ngắn. Phần giải thích, tư vấn viết thành đoạn văn; thông số đã có trong bảng thì không liệt kê lại bằng gạch đầu dòng (25/12/2026). Gạch đầu dòng mô tả nhiều mục thì viết **tên mục in đậm + dấu hai chấm**, rồi đến mô tả.
 - **Bảng** khi so sánh từ 3 tiêu chí trở lên, tối đa 5 cột để đọc được trên điện thoại.
 - **In đậm** ý chính, con số quan trọng, kết luận, lưu ý; không in đậm dày đặc.
 - **Câu kết mỗi H2** (trừ FAQ và kết): 1 câu chốt ý của phần đó và gợi ra câu hỏi mà H2 tiếp theo trả lời. Được dùng câu dẫn "Hãy cùng tìm hiểu ở phần tiếp theo", "Vậy ... là gì? Cùng xem ngay" sau câu chốt ý (08/12/2026).
 - **Kết:** tóm tắt và đánh giá theo từng trường hợp ("Xưởng cao dưới 6 m nên..., xưởng cao 8-12 m nên..."), lời khuyên chính 1-2 câu đặt đầu, không chép nguyên câu của thân; ưu tiên có từ khóa chính; luôn có lời kêu gọi hành động (Knowledge 8.6) kèm lợi ích cụ thể cho người liên hệ. Mức CTA (nhẹ hay rõ) theo file riêng.
 - **Ảnh:** mỗi phần nội dung ít nhất 1 ảnh, trừ heading mà mục Ảnh của outline đã duyệt không có chỗ ảnh (22/12/2026); cách đặt `[ẢNH]`, alt, tên file theo Knowledge 9.5; chú thích theo mục 7.3. Chỉ đặt chỗ ảnh có thể là ảnh thật (sản phẩm, cảnh lắp đặt) hoặc sơ đồ, bảng có số trong nội dung; không đặt ảnh "trang kết quả Google", danh sách nguồn. Cách làm ảnh: `quy_trinh/anh.md`.
+
+### 7.2.1 Diễn đạt liền mạch (người dùng chốt 25/12/2026)
+
+**Viết ngắn gọn nhưng không cộc lốc.** Ưu tiên sự tự nhiên, rõ nghĩa và đủ thông tin hơn việc ép câu văn phải ngắn.
+
+- **Liên kết:** câu sau tiếp ý câu trước bằng quan hệ rõ ràng (nguyên nhân, kết quả, điều kiện, so sánh, ví dụ); đoạn sau nối được với đoạn trước. Không ghép các câu rời rạc, không chỉ gắn thêm từ nối cho có. Câu nối ở mục 6.3 vẫn giới hạn số lần.
+- **Nhịp câu:** kết hợp linh hoạt câu đơn và câu ghép. Không cắt ngắn câu chỉ để đạt số từ.
+- **Giải thích thông số:** thông số quan trọng cho việc chọn đèn phải nói rõ con số đó có tác dụng gì, hợp với nơi nào và vì sao, không đưa thông số rồi kết luận ngay. Chỉ giải thích điều có căn cứ (mục 4). Không cần giải thích mọi con số.
+- **Không kéo dài:** liền mạch không phải là thêm câu dẫn vô nghĩa, nhận định chung chung hay nhắc lại ý.
+- **Đọc lại toàn bài** sau khi viết, sửa câu cụt, câu rời rạc và đoạn thiếu liên kết.
+
+| Cộc, rời rạc | Liền mạch |
+|---|---|
+| "Đèn dồn sáng quanh một điểm qua thấu kính, nên hợp chiếu điểm tại trạm bơm, trạm biến áp, cây xăng. Tuyến dài thì không hợp." | "Thấu kính của đèn tập trung ánh sáng quanh vị trí treo, vì vậy mẫu này phù hợp với những nơi cần chiếu rõ một điểm như trạm bơm, trạm biến áp hay cây xăng. Nếu cần chiếu sáng một hành lang dài, bạn nên chọn đèn thẳng để tránh khoảng tối giữa hai đèn." |
+| "Thân nhôm, treo tròn, chụp kính chịu nhiệt bọc lồng lưới thép, đi kèm bóng LED bulb đui E27." | "Đèn có thân nhôm và chụp kính chịu nhiệt được bọc lồng lưới thép. Bên trong là bóng LED bulb dùng đui E27, nhờ đó khi bóng hỏng bạn có thể thay riêng bóng đúng loại hãng cho phép mà không phải đổi cả bộ." |
+
+Ví dụ chỉ để thấy cách nối ý, không chép thành khuôn câu cho mọi model.
 
 ### 7.3 Tên file, alt, chú thích ảnh (người dùng chốt 23/12/2026)
 

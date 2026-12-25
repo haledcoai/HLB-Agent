@@ -52,7 +52,7 @@ Viết file `danh_muc/DM_<slug>.md` (nội dung danh mục nằm trong thư mụ
 
 Đầu vào: tên file, số vòng, đường dẫn báo cáo chấm hoặc góp ý người dùng. Báo cáo chấm nằm ở `.danh_gia/bao_cao/` (đường dẫn trưởng phòng giao, hoặc trường `bao_cao` trong phiếu `.danh_gia/<tên bài>.json`). `.danh_gia/ban_cham/` là bản chép của bài, không phải báo cáo, không đọc. Được giao sửa theo báo cáo mà không thấy file, lời giao cũng không kèm nội dung báo cáo: trả `CHUA_XONG` "thiếu báo cáo chấm", không tự đoán lỗi.
 
-1. Sửa hết mục 1 và mục 2 của báo cáo chấm. Không sửa mục 2b, chép nguyên câu hỏi vào báo cáo trả về.
+1. Sửa hết mục 1 và mục 2 của báo cáo chấm. Lỗi văn cộc, thiếu liên kết thì viết lại cả đoạn bị nêu theo file 1 mục 7.2.1, giữ nguyên số liệu và điều kiện (25/12/2026). Không sửa mục 2b, chép nguyên câu hỏi vào báo cáo trả về.
 2. Góp ý người dùng: sửa đúng phạm vi góp ý.
 3. Số mới kiểm tra lại `san_pham.md`, `loc_san_pham.py` hoặc trang sản phẩm; phép tính mới tính bằng Python. Giữ nguyên dòng `[ẢNH]` của ảnh người dùng đã loại bỏ (`loai_bo` trong `anh/<bài>/anh.json`).
 4. Thấy agent chấm nhận định sai: không sửa theo, ghi vào mục "Bác bỏ" (nhãn agent dùng, nguồn nói gì) để trưởng phòng ghi `phieu_duyet.py bac-bo`.

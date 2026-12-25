@@ -462,7 +462,7 @@ def check_structure(rep, body):
 
 # ---------- Trinh bay (nguoi dung chot 28/10/2026, blog va danh muc) ----------
 
-CAU_DAI = 35       # cau tot nhat khoang 20 tu, tu 35 tu canh bao
+CAU_DAI = 35       # cau tot nhat khoang 20 tu, tuy ngu canh; tu 35 tu chi nhac doc lai, khong bat sua (25/12/2026)
 DOAN_TOI_DA = 80   # doan tot nhat 2,5-3 dong (khoang 50-70 tu), toi da 4 dong (khoang 80 tu)
 SAPO_KY_TU = 150
 SAPO = (40, 80)    # doan mo dau 2,5-3 dong
@@ -574,9 +574,9 @@ def check_trinh_bay(rep, body, kw, muc_anh=None):
             rep.truoc_cham(no, "Đoạn văn %d từ (quá 4 dòng), ngắt thành đoạn 2,5-3 dòng: %s" % (n, short(text)))
         dai += [(no, c) for c in cau(text) if len(c.split()) >= CAU_DAI]
     for no, c in dai[:8]:
-        rep.truoc_cham(no, "Câu %d từ, nên 15-30 từ, ngắt câu: %s" % (len(c.split()), short(c)))
+        rep.warn(no, "Câu %d từ, đọc lại xem có khó theo dõi không (tốt nhất khoảng 20 từ, tùy ngữ cảnh): %s" % (len(c.split()), short(c)))
     if len(dai) > 8:
-        rep.truoc_cham(None, "Còn %d câu dài từ %d từ khác" % (len(dai) - 8, CAU_DAI))
+        rep.warn(None, "Còn %d câu dài từ %d từ khác" % (len(dai) - 8, CAU_DAI))
     # In dam y chinh
     if not any(re.search(r"\*\*[^*\[]+\*\*", l) for _, l in body):
         rep.warn(None, "Bài không có chỗ in đậm: in đậm ý chính, từ khóa cần nhấn khi liệt kê, nhấn mạnh")

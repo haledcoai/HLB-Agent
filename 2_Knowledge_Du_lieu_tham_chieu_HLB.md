@@ -300,7 +300,7 @@ Tiền điện = công suất (kW) x số giờ dùng mỗi ngày x số ngày x
 
 Quy tắc so sánh thương hiệu (nguồn, cùng điều kiện, công bằng, "Chọn A khi ..., chọn B khi ...", tối đa 5 cột): `1_Project_Instructions_HLB.md` mục 5. Riêng theo loại bài:
 
-- **Toplist:** mỗi mục cùng cấu trúc (thông số chính, giá tham khảo, hợp loại nhà xưởng nào, lưu ý khi chọn). Không chấm điểm, không xếp hạng kiểu "tốt nhất", "đứng đầu"; số thứ tự chỉ để đánh mục. Vị trí các dòng BUFO, B-series trong danh sách: hỏi người dùng ở Bước 2. Cuối bài hướng dẫn chọn theo nhu cầu.
+- **Toplist:** mỗi mục cùng nội dung cần có, gồm điểm khác biệt chính, giá tham khảo, hợp loại nhà xưởng nào, lưu ý khi chọn; viết thành đoạn liền mạch, thông số để trong bảng (file 1 mục 7.1, 7.2.1, 25/12/2026). Không chấm điểm, không xếp hạng kiểu "tốt nhất", "đứng đầu"; số thứ tự chỉ để đánh mục. Vị trí các dòng BUFO, B-series trong danh sách: hỏi người dùng ở Bước 2. Cuối bài hướng dẫn chọn theo nhu cầu.
 - **Đánh giá (review) một sản phẩm** (24/12/2026):
   - Nêu trước 3-5 tiêu chí quyết định với loại đèn đó (quang thông, góc chiếu theo chiều cao trần, cấp IP, driver, bảo hành), rồi đánh giá theo đúng các tiêu chí ấy bằng số liệu có nguồn.
   - Giải thích lựa chọn thiết kế (chip, driver, vỏ tản nhiệt, chóa) ảnh hưởng gì tới người dùng, không chỉ chép bảng thông số của hãng. Có phiên bản trước thì nêu điểm thay đổi khi có nguồn.

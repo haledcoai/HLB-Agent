@@ -38,15 +38,16 @@ Phiên bản: 22/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trư
 
 ### 1.2 Bước 4: Tự kiểm tra trước khi trả bài
 
-Đọc lại toàn bài, rà 6 lỗi (người dùng chốt 22/12/2026, thay việc rà cả `cham_blog.md`), sửa xong mới trả:
+Đọc lại toàn bài, rà 7 lỗi (người dùng chốt 22/12/2026, thay việc rà cả `cham_blog.md`; thêm lỗi 7 ngày 25/12/2026), sửa xong mới trả:
 1. **Lặp ý:** mỗi ý chính còn giải thích ở heading khác, mục "Lỗi hay gặp" hay FAQ thì xóa bản thừa, giữ bản ở heading đúng phạm vi.
 2. **Câu kết H2 rỗng:** câu kết phải chốt một ý cụ thể của phần đó rồi mới gợi sang H2 sau (file 1 mục 7).
 3. **Khẳng định chưa có nguồn:** mỗi con số, khẳng định về hãng, về HLB phải có nguồn và đúng phạm vi cột "Đúng cho" của `ghi_chu_viet.md`; không so hoặc trừ hai số khác phạm vi. Không có nguồn thì bỏ.
 4. **Diễn đạt kỹ thuật chưa chặt:** đúng tên đại lượng, điều kiện đo, chiều tăng giảm; hai mục không nói trái nhau. Câu văn đủ chủ ngữ, vị ngữ, đúng chính tả (file 1 mục 7.2).
 5. **Lộ hậu trường nghiên cứu:** đọc từng câu phần B theo phép thử ở file 1 mục 7.1; câu nói về bài viết (trừ một câu giới thiệu bài trong sapo, mục 2.1), việc tra cứu, trang khác hay từ khóa thì bỏ hoặc viết lại.
 6. **Title và sapo yếu:** đọc riêng SEO title và sapo như người vừa tìm trên Google. Title theo Knowledge 9.4, sapo theo mục 2.1 (đủ 3 câu hỏi: viết cho ai, giúp thế nào, lợi ích gì). Sapo còn dùng được nguyên cho sản phẩm khác khi thay từ khóa, hoặc bỏ đi không mất gì, thì viết lại.
+7. **Văn cộc, thiếu liên kết** (25/12/2026): đọc lại riêng một lượt từ đầu đến cuối, chỉ xét văn phong theo file 1 mục 7.2.1. Sửa câu cụt, câu rời rạc, đoạn chỉ xếp thông số cạnh nhau; được viết lại cả đoạn nhưng giữ nguyên số liệu và điều kiện.
 
-Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md --truoc-cham` tới khi 0 LỖI và hết dòng `[SỬA TRƯỚC KHI CHẤM]` (câu từ 35 từ, đoạn quá 80 từ, đoạn trả lời nhanh ngoài 40-60 từ, CTA quá 2 câu, ý lặp theo bảng ý; 22/12/2026). Cảnh báo bảng ý ("Ý ... nằm ở N H2") phải xử lý hết như lỗi: xóa bản thừa hoặc rút thành nửa câu dẫn không chứa cụm nhận diện (chốt 08/12/2026). Không in checklist ra, chỉ báo ở phần C những điểm còn cần người dùng xử lý.
+Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md --truoc-cham` tới khi 0 LỖI và hết dòng `[SỬA TRƯỚC KHI CHẤM]` (đoạn quá 80 từ, đoạn trả lời nhanh ngoài 40-60 từ, CTA quá 2 câu, ý lặp theo bảng ý; 22/12/2026). Cảnh báo bảng ý ("Ý ... nằm ở N H2") phải xử lý hết như lỗi: xóa bản thừa hoặc rút thành nửa câu dẫn không chứa cụm nhận diện (chốt 08/12/2026). Không in checklist ra, chỉ báo ở phần C những điểm còn cần người dùng xử lý.
 
 ## 2. Phần riêng của bài blog
 
