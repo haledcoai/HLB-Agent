@@ -11,8 +11,8 @@
       "ghi_chu_duoi_anh": "Ảnh B2-100 chóa 120 trong Media, phóng 1,02 lần hơi mềm",
       "mo_ta": "Đèn LED công nghiệp B2-100 100W cho nhà xưởng",
       "url_website": null,
-      "media_id": null,
-      "dai_dien": false,
+      "media_id": 9421,
+      "dai_dien": true,
       "ghi_chu": "Ảnh trong bài cũ/Media website HLB, media 747, đã gỡ dấu tên website",
       "prompt": "",
       "tac_gia": "",
@@ -24,7 +24,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn cuối bài giới thiệu đèn B2-100 100W; ảnh là chính đèn B2-100 trên nền trắng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-led-cong-nghiep-b2-100-100w.jpg",
+      "sha_da_tai": "b782e33c4fd1ddc1fb31859daf65e4b90bdbc5b59214df9e58e7d7eb7501ed33",
+      "chu_thich_da_ghi": "Đèn LED công nghiệp B2-100 chất lượng, chiếu sáng nhà xưởng trần cao từ độ cao vài mét"
     },
     {
       "ten": "so-do-khau-do-buoc-cot-cao-do-nha-xuong.jpg",
@@ -36,7 +40,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ mặt cắt và mặt bằng nhà xưởng ghi khẩu độ 24 m, bước cột 6 m, cao độ 8 m",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9422,
       "dai_dien": false,
       "ghi_chu": "Số 24 m, 6 m, 8 m lấy từ bài (xưởng giả định)",
       "prompt": "",
@@ -47,7 +51,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục ba số trên bản vẽ xưởng; sơ đồ ghi 24 m, 6 m, 8 m đúng số trong bài",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-khau-do-buoc-cot-cao-do-nha-xuong.jpg",
+      "sha_da_tai": "862f63f019cb07d4cb4f573bf573bcea42aaf5bcd4aa98c18ed71bfd3e454aea",
+      "chu_thich_da_ghi": "Khẩu độ cho biết số hàng đèn, bước cột quyết định khoảng cách các điểm treo dọc xưởng"
     },
     {
       "ten": "khung-thep-nha-xuong-dang-dung-cot-keo.jpg",
@@ -59,7 +67,7 @@
       "ghi_chu_duoi_anh": "Video có dải chữ đơn vị thi công ở đáy, đã cắt phần trên; có người rất nhỏ ở xa",
       "mo_ta": "Khung thép nhà xưởng đang dựng với cột và kèo lộ ra",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9423,
       "dai_dien": false,
       "ghi_chu": "Ảnh cắt từ video, không phải công trình HLB. Video Nhà Thép Đại Thành (kênh Bốn Hai), mốc 0:19, CC BY, kiem-google ĐẠT; cắt bỏ dải chữ bên dưới (của đơn vị thi công trong video), khung đầu 1:26 bị Google có sẵn nên loại",
       "prompt": "",
@@ -70,7 +78,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nhà xưởng tiền chế dùng cột, kèo thép và xà gồ; ảnh cho thấy đúng cột, kèo, xà gồ lộ ra",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/khung-thep-nha-xuong-dang-dung-cot-keo.jpg",
+      "sha_da_tai": "926152db53e2073a1ee52cd78aab53edfc8e5bbc7ddc60b2b3b409d3e9f4203d",
+      "chu_thich_da_ghi": "Nhà xưởng tiền chế có sẵn kèo và xà gồ trên đầu để treo đèn bằng xích hoặc cáp"
     },
     {
       "ten": "ben-trong-nha-xuong-khung-thep-nen-sang.jpg",
@@ -82,7 +94,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Không gian bên trong nhà xưởng khung thép, nền sáng và có người đứng giữa",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9424,
       "dai_dien": false,
       "ghi_chu": "Ảnh người dùng gửi từ máy, ảnh minh họa chung, không gắn công trình",
       "prompt": "",
@@ -95,7 +107,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói nhà xưởng mặt bằng rộng, trần cao; ảnh cho thấy xưởng khung thép rỗng, tường tôn, một người đứng giữa",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/ben-trong-nha-xuong-khung-thep-nen-sang.jpg",
+      "sha_da_tai": "f0cd66a6f6a61333cb920c870836d9e2288fd0a73305a730f89915891b9bde6a",
+      "chu_thich_da_ghi": "Nhà xưởng công nghiệp có mặt bằng rộng và trần cao hơn nhiều so với nhà ở"
     },
     {
       "ten": "den-treo-tren-keo-thep-trong-nha-xuong.jpg",
@@ -107,7 +123,7 @@
       "ghi_chu_duoi_anh": "Ảnh gốc 719 px, đã cắt và phóng khoảng 14% lên 820 px, hơi mềm",
       "mo_ta": "Bên trong xưởng khung thép cao với nhiều đèn treo trên kèo",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9425,
       "dai_dien": false,
       "ghi_chu": "Ảnh người dùng gửi từ máy, ảnh minh họa chung, không gắn công trình",
       "prompt": "",
@@ -120,7 +136,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói điểm treo đèn highbay trên kèo, xà gồ; ảnh cho thấy nhiều đèn sáng treo trên kèo thép, kho hàng bên dưới",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-treo-tren-keo-thep-trong-nha-xuong.jpg",
+      "sha_da_tai": "91f290e887b54469f93d3adea921942796176c7a940ef204906ea4d3f25377c0",
+      "chu_thich_da_ghi": "Đèn highbay treo trên kèo thép theo từng hàng, chiếu sáng xuống sàn nhà xưởng cao"
     }
   ]
 }
