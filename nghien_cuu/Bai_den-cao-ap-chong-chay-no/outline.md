@@ -42,7 +42,7 @@ H2: Bộ cao áp hay LED chống nổ: so tuổi thọ, nhiệt và điện (54 
   - Công suất cả bộ, quang thông, tuổi thọ, thay bóng, thời gian sáng lại, nhiệt độ bề mặt.
   H3: Ví dụ thay 6 bộ 400W cho kho 15 x 30 m (38 ký tự)
   - Tính số bộ LED theo độ rọi, MF giả định, so điện năng mỗi tháng; ghi rõ là ước tính.
-  H3: Giá tham khảo hai loại đèn (24 ký tự)
+  H3: Giá tham khảo đèn LED chống nổ 150W (35 ký tự)
   - Hai mức thấp và cao của từng loại theo nguồn công khai; giá chống nổ HLB báo theo đơn.
 
 H2: Khi nào giữ bộ cao áp cũ, khi nào thay LED (42 ký tự)

@@ -32,7 +32,7 @@ Bộ đèn gồm vỏ chịu nổ bằng kim loại, chụp kính chịu nhiệt
 
 Hai loại bóng thường gặp khác nhau rõ ở màu sáng và hiệu suất. Bóng natri cho ánh vàng cam 2000K, hiệu suất phát quang 125 lm/W ở loại 250W và 137 lm/W ở loại 400W (dòng Philips MASTER SON-T PIA Plus), tức mỗi watt cho 137 lumen. Bóng metal halide cho ánh trắng 4500K nhưng hiệu suất chỉ 82 lm/W ở loại 400W (dòng Philips MASTER HPI Plus).
 
-Ánh vàng cam làm màu hàng hóa bị sai lệch, nên bóng natri hợp kho chỉ cần nhìn rõ lối đi. Metal halide cho màu gần thật hơn, nhưng chỉ số hoàn màu Ra 65 vẫn dưới mức Ra 80 nên có ở khu cần phân biệt màu. Bộ đèn 250W có cấu tạo tương tự, phần nhãn Ex của loại này nằm ở bài [đèn chống cháy nổ 250W](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-250w/).
+Ánh vàng cam làm màu hàng hóa bị sai lệch, nên bóng natri hợp kho chỉ cần nhìn rõ lối đi. Metal halide cho màu gần thật hơn, nhưng chỉ số hoàn màu Ra 65 vẫn dưới mức Ra 80 nên chưa hợp khu cần phân biệt màu. Bộ đèn 250W có cấu tạo tương tự, phần nhãn Ex của loại này nằm ở bài [đèn chống cháy nổ 250W](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-250w/).
 
 ### Đèn LED công suất lớn thay bóng cao áp
 
@@ -86,6 +86,8 @@ Bụi cháy chia theo nhóm bụi: IIIA là bụi xơ, IIIB là bụi không d�
 
 Lớp bụi dày bám trên thân đèn làm đèn khó tản nhiệt và nóng hơn, nên đèn khu bụi được thử nhiệt độ bề mặt cả khi có lớp bụi phủ. Lau bụi theo lịch vẫn là việc của chủ xưởng.
 
+Biết khu cần nhãn nào rồi, việc còn lại là xem bộ cao áp đang dùng còn đạt nhãn đó không, và thay LED được lợi gì về tuổi thọ, nhiệt và tiền điện.
+
 ## Bộ cao áp hay LED chống nổ: so tuổi thọ, nhiệt và điện
 
 Hai phương án khác nhau nhiều nhất ở tuổi thọ nguồn sáng và cách đèn nóng lên. Tiền điện chênh ít hơn người ta tưởng, và chênh bao nhiêu còn phụ thuộc bộ cũ dùng loại bóng nào.
@@ -124,9 +126,9 @@ Giả định: kho hóa chất 15 x 30 m (450 m²) đang dùng 6 bộ metal hali
 
 Kết quả để ước lượng ban đầu. Số lượng và vị trí chính xác cần tính bằng phần mềm DIALux theo mặt bằng, chiều cao lắp và chất nguy hiểm thực tế của kho.
 
-### Giá tham khảo hai loại đèn
+### Giá tham khảo đèn LED chống nổ 150W
 
-Ở mức 150W, giá một bộ LED chống nổ chênh nhiều giữa các hãng, và khoản này quyết định thời gian hoàn vốn hơn là tiền điện. Giá thực tế nằm giữa hai mức, tùy số lượng và thời điểm đặt hàng. Chưa có giá công khai cho bộ đèn dùng bóng chống nổ để so trực tiếp; giá loại này tùy hãng và công suất bóng, cần hỏi nhà cung cấp theo từng mã.
+Ở mức 150W, giá một bộ LED chống nổ chênh nhiều giữa các hãng, và khoản này quyết định thời gian hoàn vốn hơn là tiền điện. Giá thực tế còn tùy số lượng và thời điểm đặt hàng.
 
 | Model | Giá | Ghi chú |
 |---|---|---|
@@ -134,6 +136,7 @@ Kết quả để ước lượng ban đầu. Số lượng và vị trí chính
 | Athaco HBCN150W-SMD | 1.550.000 đồng | IP54, Exd II BT4, chưa gồm VAT 8% |
 | Athaco ATCN150W | 2.650.000 đồng | IP54, Exd II BT4, chưa gồm VAT |
 | PolyLed NP-HBCN150 | 3.040.000-3.800.000 đồng | IP65, cần xin hồ sơ Ex |
+| Duhal DCN1502 | 9.604.000 đồng | IP65, 19.500 lm, giá đã gồm VAT, cần xin hồ sơ Ex |
 
 Với ví dụ trên, 10 bộ HLEP2-150 vào khoảng 44-80 triệu đồng. Tiền điện tiết kiệm chỉ khoảng 0,6 triệu đồng mỗi tháng, nên riêng điện cần chừng 6-11 năm để hoàn vốn. Lý do để thay vì thế nằm ở số lần thay bóng, thời gian sáng lại và tình trạng vỏ cũ, không nằm ở tiền điện.
 
@@ -161,7 +164,7 @@ Giữ hay thay đã rõ, còn sai sót khi bảo trì mới là chỗ nhiều kh
 
 ## Lỗi hay gặp khi bảo trì, thay bóng và mua đèn cao áp
 
-- **Thay bóng công suất cao hơn cho vừa đui:** nhiệt độ bề mặt của bộ đèn tính theo công suất bóng ghi trên nhãn. Bóng lớn hơn làm đèn nóng quá cấp T, dù lắp vẫn vừa. Chỉ thay đúng loại và đúng công suất trên nhãn.
+- **Thay bóng công suất cao hơn cho vừa đui:** nhiệt độ bề mặt của bộ đèn tính theo công suất bóng ghi trên nhãn. Bóng lớn hơn làm đèn nóng quá cấp T, dù lắp vẫn vừa. Theo kinh nghiệm của kỹ sư Quốc Việt (hơn 9 năm trong lĩnh vực Điện - Điện tử), chỉ thay bóng đúng loại và đúng công suất ghi trên nhãn bộ đèn, không dùng bóng công suất cao hơn.
 - **Mở vỏ khi còn điện hoặc bóng còn nóng:** trong khu nguy hiểm, phải ngắt nguồn, chờ bóng nguội và giao cho thợ điện có chuyên môn về thiết bị Ex.
 - **Đóng vỏ thiếu ốc hoặc mất ron:** vỏ chịu nổ chỉ giữ được vai trò khi đủ ốc đúng loại, ron còn nguyên và mặt tiếp giáp sạch, không sơn phủ.
 - **Đặt hàng theo công suất mà không hỏi hồ sơ theo từng mã:** tài liệu Ex cấp cho từng model, hai bộ cùng dòng khác công suất có thể khác cấp T.
@@ -192,7 +195,7 @@ Cần giấy chứng nhận Ex đúng model, trong đó mã, nhóm khí và cấ
 
 # C. Ghi chú cho người duyệt
 
-**1. Placeholder:** không có `[CẦN BỔ SUNG]` hay `[CẦN KIỂM TRA]` trong bài. Câu hỏi 1 của outline (lời khuyên của kỹ sư Quốc Việt) chưa có xác nhận nên bài viết nội dung đó theo nguồn catalogue, không nhắc tên; ý nằm ở mục Lỗi hay gặp, ý đầu. Câu hỏi 2: CTA viết theo cách bài highbay (HLB nhận cung cấp model HALEDCO theo đơn, giá báo theo đơn).
+**1. Placeholder:** không có `[CẦN BỔ SUNG]` hay `[CẦN KIỂM TRA]` trong bài. Lời khuyên thay bóng đúng loại và công suất theo nhãn đã được người dùng xác nhận 25/12/2026, gắn tên kỹ sư Quốc Việt một lần ở mục Lỗi hay gặp, ý đầu (Knowledge 9.9). Câu hỏi 2: CTA viết theo cách bài highbay (HLB nhận cung cấp model HALEDCO theo đơn, giá báo theo đơn).
 
 **2. Nguồn đã dùng (truy cập 25/12/2026)**
 - HALEDCO HLEP2-150 (giá 4.403.438-8.006.250 đồng, IP66, 19.500 lm, 130 lm/W, 85-265 V, Dia 400 x H190, tuổi thọ 50.000-65.000 giờ, nhãn Exd II, bảo hành 2 năm): trang sản phẩm haledco.com/den-led/den-led-chong-chay-no/hlep2-150.html. Mô tả ngắn trên trang còn nêu Ex de II CT6 Gb, vùng 1 và 2, nhóm IIA-IIC, trong khi ô chứng nhận ghi ISO, IEC; cách ghi không thống nhất nên bài chỉ nêu Exd II, không nêu nhóm khí, cấp T của model (cùng cách với bài highbay).
@@ -202,7 +205,7 @@ Cần giấy chứng nhận Ex đúng model, trong đó mã, nhóm khí và cấ
 - Nhóm khí, cấp T của chất, nhóm bụi IIIA/IIIB/IIIC, bảng T1-T6: engineeringtoolbox.com/hazardous-areas-protection-techniques-d_894.html; IEC 60079-0 (đã có trong `tieu_chuan_da_kiem.csv`). Chất chỉ nêu khi nguồn có đủ nhóm hoặc cấp T; ô còn thiếu để "-".
 - IEC 60079-31 (Ex t, ed.3 2022): webstore.iec.ch/publication/32540, đã thêm vào `tieu_chuan_da_kiem.csv`. Câu "thử nhiệt độ bề mặt cả khi có lớp bụi phủ" lấy từ tóm tắt của nsw.gov.au/testsafe; chưa mở văn bản IEC nên không trích giá trị.
 - Thời gian khởi động và sáng lại của đèn HID (vài phút, 5-15 phút): courses.ems.psu.edu/egee102/node/2366 (số chung cho nhóm HID, không tách natri và metal halide).
-- Giá LED 150W hãng khác: athaco.vn/den-chong-no-150w-led (HBCN150W-SMD 1.550.000 đồng, IP54, Exd II BT4, chưa gồm VAT 8%) và athaco.vn/den-chong-chay-no-highbay-150w-athaco (ATCN150W 2.650.000 đồng, IP54, Exd II BT4, chưa gồm VAT); polyled.com.vn/danh-muc/den-led-chong-chay-no (NP-HBCN150 theo bài highbay đã duyệt, 3.040.000 đồng, giá gốc 3.800.000 đồng, IP65, hết hàng). Không tìm được giá công khai cho bộ đèn dùng bóng chống nổ (BCD, LSC, BAD) nên bỏ phần giá của loại này.
+- Giá LED 150W hãng khác: athaco.vn/den-chong-no-150w-led (HBCN150W-SMD 1.550.000 đồng, IP54, Exd II BT4, chưa gồm VAT 8%) và athaco.vn/den-chong-chay-no-highbay-150w-athaco (ATCN150W 2.650.000 đồng, IP54, Exd II BT4, chưa gồm VAT); polyled.com.vn/danh-muc/den-led-chong-chay-no (NP-HBCN150 theo bài highbay đã duyệt, 3.040.000 đồng, giá gốc 3.800.000 đồng, IP65, hết hàng). Duhal DCN1502 (150W, IP65, 19.500 lm, 9.604.000 đồng, đã gồm VAT): duhal.com.vn/den-led-cong-nghiep-chong-no-150w-dcn1502 (trang không ghi nhãn Ex nên bài không nêu). Duhal đèn bóng LSC: nhiều mã giá "Liên hệ", mã SLSC/LSC có giá thấp không ghi công suất, không dùng. Paragon: không có đèn chống nổ 150W có giá công khai (chỉ có đèn exit EEW LM-BLZD 2W, đã dừng bán). Không tìm được giá công khai cho bộ đèn dùng bóng chống nổ nên bỏ phần giá loại này.
 - Phân vùng: IEC 60079-10-1 (ed.3, 2020), `tieu_chuan_da_kiem.csv`.
 - Model luân phiên: HLEP2 (4 bài đã dùng, ít hơn HLEP1 có 6 bài).
 - Chưa tra được thông số Duhal LSC 250 nên ảnh 7400 chỉ chú thích "bộ đèn chống nổ dùng bóng lắp trên nền trạm xăng", không nêu tên model, ghi là ảnh hãng khác.
@@ -232,7 +235,7 @@ Cần giấy chứng nhận Ex đúng model, trong đó mã, nhóm khí và cấ
 **6. Chênh lệch giữa các trang:** trang HLEP2-150 ghi Exd II ở tiêu đề và Ex de II CT6 Gb ở mô tả (xem mục 2).
 
 **7. Điểm cần người dùng quyết định**
-1. H3 "Giá tham khảo hai loại đèn" chỉ có giá LED vì không tìm được giá công khai của bộ đèn dùng bóng chống nổ.
+Không có. H3 giá đã đổi thành "Giá tham khảo đèn LED chống nổ 150W" theo lựa chọn của người dùng 25/12/2026 (đã thêm Duhal DCN1502; Paragon không có giá công khai).
 
 **8. Viết lại bài cũ (ID 3984): ý đã bỏ và lý do**
 - Sai, lỗi thời hoặc chưa kiểm chứng (13 ý): tiêu đề "Top 9 ... bán chạy nhất - báo giá 2023"; giá LED 1.450.000-3.550.000; giá highbay 20.979.000; giá bóng tròn 1.899.000-5.102.000; giá huỳnh quang 1.793.000-2.950.000; giá Rạng Đông 40W 1.640.000-2.356.000; giá Philips 2.860.000-6.432.000; giá Paragon 15.230.000-21.912.000; "tiết kiệm điện 70% so với đèn LED thông thường"; "phòng nổ tốt nhất hiện nay"; "tiêu thụ điện chỉ bằng 1/4"; tuổi thọ 65.000 giờ và chứng nhận không dẫn mã; câu chung về chip Cree, Nichia, Bridgelux.
@@ -249,7 +252,7 @@ Cần giấy chứng nhận Ex đúng model, trong đó mã, nhóm khí và cấ
 | Khu bụi cần nhãn riêng Ex t | nhãn riêng cho bụi | Xưởng có bụi bột, gỗ, ngũ cốc |
 | Cấp T của bộ bóng giảm khi công suất bóng tăng | bộ 400W chỉ T3 | Bảng so sánh bộ cao áp và LED chống nổ |
 | Natri gần ngang LED về hiệu suất, metal halide kém hơn | metal halide 82 lm/W | Bảng so sánh bộ cao áp và LED chống nổ |
-| Hoàn vốn bằng tiền điện mất nhiều năm | hoàn vốn | Giá tham khảo hai loại đèn |
+| Hoàn vốn bằng tiền điện mất nhiều năm | hoàn vốn | Giá tham khảo đèn LED chống nổ 150W |
 | Không lắp bóng LED vào vỏ cũ | vỏ cũ | Khi nào giữ bộ cao áp cũ, khi nào thay LED |
 | Bóng 20.000 giờ chạy ba ca chỉ dùng khoảng 2,3 năm | ba ca | Khi nào giữ bộ cao áp cũ, khi nào thay LED |
 | Bóng công suất cao hơn làm đèn nóng quá cấp T | vừa đui | Lỗi hay gặp khi bảo trì, thay bóng và mua đèn cao áp |
