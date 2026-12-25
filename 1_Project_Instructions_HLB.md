@@ -156,7 +156,7 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 ### 7.2 Câu, đoạn và định dạng
 - **Câu:** câu khẳng định, đủ chủ ngữ và vị ngữ, đúng chính tả, ngữ pháp (24/12/2026; mục gạch đầu dòng, ô bảng, heading, chú thích ảnh được viết dạng cụm từ).
 - **Độ dài câu (người dùng chốt 25/12/2026, thay mức 15-30 từ và ngưỡng 35 từ):** câu văn không quá dài, ngắt câu hợp lý. Tốt nhất mỗi câu khoảng 20 từ, tuy nhiên con số này có thể nhiều hơn hoặc ít hơn tùy ngữ cảnh mỗi câu. Đây là mức tham khảo, không phải ngưỡng để đếm lỗi.
-- **Đoạn:** 2-4 câu, tốt nhất 2,5-3 dòng (khoảng 50-70 từ), không quá 4 dòng (khoảng 80 từ). Giữa các đoạn có khoảng cách.
+- **Đoạn:** mỗi đoạn nên từ 2-4 câu, không giới hạn số từ của đoạn (người dùng chốt 25/12/2026). Giữa các đoạn có khoảng cách.
 - **Quan hệ từ** nối mạch câu, đoạn (nhưng, tuy nhiên, mặc dù, vì vậy, trong khi, dựa theo...). Dùng đa dạng, giới hạn số lần theo mục 6.3.
 - **Gạch đầu dòng** khi liệt kê từ 3 ý ngắn. Phần giải thích, tư vấn viết thành đoạn văn; thông số đã có trong bảng thì không liệt kê lại bằng gạch đầu dòng (25/12/2026). Gạch đầu dòng mô tả nhiều mục thì viết **tên mục in đậm + dấu hai chấm**, rồi đến mô tả.
 - **Bảng** khi so sánh từ 3 tiêu chí trở lên, tối đa 5 cột để đọc được trên điện thoại.

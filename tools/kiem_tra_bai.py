@@ -463,7 +463,7 @@ def check_structure(rep, body):
 # ---------- Trinh bay (nguoi dung chot 28/10/2026, blog va danh muc) ----------
 
 CAU_DAI = 35       # cau tot nhat khoang 20 tu, tuy ngu canh; tu 35 tu chi nhac doc lai, khong bat sua (25/12/2026)
-DOAN_TOI_DA = 80   # doan tot nhat 2,5-3 dong (khoang 50-70 tu), toi da 4 dong (khoang 80 tu)
+DOAN_TOI_DA = 4    # so cau: moi doan nen 2-4 cau, khong gioi han so tu; chi nhac, khong chan (25/12/2026)
 SAPO_KY_TU = 150
 SAPO = (40, 80)    # doan mo dau 2,5-3 dong
 FAQ_H = re.compile(r"câu hỏi thường gặp|hỏi đáp|\bfaq\b", re.I)
@@ -569,9 +569,9 @@ def check_trinh_bay(rep, body, kw, muc_anh=None):
     # Cau, doan
     dai = []
     for no, text in doan_van(body):
-        n = len(norm(strip_markup(text)).split())
+        n = len(cau(text))
         if n > DOAN_TOI_DA:
-            rep.truoc_cham(no, "Đoạn văn %d từ (quá 4 dòng), ngắt thành đoạn 2,5-3 dòng: %s" % (n, short(text)))
+            rep.warn(no, "Đoạn văn %d câu, nên 2-4 câu: %s" % (n, short(text)))
         dai += [(no, c) for c in cau(text) if len(c.split()) >= CAU_DAI]
     for no, c in dai[:8]:
         rep.warn(no, "Câu %d từ, đọc lại xem có khó theo dõi không (tốt nhất khoảng 20 từ, tùy ngữ cảnh): %s" % (len(c.split()), short(c)))

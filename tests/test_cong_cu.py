@@ -538,7 +538,7 @@ def test_cta_qua_dai():
 
 
 def test_truoc_cham_thoat_ma_1():
-    """--truoc-cham chan khi con doan qua 80 tu; cau dai chi nhac doc lai, khong chan (25/12/2026)."""
+    """--truoc-cham chan khi khoi trich dan qua 60 tu; cau dai, doan qua 4 cau chi nhac, khong chan (25/12/2026)."""
     goc = k.ghi_da_kiem, k.Report.error, k.MANG
     k.ghi_da_kiem = k.Report.error = lambda *_: None  # chi xet nhom sua truoc khi cham
     with tempfile.TemporaryDirectory() as d:
@@ -546,13 +546,13 @@ def test_truoc_cham_thoat_ma_1():
         _ghi(bai, "# A. SEO\n\n# B. Bài\n\n## Mục\n\n" + "chữ " * 40 + "hết.\n\n# C. Ghi chú\n")
         try:
             ma, chu = _chay(k.main, ["x", bai, "--khong-mang", "--truoc-cham"])
-            _ghi(bai, "# A. SEO\n\n# B. Bài\n\n## Mục\n\n" + ("chữ " * 20 + "hết. ") * 4 + "\n\n# C. Ghi chú\n")
+            _ghi(bai, "# A. SEO\n\n# B. Bài\n\n## Mục\n\n" + "> " + "chữ " * 70 + "hết.\n\n" + "Một câu ngắn. " * 5 + "\n\n# C. Ghi chú\n")
             ma_doan, chu_doan = _chay(k.main, ["x", bai, "--khong-mang", "--truoc-cham"])
             ma_thuong, _ = _chay(k.main, ["x", bai, "--khong-mang", "--gon"])
         finally:
             k.ghi_da_kiem, k.Report.error, k.MANG = goc
     assert ma == 0 and "Câu 41 từ" in chu and "[SỬA TRƯỚC KHI CHẤM]" not in chu, (ma, chu)
-    assert ma_doan == 1 and "[SỬA TRƯỚC KHI CHẤM] Đoạn văn 84 từ" in chu_doan and ma_thuong == 0, (ma_doan, ma_thuong, chu_doan)
+    assert ma_doan == 1 and "[SỬA TRƯỚC KHI CHẤM] Khối trích dẫn 71 từ" in chu_doan and "Đoạn văn 5 câu" in chu_doan and ma_thuong == 0, (ma_doan, ma_thuong, chu_doan)
 
 
 def test_chua_co_phieu_khong_dang_nhap():

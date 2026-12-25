@@ -82,7 +82,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 2. **Gợi ý chọn đèn** sai kỹ thuật, thiếu điều kiện, không khớp giá hoặc thông số của model được gợi ý, hoặc trái với bài blog liên quan.
 3. **Thuật ngữ** chưa giải thích ngắn ở lần đầu, kể cả lần đầu nằm trong FAQ.
 4. **Số liệu:** model, thông số, giá (không gắn ngày trong nội dung), số đếm khớp `san_pham.json` và trang sản phẩm; ý cũ sai không còn sót.
-5. **Khối trên** một đoạn quá 80 từ, hoặc nêu nơi dùng mà thiếu điều kiện.
+5. **Khối trên** một đoạn quá 4 câu, hoặc nêu nơi dùng mà thiếu điều kiện.
 6. **Phần C** thiếu bài blog trùng intent và cách phân vai; SEO title dùng cụm từ đã giao cho bài blog.
 7. **Lộ hậu trường nghiên cứu** (22/12/2026): câu nói về chính trang, việc tra cứu, trang khác hay từ khóa, theo phép thử ở file 1 mục 7.1. SEO title theo Knowledge 9.4, có chi tiết riêng của danh mục.
 8. **Văn cộc, thiếu liên kết** (25/12/2026): đọc lại riêng một lượt về văn phong theo file 1 mục 7.2.1. Sửa câu cụt, câu rời rạc, đoạn chỉ xếp thông số cạnh nhau; giữ nguyên số liệu và điều kiện.
