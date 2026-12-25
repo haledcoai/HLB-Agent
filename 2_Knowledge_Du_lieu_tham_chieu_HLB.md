@@ -209,7 +209,7 @@ Website có một số câu quảng cáo và điểm chưa thống nhất. Khôn
 
 Mục đích: người đọc có câu trả lời ngay, Google và công cụ AI dễ trích dẫn.
 
-- **Vị trí:** ngay sau sapo, trước H2 đầu tiên. Sapo đã trả lời thẳng câu hỏi chính thì gộp làm một, không viết thêm đoạn nói lại; đoạn gộp theo độ dài và cách viết của sapo (40-80 từ, `viet.md` 2.1), độ dài và hình thức ở dưới chỉ áp cho đoạn trả lời nhanh đứng riêng. Có cả hai thì đoạn này phải thêm thông tin sapo chưa có (người dùng chốt 22/12/2026).
+- **Vị trí:** ngay sau sapo, trước H2 đầu tiên. Sapo đã trả lời thẳng câu hỏi chính thì gộp làm một, không viết thêm đoạn nói lại; đoạn gộp theo cách viết của sapo (2-4 câu, không giới hạn số từ, `viet.md` 2.1), độ dài và hình thức ở dưới chỉ áp cho đoạn trả lời nhanh đứng riêng. Có cả hai thì đoạn này phải thêm thông tin sapo chưa có (người dùng chốt 22/12/2026).
 - **Độ dài:** 40-60 từ.
 - **Nội dung:** trả lời đúng câu hỏi của từ khóa chính, có con số hoặc tiêu chí cụ thể kèm điều kiện áp dụng. Đọc tách riêng vẫn hiểu.
 - **Hình thức theo loại truy vấn:**

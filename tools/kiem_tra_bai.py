@@ -465,7 +465,6 @@ def check_structure(rep, body):
 CAU_DAI = 35       # cau tot nhat khoang 20 tu, tuy ngu canh; tu 35 tu chi nhac doc lai, khong bat sua (25/12/2026)
 DOAN_TOI_DA = 4    # so cau: moi doan nen 2-4 cau, khong gioi han so tu; chi nhac, khong chan (25/12/2026)
 SAPO_KY_TU = 150
-SAPO = (40, 80)    # doan mo dau 2,5-3 dong
 FAQ_H = re.compile(r"câu hỏi thường gặp|hỏi đáp|\bfaq\b", re.I)
 
 
@@ -545,7 +544,7 @@ def check_trinh_bay(rep, body, kw, muc_anh=None):
         phan = body[h1 + 1:] if h1 is not None else body
         phan = phan[:next((i for i, (_, l) in enumerate(phan) if re.match(r"^## ", l)), len(phan))]
     doan = doan_van(phan)
-    # Sapo: tu khoa chinh o cau dau tien, 2,5-3 dong
+    # Sapo: tu khoa chinh o cau dau tien; khong gioi han so tu (nguoi dung chot 25/12/2026)
     if doan and kwn:
         no, text = doan[0]
         dau = cau(text)[:1]
@@ -557,9 +556,6 @@ def check_trinh_bay(rep, body, kw, muc_anh=None):
             if het > SAPO_KY_TU:
                 rep.error(no, "Từ khóa chính \"%s\" kết thúc ở ký tự %d của sapo, phải nằm trong %d ký tự đầu "
                               "(viet.md mục 2.1)" % (kw, het, SAPO_KY_TU))
-        n = len(norm(strip_markup(text)).split())
-        if not SAPO[0] <= n <= SAPO[1]:
-            rep.warn(no, "Đoạn mở đầu (sapo) có %d từ, tốt nhất 2,5-3 dòng (khoảng %d-%d từ)" % (n, SAPO[0], SAPO[1]))
     # Truoc H2 dau chi co sapo va doan tra loi nhanh (nguoi dung chot 22/12/2026, viet.md muc 2.1, 2.2)
     if not DM:
         for no, text in doan:
@@ -1127,8 +1123,8 @@ def check_quick_answer(rep, body):
     qa = blocks[-1]
     n = len(norm(strip_markup(" ".join(s for _, s in qa))).split())
     gop = " (gộp với mở bài)" if len(blocks) == 1 else ""
-    tran = SAPO[1] if len(blocks) == 1 else 60  # doan gop theo do dai sapo (Knowledge 8.1)
-    if not 40 <= n <= tran:
+    tran = 60
+    if len(blocks) > 1 and not 40 <= n <= tran:  # doan gop voi sapo khong gioi han so tu (25/12/2026)
         rep.truoc_cham(qa[0][0], "Đoạn trả lời nhanh%s có %d từ, cần 40-%d (Knowledge 8.1)" % (gop, n, tran))
     else:
         rep.info(qa[0][0], "Đoạn trả lời nhanh%s %d từ" % (gop, n))

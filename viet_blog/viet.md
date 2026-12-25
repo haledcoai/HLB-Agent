@@ -63,7 +63,7 @@ Người dùng chốt 22/12/2026, bổ sung 24/12/2026. Sapo nằm ngay dưới 
 | Giúp họ như thế nào? (giải pháp) | Tóm lược điều cốt lõi: cách làm hoặc tiêu chí giải quyết vấn đề đó, có con số hoặc điều kiện cụ thể |
 | Mang lại lợi ích gì? (kết quả) | Kết quả cụ thể người đọc có được: chọn đúng công suất, tính được số đèn, tránh mua thừa. Chỉ hứa điều thân bài làm được |
 
-**Cấu trúc**, 2-4 câu, 2,5-3 dòng (40-80 từ):
+**Cấu trúc**, 2-4 câu, không giới hạn số từ (người dùng chốt 25/12/2026):
 1. **Câu đầu, có từ khóa chính, nằm trọn trong 150 ký tự đầu của sapo** (khoảng 1,5 dòng; thiếu hoặc quá là LỖI): nêu vấn đề của người đọc, vào thẳng quyết định, rủi ro hoặc câu trả lời, theo bảng dưới.
 2. **Câu giữa:** giải pháp, là điều quan trọng nhất của bài kèm con số hoặc điều kiện, để người chỉ đọc sapo vẫn làm được một việc đúng.
 3. **Câu cuối:** lợi ích và điều còn phải quyết hoặc dễ sai tiếp theo, khơi tò mò để người đọc kéo xuống.
