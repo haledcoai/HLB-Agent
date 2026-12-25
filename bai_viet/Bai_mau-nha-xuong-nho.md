@@ -16,7 +16,7 @@
 
 Với mẫu nhà xưởng nhỏ 100-500m2, kiểu được chọn nhiều nhất là khung thép tiền chế một tầng mái tôn, vì dựng nhanh và dễ mở rộng sau này. Kiểu mái, dầm bê tông hay gác lửng lại quyết định chỗ treo đèn và số đèn. Chọn mẫu mà chưa tính chiếu sáng thì thường phải sửa hệ treo và đi lại dây sau khi xây xong. Bài viết này giúp bạn chọn kiểu xưởng theo diện tích đất, ước chi phí xây và tính số đèn trước khi làm việc với nhà thầu.
 
-Để hình dung quy mô, xét xưởng 200m2 kích thước 10 x 20 m, trần 5 m, môi trường sạch. Xưởng này cần độ rọi 300 lux (mức sáng chiếu xuống mặt làm việc) thì lắp khoảng 20-21 đèn 50W. Kho cùng diện tích, trần 7-8 m, bụi trung bình, cần 150 lux chỉ cần 6 đèn 100W.
+Để hình dung quy mô, xét xưởng 200m2 kích thước 10 x 20 m, trần 5 m, môi trường sạch. Xưởng này cần độ rọi 300 lux (mức sáng chiếu xuống mặt làm việc) thì lắp khoảng **20-21 đèn 50W**. Kho cùng diện tích, trần 7-8 m, bụi trung bình, cần 150 lux chỉ cần **6 đèn 100W**.
 
 ## Mẫu nhà xưởng nhỏ 100-500m2: kích thước và kết cấu
 
@@ -24,7 +24,7 @@ Diện tích quyết định tỷ lệ dài rộng, còn kết cấu quyết đ�
 
 ### Kích thước hay gặp theo từng diện tích
 
-Cùng là mẫu nhà xưởng 100m2, 300m2 hay 500m2, tỷ lệ dài rộng khác nhau vẫn cho luồng hàng và lưới đèn khác nhau. Trước khi chọn mẫu, bạn nên vẽ thử luồng hàng đi từ cửa nhập, qua khu sản xuất, ra cửa xuất.
+Cùng một diện tích, dù 100m2, 300m2 hay 500m2, tỷ lệ dài rộng khác nhau sẽ cho luồng hàng và lưới đèn khác nhau. Trước khi chọn mẫu, bạn nên vẽ thử luồng hàng đi từ cửa nhập, qua khu sản xuất, ra cửa xuất.
 
 | Diện tích | Kích thước hay gặp | Loại xưởng hợp | Lưu ý |
 |---|---|---|---|
@@ -39,7 +39,7 @@ Riêng mẫu nhà xưởng 200m2, kích thước 10 x 20 m là phổ biến nh�
 
 ### Khung thép tiền chế hay bê tông cốt thép
 
-Phần lớn xưởng nhỏ xây mới dùng khung thép tiền chế vì dựng nhanh và dễ mở rộng. Bê tông cốt thép hợp hơn khi bạn cần xây 2 tầng, sàn chịu tải nặng hoặc muốn công trình bền lâu, ít bảo trì phần kết cấu.
+Khung thép tiền chế hợp xưởng 1 tầng cần dựng nhanh, ngân sách hạn chế hoặc muốn nối thêm nhịp sau này. Bê tông cốt thép hợp hơn khi bạn cần xây 2 tầng, sàn chịu tải nặng hoặc muốn công trình bền lâu, ít bảo trì phần kết cấu.
 
 | Tiêu chí | Khung thép tiền chế | Bê tông cốt thép |
 |---|---|---|
@@ -111,7 +111,7 @@ Chọn được kiểu nhà rồi, còn năm điểm thiết kế ảnh hưởng
 
 ## Những điểm cần tính khi thiết kế nhà xưởng nhỏ
 
-Năm việc dưới đây dễ bị bỏ sót lúc thiết kế, và đều tốn hơn nhiều nếu để sửa sau khi xây xong.
+Năm việc dưới đây dễ bị bỏ sót lúc thiết kế: mái, nền, thông gió, phòng cháy và điện.
 
 ### Mái, độ dốc và lấy sáng tự nhiên
 
@@ -173,7 +173,7 @@ Cách tính phổ biến là đơn giá thiết kế nhân với diện tích s�
 
 Khoảng giá rộng vì phạm vi hạng mục mỗi đơn vị tính một khác, chẳng hạn có tính nền, sơn epoxy, khối văn phòng hay không. Khi nhận báo giá, bạn cần hỏi rõ báo giá gồm những gì. Bảng nhân thẳng theo diện tích để dễ so sánh; đơn giá thực tế thay đổi theo quy mô công trình.
 
-Phần hoàn thiện gồm điện nước cơ bản, chiếu sáng, thông gió và cửa thường chiếm khoảng 25-35% tổng chi phí, vì vậy nên để thêm 5-10% ngân sách cho phát sinh.
+Phần hoàn thiện gồm điện nước cơ bản, chiếu sáng, thông gió và cửa thường chiếm khoảng 25-35% tổng chi phí. Ngoài các khoản trên, bạn nên để thêm 5-10% tổng ngân sách cho phát sinh.
 
 ### Yếu tố làm chi phí chênh lệch
 
@@ -228,19 +228,19 @@ Trong đó N là số đèn, E là độ rọi cần đạt (lux), S là diện 
 
 MF chọn theo môi trường: 0,8 cho xưởng sạch có lau đèn định kỳ, 0,7 cho xưởng bụi trung bình, 0,6 cho xưởng nhiều bụi. Bụi càng nhiều thì quang thông thực tế xuống sàn càng giảm, nên MF càng thấp và cần thêm đèn. Bỏ MF thì sau một thời gian xưởng sẽ thiếu sáng so với yêu cầu.
 
-Cả hai ví dụ lấy UF = 0,6, thấp hơn mức 0,8 thường giả định. Lý do là xưởng chỉ rộng 10 m mà trần cao 5-8 m nên chỉ số phòng nhỏ. Chỉ số phòng là tỷ lệ giữa diện tích sàn và chiều cao treo đèn, càng nhỏ thì càng nhiều ánh sáng lên tường thay vì xuống sàn.
+Cả hai ví dụ lấy UF = 0,6, thấp hơn mức 0,8 thường giả định, vì xưởng chỉ rộng 10 m mà trần cao 5-8 m nên chỉ số phòng nhỏ. Chỉ số phòng tính từ chiều dài, chiều rộng xưởng và chiều cao treo đèn. Xưởng càng hẹp so với chiều cao treo thì chỉ số càng nhỏ, ánh sáng rơi lên tường càng nhiều thay vì xuống sàn.
 
-Hai ví dụ dùng đèn do HLB phân phối, lắp ráp tại nhà máy HALEDCO. B2-50 (50W, 6.500 lm, IP40) chỉ hợp xưởng khô, sạch, ít bụi và ẩm. Kho bụi trung bình cần cấp bảo vệ cao hơn, nên ví dụ 2 dùng BUFO2-100 (100W, 13.000 lm, IP54).
+Hai ví dụ dùng đèn do HLB phân phối, lắp ráp tại nhà máy HALEDCO. B2-50 (50W, 6.500 lm, IP40) **chỉ hợp xưởng khô, sạch**, ít bụi và ẩm. Kho bụi trung bình cần cấp bảo vệ cao hơn, nên ví dụ 2 dùng BUFO2-100 (100W, 13.000 lm, IP54).
 
 **Trường hợp 1: xưởng cơ khí nhỏ hoặc lắp ráp sạch, trần 5 m, cần 300 lux**
 
 1. Giả định: S = 200m², E = 300 lux, UF = 0,6, MF = 0,8 (xưởng sạch, có lau đèn định kỳ).
 
-2. Đèn: B2-50, công suất 50W, quang thông 6.500 lm, góc chiếu 90 hoặc 120 độ.
+2. Đèn: B2-50, công suất 50W, quang thông 6.500 lm, góc chiếu 90 hoặc 120 độ, chọn 120 độ cho trần 5 m để vùng sáng các đèn chồng lên nhau trên lưới 3 x 7.
 
 3. N = (300 x 200) / (6.500 x 0,6 x 0,8) = 60.000 / 3.120 = 19,23.
 
-4. Làm tròn lên: 20 đèn. Để chia lưới đều trên mặt bằng 10 x 20 m, chọn 3 hàng x 7 đèn = 21 đèn, cách nhau khoảng 3,3 m theo chiều rộng và 2,9 m theo chiều dài. Cùng xưởng này nếu bụi trung bình (MF 0,7) cần 22 đèn, nếu nhiều bụi như xưởng mộc (MF 0,6) cần 26 đèn.
+4. Làm tròn lên: 20 đèn. Để chia lưới đều trên mặt bằng 10 x 20 m, chọn 3 hàng x 7 đèn = **21 đèn**, cách nhau khoảng 3,3 m theo chiều rộng và 2,9 m theo chiều dài. Nếu xưởng bụi trung bình, bạn đổi sang mẫu 50W IP54 cùng 6.500 lm như BUFO2-50 và tính với MF 0,7 thì cần 22 đèn. Xưởng nhiều bụi như xưởng mộc cần đèn IP65 và tính lại với MF 0,6 theo quang thông của mẫu đó.
 
 5. Tổng công suất: 21 x 50W = 1.050W, khoảng 5,25 W/m².
 
@@ -252,7 +252,7 @@ Hai ví dụ dùng đèn do HLB phân phối, lắp ráp tại nhà máy HALEDCO
 
 3. N = (150 x 200) / (13.000 x 0,6 x 0,7) = 30.000 / 5.460 = 5,49.
 
-4. Làm tròn lên: 6 đèn, vừa khớp lưới 2 hàng x 3 đèn, cách nhau khoảng 5 m theo chiều rộng và 6,7 m theo chiều dài.
+4. Làm tròn lên: **6 đèn**, vừa khớp lưới 2 hàng x 3 đèn, cách nhau khoảng 5 m theo chiều rộng và 6,7 m theo chiều dài.
 
 5. Tổng công suất: 6 x 100W = 600W, khoảng 3 W/m².
 
@@ -264,7 +264,7 @@ Kết quả trên chỉ để ước lượng ban đầu. Số lượng và vị
 
 ### Số đèn ước tính cho xưởng 100m2, 300m2 và 500m2
 
-Nếu đất không đúng 200m2, bảng dưới cho số đèn ở ba quy mô còn lại, tính theo điều kiện của trường hợp 1: xưởng sạch, cần 300 lux, UF 0,6, MF 0,8.
+Nếu đất không đúng 200m2, bảng dưới cho số đèn ở ba quy mô còn lại, cùng mức 300 lux, MF 0,8 cho xưởng sạch. UF vẫn giữ 0,6 để ước lượng thiên về đủ sáng, vì trần 6-8 m còn cao so với chiều rộng 12-20 m.
 
 | Diện tích | Đèn và chiều cao trần | Phép tính | Số đèn |
 |---|---|---|---|
@@ -272,11 +272,11 @@ Nếu đất không đúng 200m2, bảng dưới cho số đèn ở ba quy mô c
 | 300m2 | BUFO2-100, trần 6-8 m | 90.000 / 6.240 = 14,42 | 15 đèn |
 | 500m2 | BUFO2-100, trần 6-8 m | 150.000 / 6.240 = 24,04 | 25 đèn |
 
-Mẫu số 6.240 là 13.000 lm x 0,6 x 0,8 của BUFO2-100. Bụi trung bình hay nhiều bụi thì tính lại với MF 0,7 hoặc 0,6 như ví dụ trên, số đèn sẽ tăng.
+Mẫu số 6.240 là 13.000 lm x 0,6 x 0,8 của BUFO2-100. Bụi trung bình hay nhiều bụi thì chọn đèn IP54 hoặc IP65 và tính lại với MF 0,7 hoặc 0,6 như ví dụ trên, số đèn sẽ tăng.
 
 ### Lỗi chiếu sáng hay gặp ở xưởng nhỏ
 
-Khi tư vấn cho các xưởng 200-300m2, chúng tôi hay gặp bốn lỗi dưới đây, và phần lớn tránh được nếu tính từ lúc thiết kế.
+Khi tư vấn cho các xưởng 200-300m2, chúng tôi hay gặp bốn lỗi dưới đây.
 
 1. **Quên ghi góc chiếu khi đặt hàng.** Cùng một model như BUFO2-100 có các góc 60, 90 và 120 độ. Đặt hàng mà không nêu góc theo chiều cao trần thì đèn giao về có thể không khớp với bảng chọn ở trên.
 
@@ -317,6 +317,7 @@ Không phải lúc nào cũng cần. Công trình cấp IV có thể được mi
 **2. Nguồn đã dùng (truy cập 25/12/2026)**
 - B2-50: https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/cao-cap-50w/b2-50/ - 50W, 6.500 lm, góc 90/120 độ, IP40; giá thấp nhất 1.215.450 đồng, cao nhất 2.225.759 đồng (API wc/store, slug b2-50).
 - BUFO2-100: https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/bufo2-100/ - 100W, 13.000 lm, góc 60/90/120 độ, IP54; giá 3.570.000 đồng (một giá, API wc/store, slug bufo2-100).
+- BUFO2-50 (nhắc làm ví dụ đổi đèn cho xưởng bụi): https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/cao-cap-50w/bufo2-50/ - 50W, 6.500 lm, IP54 (CSV 25/12/2026). Mẫu 50W IP65 không có trong CSV nên bài không nêu tên mẫu cho xưởng nhiều bụi.
 - Chi phí xây dựng (đơn giá khung thép 1,5-3,5 triệu/m2, kết hợp văn phòng 3,5-4,5, bê tông cốt thép 2,6-5,5; phần hoàn thiện 25-35%, dự phòng 5-10%): ghép khoảng từ hai nguồn, đọc lại 25/12/2026. Bài dự toán Vĩnh Tường đăng 30/06/2026, https://vinhtuong.com/chi-phi-xay-nha-xuong-200m2 (thép tiền chế cơ bản 2,5-3,5; kết hợp văn phòng 3,5-4,5; bê tông cốt thép 4,5-5,5 triệu/m2; hoàn thiện 25-35%; dự phòng 5-10%). Bài Wedo, https://wedo.vn/danh-sach-5-mau-nha-xuong-200m2-dep-nhat-kem-bao-gia/ (khung thép 1,5-2,2; bê tông cốt thép 2,6-3,4 triệu/m2). Cả hai nguồn là số của xưởng 200m2; bảng 100, 300, 500m2 là nhân thẳng theo m2 (phép nhân đã kiểm bằng Python), nên bài ghi rõ "nhân thẳng" và dặn hỏi báo giá. Không tìm được nguồn riêng cho 100m2 và 500m2. Bài không đặt link, không nêu tên nguồn trong câu.
 - Chi phí thiết kế: ví dụ đơn giá giả định 30.000 đồng/m2 của Wedo (xưởng 200m2 ra 6 triệu); 100, 300, 500m2 là phép nhân của bài.
 - Thời gian thi công 2-3 tuần cho nhà tiền chế 200m2: Wedo. Bài viết là "một số đơn vị thi công công bố".
@@ -326,6 +327,8 @@ Không phải lúc nào cũng cần. Công trình cấp IV có thể được mi
 - Tấm lấy sáng: không có nguồn chính thống nêu tỷ lệ diện tích cố định nên bài không nêu số, dặn để đơn vị thiết kế tính. Độ dốc mái bài cũng không nêu số.
 - Các phép tính kiểm lại bằng Python (25/12/2026): 60.000 / 3.120 = 19,23 (MF 0,8); 60.000 / 2.730 = 21,98 (MF 0,7); 60.000 / 2.340 = 25,64 (MF 0,6); kho 30.000 / 5.460 = 5,49; 100m2 30.000 / 3.120 = 9,62; 300m2 90.000 / 6.240 = 14,42; 500m2 150.000 / 6.240 = 24,04; điện 1.050W x 8 giờ = 8,4 kWh, 600W x 8 giờ = 4,8 kWh; tiền đèn 21 x 1.215.450 = 25.524.450, 21 x 2.225.759 = 46.740.939, 6 x 3.570.000 = 21.420.000; khoảng cách lưới 10/3 = 3,3 m, 20/7 = 2,9 m, 10/2 = 5 m, 20/3 = 6,7 m.
 - Luân phiên model (file 1 mục 5.3): thay BUFO4 (đã dùng 8 bài) bằng B2-50 (2 bài) và BUFO2-100 (1 bài) vì quang thông, góc chiếu khớp nội dung; B2-50 IP40 nên bài ghi rõ chỉ hợp xưởng sạch, khô.
+
+**3. Link chưa xác minh:** không có; 5 link nội bộ mở được (mã 200) ngày 25/12/2026.
 
 **4. Đề xuất link từ bài cũ về bài này**
 
@@ -389,5 +392,6 @@ Giữ nguyên tên file của 8 ảnh cũ (ảnh đã có trên website); nếu 
 | Chia mạch điện chiếu sáng | chia ít nhất 2-3 mạch | Hệ thống điện |
 | Đơn giá xây theo kết cấu | triệu/m2; nhân đơn giá | Chi phí xây dựng phần thô và hoàn thiện |
 | Hệ số duy trì MF theo môi trường | MF chọn theo môi trường; chỉ số phòng | Ví dụ tính số đèn cho xưởng 10 x 20 m |
+| Tính chiếu sáng từ lúc thiết kế | sửa sau khi xây xong; đi lại dây | Bố trí đèn cho nhà xưởng nhỏ |
 | Quên ghi góc chiếu khi đặt hàng | ghi góc chiếu khi đặt hàng | Lỗi chiếu sáng hay gặp ở xưởng nhỏ |
 | Trộn nhiệt độ màu | trộn nhiều nhiệt độ màu | Lỗi chiếu sáng hay gặp ở xưởng nhỏ |
