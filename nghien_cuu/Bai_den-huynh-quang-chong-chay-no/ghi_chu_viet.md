@@ -1,0 +1,68 @@
+## Dữ liệu cần dùng
+
+Tự tra trước, hỏi sau; không quét được thì bỏ ý đó. Website HLB không đăng bán đèn chống cháy nổ và HLB không có máng huỳnh quang chống nổ: không lấy đèn nhà xưởng thường làm ví dụ.
+
+| Số liệu | Nguồn | Đúng cho |
+|---|---|---|
+| Mốc loại bỏ ống huỳnh quang: ống thẳng (LFL) dùng chiếu sáng thông dụng, loại phốt pho triband dưới 60W và từ 60W trở lên: mốc 2027; loại halophosphate: mốc 2026; "sau mốc này không được sản xuất, nhập khẩu, xuất khẩu". Phụ lục A, Quyết định UNEP/MC/COP.5/Dec.4 (Minamata COP-5, 2023) | Thông báo lưu chiểu Liên Hợp Quốc CN.138.2024: https://treaties.un.org/doc/Publication/CN/2024/CN.138.2024-Eng.pdf (tải bằng WebFetch, đọc bằng pypdf, bảng "Mercury-added products"); tóm tắt báo chí: clasp.ngo/updates/cop5-decision/ | Chỉ ống "chiếu sáng thông dụng" (general lighting purposes); không khẳng định ống dùng riêng trong máng chống nổ bị cấm theo từng nước. Nói đúng: Công ước nêu mốc cho sản xuất, nhập khẩu, xuất khẩu của các bên tham gia, hệ quả là nguồn ống và chấn lưu mới thu hẹp dần |
+| Việt Nam là thành viên Công ước Minamata (ký 2013, có hiệu lực 21/09/2017); QCVN 02A:2020/BCT giới hạn hàm lượng thủy ngân trong đèn huỳnh quang, sửa đổi SĐ1:2026 ban hành kèm Thông tư 37/2026/TT-BCT ngày 30/06/2026, hiệu lực 01/07/2026 | tapchicongthuong.vn (bài 06/07/2026 về Thông tư sửa đổi 3 quy chuẩn); thuvienphapluat.vn trang Thông tư 37/2026/TT-BCT. Mức mg cụ thể của bản SĐ1 chưa đọc được (trang thu phí): bỏ, không nêu số mg | Quy chuẩn kiểm hàm lượng thủy ngân lưu hành, không phải lệnh cấm bóng; không viết "Việt Nam cấm đèn huỳnh quang". Số thông tư ghi khác nhau giữa các nguồn (37/2026 và 33/2026 là thông tư danh mục sản phẩm): chỉ nêu 37/2026 sau khi mở lại trang |
+| Thủy ngân trong ống T8 36W: 1,7 mg (Philips MASTER TL-D Super 80 36W/840 1SL/25, mã 927921084023, datasheet bản sk_sk, fi_fi); công suất 37 kWh trên 1.000 giờ | https://www.assets.lighting.philips.com/is/content/PhilipsLighting/fp927921084023-pss-en_ae (tuổi thọ và duy trì quang thông ở biểu đồ cuối datasheet, đọc bằng pdftotext hoặc pypdf; chưa lấy được số giờ) | Chỉ mã 36W/840 này; lấy tuổi thọ ở datasheet khi viết, không lấy "10.000-15.000 giờ" của trang đại lý. Không đọc được thì bỏ số giờ của ống, chỉ ghi tuổi thọ bộ LED |
+| Cấu tạo máng: ống thủy tinh, chấn lưu, đui chống cháy, hộp đấu dây, lưới thép; loại đơn, đôi; T8 18W, 36W, 58W; T5 28W | Bài cũ 3941 (ý Giữ); makgil.com (Alloy DNGV series, Ex d IIB T6 Gb, ATEX/IECEx, vỏ nhôm sơn tĩnh điện, ống bảo vệ thủy tinh borosilicate); trang đại lý tổng hợp (BPY1x40: 36W, 2.800 lm, 78 lm/W, Ex d IIB, IP54 - ghi nhãn thành "Exd II BT6" và "IIA, IIB, IIC" mâu thuẫn, bỏ phần nhóm khí) | Mô tả chung, không gán thông số cho một hãng. Bỏ mọi nhãn Ex, IP, tuổi thọ, giá của bài cũ |
+| Nhãn khí và nhãn bụi khác nhau (Ex d ... Gb cho khí; bụi cần nhãn riêng, ví dụ Ex t ... Db) | `tieu_chuan_da_kiem.csv`: IEC 60079-0 (nhãn chung, cấp nhiệt độ T). Nhãn bụi IEC 60079-31 chưa có trong CSV: tra webstore.iec.ch, không đọc được thì chỉ nói "bụi cháy cần nhãn riêng cho bụi", bỏ mã tiêu chuẩn | Dùng ở FAQ bụi; H2 kiểm máng chỉ kiểm nhãn khớp giấy |
+| Kiểm tra định kỳ và thay bóng theo khuyến cáo của hãng, chú ý nước vào vỏ | HSE (Anh) infosheet IS1/2011: https://hse.gov.uk/offshore/infosheets/is1-2011.htm ("relamping of Ex luminaires in line with manufacturers' recommendations", nước ngưng, muối trong chụp đèn). IEC 60079-17 (kiểm tra, bảo trì) chỉ có bản xem trước, không nêu số điều | Làm nguồn cho mục 5 của H2 kiểm máng (bóng và chấn lưu đúng nhãn) và mục gioăng, kính. Không trích điều khoản IEC |
+| Huỳnh quang dùng không khí trong vỏ làm lớp cách nhiệt, LED cần đẩy nhiệt ra ngoài vỏ; bộ cải tạo có thể xem là sản phẩm mới về chứng nhận | R-Stahl blog "Things to consider when using LED light fittings in hazardous areas" (r-stahl.com; WebFetch 403, thử một lần, chỉ đọc qua tóm tắt tìm kiếm); Signify FAQ chuyển ống huỳnh quang sang LED (assets.signify.com, bản 12/09/2025): bỏ chấn lưu và đấu lại là "re-lamp with modification", bộ đèn sau sửa có thể coi là sản phẩm mới | Là ý chung cho đèn thường và đèn Ex, chưa có nguồn nói riêng về Ex d: viết ở dạng "chứng nhận chống nổ ghi theo đúng cấu hình đã thử, đổi nguồn sáng hoặc chấn lưu là đổi cấu hình, nên hỏi hãng". Không viết "vô hiệu chứng nhận" như điều khoản |
+| HALEDCO HLEP TL3-36: 36W, 4.680 lm (tính 130 lm/W), dài 1.200 mm, IP66, Ex de II CT6 Gb (bảng thông số ghi "Exd II"), Zone 1 và 2, 85-265 VAC, PF trên 0,95, Ra trên 70, 50.000-65.000 giờ, bảo hành 2 năm, góc 120 độ, giá lẻ đề xuất 1.459.425-2.653.500 đồng | haledco.com/den-led/den-led-chong-chay-no/hlep-tl3-36.html (đọc bằng WebFetch 25/12/2026). Trang không nêu đơn hay đôi và số tuýp, vật liệu hai chỗ không thống nhất: không nêu hai điều này | Riêng HLEP TL3-36. Nhãn Ex: viết đúng chữ trang ghi, nêu cả hai dạng nếu nhắc. Không link, không nhắc tên website |
+| HALEDCO HLEP TL3-18: 18W, 2.340 lm (130 lm/W), 1.295 x 100 mm, IP66, 85-265 VAC, PF trên 0,95, Ra trên 70, 50.000-65.000 giờ, bảo hành 2 năm, giá lẻ đề xuất 1.137.345-2.067.900 đồng. Trang nói tiết kiệm điện "gấp 3 lần so với huỳnh quang", không nói là bộ thay thế trực tiếp | haledco.com/den-led/den-led-chong-chay-no/hlep-tl3-18.html (WebFetch 25/12/2026; bài 1m2 đã dùng, khớp số) | Riêng TL3-18 |
+| Ví dụ tính (giả định, tính bằng Python, ghi rõ): bộ cũ 1 ống 36W (2.800 lm theo bộ BPY1x40 trang đại lý, 78 lm/W), thay bằng TL3-18 (2.340 lm, bằng 84% quang thông) hoặc TL3-36 (4.680 lm). Điện: 36W x 3.600 giờ/năm (12 giờ x 300 ngày) = 129,6 kWh; 18W = 64,8 kWh; tiết kiệm 64,8 kWh, bằng 129.600 đồng/năm ở đơn giá giả định 2.000 đồng/kWh; 24 giờ x 365 ngày = 8.760 giờ: 315,4 kWh so 157,7 kWh, tiết kiệm 157,7 kWh, bằng 315.360 đồng/năm. Hoàn vốn riêng tiền điện cho TL3-18 (giá 1.137.345-2.067.900 đồng): 12 giờ/ngày 8,8-16,0 năm; 24 giờ/ngày 3,6-6,6 năm. Số lần thay ống ở 10.000-15.000 giờ (số của trang đại lý, thay bằng datasheet khi lấy được): 12 giờ/ngày 2,8-4,2 năm một lần; 24 giờ/ngày 1,1-1,7 năm; bộ LED 50.000-65.000 giờ: 13,9-18,1 năm và 5,7-7,4 năm | Công suất bộ lấy theo công suất ghi trên bộ, chưa cộng tổn hao chấn lưu (nói rõ "chưa tính tổn hao chấn lưu"); đơn giá điện: tra biểu giá điện sản xuất hiện hành của EVN rồi ghi nguồn và ngày, hoặc giữ 2.000 đồng/kWh ghi là giả định. Kết luận trung thực: tiền điện đơn thuần chỉ hoàn vốn nhanh khi bộ chạy gần liên tục; ở 12 giờ/ngày lý do thay là bóng, chấn lưu và số lần dừng khu nguy hiểm để thay | Không dùng lại phòng 4 x 6, 6 x 10, 10 x 15, 12 x 20, 20 x 30, 15 x 30 m của các bài khác; ví dụ này chỉ tính một bộ, không tính phòng |
+| FAQ ống vỡ: hướng dẫn xử lý ống huỳnh quang vỡ (thông gió 5-10 phút, không dùng máy hút bụi, gom bằng bìa cứng, băng dính, cho vào hộp kín) | EPA: epa.gov/mercury/what-do-if-compact-fluorescent-light-bulb-breaks (hướng dẫn cho bóng compact, áp tương tự cho ống); mở lại trước khi viết, không đọc được thì giữ ý "thông gió, không hút bụi, gom mảnh bỏ vào hộp kín" ở mức chung và bỏ số phút | Hướng dẫn chung, thêm một câu: trong khu có khí cháy, gọi người phụ trách an toàn; không nêu số liệu nguy cơ |
+| Bảo hành, giao hàng, liên hệ | Knowledge mục 1, 1.1 | HLB |
+
+Chưa đọc được: webstore.iec.ch, minamataconvention.org (403), unep.org (403), r-stahl.com (403), mức mg của QCVN 02A SĐ1:2026 (trang thu phí).
+
+## Link
+
+- **Link nội bộ trong bài mới** (đã kiểm HTTP 200 ngày 25/12/2026):
+  1. https://denlednhaxuongcaocap.com/tu-van/den-tuyp-led-chong-chay-no/ , anchor "đèn tuýp LED chống cháy nổ", H2 Thay tuýp LED chống nổ (dẫn sang danh sách model LED).
+  2. https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-1m2/ , anchor "đèn chống cháy nổ 1m2", H3 Chọn bộ LED thay máng 1,2 m (các mẫu 1m2 của nhiều hãng; không nhắc lại bảng).
+  3. https://denlednhaxuongcaocap.com/tu-van/tieu-chuan-den-chong-chay-no/ , anchor "tiêu chuẩn đèn chống cháy nổ", H2 Kiểm máng cũ (cách đọc nhãn Ex, không giải thích lại).
+  4. https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-la-gi/ , anchor "đèn chống cháy nổ", H2 cấu tạo (khái niệm nền, không giải thích lại).
+  5. Danh mục: https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/ , anchor "đèn LED nhà xưởng 50W", FAQ chuyển khu hoặc khu không có khí và bụi cháy (khu thường dùng đèn nhà xưởng thường). Website không có danh mục chống nổ nên chỉ 1 link danh mục.
+- **Link ngoài trong bài mới:** 0-1 tới văn bản (Công ước Minamata qua thông báo lưu chiểu Liên Hợp Quốc) chỉ khi nêu mốc 2027; không link hãng, không link haledco.com.
+- **Link từ bài cũ về bài mới** (đề xuất, ghi vào phần C):
+
+| Bài cũ | Câu đặt link | Anchor |
+|---|---|---|
+| /tu-van/den-chong-chay-no-1m2/ | Mục "Bóng tuýp LED hay huỳnh quang chống nổ 1m2": thêm "Cách kiểm máng cũ và tính giữ hay thay nằm ở bài ..." | đèn huỳnh quang chống cháy nổ |
+| /tu-van/den-tuyp-led-chong-chay-no/ (7308) | Đầu bài, đoạn "thay đèn huỳnh quang bằng tuýp LED" | thay đèn huỳnh quang chống cháy nổ bằng LED |
+| /tu-van/den-chong-chay-no-la-gi/ (3509) | Đoạn phân loại theo nguồn sáng, nhánh huỳnh quang | đèn huỳnh quang chống nổ |
+| /tu-van/den-chong-chay-no-0-6m/ | Đoạn so bóng tuýp LED với huỳnh quang | máng huỳnh quang chống nổ |
+| /tu-van/den-cao-ap-chong-chay-no/ (3984) | Phần giữ hay thay bộ cũ, một dòng nhắc "máng huỳnh quang cùng nguyên tắc" | giữ hay thay máng huỳnh quang chống nổ |
+
+## Lưu ý khi viết
+
+- Không có model huỳnh quang chống nổ của HLB: bài không có bảng giá huỳnh quang và không gợi ý mua máng huỳnh quang. Chỉ có một mục sản phẩm (bộ LED HLEP TL3-36, kèm TL3-18 nhắc trong ví dụ tính); giá hai mức, nêu một lần ở H3 Chọn bộ LED; không dán nhãn "tốt nhất".
+- Mỗi ý một chỗ: "nhãn Ex khớp giấy" chỉ ở H2 kiểm máng (mục 1); "không lắp bóng LED vào máng cũ" chỉ ở H3 Vì sao không lắp (kiểm máng không nhắc lại; FAQ không nhắc); mốc 2027 và thủy ngân chỉ ở H2 mốc 2027 (FAQ ống vỡ chỉ nói cách xử lý, không nhắc lộ trình); thay bóng đúng loại chỉ ở mục 5 của H2 kiểm máng; số giờ, giá, tiền điện chỉ ở H2 Tính chi phí (H3 Chọn bộ LED chỉ giá và quang thông).
+- Bài 1m2 đã có một lưu ý "không tự tháo chấn lưu": H3 "Vì sao không lắp bóng LED vào máng cũ" phải nói điều khác (chứng nhận theo cấu hình, nhiệt, ai xác nhận), chỉ dẫn sang bài 1m2 một cụm, không chép lại câu.
+- Công ước Minamata ràng buộc các bên về sản xuất, nhập khẩu, xuất khẩu ống "chiếu sáng thông dụng"; bài không nói "Việt Nam cấm bóng huỳnh quang chống nổ". Hệ quả nên viết là "nguồn ống thay và chấn lưu mới sẽ thu hẹp, giá có thể đổi", không dự đoán giá.
+- Mục kiểm máng: năm mục (nhãn Ex khớp giấy chứng nhận; mối ghép chống nổ của vỏ; gioăng và kính; đầu cáp đúng loại Ex; bóng và chấn lưu đúng nhãn). Mỗi mục 1-2 câu, nêu ai kiểm (đơn vị có thẩm quyền theo hãng), không hướng dẫn mở vỏ khi còn điện. Không đưa số khe hở hay lực siết (không có nguồn).
+- Bài có nhiều yếu tố kỹ thuật (chống nổ): gắn tên kỹ sư Quốc Việt chỉ khi người dùng xác nhận câu hỏi 1 (Knowledge 9.9).
+- Chống lặp với bài cao áp (3984, có thể dẫn một dòng trong H2 Thay tuýp LED, không đặt link): H3 vì sao không lắp bóng LED chỉ nói về nguồn sáng huỳnh quang; không dùng "thay nguyên bộ, không lắp bóng LED vào vỏ cũ" nguyên câu của bài cao áp.
+- Cách chọn mẫu: HLEP TL3-36 là bộ 1,2 m dài tương ứng máng 1x36W, 0 bài dùng làm ví dụ; TL3-18 đã dùng ở bài 1m2 (1 bài), nhắc để so quang thông. Không dùng HLEP1, HLEP2 (nhiều bài đã dùng).
+- Số "tuổi thọ bộ LED 50.000-65.000 giờ" là số hãng ghi cho model, nêu đúng cho TL3.
+
+## Bài cũ ID 3941
+
+Ý Giữ (5): (1) cấu tạo máng: ống thủy tinh, lưới thép, vỏ nhôm sơn tĩnh điện; (2) các loại đang dùng: T8 đơn và đôi 18-58W, T5 28W; (3) nhược điểm tuổi thọ ống ngắn, tốn chi phí sửa (viết lại bằng số ở H2 Tính chi phí); (4) giải pháp thay bằng tuýp LED chống nổ (viết lại bằng dữ liệu HLEP TL3); (5) giá đầu tư huỳnh quang thấp, hợp công trình cũ (viết thành điều kiện "còn dùng được" ở H2 kiểm máng). Ánh sáng Ra thấp, 6500K của bài cũ không đưa vào outline (không có nguồn hãng).
+
+Ý bỏ chi tiết (15):
+- Sai, lỗi thời hoặc không nguồn (11): (1) tiêu đề "Top 4 ... phổ biến nhất - Báo giá 2024"; (2) T5 28W: "Exd II BT", IP54 "chống cháy nổ hiệu quả", tuổi thọ 25.000 giờ, 6500K; (3) giá T5 500.000-1.050.000 đồng; (4) Rạng Đông 36W: 3.400 lm, IP65, "Exd II BT6", 20.000 giờ, 3000-6500K (không có trang hãng); (5) giá 1.002.000-1.400.000 đồng của Rạng Đông; (6) loại đơn: 18/36/58W, 100-300 VAC, PF 0,95, IP66, "Exd II", nhiệt độ -20 đến 55 độ C (không nguồn model); (7) loại đôi: "ATEX, IEC của Châu Âu", giá 2.500.000-3.000.000 đồng, tăng phô điện tử, đèn khẩn cấp tích hợp; (8) lặp ba lần "tuổi thọ thấp, tốn kém sửa chữa" không số; (9) "tiết kiệm hơn 70% điện", "tuổi thọ 50.000 giờ cao hơn 4 lần", "Ra trên 85"; (10) "linh kiện Nichia, Cree, Bridgelux, Osram" nói chung; (11) "đèn huỳnh quang không an toàn với người dùng" không nguồn.
+- Câu quảng cáo hoặc giọng cấm (2): (12) "an toàn tuyệt đối", "chất lượng tốt nhất", "ưu điểm vượt trội"; (13) "Quý khách", số điện thoại trong thân, "Liên hệ ngay".
+- Ngoài phạm vi (2): (14) ba dòng "Xem thêm" sang đèn exit, đèn sạc, đèn khẩn cấp chống nổ; (15) link cuối bài sang "đèn nhà xưởng 50w" không liên quan.
+
+Ảnh cũ bỏ (3): 3944 (nhiều máng vỏ vàng, không rõ hãng, trùng vai trò 3942, 3943), 3945 (máng nhựa kín nước IP65, không phải máng chống nổ), 3946 (bộ đèn có lồng, nguồn sáng không xác định được bằng mắt, bài cũ gọi là LED nhưng chưa có nguồn xác nhận). Tất cả ảnh cũ có watermark "denlednhaxuongcaocap" (ảnh dùng lại giữ nguyên).
+
+## Chủ đề nên viết bài riêng
+
+- "đèn tuýp LED chống cháy nổ": làm mới bài 7308 (giá 2023).
+- "Ký hiệu Ex d, Ex de, Ex t trên nhãn đèn": thuộc bài tiêu chuẩn đã có.
+- Nghiên cứu: danh mục đèn chống cháy nổ trên website, khi HLB đăng sản phẩm.
