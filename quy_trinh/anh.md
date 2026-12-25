@@ -9,7 +9,7 @@ Việc của trưởng phòng. Agent viết đặt `[ẢNH]` theo Knowledge 9.5,
 - **Ưu tiên ảnh thật (người dùng chốt 01/12/2026):** ảnh sản phẩm, ảnh không gian phải là ảnh thật hoặc ghép từ ảnh thật; **Python chỉ được vẽ biểu đồ, sơ đồ, nhãn thông số, cách đọc ký hiệu IP, Ex** (người dùng chốt 25/12/2026, bỏ ảnh bảng; `tao_anh.py ghi`, `kiem` báo lỗi khi sai). Bảng viết thành bảng chữ trong bài; nhãn vẽ ra là nhãn mẫu để giải thích, không dựng giống nhãn thật của một model. Vẫn được dùng Python cắt, ghép nhiều ảnh thật thành một ảnh (người dùng xác nhận 25/12/2026). Được lấy ảnh sản phẩm trên trang chính hãng, cắt ghép bỏ hết logo, watermark, số điện thoại, website của bên trung gian (nhà phân phối, đại lý, cửa hàng). Hết nguồn ảnh thật thì để trống và báo người dùng trên bảng (`cau_hoi` hoặc `tien_do` của từ khóa), nêu ảnh nào, nguồn nào bị chặn trong phiên (ví dụ YouTube).
 - **Gỡ watermark ảnh bài cũ (người dùng chốt 24/12/2026):** ảnh bài cũ có dấu "DENLEDNHAXUONGCAOCAP" của website HLB thì gỡ bằng `python tools/xoa_watermark.py` (tính ngược lại ảnh gốc, chi tiết dưới chữ còn nguyên), không bôi lấp, làm mờ, inpaint cả dải chữ. Gỡ xong phải xem ảnh `--so-sanh`; còn vệt chữ, vệt nhòe nhìn thấy ở cỡ 820 px thì không dùng, chọn ảnh khác hoặc để trống và báo người dùng. Công cụ chỉ cho watermark của HLB; watermark bên khác vẫn cắt bỏ hoặc chọn ảnh khác. Ảnh sản phẩm lấy từ Media website (`san-pham`) vẫn giữ watermark HLB, dùng lại media có sẵn, trừ khi đem ghép (cả hai kiểu ở "Hai kiểu ghép ảnh"). `ghi_chu_agent` nêu nguồn dễ hiểu ("ảnh trong bài cũ của website HLB, media 2216, đã gỡ dấu tên website").
 - Nguồn ảnh theo thứ tự trong agent `tao-anh` (mục "Chọn nguồn"). Từ 30/11/2026 (người dùng chốt) ảnh không gian, cảnh lắp đặt cắt từ video thật bằng `tools/anh_video.py` thay cho kho ảnh. Không lấy ảnh từ Unsplash, Pixabay hay kho ảnh miễn phí khác (người dùng chốt bỏ hẳn 30/11/2026); chú thích dưới ảnh ghi nguồn ảnh (kênh, link video), mô tả Media ghi thêm mốc thời gian. Thư viện ảnh đã duyệt chỉ dùng khi video không ra khung hợp, tối đa 1 ảnh mỗi bài (người dùng chốt 01/12/2026).
-- **Ghép sản phẩm vào không gian (người dùng chốt 25/12/2026; chỉ thay cách ghép sản phẩm với không gian 30/11/2026, ghép nhiều ảnh giữ nguyên, xem "Hai kiểu ghép ảnh"):** chỗ ảnh vừa nói model cụ thể vừa cần bối cảnh thì xóa nền ảnh sản phẩm thật, đặt đè lên ảnh không gian thật bằng `tools/ghep_san_pham.py`. Nền giữ nét, khung 820 x 615, đèn rộng khoảng 1/3 ảnh ở góc dưới trống, không che người. Không đặt đèn lên trần, cột, tường cho giống đã lắp; chú thích ghi "gợi ý dùng cho". Ảnh sản phẩm có watermark HLB thì gỡ trước khi ghép. Các bước ở agent `tao-anh`, mục "Ghép sản phẩm vào không gian".
+- **Ghép sản phẩm vào không gian (người dùng chốt 25/12/2026; chỉ thay cách ghép sản phẩm với không gian 30/11/2026, ghép nhiều ảnh giữ nguyên, xem "Hai kiểu ghép ảnh"):** dùng khi thiếu ảnh (mục "Hai kiểu ghép ảnh"): xóa nền ảnh sản phẩm thật, đặt đè lên ảnh không gian thật bằng `tools/ghep_san_pham.py`. Nền giữ nét, khung 820 x 615, đèn rộng khoảng 1/3 ảnh ở góc dưới trống, không che người. Không đặt đèn lên trần, cột, tường cho giống đã lắp; chú thích ghi "gợi ý dùng cho". Ảnh sản phẩm có watermark HLB thì gỡ trước khi ghép. Các bước ở agent `tao-anh`, mục "Ghép sản phẩm vào không gian".
 - **Không tạo ảnh bảng (25/12/2026); không chữ, logo hãng không phải HLB trong ảnh (người dùng chốt 04/12/2026):** chỗ `[ẢNH]` là bảng thì để trống và ghi "Cần người dùng làm" (đề nghị bỏ dòng `[ẢNH]`, bài chưa có bảng chữ thì thêm bảng chữ). Ảnh sản phẩm lấy từ trang hãng mà còn chữ, logo của hãng (đè giữa ảnh, không cắt được) và hãng đó HLB không bán (Hasoco...) thì không dùng, chọn ảnh khác; hết ảnh sạch thì để trống như mục Ưu tiên ảnh thật. Ảnh đã có trên bảng vi phạm hai điều này thì làm lại theo quy tắc.
 - **Alt, chú thích, mô tả Media (người dùng chốt 01/12/2026):** `tao-anh` viết cho từng ảnh theo file 1 mục 7.3 và bảng "Chú thích theo loại ảnh" bên dưới (23/12/2026), dựa trên ảnh thật và ngữ cảnh đoạn văn (`tao_anh.py ghi --alt --chu-thich [--mo-ta-media]`), không lấy nguyên văn dòng `[ẢNH]`. Khung video: logo hãng sản xuất trên thân đèn chỉ giữ khi là hãng HLB đang bán hoặc đoạn văn đang viết về sản phẩm của hãng đó (ví dụ MPE, Duhal); chữ, logo, số điện thoại của đại lý, nhà phân phối, bên kinh doanh khác thì loại.
 - **Không ghi chữ ghi chú vào trong ảnh, hạn chế chữ trong ảnh (người dùng chốt 02/12/2026):** sơ đồ, biểu đồ chỉ có tiêu đề, nhãn và dữ liệu; không phụ đề, không dòng nguồn, ngày lấy số liệu, lưu ý, chân trang. Không viết tên model, tên hãng trong ảnh (biểu đồ dùng "Mẫu 1, Mẫu 2..." theo thứ tự mục trong bài); tên model ghi ở chú thích dưới ảnh. Ảnh ghép không nhãn, không chú thích từng ô. Logo, chữ thương hiệu in trên ảnh sản phẩm của hãng khác HLB thì xóa (người dùng yêu cầu xóa logo HodiLED cùng ngày).
@@ -25,13 +25,17 @@ Việc của trưởng phòng. Agent viết đặt `[ẢNH]` theo Knowledge 9.5,
 
 ### Hai kiểu ghép ảnh (người dùng chốt 25/12/2026)
 
-Hai kiểu dùng song song, không thay thế nhau. Chọn theo nội dung đoạn văn.
+**Mục đích:** đa dạng ảnh từ nguồn sẵn có, phục vụ bài viết khi thiếu ảnh. Ghép là cách bổ sung, không bắt buộc cho loại đoạn văn nào.
+- **Chỉ ghép cho chỗ ảnh mới** khi chưa có ảnh đơn phù hợp (ảnh người dùng gửi, ảnh sản phẩm, ảnh trang hãng, khung video), hoặc ảnh đơn có được trùng, quá giống ảnh khác trong bài. Có ảnh đơn đúng ý đoạn văn thì dùng ảnh đơn.
+- **Ảnh bài cũ đã chọn ở outline** thì dùng như đã chọn, không đem ghép; có watermark HLB vẫn phải gỡ.
+- **Nguyên liệu ghép** là ảnh thật sẵn có: ảnh sản phẩm, ảnh trang hãng, ảnh người dùng gửi, khung video. Ảnh ghép vẫn phải đúng ý đoạn văn; không ghép được cho đúng ý thì để trống và báo người dùng.
+- Khi cần ghép, chọn kiểu theo bảng dưới. Hai kiểu không thay thế nhau.
 
 | | Kiểu 1: Ghép nhiều ảnh thành một | Kiểu 2: Ghép sản phẩm vào không gian |
 |---|---|---|
-| Dùng khi | Đoạn văn nói về nhiều mẫu đèn, nhiều góc của một mẫu, hoặc nhiều cảnh | Đoạn văn nói về một mẫu đèn và nơi dùng nó |
+| Hợp với | Nhiều mẫu đèn, nhiều góc của một mẫu, hoặc nhiều cảnh | Một mẫu đèn đi với không gian nên dùng nó |
 | Cách ghép | Các ảnh đặt cạnh nhau, mỗi ảnh một ô, không đè lên nhau | Xóa nền đèn, đặt đè lên ảnh không gian |
-| Xóa nền | Không | Có |
+| Xóa nền | Không tách nền; `luoi_san_pham` chỉ làm trắng nền | Có |
 | Watermark | Xử lý sạch từng ảnh trước khi ghép | Xử lý sạch cả ảnh đèn và ảnh nền trước khi ghép |
 | Khổ ảnh | Hai ô 820 x 461 px; nhiều mẫu cao 400-800 px | 820 x 615 px |
 | Công cụ | `luoi_san_pham` cho lưới sản phẩm; ảnh cảnh ghép ô bằng Python | `tools/ghep_san_pham.py` |
@@ -39,7 +43,7 @@ Hai kiểu dùng song song, không thay thế nhau. Chọn theo nội dung đo�
 
 **Watermark khi ghép (người dùng chốt 25/12/2026):** dấu DENLEDNHAXUONGCAOCAP của HLB thì gỡ bằng `tools/xoa_watermark.py` trên ảnh gốc rồi mới ghép. Watermark, logo, số điện thoại của bên khác thì cắt bỏ hoặc chọn ảnh khác, không bôi lấp; watermark, tên kênh của chủ video thì chọn khung khác, không cắt. Ảnh còn vệt chữ thì không đem ghép.
 
-Cả hai kiểu ghi `--nguon python --kieu ghep-anh-that`, không nhãn, không chữ trong ảnh. Dự phòng cho kiểu 2: không tách được nền đèn thì đặt ảnh đèn cạnh ảnh không gian, tách hai ô (`san_pham_va_khong_gian`).
+Cả hai kiểu ghi `--nguon python --kieu ghep-anh-that`, không nhãn, không chữ trong ảnh. Dự phòng cho kiểu 2: không tách được nền đèn thì đặt ảnh đèn cạnh ảnh không gian, tách hai ô (`san_pham_va_khong_gian`, `bo_cuc="doi"`).
 
 ### Chú thích theo loại ảnh (người dùng chốt 23/12/2026)
 
