@@ -55,12 +55,12 @@ IMAGE = re.compile(r"\[ẢNH:([^\]]*)\]")
 NGUON = ("python", "website", "nguoi-dung", "video", "nha-san-xuat")
 # Anh san pham tu trang chinh hang (nguoi dung chot 01/12/2026): duoc lay, cat ghep bo het logo, watermark, so dien thoai,
 # website cua ben trung gian (nha phan phoi, dai ly, cua hang). Logo chinh hang tren than den giu duoc. Bat buoc --url-nguon, --tac-gia (ten hang).
-# Python chi ve bieu do, so do (KIEU "so-do"; nguoi dung chot 25/12/2026, bo bang va nhan thong so) hoac ghep tu anh that (KIEU "ghep-anh-that":
+# Python chi ve bieu do, so do, nhan thong so, cach doc IP, Ex (KIEU "so-do"; nguoi dung chot 25/12/2026, bo anh bang) hoac ghep tu anh that (KIEU "ghep-anh-that":
 # luoi_san_pham, san_pham_va_khong_gian). Khong ve Python thay anh san pham hay canh that (nguoi dung chot 01/12/2026).
 KIEU_PYTHON = ("so-do", "ghep-anh-that")
 # Cho anh noi ve san pham: goi y nguon nha-san-xuat khi website HLB khong co model
-SAN_PHAM = re.compile(r"model|nhãn|mẫu đèn|HALEDCO|Rạng Đông|Philips|Điện Quang|Paragon|bóng|bộ đèn|máng đèn|đèn tròn|đèn thẳng|chụp|đầu cáp", re.I)
-CHO_SO_DO = re.compile(r"sơ đồ|biểu đồ|các bước|quy trình|mặt cắt", re.I)
+SAN_PHAM = re.compile(r"model|mẫu đèn|HALEDCO|Rạng Đông|Philips|Điện Quang|Paragon|bóng|bộ đèn|máng đèn|đèn tròn|đèn thẳng|chụp|đầu cáp", re.I)
+CHO_SO_DO = re.compile(r"sơ đồ|biểu đồ|các bước|quy trình|mặt cắt|nhãn|cách đọc|ký hiệu", re.I)
 CHO_BANG = re.compile(r"^\s*(?:ảnh )?bảng\b", re.I)  # bang viet thanh bang chu trong bai, khong lam anh (25/12/2026)
 # Nguoi dung chot 30/11/2026: bo han lay anh kho (Unsplash, Pixabay, Pexels). Nguon "kho-anh" chi con o anh.json cu,
 # kiem va wp_draft.py van doc duoc; khong ghi anh kho moi, khong dung lai anh kho qua thu-vien.
@@ -275,9 +275,14 @@ def liet_ke(args):
               % (i, c["mo_ta"], c["alt"], c["ten"], c["heading"], c["doan_truoc"], c["doan_sau"], status))
 
 
+def la_anh_bang(c):
+    """Anh bang so sanh, bang tra. Hinh cach doc IP, Ex, nhan thong so van duoc ve."""
+    return bool(CHO_BANG.search(c["mo_ta"])) and not re.search(r"cách đọc|đọc nhãn|cấp bảo vệ IP", c["mo_ta"], re.I)
+
+
 def la_cho_so_do(c):
-    """Cho [ANH] duoc ve bang Python: so do, bieu do; khong phai bang."""
-    return bool(CHO_SO_DO.search(c["mo_ta"] + " " + c["alt"])) and not CHO_BANG.search(c["mo_ta"])
+    """Cho [ANH] duoc ve bang Python: so do, bieu do, nhan thong so, cach doc IP, Ex; khong phai bang."""
+    return bool(CHO_SO_DO.search(c["mo_ta"] + " " + c["alt"])) and not la_anh_bang(c)
 
 
 def phan_loai(args):
@@ -285,7 +290,7 @@ def phan_loai(args):
     for i, c in enumerate(cho_can_anh(args.article), 1):
         chu = " ".join((c["mo_ta"], c["alt"]))
         khop = [x for x in sp if re.search(r"(?<![\w-])%s(?![\w-])" % re.escape(x[2]), chu, re.I)]
-        if CHO_BANG.search(c["mo_ta"]):
+        if la_anh_bang(c):
             nguon, ly_do = "để trống", "ảnh bảng: không vẽ, đề nghị bỏ dòng [ẢNH] và dùng bảng chữ trong bài"
         elif khop:
             nguon, ly_do = "website", "có model %s trong CSV" % ", ".join(sorted({x[2] for x in khop}))
@@ -437,10 +442,10 @@ def ghi(args):
             ghi_chu = ("Ảnh từ trang hãng %s, đã cắt bỏ logo, chữ của bên trung gian. " % args.tac_gia.strip() + ghi_chu).strip()
     if args.nguon == "python":
         if args.kieu not in KIEU_PYTHON:
-            sys.exit("Ảnh Python phải ghi --kieu so-do (sơ đồ, biểu đồ) hoặc --kieu ghep-anh-that "
+            sys.exit("Ảnh Python phải ghi --kieu so-do (sơ đồ, biểu đồ, nhãn thông số, cách đọc IP, Ex) hoặc --kieu ghep-anh-that "
                      "(luoi_san_pham, san_pham_va_khong_gian từ ảnh thật). Không vẽ Python thay ảnh sản phẩm hay cảnh thật")
         if args.kieu == "so-do" and not la_cho_so_do(cho[args.ten]):
-            sys.exit("Chỗ ảnh %s không phải sơ đồ, biểu đồ (Python chỉ vẽ hai loại này; bảng viết thành bảng chữ trong bài): cần ảnh thật (website, trang hãng, video, thư viện, "
+            sys.exit("Chỗ ảnh %s không phải sơ đồ, biểu đồ, nhãn thông số, cách đọc IP, Ex (Python chỉ vẽ các loại này; bảng viết thành bảng chữ trong bài): cần ảnh thật (website, trang hãng, video, thư viện, "
                      "ghép ảnh thật). Hết nguồn thì để trống, ghi vào \"Cần người dùng làm\"" % args.ten)
     ly_do_doi_ten = (args.ly_do_doi_ten or "").strip()
     if args.nguon != "website" and os.path.basename(path) != args.ten:
@@ -665,7 +670,7 @@ def kiem(args):
             loi.append("%s là ảnh trang nhà sản xuất nhưng thiếu link trang hãng hoặc tên hãng (--url-nguon, --tac-gia)" % c["ten"])
         if a["nguon"] == "python" and a.get("kieu") != "ghep-anh-that" and a.get("trang_thai") != "duyet" \
                 and not la_cho_so_do(c):  # anh da duyet truoc 25/12/2026 giu nguyen
-            loi.append("%s vẽ bằng Python nhưng chỗ ảnh này không phải sơ đồ, biểu đồ. Lấy từ website, trang hãng, "
+            loi.append("%s vẽ bằng Python nhưng chỗ ảnh này không phải sơ đồ, biểu đồ, nhãn thông số, cách đọc IP, Ex. Lấy từ website, trang hãng, "
                        "video, hoặc ghép ảnh thật; hết nguồn thì để trống và ghi \"Cần người dùng làm\"" % c["ten"])
         if a["nguon"] == "website" and not a.get("url_website"):
             loi.append("%s nguồn website nhưng thiếu url_website" % c["ten"])

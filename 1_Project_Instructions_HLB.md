@@ -163,7 +163,7 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 - **In đậm** ý chính, con số quan trọng, kết luận, lưu ý; không in đậm dày đặc.
 - **Câu kết mỗi H2** (trừ FAQ và kết): 1 câu chốt ý của phần đó và gợi ra câu hỏi mà H2 tiếp theo trả lời. Được dùng câu dẫn "Hãy cùng tìm hiểu ở phần tiếp theo", "Vậy ... là gì? Cùng xem ngay" sau câu chốt ý (08/12/2026).
 - **Kết:** tóm tắt và đánh giá theo từng trường hợp ("Xưởng cao dưới 6 m nên..., xưởng cao 8-12 m nên..."), lời khuyên chính 1-2 câu đặt đầu, không chép nguyên câu của thân; ưu tiên có từ khóa chính; luôn có lời kêu gọi hành động (Knowledge 8.6) kèm lợi ích cụ thể cho người liên hệ. Mức CTA (nhẹ hay rõ) theo file riêng.
-- **Ảnh:** mỗi phần nội dung ít nhất 1 ảnh, trừ heading mà mục Ảnh của outline đã duyệt không có chỗ ảnh (22/12/2026); cách đặt `[ẢNH]`, alt, tên file theo Knowledge 9.5; chú thích theo mục 7.3. Chỉ đặt chỗ ảnh có thể là ảnh thật (sản phẩm, cảnh lắp đặt) hoặc sơ đồ, biểu đồ có số trong nội dung (Python chỉ được vẽ hai loại này, 25/12/2026); bảng viết thành bảng chữ, không đặt ảnh bảng; không đặt ảnh "trang kết quả Google", danh sách nguồn. Cách làm ảnh: `quy_trinh/anh.md`.
+- **Ảnh:** mỗi phần nội dung ít nhất 1 ảnh, trừ heading mà mục Ảnh của outline đã duyệt không có chỗ ảnh (22/12/2026); cách đặt `[ẢNH]`, alt, tên file theo Knowledge 9.5; chú thích theo mục 7.3. Chỉ đặt chỗ ảnh có thể là ảnh thật (sản phẩm, cảnh lắp đặt) hoặc sơ đồ, biểu đồ có số trong nội dung, nhãn thông số, cách đọc ký hiệu IP, Ex (Python chỉ được vẽ các loại này, 25/12/2026); bảng viết thành bảng chữ, không đặt ảnh bảng; không đặt ảnh "trang kết quả Google", danh sách nguồn. Cách làm ảnh: `quy_trinh/anh.md`.
 
 ### 7.2.1 Diễn đạt liền mạch (người dùng chốt 25/12/2026)
 

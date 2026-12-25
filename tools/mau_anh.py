@@ -3,6 +3,7 @@ goi mau voi so lieu cua bai, roi luu(). Xem mau o anh/Bai_cach-chon-den-led-nha-
 
 Mau co san:
   luoi_bo_tri(dai, rong, so_cot, so_hang, ...)   so do bo tri den tren mat bang
+  bang_ip(cap="54", ...)                         cach doc cap bao ve IP
   bieu_do_cot(nhan, gia_tri, don_vi, ...)        so sanh dien nang, chi phi, lumen
   mat_cat_lap_dat(chieu_cao, goc_chieu, khoang_cach, ...)  chieu cao treo, goc chieu, vung sang tren san
   cac_buoc(buoc, ...)                            quy trinh 3-6 buoc, buoc co rui ro co canh bao an toan
@@ -17,7 +18,7 @@ luu(fig, thu_muc, ten_file) tu kiem tra chu tren hinh (de nhau, tran khung, nho 
 o 820 px, co em dash/en dash). Co loi thi khong luu va bao loi de ve lai. Qua kiem tra thi luu PNG dpi 200
 vao <thu_muc>/_goc/ roi goi tao_anh.py chuan-hoa ve JPG 820 px, toi da 200 KB.
 
-Chi co mau so do, bieu do (nguoi dung chot 25/12/2026): bang viet thanh bang chu trong bai, khong ve.
+Chi ve so do, bieu do, nhan thong so, cach doc IP, Ex (nguoi dung chot 25/12/2026): bang so sanh, bang tra viet thanh bang chu trong bai, khong ve.
 Moi con so truyen vao mau phai lay tu bai hoac Knowledge. Mau khong tu them so lieu nao.
 """
 import math
@@ -183,6 +184,47 @@ def luoi_bo_tri(dai, rong, so_cot, so_hang, tieu_de_anh, phu_de=None, ghi_chu=No
                 fontsize=11, color=NAVY, weight="bold")
     tieu_de(fig, tieu_de_anh, phu_de)
     chan_trang(fig, ghi_chu)
+    return fig
+
+
+BUI = [("4", "Chặn vật trên 1 mm, chưa chống bụi"), ("5", "Chống bụi một phần"), ("6", "Kín bụi hoàn toàn")]
+NUOC = [("0", "Không chống nước"), ("4", "Chịu nước bắn tóe"), ("5", "Chịu tia nước"), ("6", "Chịu tia nước mạnh")]
+
+
+def bang_ip(cap="54", tieu_de_anh="Cách đọc cấp bảo vệ IP của đèn LED nhà xưởng", bui=BUI, nuoc=NUOC,
+            ghi_chu=None):
+    """Hai chu so IP minh hoa (cap) va hai bang y nghia. Noi dung mac dinh theo Knowledge muc 6."""
+    so_dong = max(len(bui), len(nuoc))
+    fig = hinh(5.1 + max(0, so_dong - 4) * 0.4)
+    ax = fig.add_axes([0, 0, 1, 1])
+    cao = 75 * fig.get_figheight() / 5.1
+    ax.set_xlim(0, 120)
+    ax.set_ylim(0, cao)
+    ax.axis("off")
+    d = cao - 75  # day phan tren len khi bang dai hon
+    ax.text(60, 68.5 + d, tieu_de_anh, ha="center", fontsize=17, weight="bold", color=NAVY)
+    ax.text(42, 52 + d, "IP", ha="center", va="center", fontsize=40, weight="bold", color=GRAY)
+    for x, so, mau, nhan, mau_nhan in ((60, cap[0], NAVY, "Số thứ nhất\nchống bụi", NAVY),
+                                       (78, cap[1], AMBER, "Số thứ hai\nchống nước", AMBER_DAM)):
+        ax.add_patch(FancyBboxPatch((x - 6, 45 + d), 12, 15, boxstyle="round,pad=0.4", fc=mau, ec="none"))
+        ax.text(x, 52.5 + d, so, ha="center", va="center", fontsize=38, weight="bold", color="white")
+        ax.text(x, 39 + d, nhan, ha="center", va="center", fontsize=11.5, color=mau_nhan, weight="bold", linespacing=1.25)
+
+    cao_bang = 7.5 + so_dong * 5.2
+
+    def bang(x0, ten, mau, dong):
+        ax.add_patch(Rectangle((x0, 5), 54, cao_bang, fc=LIGHT, ec="none"))
+        ax.add_patch(Rectangle((x0, 5 + cao_bang - 5.5), 54, 5.5, fc=mau, ec="none"))
+        ax.text(x0 + 27, 5 + cao_bang - 2.8, ten, ha="center", va="center", fontsize=12, weight="bold", color="white")
+        for i, (so, nghia) in enumerate(dong):
+            y = 5 + cao_bang - 9.7 - i * 5.2
+            ax.text(x0 + 3.5, y, so, ha="center", va="center", fontsize=13, weight="bold", color=mau)
+            ax.text(x0 + 7.5, y, nghia, va="center", fontsize=11, color=CHU)
+
+    bang(5, "Số thứ nhất (bụi, vật rắn)", NAVY, bui)
+    bang(61, "Số thứ hai (nước)", AMBER_TIEU_DE, nuoc)
+    if ghi_chu:
+        chan_trang(fig, ghi_chu)  # bao loi: khong ghi chu trong anh (chot 02/12/2026)
     return fig
 
 
