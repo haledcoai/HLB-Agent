@@ -177,7 +177,7 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 
 | Cộc, rời rạc | Liền mạch |
 |---|---|
-| "Đèn dồn sáng quanh một điểm qua thấu kính, nên hợp chiếu điểm tại trạm bơm, trạm biến áp, cây xăng. Tuyến dài thì không hợp." | "Thấu kính của đèn tập trung ánh sáng quanh vị trí treo, vì vậy mẫu này phù hợp với những nơi cần chiếu rõ một điểm như trạm bơm, trạm biến áp hay cây xăng. Nếu cần chiếu sáng một hành lang dài, bạn nên chọn đèn thẳng để tránh khoảng tối giữa hai đèn." |
+| "Đèn tỏa sáng từ một điểm, hợp trạm bơm, trạm biến áp, cây xăng. Tuyến dài thì không hợp." | "Ánh sáng tỏa ra từ một điểm thay vì trải dọc thân như đèn thẳng, vì vậy mẫu này phù hợp với những khu vực nhỏ như trạm bơm, trạm biến áp hay cây xăng. Nếu cần chiếu sáng một hành lang dài, bạn nên chọn đèn thẳng để tránh khoảng tối giữa hai đèn." |
 | "Thân nhôm, treo tròn, chụp kính chịu nhiệt bọc lồng lưới thép, đi kèm bóng LED bulb đui E27." | "Đèn có thân nhôm và chụp kính chịu nhiệt được bọc lồng lưới thép. Bên trong là bóng LED bulb dùng đui E27, nhờ đó khi bóng hỏng bạn có thể thay riêng bóng đúng loại hãng cho phép mà không phải đổi cả bộ." |
 
 Ví dụ chỉ để thấy cách nối ý, không chép thành khuôn câu cho mọi model.
