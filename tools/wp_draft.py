@@ -294,6 +294,8 @@ def media_description(a):
     desc = hoa_dau(a.get("mo_ta_media") or a.get("chu_thich") or a["mo_ta"]).rstrip(".") + "."
     if a["nguon"] == "video" and a.get("url_nguon"):
         desc += " Ảnh cắt từ video của %s: %s." % (a.get("tac_gia") or "?", a["url_nguon"])
+    elif a.get("nguon_video"):
+        desc += " Ảnh ghép, có phần cắt từ video của %s." % "; ".join("%s: %s" % (v["kenh"], v["url"]) for v in a["nguon_video"])
     elif a.get("tac_gia"):
         desc += " Ảnh: %s." % a["tac_gia"]
     elif a["nguon"] == "python" and a.get("kieu") != "ghep-anh-that":
@@ -343,10 +345,14 @@ def image_caption(a):
 
 def caption_html(a):
     cap = html.escape(image_caption(a), quote=False)
+    # Anh cat tu video: chu thich ghi nguon anh, link toi video (nguoi dung chot 30/11/2026); anh ghep co phan tu
+    # video cung ghi, moi kenh mot link (25/12/2026)
+    nguon = [(v["url"], v["kenh"]) for v in a.get("nguon_video") or []]
     if a["nguon"] == "video" and a.get("url_nguon") and a.get("tac_gia"):
-        # Anh cat tu video: chu thich ghi nguon anh, link toi video (nguoi dung chot 30/11/2026)
-        cap += ' (Nguồn ảnh: <a href="%s" target="_blank" rel="nofollow noopener">%s</a>)' % (
-            html.escape(a["url_nguon"]), html.escape(a["tac_gia"], quote=False))
+        nguon = [(a["url_nguon"], a["tac_gia"])]
+    if nguon:
+        cap += " (Nguồn ảnh: %s)" % ", ".join('<a href="%s" target="_blank" rel="nofollow noopener">%s</a>' % (
+            html.escape(u), html.escape(k, quote=False)) for u, k in nguon)
     return cap
 
 

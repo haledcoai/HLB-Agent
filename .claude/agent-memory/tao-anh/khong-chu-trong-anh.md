@@ -8,4 +8,4 @@ metadata:
 Không ghi chữ ghi chú, nguồn, ngày, lưu ý (ví dụ "Số liệu theo nguồn mở ngày..."), nhãn tên model, logo vào trong ảnh. Sơ đồ, biểu đồ chỉ có tiêu đề, nhãn trục và dữ liệu; lưới ảnh ghép không nhãn (`luoi_san_pham` bỏ `nhan`, không `khung` chữ).
 
 **Why:** người dùng xóa tay từng ảnh bị ghi chú trong ảnh trên bảng duyệt.
-**How to apply:** các mẫu trong `mau_anh.py` không truyền `phu_de`, `ghi_chu`; ghi chú đưa vào `--chu-thich`, `--mo-ta-media`. Ảnh đại lý (Hodiled) cắt bỏ cả chữ PHILIPS và logo hãng ở rìa ảnh.
+**How to apply:** các mẫu trong `mau_anh.py` không truyền `phu_de`, `ghi_chu`; ghi chú, nguồn, ngày, nghi vấn chỉ đưa vào `--ghi-chu-duoi-anh` (lưu ý cho người dùng, không vào bản nháp), không đưa vào `--chu-thich`, alt, `--mo-ta-media`. Bốn trường Media (tên, alt, chú thích, mô tả) vẫn phải đủ, nội dung tả ảnh. Ảnh đại lý (Hodiled) cắt bỏ cả chữ PHILIPS và logo hãng ở rìa ảnh.

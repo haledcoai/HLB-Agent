@@ -11,7 +11,7 @@ Cach dung:
                                                                  # --vung: cat vung (px tren anh goc) truoc khi doi ve 820 px
   python tools/tao_anh.py ghi <file_bai.md> --ten <ten file trong [ANH]> --file <anh.jpg> --nguon python|website|nguoi-dung|video|nha-san-xuat
                          [--kieu so-do|ghep-anh-that]                 # bat buoc voi anh python
-                         --alt "..." --chu-thich "..." --khop-ngu-canh "<doan van can gi, anh cho thay gi>" [--mo-ta-media "..."]
+                         --alt "..." --chu-thich "..." --khop-ngu-canh "<doan van can gi, anh cho thay gi>" --mo-ta-media "..."
                          [--url-website URL] [--media-id ID] [--dai-dien] [--ghi-chu "..."] [--tac-gia "..."]
                                                                  # alt, chu thich, mo ta Media do agent viet theo noi dung anh that
                                                                  # va ngu canh doan van (nguoi dung chot 01/12/2026)
@@ -69,6 +69,8 @@ NEN = {"youtube": "YouTube", "tiktok": "TikTok", "facebook": "Facebook", "instag
 RONG, MIN_RONG, MAX_RONG = 820, 800, 850
 MIN_CAO, MAX_CAO = 400, 800
 MAX_KB = 200  # nguoi dung chot 16/11/2026
+# Anh ghep co o hoac nen cat tu video: bat buoc --nguon-video de chu thich ghi ten kenh nhu anh video (nguoi dung chot 25/12/2026)
+CO_VIDEO = re.compile(r"youtu\.?be|tiktok\.com|facebook\.com|fb\.watch|instagram\.com|(?:khung|từ|nền) video", re.I)
 GACH = re.compile("[\u2013\u2014]")
 MAX_ALT = 100  # nguoi dung chot 23/12/2026, truoc do 125
 # Chu thich, alt (nguoi dung chot 23/12/2026, file 1 muc 7.3): chi CANH BAO, agent xem ngoai le trong quy_trinh/anh.md
@@ -447,6 +449,17 @@ def ghi(args):
         if args.kieu == "so-do" and not la_cho_so_do(cho[args.ten]):
             sys.exit("Chỗ ảnh %s không phải sơ đồ, biểu đồ, nhãn thông số, cách đọc IP, Ex (Python chỉ vẽ các loại này; bảng viết thành bảng chữ trong bài): cần ảnh thật (website, trang hãng, video, thư viện, "
                      "ghép ảnh thật). Hết nguồn thì để trống, ghi vào \"Cần người dùng làm\"" % args.ten)
+    nguon_video = []
+    for v in args.nguon_video or []:
+        url, _, kenh = (x.strip() for x in v.partition("|"))
+        if not (url.startswith("https://") and kenh):
+            sys.exit("--nguon-video phải là \"<link https tới video, kèm mốc thời gian>|<tên kênh>\"")
+        nguon_video.append({"url": url, "kenh": kenh})
+    if nguon_video and args.kieu != "ghep-anh-that":
+        sys.exit("--nguon-video chỉ dùng cho ảnh ghép (--kieu ghep-anh-that); ảnh cắt từ một video dùng --nguon video")
+    if args.kieu == "ghep-anh-that" and not nguon_video and CO_VIDEO.search(ghi_chu + " " + (args.ghi_chu_duoi_anh or "")):
+        sys.exit("Ảnh ghép có phần cắt từ video phải ghi --nguon-video \"<link video>|<tên kênh>\" (mỗi video một lần) "
+                 "để dưới ảnh có tên kênh")
     ly_do_doi_ten = (args.ly_do_doi_ten or "").strip()
     if args.nguon != "website" and os.path.basename(path) != args.ten:
         # Ten goi y trong bai ta dieu anh khong the hien (vi du "lap-kin-dung-cach", "than-mang" khi anh la than tron):
@@ -477,6 +490,7 @@ def ghi(args):
         "prompt": args.prompt or "",
         "tac_gia": args.tac_gia or "",
         "url_nguon": args.url_nguon or "",
+        "nguon_video": nguon_video,
         "kieu": args.kieu or "",
         "ly_do_doi_ten": ly_do_doi_ten,
         "khop_ngu_canh": args.khop_ngu_canh.strip(),
@@ -517,6 +531,7 @@ def sua_chu(args):
     kiem_chu(args)
     a["alt"], a["chu_thich"] = args.alt.strip(), args.chu_thich.strip()
     a.pop("bo_sung_media_da_ghi", None)  # lan day nhap sau ghi lai chu thich trong Media
+    a.pop("chu_thich_da_ghi", None)  # ca khi chi sua alt
     with open(manifest_path(args.article), "w", encoding="utf-8") as f:
         json.dump(m, f, ensure_ascii=False, indent=2)
     print("Đã sửa alt, chú thích của %s (trạng thái: %s)" % (args.ten, a.get("trang_thai")))
@@ -533,6 +548,10 @@ def kiem_chu(args):
         sys.exit("--alt trống hoặc quá %d ký tự" % MAX_ALT)
     if not args.chu_thich.strip():
         sys.exit("--chu-thich trống")
+    if hasattr(args, "mo_ta_media"):  # lenh ghi: Media phai du ten, alt, chu thich, mo ta (nguoi dung chot 25/12/2026)
+        mo_ta = args.mo_ta_media.strip().rstrip(".")
+        if not mo_ta or mo_ta == args.chu_thich.strip().rstrip("."):
+            sys.exit("--mo-ta-media trống hoặc chép y chú thích: viết 1-2 câu tả ảnh chi tiết hơn chú thích")
     if not (getattr(args, "khop_ngu_canh", None) or "").strip():
         sys.exit("--khop-ngu-canh phải nói đoạn văn cần gì và ảnh thật cho thấy gì (người dùng chốt 08/12/2026: ảnh phải "
                  "đúng ngữ cảnh). Ảnh không đúng ý đoạn văn thì không ghi, để trống chỗ ảnh và báo người dùng")
@@ -666,6 +685,9 @@ def kiem(args):
         if a["nguon"] == "video" and not (a.get("url_nguon") and a.get("tac_gia")):
             loi.append("%s là ảnh cắt từ video nhưng thiếu link video hoặc tên kênh (ghi lại với --url-nguon, --kenh, --nen)"
                        % c["ten"])
+        if a.get("kieu") == "ghep-anh-that" and not a.get("nguon_video") \
+                and CO_VIDEO.search(a.get("ghi_chu", "") + " " + a.get("ghi_chu_duoi_anh", "")):
+            loi.append("%s là ảnh ghép có phần cắt từ video nhưng thiếu tên kênh (ghi lại với --nguon-video)" % c["ten"])
         if a["nguon"] == "nha-san-xuat" and not (a.get("url_nguon") and a.get("tac_gia")):
             loi.append("%s là ảnh trang nhà sản xuất nhưng thiếu link trang hãng hoặc tên hãng (--url-nguon, --tac-gia)" % c["ten"])
         if a["nguon"] == "python" and a.get("kieu") != "ghep-anh-that" and a.get("trang_thai") != "duyet" \
@@ -725,7 +747,9 @@ def main():
     p.add_argument("--url-website"); p.add_argument("--media-id", type=int)
     p.add_argument("--alt", required=True, help="alt theo noi dung anh that va doan van, toi da 100 ky tu")
     p.add_argument("--chu-thich", required=True, help="chu thich hien duoi anh, dung noi dung anh va ngu canh doan van")
-    p.add_argument("--mo-ta-media", help="mo ta trong thu vien Media; bo trong thi dung chu thich")
+    p.add_argument("--mo-ta-media", required=True, help="mo ta trong thu vien Media, 1-2 cau chi tiet hon chu thich "
+                   "(bat buoc tu 25/12/2026: Media phai du ten, alt, chu thich, mo ta)")
+    p.add_argument("--nguon-video", action="append", help="anh ghep co phan cat tu video: \"<link>|<ten kenh>\", moi video mot lan")
     p.add_argument("--ghi-chu-duoi-anh", help="luu y cho nguoi dung ve anh (nguon, ngay lay so lieu, nghi van). Khong vao "
                    "ban nhap: wp_draft in o muc LUU Y truoc khi dang (chot 08/12/2026). Khong viet ghi chu vao trong anh")
     p.add_argument("--khop-ngu-canh", required=True, help="doi chieu: doan van chua anh noi gi, anh that cho thay gi, vi sao "
