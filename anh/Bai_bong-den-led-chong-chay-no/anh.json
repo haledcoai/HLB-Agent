@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Ảnh ghép các mẫu đèn chống cháy nổ 20W gồm đèn thẳng, đèn tròn, đèn phòng nổ và chụp xanh",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9363,
       "dai_dien": true,
       "ghi_chu": "Ghép lưới 5 ảnh thật trang hãng (ảnh nguồn của bài cũ media 8584), bỏ nhãn chữ trong ô; Zalaa là ảnh chung dòng bulb E27, Paragon lấy từ ảnh studio trên trang nhà phân phối",
       "prompt": "",
@@ -20,7 +20,11 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói thay bóng hoặc lắp mới; ảnh ghép năm mẫu 20W của mục 6 mẫu đèn",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/anh-ghep-cac-mau-den-chong-chay-no-20w.jpg",
+      "sha_da_tai": "36e46298fdf7d941be494ce6b8c94862b005360b4af2b5c6e1f5b521a28307e9",
+      "chu_thich_da_ghi": "Rạng Đông CN01, HALEDCO HLEP1-20w, Hasoco BAT95G-20, Paragon BCD 200, Zalaa E27 là năm mẫu đèn chống nổ 20W"
     },
     {
       "ten": "ba-dang-den-chong-no-20w-dat-canh-nhau.jpg",
@@ -32,7 +36,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Ba dạng đèn chống nổ 20W đặt cạnh nhau",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9364,
       "dai_dien": false,
       "ghi_chu": "Ghép lưới 3 ảnh thật trang hãng, từ ảnh bài cũ media 8585, bỏ nhãn chữ",
       "prompt": "",
@@ -41,7 +45,11 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục chọn theo dạng đèn: ba dạng thẳng, tròn, bulb trong chụp",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/ba-dang-den-chong-no-20w-dat-canh-nhau.jpg",
+      "sha_da_tai": "940924783df6749ba7f017ebb99c17cdb047755da4aed36b4de1cb430af7ae27",
+      "chu_thich_da_ghi": "Từ trái sang phải: Rạng Đông CN01 đèn thẳng, HALEDCO HLEP1-20w đèn tròn, Zalaa E27 bulb trong chụp"
     },
     {
       "ten": "bo-den-chong-no-thang-rang-dong-cn01.jpg",
@@ -53,7 +61,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Bộ đèn chống nổ thẳng Rạng Đông CN01",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9365,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Rạng Đông, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang hãng Rạng Đông (bài cũ media 8586), bỏ nhãn chữ, nền trắng; không phải ảnh lắp đặt",
       "prompt": "",
@@ -62,7 +70,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục Rạng Đông CN01 đèn thẳng 1,2 m; ảnh sản phẩm trên nền trắng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bo-den-chong-no-thang-rang-dong-cn01.jpg",
+      "sha_da_tai": "6fb3a7e3b0f58e978cf2d8988911874cb025cf16b53821ed559de02628c11447",
+      "chu_thich_da_ghi": "Rạng Đông CN01 1200/20W.PLUS là đèn thẳng 1,2 m, lồng dây bảo vệ ống đèn, hợp hành lang kỹ thuật"
     },
     {
       "ten": "den-tron-haledco-hlep1-20w-nen-trang.jpg",
@@ -74,7 +86,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn tròn HALEDCO HLEP1-20w chụp trên nền trắng",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9366,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng HALEDCO, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang hãng HALEDCO (bài cũ media 8587), có watermark HALEDCO của chính hãng; bỏ nhãn chữ",
       "prompt": "",
@@ -83,7 +95,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục HLEP1-20w đèn tròn một chip COB; ảnh sản phẩm nền trắng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-tron-haledco-hlep1-20w-nen-trang.jpg",
+      "sha_da_tai": "7310c1262274049417977b15af335b7ff73a144738f07363fd16399f219320c5",
+      "chu_thich_da_ghi": "HALEDCO HLEP1-20w dùng chip COB sau thấu kính, ánh sáng tỏa từ một điểm, hợp trạm bơm"
     },
     {
       "ten": "den-chong-chay-no-hasoco-bat95g-20-vo-vang.jpg",
@@ -95,7 +111,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn Hasoco BAT95G-20 vỏ vàng, quai treo hình chữ U",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9367,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Hasoco, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang hãng Hasoco (bài cũ media 8588), bỏ nhãn chữ; không phải ảnh khu bồn dầu",
       "prompt": "",
@@ -104,7 +120,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục Hasoco BAT95G-20: quai treo, IIC, T6; ảnh sản phẩm",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-chong-chay-no-hasoco-bat95g-20-vo-vang.jpg",
+      "sha_da_tai": "7d9d246bffa4a48fe6926659d77f2081af5009281db97f7e219a0510b3f16c2d",
+      "chu_thich_da_ghi": "Hasoco BAT95G-20 có quai treo chữ U, nhóm khí IIC, cấp nhiệt độ T6, dùng cho khu bồn chứa dầu"
     },
     {
       "ten": "chup-kinh-long-day-thep-den-paragon-bcd-200.jpg",
@@ -116,7 +136,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Chụp kính có lồng dây thép của đèn Paragon BCD 200",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9368,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Paragon, đã cắt bỏ logo, chữ của bên trung gian. Ảnh studio Paragon trên trang nhà phân phối An Lạc Phát (bài cũ media 8589), trang paragon.com.vn không có BCD200; bỏ nhãn chữ",
       "prompt": "",
@@ -125,7 +145,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục Paragon BCD 200: chụp kính, lồng thép, bóng bulb E27",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/chup-kinh-long-day-thep-den-paragon-bcd-200.jpg",
+      "sha_da_tai": "78aa2f1a5d0945d87fe91e6fdb80b2b53f4b597edc6c76d080a17110398d6f24",
+      "chu_thich_da_ghi": "Paragon BCD 200 có chụp kính chịu nhiệt bọc lồng lưới thép, dùng bóng bulb E27 thay riêng được"
     },
     {
       "ten": "den-haledco-hlep1-20w-dau-cap-phong-to.jpg",
@@ -137,7 +161,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn HALEDCO HLEP1-20w và đầu cáp được phóng to",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9369,
       "dai_dien": false,
       "ghi_chu": "Ghép ảnh thật HALEDCO HLEP1-20w và vùng phóng to cùng ảnh (bài cũ media 8591), bỏ nhãn chữ; không chứng minh mối lắp đúng chuẩn Ex",
       "prompt": "",
@@ -146,7 +170,11 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục lỗi hay gặp khi mua và lắp, giao đấu nối cho thợ; ảnh đèn và đầu cáp phóng to",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-haledco-hlep1-20w-dau-cap-phong-to.jpg",
+      "sha_da_tai": "1d03bd0339a49aab9486ef589ffea18f716c46a3bf52e4019cd8dc4c33ae6317",
+      "chu_thich_da_ghi": "Đầu cáp là chỗ dây vào thân đèn HALEDCO HLEP1-20w, thợ có kinh nghiệm nên đấu nối"
     },
     {
       "ten": "nhan-den-chong-no-ky-hieu-ex-ip-chu-thich.jpg",
@@ -158,7 +186,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Nhãn đèn chống nổ có ký hiệu Ex và IP được chú thích từng phần",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9370,
       "dai_dien": false,
       "ghi_chu": "Sơ đồ doc_ky_hieu, nhãn mẫu giải thích, không phải nhãn của model nào; thay ảnh bài cũ media 8593 vì ảnh cũ có chữ ghi chú",
       "prompt": "",
@@ -167,7 +195,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục Đọc nhãn Ex và IP: ý nghĩa từng ký hiệu",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/nhan-den-chong-no-ky-hieu-ex-ip-chu-thich.jpg",
+      "sha_da_tai": "fb0b7ff59cda48aa529841675aa57456b624702172b7737071641720487704bf",
+      "chu_thich_da_ghi": "Ex, d, IIB, T4 và IP66 nói về loại bảo vệ khác nhau, IP không thay cho nhãn Ex"
     },
     {
       "ten": "ba-chup-chong-no-xanh-long-luoi-bulb-e27.jpg",
@@ -179,7 +211,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Ba chụp chống nổ màu xanh có lồng lưới, nơi đặt bóng bulb E27",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9371,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Zalaa, đã cắt bỏ logo, chữ của bên trung gian. Ảnh dòng ZXCC-Buld-E27 trang Zalaa (bài cũ media 8590), cắt bỏ dòng chữ dưới ảnh; ảnh chung dòng, không riêng bản 20W",
       "prompt": "",
@@ -188,7 +220,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói bulb E27 lắp vừa nhiều đèn nhưng khả năng chịu nổ nằm ở chụp, lồng lưới, nhãn Ex; ảnh cho thấy ba chụp xanh có lồng lưới",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/ba-chup-chong-no-xanh-long-luoi-bulb-e27.jpg",
+      "sha_da_tai": "127189e43d387a00ad354743846ba48f7cb0f46c13778d8eab9f66376d297fc2",
+      "chu_thich_da_ghi": "Khả năng chịu nổ nằm ở chụp kính, lồng lưới và vỏ kín, bóng E27 chỉ là nguồn sáng"
     },
     {
       "file": "anh/Bai_den-chong-chay-no-20w/so-do-bo-tri-3-den-chong-no-20w-phong-4x6m.jpg",
@@ -210,7 +246,8 @@
       "dai_dien": false,
       "dung_lai_tu": "Bai_den-chong-chay-no-20w--so-do-bo-tri-3-den-chong-no-20w-phong-4x6m.jpg",
       "khop_ngu_canh": "Ví dụ tính 3 đèn cho phòng 4 x 6 m; sơ đồ mặt bằng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     }
   ]
 }
