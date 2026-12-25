@@ -126,6 +126,31 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói bộ đèn cao áp còn vỏ nguyên thì giữ, mất giấy tờ thì thay LED; ảnh là bộ đèn vỏ vàng hai góc nhìn",
       "trang_thai": "cho_duyet"
+    },
+    {
+      "ten": "bo-den-chong-no-lap-tai-tram-xang.jpg",
+      "file": "anh/Bai_den-cao-ap-chong-chay-no/bo-den-chong-no-lap-tai-tram-xang.jpg",
+      "nguon": "nguoi-dung",
+      "alt": "Mái che trạm xăng với các trụ bơm xăng dầu lúc chiều tối",
+      "chu_thich": "Khu trụ bơm trạm xăng có hơi nhiên liệu, thuộc nơi nguy cơ cháy nổ nên cần đèn chống nổ",
+      "mo_ta_media": "Cảnh mái che trạm xăng nhìn từ gần với cột trụ, các trụ bơm xăng dầu bên dưới và đèn âm trần đang sáng.",
+      "ghi_chu_duoi_anh": "",
+      "mo_ta": "Bộ đèn chống nổ dùng bóng lắp trên nền trạm xăng",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh người dùng gửi (nguoi-dung-02). Người dùng cho giữ logo Shell (25/12/2026). Đèn trong ảnh là đèn LED tròn âm trần, không phải đèn cao áp chống nổ; không phải sản phẩm HLB. Tên file giữ theo bài nhưng tả đèn chống nổ mà ảnh không cho thấy; đề nghị đổi dòng [ẢNH] thành tên như tram-xang-khu-vuc-tru-bom.jpg",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "nguon_video": [],
+      "anh_goc": [
+        "nguoi-dung-02"
+      ],
+      "kieu": "",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Mục Trạm xăng và kho xăng dầu cần ảnh khu vực trạm xăng; ảnh cho thấy mái che và trụ bơm xăng dầu, đèn trên mái là đèn tròn âm trần, không phải bộ đèn chống nổ",
+      "trang_thai": "cho_duyet"
     }
   ]
 }
