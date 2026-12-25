@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "Ảnh bài cũ, 500 px phóng lên nên hơi mềm; hộp đấu dây có chữ EX in sẵn",
       "mo_ta": "Máng huỳnh quang chống nổ ống đơn nhìn nghiêng, chỗ cần soi là lồng thép, ống và hộp đấu dây",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9384,
       "dai_dien": true,
       "ghi_chu": "Ảnh trong bài cũ của website HLB, media 3943, đã gỡ dấu tên website bằng xoa_watermark.py (so sánh đã xem, sạch). Ảnh gốc 500 px nên phóng 1,78 lần, hơi mềm",
       "prompt": "",
@@ -20,7 +20,11 @@
       "kieu": "",
       "ly_do_doi_ten": "giữ nguyên tên gợi ý",
       "khop_ngu_canh": "Mục kiểm máng cũ: đoạn nói các bộ phận cần soi (lồng thép, ống, hộp đấu dây). Ảnh cho thấy máng chống nổ ống đơn có lồng thép và hộp đấu dây xanh, nền trắng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/mang-huynh-quang-chong-no-ong-don-hop-dau-day.jpg",
+      "sha_da_tai": "162a7fa09ad163fa2dec08712918335180d767344f7b60bde4593605da89c4c5",
+      "chu_thich_da_ghi": "Máng huỳnh quang chống nổ có lồng thép bảo vệ ống, cần kiểm kỹ khi ngắt điện"
     },
     {
       "ten": "den-tuyp-led-chong-chay-no-hlep-tl3-36-dai-1m2.jpg",
@@ -32,7 +36,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn tuýp LED chống cháy nổ HLEP TL3-36 nhìn toàn thân, hai đầu đèn và ống",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9385,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng HALEDCO, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang hãng HALEDCO (kiểu dáng đèn HLEP TL3-36), nền trắng 4:3, giữ chữ HALEDCO của hãng. Ảnh gốc 600 px",
       "prompt": "",
@@ -41,7 +45,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói bộ HLEP TL3-36 một ống 36W dài 1,2 m. Ảnh là đúng model TL3-36 trên trang HALEDCO, nhìn toàn thân",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-tuyp-led-chong-chay-no-hlep-tl3-36-dai-1m2.jpg",
+      "sha_da_tai": "86e2f3a81c7d9b6aeea563050bb61700ae16750a644b475ae9cc509172317182",
+      "chu_thich_da_ghi": "Đèn tuýp LED chống cháy nổ HLEP TL3-36 chất lượng, 4.680 lm trên 36W thay máng 1,2 m"
     },
     {
       "ten": "bieu-do-chi-phi-giu-hay-thay-bo-36w-theo-nam.jpg",
@@ -53,7 +61,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Biểu đồ chi phí điện và vốn đầu tư tích lũy theo năm của bộ 36W giữ lại và bộ LED 18W ở hai chế độ chạy 12 và 24 giờ mỗi ngày",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9386,
       "dai_dien": false,
       "ghi_chu": "Số lấy từ bảng trong bài: tiết kiệm 129.600 và 315.360 đồng/năm, giá TL3-18 1.137.345-2.067.900 đồng. Chỉ đường tiết kiệm điện, không có chi phí ống vì bài không nêu giá ống. Script ve_so_do.py",
       "prompt": "",
@@ -62,7 +70,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói hoàn vốn 3,6-6,6 năm ở 24 giờ/ngày và 8,8-16,0 năm ở 12 giờ/ngày. Biểu đồ có hai đường tiền điện tiết kiệm tích lũy cắt hai mức giá bộ",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bieu-do-chi-phi-giu-hay-thay-bo-36w-theo-nam.jpg",
+      "sha_da_tai": "e1cb4a768598a2bfabfcc2bc3bf27a1ecad61bcbaa6305fca01d73072e1c6c53",
+      "chu_thich_da_ghi": "Chạy 24 giờ/ngày hoàn vốn bộ LED 18W sau 3,6-6,6 năm, chạy 12 giờ/ngày sau 8,8-16,0 năm"
     },
     {
       "ten": "mang-huynh-quang-chong-chay-no-ong-doi-long-thep.jpg",
@@ -74,7 +86,7 @@
       "ghi_chu_duoi_anh": "Ảnh có vẻ là hình dựng 3D (render) của máng ống đôi, không phải ảnh chụp; có biểu tượng Ex chung ở góc phải trên, không logo hãng. Người dùng xem và quyết định.",
       "mo_ta": "Máng đèn huỳnh quang chống cháy nổ ống đôi có lồng thép bảo vệ và hộp đấu dây ở đầu máng",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9387,
       "dai_dien": false,
       "ghi_chu": "Ảnh người dùng gửi (nguoi-dung-01, tên gốc image.png 1600x1600), cắt 1600x1560 rồi chuẩn hóa 820x800",
       "prompt": "",
@@ -83,7 +95,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn văn nói máng ống đôi có lồng thép bảo vệ và hộp đấu dây ở đầu máng; ảnh cho thấy đúng máng hai ống, lồng thép, hộp đấu dây",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/mang-huynh-quang-chong-chay-no-ong-doi-long-thep.jpg",
+      "sha_da_tai": "ae9449af6624369efe19ede6211bd5c6daea63bedabb0b07b545b7d49062b286",
+      "chu_thich_da_ghi": "Máng huỳnh quang chống cháy nổ ống đôi, lồng thép bảo vệ hai ống, hộp đấu dây ở đầu máng"
     }
   ]
 }
