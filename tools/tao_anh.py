@@ -443,7 +443,7 @@ def ghi(args):
     if args.nguon == "python":
         if args.kieu not in KIEU_PYTHON:
             sys.exit("Ảnh Python phải ghi --kieu so-do (sơ đồ, biểu đồ, nhãn thông số, cách đọc IP, Ex) hoặc --kieu ghep-anh-that "
-                     "(luoi_san_pham, san_pham_va_khong_gian từ ảnh thật). Không vẽ Python thay ảnh sản phẩm hay cảnh thật")
+                     "(ghep_san_pham.py, luoi_san_pham, san_pham_va_khong_gian từ ảnh thật). Không vẽ Python thay ảnh sản phẩm hay cảnh thật")
         if args.kieu == "so-do" and not la_cho_so_do(cho[args.ten]):
             sys.exit("Chỗ ảnh %s không phải sơ đồ, biểu đồ, nhãn thông số, cách đọc IP, Ex (Python chỉ vẽ các loại này; bảng viết thành bảng chữ trong bài): cần ảnh thật (website, trang hãng, video, thư viện, "
                      "ghép ảnh thật). Hết nguồn thì để trống, ghi vào \"Cần người dùng làm\"" % args.ten)
