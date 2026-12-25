@@ -22,6 +22,7 @@ Thong tin dang nhap doc tu bien moi truong WP_USER va WP_APP_PASSWORD
 import argparse
 import base64
 import html
+import io
 import json
 import os
 import re
@@ -349,15 +350,33 @@ def caption_html(a):
     return cap
 
 
-def image_size(a):
-    if a["nguon"] == "website":
-        return None, None
-    try:
+KICH_THUOC_URL = {}  # url -> (rong, cao), moi anh chi tai mot lan
+
+
+def kich_thuoc_url(url):
+    """Kich thuoc that cua anh tren website, doc tu chinh file anh; None, None neu khong doc duoc."""
+    if url not in KICH_THUOC_URL:
         from PIL import Image
-        with Image.open(os.path.join(ROOT, a["file"])) as im:
-            return im.size
-    except (OSError, ImportError):
-        return None, None
+        try:
+            req = urllib.request.Request(urllib.parse.quote(url, safe=":/?&=%"),
+                                         headers={"User-Agent": "HLB-draft-agent/1.0"})
+            with urllib.request.urlopen(req, timeout=30) as r, Image.open(io.BytesIO(r.read())) as im:
+                KICH_THUOC_URL[url] = im.size
+        except (OSError, ValueError):
+            return None, None
+    return KICH_THUOC_URL[url]
+
+
+def image_size(a):
+    if a["nguon"] != "website":
+        try:
+            from PIL import Image
+            with Image.open(os.path.join(ROOT, a["file"])) as im:
+                return im.size
+        except OSError:
+            pass
+    url = a.get("url_website") if a["nguon"] == "website" else a.get("url_da_tai")
+    return kich_thuoc_url(url) if url else (None, None)
 
 
 def insert_images(content, images, src_of, preview=False):
@@ -375,10 +394,16 @@ def insert_images(content, images, src_of, preview=False):
         if preview:
             return ('<figure class="aligncenter"><img src="%s" alt="%s"%s><figcaption>%s</figcaption></figure>'
                     % (html.escape(src_of(a)), alt, size, cap))
+        # Trinh soan thao Classic xoa [caption] khi luu hoac copy neu the <img> thieu width hoac chu thich trong
+        # (plugin wpeditimage), nen thieu thi dung, khong day len (25/12/2026)
+        if not w or not cap.strip():
+            sys.exit("Anh %s %s: WordPress se xoa chu thich khi luu bai. Chua ghi noi dung len website; "
+                     "kiem tra anh.json, link anh roi chay lai."
+                     % (m.group(1), "khong doc duoc kich thuoc" if not w else "chua co chu thich"))
         img = '<img class="size-full%s" src="%s" alt="%s"%s>' % (
             " wp-image-%d" % mid if mid else "", html.escape(src_of(a)), alt, size)
         return '[caption id="%s" align="aligncenter" width="%d"]%s %s[/caption]' % (
-            "attachment_%d" % mid if mid else "", w or 820, img, cap)
+            "attachment_%d" % mid if mid else "", w, img, cap)
     return re.sub(r"(?:<p>)?@@ANH:([^@]+)@@(?:</p>)?", repl, content)
 
 
