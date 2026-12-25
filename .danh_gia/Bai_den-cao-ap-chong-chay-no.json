@@ -1,14 +1,14 @@
 {
   "file": "Bai_den-cao-ap-chong-chay-no.md",
-  "sha256": "1db65fa64da31ce3a0864e798bb2e8be2901fe06579a94690006bc1000f4109f",
-  "diem": 78,
+  "sha256": "89c41b3cfdc1775477fd4b6a9188a36cd2febfce69dbc1dac861223bbc98b2e0",
+  "diem": 95,
   "diem_cho_nguoi_dung": 1,
-  "diem_tinh": 79,
-  "loi_bat_buoc": 5,
+  "diem_tinh": 96,
+  "loi_bat_buoc": 1,
   "nguong": 95,
   "ket_luan": "CAN_SUA",
-  "vong": 1,
-  "che_do": "du",
-  "thoi_gian": "2026-12-25T09:19:25+07:00",
-  "bao_cao": ".danh_gia/bao_cao/Bai_den-cao-ap-chong-chay-no_202612250919_vong1.md"
+  "vong": 2,
+  "che_do": "kiem-lai",
+  "thoi_gian": "2026-12-25T09:23:55+07:00",
+  "bao_cao": ".danh_gia/bao_cao/Bai_den-cao-ap-chong-chay-no_202612250923_vong2.md"
 }
