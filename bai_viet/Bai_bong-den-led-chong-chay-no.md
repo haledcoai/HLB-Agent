@@ -56,7 +56,7 @@ Bảng gom cả đèn trọn bộ lẫn đèn dùng bóng rời; cột dạng đ
 | Zalaa bulb LED E27 20W | Bộ đèn có chụp kính và lồng thép, đui E27 | - | IP54-IP65 (cả dòng 20W-50W) | Exd IIC T6 Gb "hoặc tương đương" (cả dòng) |
 | Thiên Lộc máng treo trần 20W (mã VOCN145E27) | Máng treo trần, bóng E27 mua riêng | - | IP65 | EXD IIBT03 |
 
-Trong sáu mẫu, HALEDCO và Hasoco có đủ cả số liệu quang thông lẫn ký hiệu Ex. Với bốn mẫu còn lại, bạn cần xin thêm số liệu đang để trống trước khi đặt hàng, rồi xét tiếp mẫu đó hợp vị trí nào và thay nguồn sáng ra sao.
+Trong sáu mẫu, HALEDCO và Hasoco có đủ cả số liệu quang thông lẫn ký hiệu Ex. Với Rạng Đông, bạn cần xin thêm hồ sơ chống nổ, còn ở ba mẫu dùng đui E27, quang thông phụ thuộc vào bóng lắp bên trong. Khi so sánh, bạn nên đọc quang thông cùng với dạng đèn và cách thay nguồn sáng, vì hai mẫu cùng 20W vẫn cho lượng sáng khác nhau.
 
 ## Sáu mẫu 20W theo dạng đèn và cách thay nguồn sáng
 
@@ -107,9 +107,9 @@ Paragon BCD 200 là đèn treo có thân nhôm, chụp kính chịu nhiệt đư
 
 ### 5. Zalaa bulb LED E27 20W: bóng trong chụp chống nổ
 
-Bộ đèn Zalaa có thân hợp kim đúc sơn xanh, chụp kính cường lực hình chuông bọc lồng thép và đui E27 bên trong. Mẫu này dùng được cho trạm xăng, kho hóa chất và hầm mỏ, lắp theo kiểu treo xích, gắn trần bằng ống ren hoặc gắn tường bằng giá chữ U mua thêm.
+Bộ đèn Zalaa có thân hợp kim đúc sơn xanh, chụp kính cường lực hình chuông bọc lồng thép và đui E27 bên trong. Mẫu này dùng được cho trạm xăng, kho hóa chất và hầm mỏ.
 
-Tuy đui E27 là loại thông dụng, không phải bóng nào cũng thay được, vì vậy bạn cần hỏi hãng về loại bóng và công suất cho phép trước khi thay.
+Đèn lắp được theo kiểu treo xích, gắn trần bằng ống ren hoặc gắn tường bằng giá chữ U mua thêm. Tuy đui E27 là loại thông dụng, không phải bóng nào cũng thay được, vì vậy bạn cần hỏi hãng về loại bóng và công suất cho phép trước khi thay.
 
 - **Thông số khác:** dòng ZXCC-Buld-E27 có các mức 20W đến 50W, hiệu suất phát quang trên 100 lm/W. Số liệu thay đổi theo lô, nên bạn xin datasheet của hãng trước khi đặt.
 - **Lưu ý:** cụm "hoặc tương đương" trên ký hiệu Ex áp cho cả dòng, không riêng bóng 20W.
