@@ -278,9 +278,9 @@ Chính sách chiết khấu
 15. Nơi bán đèn LED nhà xưởng 150w uy tín, giá tốt
 Công ty đèn LED nhà xưởng cao cấp HLB
 ĐÈN LED NHÀ XƯỞNG CAO CẤP HLB
-Địa chỉ: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Q. Bắc Từ Liêm, Hà Nội
+Địa chỉ: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Hà Nội
 Trụ sở chính Đèn LED nhà xưởng:
-42 Phùng Hưng - Ngô Quyền - Sơn Tây - Hà Nội
+Số 42 Phùng Hưng, Phường Sơn Tây, Thành phố Hà Nội
 Hotline: 0332599699
 Mail : denLEDnhaxuongcaocap@gmail.com
 Công ty đèn LED nhà xưởng HALEDCO

@@ -233,8 +233,8 @@ Tùy vào vị trí địa lý và nhu cầu, người mua có thể chọn hìn
 Đối với đơn hàng mua tại công ty, người mua sẽ được tư vấn chi tiết và trải nghiệm test ánh sáng thực tế trước khi mua.
 13. Địa chỉ mua đèn LED highbay 200w uy tín, chính hãng
 CÔNG TY ĐÈN LED NHÀ XƯỞNG CAO CẤP HLB
-Văn phòng: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Q. Bắc Từ Liêm, Hà Nội.
-Trụ sở chính: 42 Phùng Hưng - Ngô Quyền - Sơn Tây - Hà Nội.
+Văn phòng: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Hà Nội.
+Trụ sở chính: Số 42 Phùng Hưng, Phường Sơn Tây, Thành phố Hà Nội.
 Hotline: 0332599699
 Mail: denlednhaxuongcaocap@gmail.com
 14. Tổng hợp hình ảnh dự án đèn LED highbay 200w do công ty HLB thực hiện

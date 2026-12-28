@@ -148,8 +148,8 @@ Chính sách bảo mật thông tin
 Chính sách chiết khấu 45%
 6. Nơi bán đèn LED nhà xưởng 50w uy tín, chất lượng
 Công ty đèn LED nhà xưởng cao cấp HLB
-Văn phòng: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Q. Bắc Từ Liêm, Hà Nội.
-Trụ sở chính: 42 Phùng Hưng - Ngô Quyền - Sơn Tây - Hà Nội.
+Văn phòng: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Hà Nội.
+Trụ sở chính: Số 42 Phùng Hưng, Phường Sơn Tây, Thành phố Hà Nội.
 Hotline: 0332599699
 Mail: denlednhaxongcaocap@gmail.com
 Bên cạnh đèn led lowbay 50w, công ty còn cung cấp các công suất khác như: đèn LED công nghiệp 80w , đèn led highbay 100w, đèn led nhà xưởng 150w, đèn led công nghiệp 200w,...

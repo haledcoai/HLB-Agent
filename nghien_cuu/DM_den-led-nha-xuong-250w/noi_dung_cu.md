@@ -214,8 +214,8 @@ Các không gian nhà xưởng có diện tích nhỏ < 500m2, hãy tham khảo 
 Các không gian nhà xưởng diện tích > 2500m2 nên sử dụng công suất đèn LED nhà xưởng 300w .
 Nơi bán đèn nhà xưởng 250w uy tín
 Công ty đèn LED nhà xưởng cao cấp
-Văn phòng: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Q. Bắc Từ Liêm, Hà Nội
-Trụ sở chính: 42 Phùng Hưng - Ngô Quyền - Sơn Tây - Hà Nội
+Văn phòng: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Hà Nội
+Trụ sở chính: Số 42 Phùng Hưng, Phường Sơn Tây, Thành phố Hà Nội
 Hotline: 0332599699
 Mail: denLEDnhaxuongcaocap@gmail.com
 Các loại đèn chiếu sáng nhà xưởng công suất khác

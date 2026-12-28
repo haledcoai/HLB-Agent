@@ -320,9 +320,9 @@ Giá bán lẻ (đồng/ bộ đèn)
 12. Nơi mua đèn LED nhà xưởng highbay 100w uy tín, giá tốt
 Công ty đèn LED nhà xưởng cao cấp HLB
 ĐÈN LED NHÀ XƯỞNG CAO CẤP
-Địa chỉ: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Q. Bắc Từ Liêm, Hà Nội
+Địa chỉ: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Hà Nội
 Trụ sở chính Đèn LED nhà xưởng:
-42 Phùng Hưng - Ngô Quyền - Sơn Tây - Hà Nội
+Số 42 Phùng Hưng, Phường Sơn Tây, Thành phố Hà Nội
 Hotline: 0332599699
 Mail : denLEDnhaxuongcaocap@gmail.com
 13. Tổng hợp dự án lắp đèn LED nhà xưởng highbay 100w của công ty thực hiện
