@@ -14,6 +14,7 @@
 - Tiêu chuẩn: TCVN 7722-2-1, TCVN 10885-2-1
 
 ## SEO và ảnh
+- Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB02 70W
 - SEO title: Đèn LED highbay Rạng Đông HB02 70W: chóa nhôm, góc 110°
 - Meta description: Đèn LED highbay Rạng Đông HB02 70W chóa nhôm, góc chiếu 110°, nặng 1,3 kg, cho xưởng nhỏ trần thấp và khô ráo. Xem thông số, cách tính đèn, nhận báo giá.
 - `den-led-highbay-rang-dong-hb02-70w.jpg`: alt "Đèn LED highbay Rạng Đông HB02 70W"

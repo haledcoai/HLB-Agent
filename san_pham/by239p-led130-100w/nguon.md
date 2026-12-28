@@ -14,6 +14,7 @@
 - Tiêu chuẩn: IP65, IK06, CE
 
 ## SEO và ảnh
+- Từ khóa chính (Rank Math): Đèn LED nhà xưởng Philips BY239P LED130
 - SEO title: Đèn LED nhà xưởng Philips BY239P LED130: 4000K hay 6500K?
 - Meta description: Đèn LED nhà xưởng Philips BY239P LED130 100W: 13.000 lm, IP65, có 4000K và 6500K. Xem cách chọn màu ánh sáng theo từng loại xưởng, thông số, nhận báo giá.
 - `den-led-nha-xuong-philips-by239p-led130.jpg`: alt "Đèn LED nhà xưởng Philips BY239P LED130 100W"

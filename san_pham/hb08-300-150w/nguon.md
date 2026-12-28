@@ -25,6 +25,7 @@
 | Tiêu chuẩn | IP65, TCVN 7722-2-1, TCVN 10885-2-1 |
 
 ## SEO và ảnh
+- Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB08 150W
 - SEO title: Đèn LED highbay Rạng Đông HB08 150W: IP65, tới 21.750 lm
 - Meta description: Đèn LED highbay Rạng Đông HB08 150W cho xưởng trần cao, nhiều bụi: IP65, góc chiếu 90°, chỉnh sáng 0-10 V. Xem thông số, cách tính số đèn, nhận báo giá.
 - `den-led-highbay-rang-dong-hb08-150w.jpg`: alt "Đèn LED highbay Rạng Đông HB08 150W"

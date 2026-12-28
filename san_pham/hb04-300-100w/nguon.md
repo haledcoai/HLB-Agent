@@ -14,6 +14,7 @@
 - Tiêu chuẩn: IP65, TCVN 7722-2-1
 
 ## SEO và ảnh
+- Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB04 100W
 - SEO title: Đèn LED highbay Rạng Đông HB04 100W mỏng 30 mm, IP65
 - Meta description: Đèn LED highbay Rạng Đông HB04 100W thân mỏng 30 mm, nặng 1,2 kg, IP65, hợp xưởng trần thấp cần tiết kiệm vốn. Xem độ rọi, thông số và nhận báo giá ngay.
 - `den-led-highbay-rang-dong-hb04-100w.jpg`: alt "Đèn LED highbay Rạng Đông HB04 100W"

@@ -14,6 +14,7 @@
 - Tiêu chuẩn: IP65, TCVN 7722-2-1, TCVN 10885-2-1
 
 ## SEO và ảnh
+- Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB08 100W
 - SEO title: Đèn LED highbay Rạng Đông HB08 100W: 14.500 lm, IP65
 - Meta description: Đèn LED highbay Rạng Đông HB08 100W sáng 14.500 lm, gần bằng HB04 150W mà bớt 50W điện. Xem độ rọi theo chiều cao, cách tính số đèn và nhận báo giá ngay.
 - `den-led-highbay-rang-dong-hb08-100w.jpg`: alt "Đèn LED highbay Rạng Đông HB08 100W"

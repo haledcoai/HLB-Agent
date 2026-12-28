@@ -14,6 +14,7 @@
 - Tiêu chuẩn: IP65, TCVN 7722-2-1
 
 ## SEO và ảnh
+- Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB04 150W
 - SEO title: Đèn LED highbay Rạng Đông HB04 150W, so nhanh với HB08
 - Meta description: Đèn LED highbay Rạng Đông HB04 150W: 15.000 lm, IP65, thân mỏng 30 mm. So số đèn, tiền điện với HB08 150W để chọn đúng cho xưởng của bạn, nhận báo giá.
 - `den-led-highbay-rang-dong-hb04-150w.jpg`: alt "Đèn LED highbay Rạng Đông HB04 150W"

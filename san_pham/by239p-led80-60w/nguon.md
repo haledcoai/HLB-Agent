@@ -15,6 +15,7 @@
 - Tiêu chuẩn: IP65, IK06, CE
 
 ## SEO và ảnh
+- Từ khóa chính (Rank Math): Đèn LED nhà xưởng Philips BY239P LED80
 - SEO title: Đèn LED nhà xưởng Philips BY239P LED80 60W cho trần thấp
 - Meta description: Đèn LED nhà xưởng Philips BY239P LED80 60W: 7.800 lm, IP65, ánh sáng 6500K, cho phòng sản xuất nhỏ trần 4-6 m. Xem thông số, cách tính đèn, nhận báo giá.
 - `den-led-nha-xuong-philips-by239p-led80.jpg`: alt "Đèn LED nhà xưởng Philips BY239P LED80 60W"

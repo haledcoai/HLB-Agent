@@ -47,7 +47,11 @@ def doc(slug):
                                                nguon[nguon.index("đầu trang"):], re.M)}
     seo = {"SEO title": re.search(r"^- SEO title: (.+)$", nguon, re.M)[1].strip(),
            "Meta description": re.search(r"^- Meta description: (.+)$", nguon, re.M)[1].strip(),
-           "Focus keyword": dong[0]["Name"]}
+           "Focus keyword": re.search(r"^- Từ khóa chính \(Rank Math\): (.+)$", nguon, re.M)[1].strip()}
+    # Rank Math so dung tung chu: tu khoa phai co trong SEO title, meta, mo ta va alt anh dau (loi 28/12/2026)
+    for ten, chu in list(seo.items())[:2] + [("mo ta", mo), ("alt anh dau", nguon.split("alt \"")[1])]:
+        if seo["Focus keyword"].lower() not in chu.lower():
+            sys.exit("Tu khoa chinh khong co trong %s cua %s" % (ten, slug))
     anh = re.findall(r'^- `([^`]+\.jpg)`: alt "([^"]+)"', nguon, re.M)
     return dong[0], mo, bang, dau, seo, [(os.path.join(d, "anh", f), alt) for f, alt in anh]
 

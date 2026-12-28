@@ -14,6 +14,7 @@
 - Tiêu chuẩn: IP65, TCVN 7722-2-1, TCVN 10885-2-1
 
 ## SEO và ảnh
+- Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB08 200W
 - SEO title: Đèn LED highbay Rạng Đông HB08 200W cho kho trần 9-12 m
 - Meta description: Đèn LED highbay Rạng Đông HB08 200W: 29.000 lm, IP65, cho kho và xưởng trần 9-12 m. Xem độ rọi theo chiều cao, lưu ý khi có kệ hàng và nhận báo giá ngay.
 - `den-led-highbay-rang-dong-hb08-200w.jpg`: alt "Đèn LED highbay Rạng Đông HB08 200W"

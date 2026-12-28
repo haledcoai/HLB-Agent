@@ -14,6 +14,7 @@
 - Tiêu chuẩn: IP65, TCVN 7722-2-1
 
 ## SEO và ảnh
+- Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB04 120W
 - SEO title: Đèn LED highbay Rạng Đông HB04 120W: nên mua hay lên 150W?
 - Meta description: Đèn LED highbay Rạng Đông HB04 120W: 12.000 lm, IP65, cùng cỡ thân với bản 150W. So sánh số đèn và chi phí hai mức để chọn đúng, liên hệ nhận báo giá.
 - `den-led-highbay-rang-dong-hb04-120w.jpg`: alt "Đèn LED highbay Rạng Đông HB04 120W"
