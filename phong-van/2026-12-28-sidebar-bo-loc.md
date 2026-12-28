@@ -67,7 +67,7 @@ Trạng thái: xong, người dùng duyệt ảnh giao diện 28/12/2026 ("Duy�
 - Đã chốt: "Không cần, gửi ảnh toàn bộ giao diện cho tôi. Rồi chốt làm theo"
 
 ## Việc còn bỏ ngỏ
-- B11-50 (50W) đang nằm nhầm ở danh mục "cao cấp 100W" -> người dùng quyết định gỡ
+- B11-50 (50W) nằm nhầm ở "cao cấp 100W": 28/12/2026 người dùng đồng ý gỡ, Agent gỡ qua API thì link mới báo 404 (đúng lỗi 23/12/2026) nên đã trả về như cũ -> người dùng đổi danh mục trong wp-admin rồi lưu Đường dẫn tĩnh
 - 5 mẫu Rạng Đông HB03L ghi IP40, 3 mẫu cùng dòng ghi IP65 -> người dùng kiểm với hãng
 - Mô tả danh mục ghi số mẫu cũ: 100W ghi 19 (đang hiện 20 vì B11-50 nằm nhầm), 150W ghi 21 (thực tế 22) -> người dùng quyết định sửa
 
