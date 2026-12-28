@@ -222,7 +222,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 9. Việc còn chờ người dùng
 
-- **Sản phẩm mới đợt 1 (28/12/2026):** 12 mẫu (8 Rạng Đông, 4 Philips BY239P) ở `san_pham/`, xem ở `san_pham/xem_truoc_dot_1.html`, file nhập nháp `san_pham/nhap_woocommerce_dot_1.csv`. Chưa nhập lên website. Bảo hành HB03, HB08 ghi 24 tháng (người dùng chốt 28/12/2026, hãng ghi 3 năm). Chờ người dùng: duyệt 11 mẫu mới; bảo hành và xuất xứ Philips; quyền dùng ảnh hãng; xuất xứ "Việt Nam" của 8 mẫu Rạng Đông. Danh mục đã chốt: HB02 70W ở 80w, LED80 60W ở 50w.
+- **Sản phẩm mới đợt 1 (28/12/2026):** 12 mẫu (8 Rạng Đông, 4 Philips BY239P) ở `san_pham/`, xem ở `san_pham/xem_truoc_dot_1.html`, file nhập nháp `san_pham/nhap_woocommerce_dot_1.csv`. Chưa nhập lên website. Bảo hành HB03, HB08 ghi 24 tháng (người dùng chốt 28/12/2026, hãng ghi 3 năm). Chờ người dùng: duyệt 11 mẫu mới; bảo hành và xuất xứ Philips; xuất xứ "Việt Nam" của 8 mẫu Rạng Đông. Ảnh hãng: Rạng Đông, Philips đã cho phép dùng (người dùng xác nhận 28/12/2026). Danh mục đã chốt: HB02 70W ở 80w, LED80 60W ở 50w.
 
 - **Tách tiêu chí chấm có điểm riêng (đã đủ 8 bài chấm theo v3):** checklist đã có mục nhưng chưa có điểm riêng cho: so với bài top SERP (E3, D10), chất lượng ảnh (S7), đoạn trả lời nhanh và FAQ đứng riêng vẫn hiểu (I3, S8), độ mới của giá và thông số. Tách thì tăng phiên bản thang chấm (v4).
 - **Bài 8514:** duyệt bản nháp 8514 trong wp-admin, chép sang bài gốc 2323 (đang công khai với tiêu đề cũ), đặt ảnh đại diện Media 8520 cho 2323, xóa các mục cũ đã bỏ khỏi bài và đặt chuyển hướng nếu có anchor trỏ vào, rồi chuyển nháp 8514 vào thùng rác. Cung cấp ảnh công trình thật cho ảnh toàn cảnh nếu có.
