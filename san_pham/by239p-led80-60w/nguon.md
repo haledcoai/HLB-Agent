@@ -6,7 +6,7 @@
 - Ảnh là ảnh chung của cả dòng BY239 G2, không chụp riêng từng công suất.
 - Giá: Liên hệ. Bảo hành: 24 tháng, theo các trang Philips đang bán (người dùng chốt 28/12/2026); chưa có tài liệu của hãng cho model này.
 - Xuất xứ Việt Nam: theo các trang Philips đang bán (người dùng chốt 28/12/2026); chưa có tài liệu của hãng.
-- Danh mục: website chưa có mức 60W, đặt ở 50W (người dùng chốt 28/12/2026).
+- Danh mục: website không có đúng mức công suất nên chỉ xếp vào mục thương hiệu gốc (người dùng chốt 28/12/2026).
 
 ## Bảng đầu trang (nhập tay)
 - Hãng sản xuất: Philips
