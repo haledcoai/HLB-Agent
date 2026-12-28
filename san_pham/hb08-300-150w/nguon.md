@@ -11,7 +11,7 @@
 - Ví dụ 20 đèn: công thức ở file 2 mục 8.2.
 
 ## Cần người dùng xác nhận
-- Bảo hành: hãng ghi 3 năm, file 2 mục 1.1 ghi Rạng Đông 24 tháng.
+- Bảo hành: ghi 24 tháng (người dùng chốt 28/12/2026, theo file 2 mục 1.1); trang hãng ghi 3 năm.
 - Giá bán: đang dùng giá đề xuất của hãng.
 - Xuất xứ "Việt Nam": theo cách ghi ở sản phẩm Rạng Đông khác trên website HLB.
 
@@ -19,7 +19,7 @@
 | Mục | Giá trị |
 |---|---|
 | Hãng sản xuất | Rạng Đông |
-| Bảo hành | 36 tháng |
+| Bảo hành | 24 tháng |
 | Xuất xứ | Việt Nam |
 | Tình trạng | Mới |
 | Tiêu chuẩn | IP65, TCVN 7722-2-1, TCVN 10885-2-1 |
