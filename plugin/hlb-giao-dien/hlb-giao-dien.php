@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: HLB Giao diện
- * Description: Lớp giao diện bóng, có chiều sâu cho website, giữ màu xanh và bố cục cũ. Lúc mới cài chỉ quản trị viên thấy; bật cho khách ở Giao diện, HLB Giao diện. Tắt plugin là website về như cũ.
- * Version: 1.0.0
+ * Description: Lớp giao diện mới cho website, giữ màu xanh và bố cục cũ. Lúc mới cài chỉ quản trị viên thấy; bật cho khách ở Giao diện, HLB Giao diện. Tắt plugin là website về như cũ.
+ * Version: 1.0.1
  * Requires PHP: 7.0
  * Author: HLB
  *
