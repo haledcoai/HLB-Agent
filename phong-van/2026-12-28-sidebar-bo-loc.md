@@ -72,6 +72,6 @@ Trạng thái: xong, người dùng duyệt ảnh giao diện 28/12/2026 ("Duy�
 - Mô tả danh mục ghi số mẫu cũ: 100W ghi 19 (đang hiện 20 vì B11-50 nằm nhầm), 150W ghi 21 (thực tế 22) -> người dùng quyết định sửa
 
 ## Kết quả
-- Plugin `plugin/hlb-loc-san-pham.zip` đã chạy đúng trên website thử có 114 sản phẩm thật (PHP 7.4, WooCommerce 11.4.1), giao diện mô phỏng.
+- Plugin "HLB Lọc sản phẩm" đã chạy đúng trên website thử có 114 sản phẩm thật (PHP 7.4, WooCommerce 11.4.1), giao diện mô phỏng.
 - Thông số đọc thẳng từ ô "Tiêu chuẩn" và "Thông số kỹ thuật" của sản phẩm, không phải nhập tay. Bỏ bước lập bảng nhập.
 - 28/12/2026: người dùng đã cài. Kiểm website thật đạt: 11 danh mục công suất, 6 kiểu lọc, máy tính, điện thoại, máy tính bảng; link lọc trỏ về danh mục gốc; tốc độ ngang các trang khác.
