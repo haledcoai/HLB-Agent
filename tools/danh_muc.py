@@ -404,7 +404,7 @@ def doc_bai(path):
 
 def html_khoi(lines, images):
     body = wp_draft.mark_images(lines, images)
-    return wp_draft.md_to_html(body)
+    return wp_draft.md_to_html(body, danh_so_h=True)  # danh so H2, H3 nhu bai blog (nguoi dung chot 28/12/2026)
 
 
 def chuan_bi_anh(article, tren, duoi, auth=None):

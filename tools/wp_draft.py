@@ -74,7 +74,7 @@ VIDEO = re.compile(r"^\[VIDEO:\s*([^|\]]+?)\s*\|\s*link:\s*https://(?:www\.)?(?:
 def md_to_html(lines, headings=True, danh_so_h=False):
     """Markdown phan B -> HTML thuong (bai blog va danh muc; trinh soan thao cua website la Classic, 16/12/2026).
     headings=False: bien heading thanh doan in dam (khoi ghi chu cua Trang nhap danh muc).
-    danh_so_h=True: danh so H2, H3 bai blog."""
+    danh_so_h=True: danh so H2, H3 bai blog va khoi duoi danh muc."""
     out, para, items, list_tag, table, quote = [], [], [], None, [], []
     dem = {"h2": 0, "h3": 0, "faq": False}  # danh so H2, H3 bai blog (nguoi dung chot 16/12/2026)
 
