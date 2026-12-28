@@ -1,0 +1,135 @@
+"""Dua mot san pham trong san_pham/<slug>/ len website o dang NHAP, kem anh, bang dau trang, bang thong so, SEO.
+
+    python tools/dang_san_pham.py <slug>          # xem truoc, khong ghi gi
+    python tools/dang_san_pham.py <slug> --post   # tai anh (cong khai ngay), tao hoac cap nhat ban nhap
+
+Chi chay --post khi nguoi dung da dong y dung mau do. Chi tao, sua ban nhap: san pham da cong khai thi dung.
+San pham khong co phieu cham (phieu chi cho Bai_*.md, DM_*.md) nen cong cu nay khong kiem phieu.
+Bang thong so trong mo ta duoc chuyen sang o "Thong so ky thuat" rieng cua theme (tskt), nhu 113 san pham san co.
+Id san pham, id anh ghi o san_pham/<slug>/dang.json de chay lai khong tao trung."""
+import argparse
+import csv
+import json
+import os
+import re
+import sys
+import urllib.parse
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import wp_draft as w
+
+SP = os.path.join(w.ROOT, "san_pham")
+O_THEME = {"Hãng sản xuất": ("hsx", "field_5d2e7f52c7907"), "Bảo hành": ("bh", "field_5d2e7f5ec7908"),
+           "Xuất xứ": ("xx", "field_5d2e7f74c7909"), "Tình trạng": ("tt", "field_5d2e7f7cc790a"),
+           "Tiêu chuẩn": ("tc", "field_5d2e7f85c790b")}
+
+
+def doc(slug):
+    d = os.path.join(SP, slug)
+    with open(os.path.join(d, "mo_ta.html"), encoding="utf-8") as f:
+        mo = f.read().strip()
+    with open(os.path.join(d, "nguon.md"), encoding="utf-8") as f:
+        nguon = f.read()
+    with open(os.path.join(SP, "nhap_woocommerce_dot_1.csv"), encoding="utf-8-sig") as f:
+        dong = [r for r in csv.DictReader(f) if r["Description"].strip() == mo]
+    if len(dong) != 1:
+        sys.exit("Mo ta cua %s khong khop dung mot dong trong file nhap CSV" % slug)
+    # Muc thong so: h2 roi bang co dong Model. Bang nam o o rieng cua theme nen bo ca muc khoi mo ta.
+    m = re.findall(r"<h2>[^<]*</h2>\s*<table>(?:\s*<tbody>)?\s*<tr>\s*<t[dh]>Model</t[dh]>.*?</table>", mo, re.S)
+    if len(m) != 1:
+        sys.exit("Khong tim thay dung mot bang thong so trong mo ta cua %s" % slug)
+    bang = m[0][m[0].index("<table>"):]
+    sau = mo.split(m[0])[1].lstrip()
+    if not sau.startswith("<h2>"):
+        print("LUU Y: sau bang thong so con doan van, se noi vao muc truoc:", sau[:200])
+    mo = re.sub(r"\n{3,}", "\n\n", mo.replace(m[0], ""))
+    dau = {k: v.strip() for k, v in re.findall(r"^(?:\| |- )(%s)(?: \| |: )([^|\n]+)" % "|".join(O_THEME),
+                                               nguon[nguon.index("đầu trang"):], re.M)}
+    seo = {"SEO title": re.search(r"^- SEO title: (.+)$", nguon, re.M)[1].strip(),
+           "Meta description": re.search(r"^- Meta description: (.+)$", nguon, re.M)[1].strip(),
+           "Focus keyword": dong[0]["Name"]}
+    anh = re.findall(r'^- `([^`]+\.jpg)`: alt "([^"]+)"', nguon, re.M)
+    return dong[0], mo, bang, dau, seo, [(os.path.join(d, "anh", f), alt) for f, alt in anh]
+
+
+def danh_muc(chuoi, auth):
+    ds, trang = [], 1
+    while True:
+        them = w.call("GET", "/wc/v3/products/categories?per_page=100&page=%d" % trang, auth=auth)
+        ds += them
+        if len(them) < 100:
+            break
+        trang += 1
+    ids, chinh = [], None
+    for muc in chuoi.split(", "):
+        pid = 0
+        for ten in muc.split(" > "):
+            c = [x for x in ds if x["name"] == ten and x["parent"] == pid]
+            if len(c) != 1:
+                sys.exit("Khong thay dung mot danh muc: %s" % muc)
+            pid = c[0]["id"]
+            chinh = chinh or pid
+        if pid not in ids:
+            ids.append(pid)
+    return ids, chinh
+
+
+def main():
+    sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser(allow_abbrev=False)
+    ap.add_argument("slug")
+    ap.add_argument("--post", action="store_true", help="ghi len website (mac dinh chi xem truoc)")
+    a = ap.parse_args()
+    r, mo, bang, dau, seo, anh = doc(a.slug)
+    auth = w.credentials()
+    ids, chinh = danh_muc(r["Categories"], auth)
+    print(r["Name"], "| SKU", r["SKU"], "| gia", r["Regular price"] or "Liên hệ", "| danh muc", ids)
+    print(dau, "\n", seo, "\n", [os.path.basename(p) for p, _ in anh], "| bang", bang.count("<tr>"), "dong")
+    if not a.post:
+        print("Xem truoc, chua ghi gi len website.")
+        return
+
+    so = os.path.join(SP, a.slug, "dang.json")
+    luu = {"id": None, "anh": {}}
+    if os.path.exists(so):
+        with open(so, encoding="utf-8") as f:
+            luu = json.load(f)
+
+    def ghi():
+        with open(so, "w", encoding="utf-8", newline="\n") as f:
+            json.dump(luu, f, ensure_ascii=False, indent=1)
+
+    if luu["id"]:
+        if w.call("GET", "/wc/v3/products/%d" % luu["id"], auth=auth)["status"] != "draft":
+            sys.exit("San pham %d khong con la ban nhap, khong ghi de." % luu["id"])
+    elif w.call("GET", "/wc/v3/products?status=any&sku=" + urllib.parse.quote(r["SKU"], safe=""), auth=auth):
+        sys.exit("Website da co san pham mang SKU nay, dung lai.")
+    for p, alt in anh:
+        ten = os.path.basename(p)
+        if ten not in luu["anh"]:
+            mid, url = w.gui_anh(p, auth)
+            luu["anh"][ten] = {"id": mid, "url": url}
+            ghi()
+            print("Da tai anh", mid, url)
+        w.call("POST", "/wp/v2/media/%d" % luu["anh"][ten]["id"], {"alt_text": alt, "title": alt}, auth=auth)
+    meta = [{"key": "tskt", "value": bang}, {"key": "_tskt", "value": "field_5d3222f236dd4"},
+            {"key": "rank_math_primary_product_cat", "value": str(chinh)}]
+    for k, (o, f) in O_THEME.items():
+        if k in dau:
+            meta += [{"key": o, "value": dau[k]}, {"key": "_" + o, "value": f}]
+    data = {"name": r["Name"], "slug": a.slug, "type": "simple", "status": "draft", "sku": r["SKU"],
+            "description": mo, "regular_price": r["Regular price"], "tax_status": "taxable", "stock_status": "instock",
+            "categories": [{"id": i} for i in ids],
+            "images": [{"id": luu["anh"][os.path.basename(p)]["id"]} for p, _ in anh], "meta_data": meta}
+    if luu["id"]:
+        kq = w.call("PUT", "/wc/v3/products/%d" % luu["id"], data, auth=auth)
+    else:
+        kq = w.call("POST", "/wc/v3/products", data, auth=auth)
+    luu["id"] = kq["id"]
+    ghi()
+    w.fill_rank_math(kq["id"], seo, auth)
+    print("Ban nhap %d (%s): %s/?post_type=product&p=%d&preview=true" % (kq["id"], kq["status"], w.SITE, kq["id"]))
+
+
+if __name__ == "__main__":
+    main()
