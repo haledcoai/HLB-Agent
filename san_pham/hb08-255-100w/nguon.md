@@ -4,7 +4,7 @@
 - Giá (đã gồm VAT): bảng giá Rạng Đông 2026-2027, trang 34-35, https://rangdong.com.vn/uploads/tailieu/bang-gia/Bang-gia-LED.pdf
 - Độ rọi 4-8 m, góc chiếu 90°: datasheet https://en.rangdong.com.vn/static/DataSheet_Final/HB08%20UFO%20LED%20highbay.pdf
 - Bảo hành: ghi 24 tháng (người dùng chốt 28/12/2026, theo file 2 mục 1.1); trang hãng ghi 3 năm.
-- Xuất xứ "Việt Nam": theo sản phẩm Rạng Đông khác trên website HLB.
+- Xuất xứ "Việt Nam": người dùng xác nhận 28/12/2026.
 
 ## Bảng đầu trang (nhập tay)
 - Hãng sản xuất: Rạng Đông

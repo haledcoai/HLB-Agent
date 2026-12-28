@@ -13,7 +13,7 @@
 ## Cần người dùng xác nhận
 - Bảo hành: ghi 24 tháng (người dùng chốt 28/12/2026, theo file 2 mục 1.1); trang hãng ghi 3 năm.
 - Giá bán: đang dùng giá đề xuất của hãng.
-- Xuất xứ "Việt Nam": theo cách ghi ở sản phẩm Rạng Đông khác trên website HLB.
+- Xuất xứ "Việt Nam": người dùng xác nhận 28/12/2026.
 
 ## Bảng thông tin đầu trang (ô riêng của theme, nhập tay)
 | Mục | Giá trị |

@@ -4,7 +4,7 @@
 - Giá (đã gồm VAT): bảng giá Rạng Đông 2026-2027, trang 34-35, https://rangdong.com.vn/uploads/tailieu/bang-gia/Bang-gia-LED.pdf
 - Cấp IP: hãng không ghi, bài khuyên lắp nơi khô ráo.
 - Danh mục: website không có đúng mức công suất nên chỉ xếp vào mục thương hiệu gốc (người dùng chốt 28/12/2026).
-- Xuất xứ "Việt Nam": theo sản phẩm Rạng Đông khác trên website HLB.
+- Xuất xứ "Việt Nam": người dùng xác nhận 28/12/2026.
 
 ## Bảng đầu trang (nhập tay)
 - Hãng sản xuất: Rạng Đông

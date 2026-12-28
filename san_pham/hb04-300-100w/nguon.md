@@ -4,7 +4,7 @@
 - Giá (đã gồm VAT): bảng giá Rạng Đông 2026-2027, trang 34-35, https://rangdong.com.vn/uploads/tailieu/bang-gia/Bang-gia-LED.pdf
 - Độ rọi 3 m, 4 m: datasheet https://en.rangdong.com.vn/static/DataSheet_Final/HB04%20UFO%20HIGH%20BAY.pdf
 - Bảo hành: trang hãng không ghi cho HB04, dùng 24 tháng theo file 2 mục 1.1.
-- Xuất xứ "Việt Nam": theo sản phẩm Rạng Đông khác trên website HLB.
+- Xuất xứ "Việt Nam": người dùng xác nhận 28/12/2026.
 
 ## Bảng đầu trang (nhập tay)
 - Hãng sản xuất: Rạng Đông
