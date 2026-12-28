@@ -16,7 +16,7 @@
 
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED nhà xưởng Philips BY239P LED195
-- SEO title: Đèn LED nhà xưởng Philips BY239P LED195 thay cao áp 400W
+- SEO title: Đèn LED nhà xưởng Philips BY239P LED195 150W thay cao áp
 - Meta description: Đèn LED nhà xưởng Philips BY239P LED195 150W: 19.500 lm, IP65, dùng thay đèn cao áp cũ. Xem ví dụ tính điện giảm mỗi năm, các bước thay và nhận báo giá.
 - `den-led-nha-xuong-philips-by239p-led195.jpg`: alt "Đèn LED nhà xưởng Philips BY239P LED195 150W"
 - `mat-den-nha-xuong-philips-by239p-led195.jpg`: alt "Mặt thấu kính của đèn nhà xưởng Philips BY239P LED195"

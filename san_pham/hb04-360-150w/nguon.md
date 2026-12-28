@@ -11,7 +11,7 @@
 - Bảo hành: 24 tháng
 - Xuất xứ: Việt Nam
 - Tình trạng: Mới
-- Tiêu chuẩn: IP65, TCVN 7722-2-1
+- Tiêu chuẩn: IP65, TCVN 7722-2-1, TCVN 10885-2-1
 
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB04 150W
