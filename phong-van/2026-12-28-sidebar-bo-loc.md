@@ -67,9 +67,9 @@ Trạng thái: xong, người dùng duyệt ảnh giao diện 28/12/2026 ("Duy�
 - Đã chốt: "Không cần, gửi ảnh toàn bộ giao diện cho tôi. Rồi chốt làm theo"
 
 ## Việc còn bỏ ngỏ
-- B11-50 (50W) nằm nhầm ở "cao cấp 100W": 28/12/2026 người dùng đồng ý gỡ, Agent gỡ qua API thì link mới báo 404 (đúng lỗi 23/12/2026) nên đã trả về như cũ -> người dùng đổi danh mục trong wp-admin rồi lưu Đường dẫn tĩnh
+- Xong 28/12/2026: B11-50 đã chuyển sang 50W và cao cấp 50W, người dùng lưu Đường dẫn tĩnh, link mới chạy, link cũ tự chuyển (301), đã sửa link ở B3-50, B4-50, B5-50
 - 5 mẫu Rạng Đông HB03L ghi IP40, 3 mẫu cùng dòng ghi IP65 -> người dùng kiểm với hãng
-- Mô tả danh mục ghi số mẫu cũ: 100W ghi 19 (đang hiện 20 vì B11-50 nằm nhầm), 150W ghi 21 (thực tế 22) -> người dùng quyết định sửa
+- Mô tả danh mục ghi số mẫu cũ: 150W ghi 21 (thực tế 22) -> người dùng quyết định sửa
 
 ## Kết quả
 - Plugin "HLB Lọc sản phẩm" đã chạy đúng trên website thử có 114 sản phẩm thật (PHP 7.4, WooCommerce 11.4.1), giao diện mô phỏng.
