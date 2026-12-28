@@ -23,7 +23,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói mái tôn nóng, đèn treo thấp hơn mái; ảnh cho thấy xưởng khung thép mái tôn với đèn treo dây dưới mái",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "nha-xuong-200m2-be-tong-cot-thep.jpg",
@@ -47,7 +48,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói dầm bê tông to, đặt đèn giữa hai dầm; ảnh cho thấy trần dầm bê tông với đèn treo giữa ô dầm",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "nha-xuong-200m2-gac-lung.jpg",
@@ -71,7 +73,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói gác lửng ở đầu hồi, khu dưới gác thấp; ảnh cho thấy gác lửng với phần trần thấp bên dưới có đèn dài",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "nha-xuong-200m2-ket-hop-van-phong.jpg",
@@ -95,7 +98,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói khối văn phòng phía trước, xưởng phía sau; ảnh cho thấy mặt ngoài khối văn phòng hai tầng nối với xưởng",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "nha-xuong-200m2-2-tang.jpg",
@@ -119,7 +123,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói xưởng 2 tầng chia theo công đoạn; ảnh cho thấy xưởng hai tầng nhìn từ ngoài, cửa cuốn và thang thép",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "nha-xuong-200m2-mai-vom.jpg",
@@ -143,7 +148,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói mái cong một nhịp, ít cột giữa, đỉnh vòm cao hai bên thấp; ảnh cho thấy khung mái vòm lớn bên trong",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "nha-xuong-200m2-khu-boc-xep.jpg",
@@ -167,7 +173,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói mái hiên bốc xếp, mưa hắt, đèn IP65; ảnh cho thấy hiên có xe tải và đèn gắn dưới mái",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "nha-kho-200m2.jpg",
@@ -191,7 +198,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói kho có kệ cao, lối đi hẹp, đèn trên lối đi; ảnh cho thấy lối đi giữa các dãy kệ",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chọn ở outline"
+      "ghi_chu_duyet": "Người dùng chọn ở outline",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "so-do-mat-bang-nha-xuong-nho.jpg",
@@ -203,7 +211,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ mặt bằng 100, 200, 300 và 500m2 vẽ theo tỷ lệ kèm kích thước hay gặp",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9489,
       "dai_dien": false,
       "ghi_chu": "Số liệu từ bảng kích thước trong bài; script ve_so_do.py",
       "prompt": "",
@@ -214,7 +222,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói các kích thước hay gặp theo diện tích; sơ đồ vẽ đúng các kích thước trong bảng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-mat-bang-nha-xuong-nho.jpg",
+      "sha_da_tai": "399c66beaee684a2f45c5c059929840789f800033e5ceabac62320f25eeaeb36",
+      "chu_thich_da_ghi": "Mặt bằng 100-500m2 vẽ cùng tỷ lệ cho thấy kích thước hay gặp của từng diện tích"
     },
     {
       "ten": "so-do-luoi-den-xuong-10x20m-b2-50.jpg",
@@ -226,7 +238,7 @@
       "ghi_chu_duoi_anh": "Sơ đồ ước lượng ban đầu, vị trí chính xác cần tính bằng DIALux (đã có trong đoạn văn)",
       "mo_ta": "Sơ đồ lưới 21 đèn B2-50 (3 x 7) và 6 đèn BUFO2-100 (2 x 3) trên mặt bằng 10 x 20 m",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9490,
       "dai_dien": false,
       "ghi_chu": "Số liệu từ ví dụ tính trong bài",
       "prompt": "",
@@ -237,7 +249,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn ví dụ tính ra lưới 3 x 7 = 21 đèn và 2 x 3 = 6 đèn; sơ đồ vẽ đúng hai lưới",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-luoi-den-xuong-10x20m-b2-50.jpg",
+      "sha_da_tai": "55e405e5a4486a9254cc3706a5aa23b2ef22586a3c8e9b21420315f5c2cea5d4",
+      "chu_thich_da_ghi": "Mặt bằng 10 x 20 m cần 21 đèn cho xưởng 300 lux và 6 đèn cho kho 150 lux"
     },
     {
       "ten": "mau-nha-xuong-200m2-tong-hop.jpg",
@@ -249,7 +265,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Lưới 8 ảnh minh họa 8 kiểu nhà xưởng nhỏ",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9491,
       "dai_dien": false,
       "ghi_chu": "Ảnh ghép 8 ô từ 8 ảnh người dùng gửi, thứ tự trái sang phải, trên xuống: 01, 02, 03, 04, 06, 05, 07, 08; cắt bỏ biển hiệu ở ảnh 07 và logo nhỏ ở ảnh 04; không dùng ảnh media cũ",
       "prompt": "",
@@ -269,7 +285,11 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "Tên gợi ý trùng slug ảnh media 8531 đã có trên website; đặt tên mới theo nội dung ảnh ghép 8 kiểu",
       "khop_ngu_canh": "Đoạn nói 8 kiểu nhà xưởng nhỏ và kết cấu quyết định chỗ treo đèn; ảnh ghép 8 ô ảnh thật",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/tam-kieu-nha-xuong-nho-anh-ghep.jpg",
+      "sha_da_tai": "13ea0c62d8996f42537f4a4223266a97d4c643f260435ab551c8df692651490b",
+      "chu_thich_da_ghi": "Tám kiểu nhà xưởng nhỏ, mỗi kiểu có kết cấu riêng quyết định chỗ treo đèn"
     }
   ]
 }
