@@ -11,7 +11,7 @@ Trạng thái: xong, người dùng duyệt ảnh giao diện 28/12/2026 ("Duy�
 ## Tóm tắt các quyết định
 - Công suất đứng đầu sidebar (câu 1).
 - Hãng hiện theo công suất đang xem, chỉ hãng có hàng, bấm mở trang danh mục con (câu 2).
-- Nhóm "cao cấp" hiện là "HLB (BUFO, B-series)" trong sidebar; giữ tên danh mục và đường link (câu 3).
+- Nhóm "cao cấp" hiện là "HLB" trong sidebar (người dùng đổi 28/12/2026, trước đó "HLB (BUFO, B-series)"); giữ tên danh mục và đường link (câu 3).
 - Bộ lọc gồm giá, cấp bảo vệ IP và góc chiếu (câu 4, người dùng đổi lại sau câu 6).
 - Giá chia 5 mức chung: dưới 1, 1-2, 2-3, 3-5, trên 5 triệu; ẩn mức không có đèn (câu 5).
 - Thẻ sản phẩm thêm quang thông và IP trong một dòng (câu 6).
