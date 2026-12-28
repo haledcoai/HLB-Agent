@@ -1,0 +1,454 @@
+﻿Type,SKU,Name,Published,Is featured?,Visibility in catalog,Description,Tax status,In stock?,Regular price,Categories
+simple,HB08 300/150W,Đèn LED highbay Rạng Đông HB08 300/150W,-1,0,visible,"<p>Đèn LED highbay Rạng Đông HB08 300/150W dành cho xưởng và kho trần cao có nhiều bụi hoặc hơi ẩm. Đèn đạt cấp bảo vệ IP65, tức là kín bụi và chịu được tia nước. Mỗi watt điện cho 140-145 lumen, nên một đèn 150W phát ra 21.000-21.750 lm tùy màu ánh sáng.</p>
+
+<h2>HB08 150W hợp với nhà xưởng nào?</h2>
+<p>Nhờ gioăng silicon ngăn bụi và nước, đèn dùng được ở xưởng gỗ, xưởng dệt, xưởng cơ khí hoặc kho có hơi ẩm, những nơi mà đèn IP40 dễ bị bụi lọt vào trong. Góc chiếu 90° gom ánh sáng xuống sàn, vì vậy đèn hợp với trần cao khoảng 6-9 m hơn là trần thấp.</p>
+<ul>
+<li><strong>Nên chọn khi:</strong> xưởng nhiều bụi, trần cao, cần nhiều ánh sáng trên mỗi watt điện hoặc cần chỉnh độ sáng theo ca.</li>
+<li><strong>Nên cân nhắc mẫu khác khi:</strong> trần dưới 5 m hoặc cần góc chiếu khác 90°. Khi đó bạn có thể xem <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/bufo4-150/"">đèn BUFO4-150</a> với ba góc 60°, 90° và 120°.</li>
+<li><strong>Không dùng cho:</strong> khu vực có khí hoặc bụi dễ cháy nổ. Nơi này cần đèn chống cháy nổ, cấp IP65 không thay thế được.</li>
+</ul>
+
+<h2>Thông số kỹ thuật HB08 300/150W</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>HB08 300/150W</td></tr>
+<tr><td>Công suất</td><td>150W</td></tr>
+<tr><td>Quang thông</td><td>21.000 lm (3000K), 21.750 lm (4000K, 6500K)</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>140 lm/W (3000K), 145 lm/W (4000K, 6500K)</td></tr>
+<tr><td>Nhiệt độ màu</td><td>3000K, 4000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>80</td></tr>
+<tr><td>Góc chiếu</td><td>90°</td></tr>
+<tr><td>Điện áp</td><td>220 V, 50-60 Hz (hoạt động trong khoảng 100-277 V)</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>0,95</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65</td></tr>
+<tr><td>Khả năng chịu xung sét</td><td>6 kV</td></tr>
+<tr><td>Tuổi thọ</td><td>30.000 giờ</td></tr>
+<tr><td>Kích thước (đường kính x cao)</td><td>300 x 180 mm</td></tr>
+<tr><td>Khối lượng</td><td>2,1 kg</td></tr>
+<tr><td>Vật liệu</td><td>Thân nhôm đúc sơn tĩnh điện, mặt che nhựa PC</td></tr>
+</tbody>
+</table>
+
+<h2>Treo cao bao nhiêu và cần mấy đèn?</h2>
+<p>Đèn treo càng cao thì vùng sáng càng rộng, nhưng độ rọi trên sàn càng giảm. Bảng dưới đây cho biết độ rọi của một đèn tại điểm nằm ngay dưới đèn. Khi lắp nhiều đèn, ánh sáng của các đèn chồng lên nhau nên độ rọi thực tế sẽ cao hơn.</p>
+<table>
+<thead><tr><th>Khoảng cách từ đèn đến mặt cần chiếu</th><th>Độ rọi ngay dưới đèn</th><th>Đường kính vùng sáng (ước tính)</th></tr></thead>
+<tbody>
+<tr><td>4 m</td><td>615 lux</td><td>8 m</td></tr>
+<tr><td>6 m</td><td>273 lux</td><td>12 m</td></tr>
+<tr><td>8 m</td><td>154 lux</td><td>16 m</td></tr>
+</tbody>
+</table>
+<p>Ví dụ, một xưởng cơ khí dài 40 m, rộng 20 m cần độ rọi trung bình 300 lux. Chọn ánh sáng 6500K (21.750 lm), giả định hệ số sử dụng 0,8 và hệ số duy trì 0,7 vì xưởng có bụi vừa:</p>
+<ul>
+<li><strong>Số đèn:</strong> (300 x 800) / (21.750 x 0,8 x 0,7) = 19,7, làm tròn thành 20 đèn.</li>
+<li><strong>Bố trí:</strong> 4 hàng, mỗi hàng 5 đèn, tổng công suất 3.000W.</li>
+</ul>
+<p>Kết quả này dùng để ước lượng ban đầu. Số lượng và vị trí chính xác cần tính bằng phần mềm DIALux theo mặt bằng, chiều cao treo và vị trí máy móc.</p>
+
+<h2>Lắp đặt và chỉnh độ sáng</h2>
+<p>Đèn treo bằng móc phía trên thân, dùng với cần treo, dây cáp hoặc xích. Bộ treo phải chịu được tải trọng từ 10 kg trở lên. Trước khi đấu dây cần ngắt nguồn điện, sau đó nối đúng theo màu:</p>
+<ul>
+<li><strong>Dây xanh:</strong> trung tính (N).</li>
+<li><strong>Dây nâu:</strong> pha (L).</li>
+<li><strong>Dây xanh - vàng:</strong> nối đất, bắt buộc phải nối.</li>
+</ul>
+<p>Việc đấu nối và làm việc trên cao nên giao cho thợ điện có thiết bị bảo hộ.</p>
+<p>Driver (bộ nguồn) có sẵn dây chờ 0-10 V để chỉnh độ sáng từ 0 đến 100%. Nhờ đó xưởng có thể giảm sáng vào ca ít người mà không phải tắt bớt đèn. Driver còn có nguồn phụ 12 V, 0,2 A để cấp điện cho thiết bị nhỏ đi kèm.</p>
+
+<h2>Giá và bảo hành</h2>
+<p>Giá bán lẻ đề xuất của Rạng Đông cho mẫu này là 1.778.000 đồng một bộ, đã gồm VAT. Giá thực tế thay đổi theo số lượng và thời điểm đặt hàng. Rạng Đông bảo hành 3 năm, còn điều kiện đổi trả tại HLB xem ở trang <a href=""https://denlednhaxuongcaocap.com/chinh-sach-bao-hanh/"">Bảo hành và Đổi trả</a>.</p>
+<p>Nếu cần so với các mẫu cùng hãng, bạn xem thêm <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/"">đèn nhà xưởng Rạng Đông 150W</a>. Gửi kích thước xưởng, chiều cao treo và độ rọi mong muốn qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a> hoặc Zalo 0967569588, HLB sẽ tính số đèn bằng DIALux miễn phí và gửi kèm báo giá.</p>
+",taxable,1,1778000,"Đèn LED nhà xưởng 150w, Đèn LED nhà xưởng 150w > Đèn LED nhà xưởng Rạng Đông"
+simple,HB02 350/70W,Đèn LED highbay Rạng Đông HB02 350/70W,-1,0,visible,"<p>Đèn LED highbay Rạng Đông HB02 350/70W có chóa nhôm dạng chuông và góc chiếu rộng 110°. Với 6.650 lm, đèn vừa đủ sáng cho xưởng nhỏ, gara hoặc kho lẻ có trần thấp, nơi đèn 100W trở lên dễ gây chói.</p>
+<h2>Vì sao HB02 70W hợp xưởng trần thấp?</h2>
+<p>Trần càng thấp thì mỗi đèn càng khó phủ rộng. Góc 110° giúp ánh sáng tỏa sang hai bên nhiều hơn loại 90°, nhờ đó khoảng tối giữa hai đèn ít hơn khi treo ở độ cao khoảng 4-6 m. Đèn chỉ nặng 1,3 kg nên cũng dễ treo lên xà gồ nhẹ.</p>
+<p>Thân đèn có nhiều khe tản nhiệt hở, vì vậy mẫu này nên lắp ở nơi khô ráo, ít bụi. Xưởng gỗ, xưởng dệt hoặc khu vực hay rửa bằng vòi nước thì bạn nên chọn đèn ghi rõ IP65 như HB04 hoặc HB08 cùng hãng.</p>
+<h2>Bảng thông số HB02 350/70W</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>HB02 350/70W</td></tr>
+<tr><td>Công suất</td><td>70W</td></tr>
+<tr><td>Quang thông</td><td>6.650 lm (6500K, 4000K), 6.300 lm (3000K)</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>95 lm/W (6500K, 4000K), 90 lm/W (3000K)</td></tr>
+<tr><td>Nhiệt độ màu</td><td>3000K, 4000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>80</td></tr>
+<tr><td>Góc chiếu</td><td>110°</td></tr>
+<tr><td>Điện áp</td><td>220 V, 50-60 Hz (hoạt động trong khoảng 150-250 V)</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>0,9</td></tr>
+<tr><td>Khả năng chịu xung sét</td><td>6 kV</td></tr>
+<tr><td>Tuổi thọ</td><td>25.000 giờ</td></tr>
+<tr><td>Kích thước (đường kính x cao)</td><td>350 x 240 mm</td></tr>
+<tr><td>Khối lượng</td><td>1,3 kg</td></tr>
+</tbody>
+</table>
+<h2>Kho 240 m² cần bao nhiêu đèn 70W?</h2>
+<p>Giả sử kho dài 20 m, rộng 12 m, cần độ rọi trung bình 150 lux để đi lại và tìm hàng. Hệ số sử dụng lấy 0,8, hệ số duy trì lấy 0,7:</p>
+<ul>
+<li><strong>Số đèn:</strong> (150 x 240) / (6.650 x 0,8 x 0,7) = 9,7, làm tròn thành 10 đèn.</li>
+<li><strong>Bố trí:</strong> 2 hàng, mỗi hàng 5 đèn.</li>
+<li><strong>Điện tiêu thụ:</strong> 10 đèn dùng 0,7 kWh mỗi giờ.</li>
+</ul>
+<p>Đây là số ước lượng. Kho có kệ cao cần tính lại bằng DIALux vì kệ che mất một phần ánh sáng.</p>
+<h2>Giá HB02 70W và khi nào nên đổi mẫu</h2>
+<p>Rạng Đông đề xuất giá bán lẻ 1.562.000 đồng một bộ, đã gồm VAT, bảo hành 2 năm. Mức giá thực tế tùy số lượng và thời điểm mua.</p>
+<p>Trước khi chốt, bạn nên so với HB04 100W: mẫu đó đạt IP65, sáng 10.000 lm và có giá đề xuất thấp hơn, đổi lại góc chiếu hẹp hơn (90°) và hệ số công suất thấp hơn. Nếu trần cao trên 6 m, đèn 70W sẽ hụt sáng, khi đó bạn xem nhóm <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/"">đèn LED nhà xưởng 100W</a>. Chưa chắc nên chọn mức nào, bạn gửi kích thước kho qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>, HLB tính giúp số đèn và báo giá.</p>",taxable,1,1562000,Đèn LED nhà xưởng 80w
+simple,HB03 350/120W,Đèn LED highbay Rạng Đông HB03 350/120W,-1,0,visible,"<p>Đèn LED highbay Rạng Đông HB03 350/120W được hãng khuyến nghị treo ở độ cao từ 8 m trở lên. Đèn phát ra 15.600 lm ở ánh sáng trắng, vỏ đạt IP65 nên bụi và tia nước không lọt vào bên trong.</p>
+<h2>HB03 120W dùng ở đâu là hợp lý?</h2>
+<p>Mẫu này phù hợp với kho và xưởng mái cao, nhất là những nơi điện áp hay lên xuống khi máy lớn khởi động. Đèn làm việc trong khoảng 150-250 V mà công suất và độ sáng không đổi, vì vậy công nhân không thấy đèn chập chờn theo máy.</p>
+<p>Đèn nặng 3,2 kg, hơn hẳn HB04 (1,5 kg) và HB08 (2,1 kg) cùng hãng. Trước khi lắp, bạn nên kiểm tra xà gồ và móc treo có chịu được tải này không, đặc biệt ở nhà xưởng cũ. Trần dưới 8 m thì nên chọn mức công suất thấp hơn để tránh chói.</p>
+<h2>Thông số đèn HB03 350/120W</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>HB03 350/120W</td></tr>
+<tr><td>Công suất</td><td>120W</td></tr>
+<tr><td>Quang thông</td><td>15.600 lm (6500K, 4000K), 14.400 lm (3000K)</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>130 lm/W (6500K, 4000K), 120 lm/W (3000K)</td></tr>
+<tr><td>Nhiệt độ màu</td><td>3000K, 4000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>80</td></tr>
+<tr><td>Điện áp</td><td>220 V, 50-60 Hz (hoạt động trong khoảng 150-250 V)</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>0,9</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65</td></tr>
+<tr><td>Tuổi thọ</td><td>30.000 giờ</td></tr>
+<tr><td>Chu kỳ tắt/bật</td><td>30.000 lần</td></tr>
+<tr><td>Kích thước (đường kính x cao)</td><td>345 x 160 mm</td></tr>
+<tr><td>Khối lượng</td><td>3,2 kg</td></tr>
+</tbody>
+</table>
+<h2>Ví dụ cho kho cao 9 m, rộng 960 m²</h2>
+<p>Kho dài 40 m, rộng 24 m, giả sử cần 200 lux. Lấy hệ số sử dụng 0,8 và hệ số duy trì 0,7 cho kho hàng có bụi vừa:</p>
+<ul>
+<li><strong>Theo công thức:</strong> (200 x 960) / (15.600 x 0,8 x 0,7) = 22 đèn.</li>
+<li><strong>Theo lưới đều:</strong> 4 hàng x 6 đèn = 24 đèn, tổng công suất 2.880W.</li>
+</ul>
+<p>Chọn 24 đèn giúp các hàng cách đều nhau và bù được phần ánh sáng bị kệ hàng che. Vị trí cuối cùng vẫn cần mô phỏng bằng DIALux theo mặt bằng kệ.</p>
+<h2>Chi phí và lựa chọn thay thế</h2>
+<p>Giá bán lẻ đề xuất của Rạng Đông là 2.866.000 đồng một bộ, đã gồm VAT, kèm bảo hành 3 năm. Giá thực tế phụ thuộc số lượng đặt.</p>
+<p>HB03 hợp lý nhất khi xưởng đang dùng dòng này và cần thay thế đồng bộ. Nếu lắp mới, bạn nên so thêm với HB08 150W: mẫu đó sáng hơn và có giá đề xuất thấp hơn. Các lựa chọn khác nằm trong nhóm <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-120w/rang-dong-120w/"">đèn Rạng Đông 120W</a>. HLB tư vấn và báo giá qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a> hoặc Zalo 0967569588.</p>",taxable,1,2866000,"Đèn LED nhà xưởng 120w, Đèn LED nhà xưởng 120w > Đèn LED nhà xưởng Rạng Đông"
+simple,HB04 300/100W,Đèn LED highbay Rạng Đông HB04 300/100W,-1,0,visible,"<p>Đèn LED highbay Rạng Đông HB04 300/100W có thân nhôm đúc chỉ dày 30 mm và nặng 1,2 kg. Đây là mẫu dành cho xưởng cần đèn kín bụi, kín nước IP65 với chi phí đầu tư thấp, chấp nhận hiệu suất 100 lm/W thay vì 145 lm/W như dòng HB08.</p>
+<h2>Thân mỏng 30 mm có lợi gì?</h2>
+<p>Ở nhà xưởng trần 4-5 m, một bộ highbay cao 18-24 cm sẽ chiếm khá nhiều khoảng không phía trên xe nâng và máy móc. HB04 gần như phẳng, chưa tính móc treo, nên giữ được khoảng trống này. Trọng lượng nhẹ cũng giúp việc treo và thay đèn đơn giản hơn.</p>
+<h2>Đèn sáng tới đâu ở trần thấp?</h2>
+<table>
+<thead><tr><th>Khoảng cách tới mặt làm việc</th><th>Độ rọi ngay dưới một đèn</th></tr></thead>
+<tbody><tr><td>3 m</td><td>606 lux</td></tr><tr><td>4 m</td><td>341 lux</td></tr></tbody>
+</table>
+<p>Với xưởng 360 m² (24 x 15 m), giả sử cần 200 lux, hệ số sử dụng 0,8 và hệ số duy trì 0,7, số đèn là (200 x 360) / (10.000 x 0,8 x 0,7) = 12,9. Làm tròn thành 13 đèn, nhưng nên lắp 15 đèn theo lưới 3 x 5 để ánh sáng đều.</p>
+<h2>Thông số kỹ thuật HB04 300/100W</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>HB04 300/100W</td></tr>
+<tr><td>Công suất</td><td>100W</td></tr>
+<tr><td>Quang thông</td><td>9.500 lm (3000K), 10.000 lm (4000K, 6500K)</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>95 lm/W (3000K), 100 lm/W (4000K, 6500K)</td></tr>
+<tr><td>Nhiệt độ màu</td><td>3000K, 4000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>80</td></tr>
+<tr><td>Góc chiếu</td><td>90°</td></tr>
+<tr><td>Điện áp</td><td>220 V, 50/60 Hz (hoạt động trong khoảng 170-250 V)</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>từ 0,6</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65</td></tr>
+<tr><td>Khả năng chịu xung sét</td><td>4 kV</td></tr>
+<tr><td>Tuổi thọ</td><td>25.000 giờ</td></tr>
+<tr><td>Kích thước (đường kính x dày)</td><td>300 x 30 mm</td></tr>
+<tr><td>Khối lượng</td><td>1,2 kg</td></tr>
+</tbody>
+</table>
+<h2>Lưu ý về hệ số công suất trước khi mua</h2>
+<p>Hệ số công suất của HB04 từ 0,6, thấp hơn mức 0,95 của HB08. Xưởng nhỏ lắp vài chục bộ thường không đáng ngại. Tuy nhiên, nếu lắp số lượng lớn và hợp đồng điện có tính tiền công suất phản kháng, bạn nên hỏi thợ điện về tủ bù trước khi chốt.</p>
+<p>Giá đề xuất của Rạng Đông là 1.143.000 đồng một bộ, đã gồm VAT, có thể thay đổi theo số lượng. Thời hạn bảo hành là 24 tháng, chi tiết ở trang <a href=""https://denlednhaxuongcaocap.com/chinh-sach-bao-hanh/"">Bảo hành và Đổi trả</a>. Để so với mẫu khác cùng công suất, bạn xem nhóm <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/rang-dong-100w/"">đèn nhà xưởng Rạng Đông 100W</a> hoặc nhắn Zalo 0967569588 để HLB báo giá.</p>",taxable,1,1143000,"Đèn LED nhà xưởng 100w, Đèn LED nhà xưởng 100w > Đèn LED nhà xưởng Rạng Đông"
+simple,HB04 360/120W,Đèn LED highbay Rạng Đông HB04 360/120W,-1,0,visible,"<p>Đèn LED highbay Rạng Đông HB04 360/120W cho 12.000 lm, dùng chung cỡ thân 360 mm và nặng 1,5 kg như bản 150W. Giá hai mẫu chỉ chênh 45.000 đồng, vì vậy câu hỏi quan trọng nhất là khi nào nên dừng ở 120W.</p>
+<h2>Chọn HB04 120W hay 150W?</h2>
+<p>Lấy một xưởng 500 m² (25 x 20 m), giả sử cần 200 lux, hệ số sử dụng 0,8 và hệ số duy trì 0,7:</p>
+<table>
+<thead><tr><th>Tiêu chí</th><th>HB04 120W</th><th>HB04 150W</th></tr></thead>
+<tbody>
+<tr><td>Số đèn theo công thức</td><td>14,9, chọn 15</td><td>11,9, chọn 12</td></tr>
+<tr><td>Lưới lắp</td><td>3 x 5</td><td>3 x 4</td></tr>
+<tr><td>Tổng công suất</td><td>1.800W</td><td>1.800W</td></tr>
+<tr><td>Tiền đèn theo giá đề xuất</td><td>23.490.000 đồng</td><td>19.332.000 đồng</td></tr>
+</tbody>
+</table>
+<p>Hai phương án tốn điện như nhau. Bản 150W rẻ hơn về tiền đèn, còn bản 120W có nhiều điểm sáng hơn nên ánh sáng đều hơn và ít bóng đổ hơn. Xưởng lắp ráp, đóng gói có bàn làm việc rải khắp mặt bằng thì 120W đáng cân nhắc. Kho hàng chỉ cần đi lại thì 150W kinh tế hơn.</p>
+<h2>Độ rọi khi treo thấp</h2>
+<p>Một đèn HB04 120W cho 727 lux ở khoảng cách 3 m và 409 lux ở 4 m, đo ngay dưới tâm đèn. Mức này đủ cho bàn thao tác, nhưng nhìn thẳng lên đèn sẽ chói. Khi trần dưới 4 m, bạn nên đặt đèn lệch khỏi hướng nhìn của người đứng máy.</p>
+<h2>Bảng thông số HB04 360/120W</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>HB04 360/120W</td></tr>
+<tr><td>Công suất</td><td>120W</td></tr>
+<tr><td>Quang thông</td><td>11.400 lm (3000K), 12.000 lm (4000K, 6500K)</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>95 lm/W (3000K), 100 lm/W (4000K, 6500K)</td></tr>
+<tr><td>Nhiệt độ màu</td><td>3000K, 4000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>80</td></tr>
+<tr><td>Góc chiếu</td><td>90°</td></tr>
+<tr><td>Điện áp</td><td>220 V, 50/60 Hz (hoạt động trong khoảng 170-250 V)</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>từ 0,6</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65</td></tr>
+<tr><td>Khả năng chịu xung sét</td><td>4 kV</td></tr>
+<tr><td>Tuổi thọ</td><td>25.000 giờ</td></tr>
+<tr><td>Kích thước (đường kính x dày)</td><td>360 x 30 mm</td></tr>
+<tr><td>Khối lượng</td><td>1,5 kg</td></tr>
+</tbody>
+</table>
+<h2>Giá bán và cách đặt hàng</h2>
+<p>Giá đề xuất của hãng là 1.566.000 đồng một bộ, gồm VAT, bảo hành 24 tháng. Số lượng và thời điểm đặt hàng sẽ làm giá thay đổi. Bạn gửi bản vẽ hoặc kích thước xưởng qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>, HLB tính cả hai phương án 120W và 150W để bạn so trước khi quyết định. Các mẫu khác cùng mức xem ở nhóm <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-120w/"">đèn LED nhà xưởng 120W</a>.</p>",taxable,1,1566000,"Đèn LED nhà xưởng 120w, Đèn LED nhà xưởng 120w > Đèn LED nhà xưởng Rạng Đông"
+simple,HB04 360/150W,Đèn LED highbay Rạng Đông HB04 360/150W,-1,0,visible,"<p>Đèn LED highbay Rạng Đông HB04 360/150W cho 15.000 lm trong thân nhôm dày 30 mm, đạt IP65. Mẫu này hợp với khu vực cần ít đèn hoặc vướng chiều cao. Nếu chiếu sáng cả xưởng lớn, bạn nên đọc phần so sánh với HB08 trước khi mua.</p>
+<h2>HB04 150W khác HB08 150W ở điểm nào?</h2>
+<p>Cả hai đều 150W, IP65 và góc chiếu 90°, nhưng mỗi watt của HB04 cho 100 lm còn HB08 cho 145 lm. Bảng dưới tính cho xưởng 800 m² cần 300 lux, hệ số sử dụng 0,8, hệ số duy trì 0,7:</p>
+<table>
+<thead><tr><th>Tiêu chí</th><th>HB04 150W</th><th>HB08 150W</th></tr></thead>
+<tbody>
+<tr><td>Quang thông một đèn</td><td>15.000 lm</td><td>21.750 lm</td></tr>
+<tr><td>Số đèn cần lắp</td><td>30 (lưới 5 x 6)</td><td>20 (lưới 4 x 5)</td></tr>
+<tr><td>Tổng công suất</td><td>4.500W</td><td>3.000W</td></tr>
+<tr><td>Tiền đèn theo giá đề xuất</td><td>48.330.000 đồng</td><td>35.560.000 đồng</td></tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Chọn HB04 150W khi:</strong> chỉ cần vài bộ cho lối đi, khu bốc hàng, mái che, hoặc phía trên đèn phải chừa chỗ cho cầu trục, đường ống.</li>
+<li><strong>Chọn HB08 150W khi:</strong> chiếu sáng toàn xưởng, đèn bật nhiều giờ mỗi ngày.</li>
+</ul>
+<h2>Độ rọi ở khoảng cách 3-4 m</h2>
+<p>Ngay dưới tâm đèn, độ rọi đạt 909 lux ở 3 m và 512 lux ở 4 m. Con số này giảm nhanh khi treo cao hơn, vì vậy trần trên 7 m cần tính kỹ số đèn thay vì ước chừng theo diện tích.</p>
+<h2>Thông số HB04 360/150W</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>HB04 360/150W</td></tr>
+<tr><td>Công suất</td><td>150W</td></tr>
+<tr><td>Quang thông</td><td>14.250 lm (3000K), 15.000 lm (4000K, 6500K)</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>95 lm/W (3000K), 100 lm/W (4000K, 6500K)</td></tr>
+<tr><td>Nhiệt độ màu</td><td>3000K, 4000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>80</td></tr>
+<tr><td>Góc chiếu</td><td>90°</td></tr>
+<tr><td>Điện áp</td><td>220 V, 50/60 Hz (hoạt động trong khoảng 170-250 V)</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>từ 0,6</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65</td></tr>
+<tr><td>Khả năng chịu xung sét</td><td>4 kV</td></tr>
+<tr><td>Tuổi thọ</td><td>25.000 giờ</td></tr>
+<tr><td>Kích thước (đường kính x dày)</td><td>360 x 30 mm</td></tr>
+<tr><td>Khối lượng</td><td>1,5 kg</td></tr>
+</tbody>
+</table>
+<h2>Giá tham khảo và bảo hành</h2>
+<p>Rạng Đông đề xuất 1.611.000 đồng cho một bộ, đã có VAT. Giá mua thực tế tùy số lượng. Đèn được bảo hành 24 tháng, quy định đổi trả tại HLB xem ở trang <a href=""https://denlednhaxuongcaocap.com/chinh-sach-bao-hanh/"">Bảo hành và Đổi trả</a>.</p>
+<p>Bạn có thể xem toàn bộ nhóm <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/"">đèn LED nhà xưởng 150W</a> để so thêm các hãng khác. Cần chọn giữa HB04 và HB08, bạn gửi mặt bằng qua Zalo 0967569588, HLB tính miễn phí bằng DIALux.</p>",taxable,1,1611000,"Đèn LED nhà xưởng 150w, Đèn LED nhà xưởng 150w > Đèn LED nhà xưởng Rạng Đông"
+simple,HB08 255/100W,Đèn LED highbay Rạng Đông HB08 255/100W,-1,0,visible,"<p>Đèn LED highbay Rạng Đông HB08 255/100W phát ra 14.500 lm, gần bằng đèn HB04 150W cùng hãng nhưng dùng ít hơn 50W. Với xưởng bật đèn nhiều giờ mỗi ngày, phần điện giảm được đáng kể hơn chênh lệch giá mua ban đầu.</p>
+<h2>Bớt 50W mỗi đèn tiết kiệm được bao nhiêu?</h2>
+<p>Giả sử xưởng chạy 12 giờ mỗi ngày, 300 ngày mỗi năm. Mỗi đèn giảm 50W tương đương 50 x 12 x 300 = 180.000 Wh, tức 180 kWh một năm. Xưởng lắp 30 đèn sẽ giảm khoảng 5.400 kWh mỗi năm so với phương án dùng đèn 150W có độ sáng gần tương đương.</p>
+<h2>Treo HB08 100W ở độ cao nào?</h2>
+<p>Đèn hợp nhất với trần khoảng 5-7 m. Độ rọi của một đèn, đo ngay dưới tâm, giảm dần theo khoảng cách:</p>
+<ul>
+<li><strong>4 m:</strong> 410 lux.</li>
+<li><strong>6 m:</strong> 182 lux.</li>
+<li><strong>8 m:</strong> 102 lux, nên chuyển sang bản 150W hoặc 200W.</li>
+</ul>
+<p>Ví dụ, xưởng đóng gói 25 x 12 m cần 300 lux. Hệ số sử dụng 0,8, hệ số duy trì 0,7 cho kết quả (300 x 300) / (14.500 x 0,8 x 0,7) = 11,1. Bạn lắp 12 đèn theo lưới 3 x 4 là đủ cho bước ước lượng.</p>
+<h2>Thông số chi tiết HB08 255/100W</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>HB08 255/100W</td></tr>
+<tr><td>Công suất</td><td>100W</td></tr>
+<tr><td>Quang thông</td><td>14.000 lm (3000K), 14.500 lm (4000K, 6500K)</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>140 lm/W (3000K), 145 lm/W (4000K, 6500K)</td></tr>
+<tr><td>Nhiệt độ màu</td><td>3000K, 4000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>80</td></tr>
+<tr><td>Góc chiếu</td><td>90°</td></tr>
+<tr><td>Điện áp</td><td>220 V, 50-60 Hz (hoạt động trong khoảng 100-277 V)</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>0,95</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65</td></tr>
+<tr><td>Khả năng chịu xung sét</td><td>6 kV</td></tr>
+<tr><td>Điều chỉnh độ sáng</td><td>Dây chờ 0-10 V</td></tr>
+<tr><td>Tuổi thọ</td><td>30.000 giờ</td></tr>
+<tr><td>Kích thước (đường kính x cao)</td><td>255 x 180 mm</td></tr>
+<tr><td>Khối lượng</td><td>1,7 kg</td></tr>
+</tbody>
+</table>
+<h2>Có chỉnh sáng, nhưng cần thêm bộ điều khiển</h2>
+<p>Driver của HB08 có sẵn dây chờ 0-10 V. Muốn giảm sáng theo giờ hoặc theo cảm biến, xưởng phải lắp thêm bộ điều khiển phù hợp và đi dây tín hiệu riêng. Nếu chưa dùng tới, đèn vẫn sáng bình thường khi chỉ đấu ba dây nguồn, trong đó dây nối đất là bắt buộc.</p>
+<h2>Giá HB08 100W</h2>
+<p>Một bộ có giá bán lẻ đề xuất 1.655.000 đồng, gồm VAT, và được Rạng Đông bảo hành 3 năm. Giá có thể thay đổi theo đơn hàng. Nếu ưu tiên vốn ban đầu, bạn so thêm với HB04 100W trong nhóm <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/rang-dong-100w/"">đèn Rạng Đông 100W</a>. HLB hỗ trợ tính số đèn và gửi báo giá qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>.</p>",taxable,1,1655000,"Đèn LED nhà xưởng 100w, Đèn LED nhà xưởng 100w > Đèn LED nhà xưởng Rạng Đông"
+simple,HB08 300/200W,Đèn LED highbay Rạng Đông HB08 300/200W,-1,0,visible,"<p>Đèn LED highbay Rạng Đông HB08 300/200W là bản mạnh nhất trong ba mức công suất phổ biến của dòng HB08. Quang thông 29.000 lm giúp đèn chiếu tới sàn ở những kho và xưởng cao khoảng 9-12 m, nơi đèn 100W hoặc 150W phải lắp dày hơn nhiều.</p>
+<h2>Độ rọi của HB08 200W theo chiều cao</h2>
+<table>
+<thead><tr><th>Khoảng cách từ đèn</th><th>Độ rọi ngay dưới đèn</th></tr></thead>
+<tbody><tr><td>4 m</td><td>819 lux</td></tr><tr><td>6 m</td><td>364 lux</td></tr><tr><td>8 m</td><td>205 lux</td></tr><tr><td>10 m (ước tính)</td><td>131 lux</td></tr></tbody>
+</table>
+<p>Ở 4 m, ánh sáng quá gắt cho người làm việc bên dưới. Vì vậy trần thấp nên dùng nhiều đèn công suất nhỏ thay cho ít đèn 200W.</p>
+<h2>Kho có kệ cao cần tính khác</h2>
+<p>Kho 50 x 30 m, giả sử cần 200 lux, hệ số sử dụng 0,8 và hệ số duy trì 0,7: (200 x 1.500) / (29.000 x 0,8 x 0,7) = 18,5. Số đèn tối thiểu là 19, lắp 20 đèn theo lưới 4 x 5, tổng 4.000W.</p>
+<p>Kết quả trên chỉ đúng khi sàn trống. Nếu kho có kệ cao, đèn phải nằm giữa lối đi, không nằm trên nóc kệ, và số hàng đèn đi theo số lối đi. Trường hợp này bạn nên gửi sơ đồ kệ để tính bằng DIALux.</p>
+<h2>Bảng thông số HB08 300/200W</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>HB08 300/200W</td></tr>
+<tr><td>Công suất</td><td>200W</td></tr>
+<tr><td>Quang thông</td><td>28.000 lm (3000K), 29.000 lm (4000K, 6500K)</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>140 lm/W (3000K), 145 lm/W (4000K, 6500K)</td></tr>
+<tr><td>Nhiệt độ màu</td><td>3000K, 4000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>80</td></tr>
+<tr><td>Góc chiếu</td><td>90°</td></tr>
+<tr><td>Điện áp</td><td>220 V, 50-60 Hz (hoạt động trong khoảng 100-277 V)</td></tr>
+<tr><td>Dòng điện lớn nhất</td><td>2,2 A</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>0,95</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65</td></tr>
+<tr><td>Khả năng chịu xung sét</td><td>6 kV</td></tr>
+<tr><td>Điều chỉnh độ sáng</td><td>Dây chờ 0-10 V</td></tr>
+<tr><td>Tuổi thọ</td><td>30.000 giờ</td></tr>
+<tr><td>Kích thước (đường kính x cao)</td><td>300 x 180 mm</td></tr>
+<tr><td>Khối lượng</td><td>2,1 kg</td></tr>
+</tbody>
+</table>
+<h2>Chuẩn bị gì trước khi lắp trên cao?</h2>
+<ul>
+<li><strong>Điểm treo:</strong> cần treo, cáp hoặc xích chịu tải từ 10 kg.</li>
+<li><strong>Đường điện:</strong> mỗi đèn có dòng lớn nhất 2,2 A, thợ điện dựa vào đó để chia nhánh và chọn dây.</li>
+<li><strong>An toàn:</strong> ngắt nguồn trước khi đấu, nối đất đầy đủ, dùng xe nâng người hoặc giàn giáo có dây đai.</li>
+</ul>
+<h2>Giá và bảo hành HB08 200W</h2>
+<p>Giá bán lẻ đề xuất là 2.037.000 đồng một bộ, đã tính VAT, cao hơn bản 150W 259.000 đồng. Rạng Đông bảo hành 3 năm. Mức giá cuối cùng tùy số lượng đặt hàng.</p>
+<p>Để cân nhắc thêm, bạn xem nhóm <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/rang-dong-200w/"">đèn nhà xưởng Rạng Đông 200W</a>. Dự án cần khảo sát trước khi chọn đèn có thể đặt lịch với kỹ sư HLB qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>.</p>",taxable,1,2037000,"Đèn LED nhà xưởng 200w, Đèn LED nhà xưởng 200w > Đèn LED nhà xưởng Rạng Đông"
+simple,BY239P LED80 PSU GM G2,Đèn LED nhà xưởng Philips BY239P LED80 PSU GM G2 60W,-1,0,visible,"<p>Đèn LED nhà xưởng Philips BY239P LED80 PSU GM G2 có công suất 60W và quang thông 7.800 lm. Con số 80 trong tên là ký hiệu của hãng, không phải công suất, nên bạn cần đọc đúng dòng công suất khi so với đèn khác.</p>
+<h2>Đèn 60W này hợp không gian nào?</h2>
+<p>LED80 là bản nhỏ nhất của dòng SmartBright Highbay G2 đang có, phù hợp với phòng lắp ráp, xưởng nhỏ và kho phụ có trần khoảng 4-6 m. Vỏ nhôm đúc đạt IP65 và IK06, nghĩa là kín bụi, chịu tia nước và chịu được va chạm nhẹ khi vận chuyển hàng.</p>
+<p>Đèn chỉ có ánh sáng trắng 6500K. Khu vực cần ánh sáng trung tính 4000K thì phải lên bản LED130.</p>
+<h2>Tính nhanh cho phòng lắp ráp 180 m²</h2>
+<p>Phòng dài 18 m, rộng 10 m, giả sử cần 200 lux. Phòng sạch sẽ, lau dọn thường xuyên nên lấy hệ số duy trì 0,8, hệ số sử dụng 0,8:</p>
+<ul>
+<li><strong>Số đèn:</strong> (200 x 180) / (7.800 x 0,8 x 0,8) = 7,2, chọn 8 đèn.</li>
+<li><strong>Lưới lắp:</strong> 2 hàng x 4 đèn, tổng 480W.</li>
+<li><strong>Aptomat:</strong> 8 đèn vừa đúng giới hạn của một aptomat 16 A loại B.</li>
+</ul>
+<h2>Thông số Philips BY239P LED80</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>BY239P LED80 PSU GM G2</td></tr>
+<tr><td>Mã đặt hàng của hãng</td><td>911401639907 (6500K)</td></tr>
+<tr><td>Công suất</td><td>60W</td></tr>
+<tr><td>Quang thông</td><td>7.800 lm</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>130 lm/W</td></tr>
+<tr><td>Nhiệt độ màu</td><td>6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>&gt;80</td></tr>
+<tr><td>Điện áp</td><td>220-240 V, 50/60 Hz</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>0,95</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65, IK06</td></tr>
+<tr><td>Điều chỉnh độ sáng</td><td>Không hỗ trợ</td></tr>
+<tr><td>Nhiệt độ môi trường</td><td>-20 đến 45 °C</td></tr>
+<tr><td>Tuổi thọ</td><td>30.000 giờ (ở môi trường 35 °C)</td></tr>
+<tr><td>Số đèn tối đa trên aptomat 16 A loại B</td><td>8 đèn</td></tr>
+<tr><td>Kích thước (đường kính x cao)</td><td>273 x 93 mm</td></tr>
+<tr><td>Khối lượng</td><td>1,38 kg</td></tr>
+</tbody>
+</table>
+<h2>Nhận báo giá đèn Philips LED80</h2>
+<p>Giá đèn Philips thay đổi theo số lượng và thời điểm nhập hàng. Bạn gửi số bộ cần mua qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>, HLB báo giá kèm thời hạn bảo hành đúng của model. Muốn xem mẫu Philips nhỏ hơn, bạn vào nhóm <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/philips-50w/"">đèn nhà xưởng Philips 50W</a>.</p>",taxable,1,,"Đèn LED nhà xưởng 50w, Đèn LED nhà xưởng 50w > Đèn LED nhà xưởng Philips"
+simple,BY239P LED130 PSU GM G2,Đèn LED nhà xưởng Philips BY239P LED130 PSU GM G2 100W,-1,0,visible,"<p>Đèn LED nhà xưởng Philips BY239P LED130 PSU GM G2 dùng 100W điện và cho 13.000 lm. Hai màu ánh sáng 4000K và 6500K có cùng quang thông, vì vậy việc chọn màu chỉ phụ thuộc vào công việc trong xưởng, không ảnh hưởng tới số đèn.</p>
+<h2>Nên chọn 4000K hay 6500K?</h2>
+<ul>
+<li><strong>4000K (mã NW):</strong> ánh sáng trung tính, dịu mắt hơn khi làm ca dài. Hợp xưởng may, khu kiểm hàng, khu bán hàng trần cao.</li>
+<li><strong>6500K (mã CW):</strong> ánh sáng trắng, tạo cảm giác sáng hơn. Hợp kho, xưởng cơ khí, khu bốc xếp.</li>
+</ul>
+<p>Cả hai đều có Ra trên 80, đủ để nhìn màu vật liệu khá đúng. Trong một khu vực, bạn nên dùng thống nhất một màu để tránh loang sáng.</p>
+<h2>Ví dụ xưởng may 540 m²</h2>
+<p>Xưởng 30 x 18 m, giả sử cần độ rọi chung 300 lux. Với xưởng được vệ sinh đều, hệ số duy trì lấy 0,8 và hệ số sử dụng 0,8. Số đèn bằng (300 x 540) / (13.000 x 0,8 x 0,8) = 19,5, tức 20 đèn theo lưới 4 x 5.</p>
+<p>Đường may cần sáng hơn mức chung thì lắp thêm đèn tại bàn máy. Cách này đỡ tốn điện hơn so với tăng công suất cho toàn xưởng.</p>
+<h2>Bảng thông số BY239P LED130</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>BY239P LED130 PSU GM G2</td></tr>
+<tr><td>Mã đặt hàng của hãng</td><td>911401640207 (4000K), 911401640107 (6500K)</td></tr>
+<tr><td>Công suất</td><td>100W</td></tr>
+<tr><td>Quang thông</td><td>13.000 lm</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>130 lm/W</td></tr>
+<tr><td>Nhiệt độ màu</td><td>4000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>&gt;80</td></tr>
+<tr><td>Điện áp</td><td>220-240 V, 50/60 Hz</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>0,95</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65, IK06</td></tr>
+<tr><td>Điều chỉnh độ sáng</td><td>Không hỗ trợ</td></tr>
+<tr><td>Nhiệt độ môi trường</td><td>-20 đến 45 °C</td></tr>
+<tr><td>Tuổi thọ</td><td>30.000 giờ (ở môi trường 35 °C)</td></tr>
+<tr><td>Số đèn tối đa trên aptomat 16 A loại B</td><td>8 đèn</td></tr>
+<tr><td>Kích thước (đường kính x cao)</td><td>273 x 93 mm</td></tr>
+<tr><td>Khối lượng</td><td>1,38 kg</td></tr>
+</tbody>
+</table>
+<h2>Trước khi đặt hàng cần biết</h2>
+<p>Đèn không chỉnh được độ sáng. Nếu xưởng muốn giảm sáng theo ca, bạn nên chia đèn thành nhiều công tắc hoặc chọn mẫu có dây 0-10 V như Rạng Đông HB08 100W. Khi hỏi giá, hãy ghi rõ mã NW hoặc CW để tránh giao nhầm màu.</p>
+<p>HLB báo giá theo số lượng và xác nhận thời hạn bảo hành của model qua Zalo 0967569588. Các lựa chọn cùng công suất nằm ở nhóm <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/"">đèn LED nhà xưởng 100W</a>.</p>",taxable,1,,"Đèn LED nhà xưởng 100w, Đèn LED nhà xưởng 100w > Đèn LED nhà xưởng Philips"
+simple,BY239P LED195 PSU GM G2,Đèn LED nhà xưởng Philips BY239P LED195 PSU GM G2 150W,-1,0,visible,"<p>Đèn LED nhà xưởng Philips BY239P LED195 PSU GM G2 có công suất 150W, quang thông 19.500 lm. Dòng SmartBright Highbay G2 được Philips thiết kế để thay trực tiếp đèn cao áp HPI 250W và 400W, nên đây là lựa chọn đáng xem khi xưởng đang cải tạo hệ thống cũ.</p>
+<h2>Thay đèn cao áp 400W giảm được bao nhiêu điện?</h2>
+<p>Giả sử xưởng có 20 đèn cao áp 400W, bật 10 giờ mỗi ngày, 300 ngày mỗi năm và thay từng đèn một:</p>
+<table>
+<thead><tr><th>Hạng mục</th><th>Cao áp 400W</th><th>BY239P LED195</th></tr></thead>
+<tbody>
+<tr><td>Tổng công suất 20 đèn</td><td>8.000W</td><td>3.000W</td></tr>
+<tr><td>Điện dùng mỗi năm</td><td>24.000 kWh</td><td>9.000 kWh</td></tr>
+</tbody>
+</table>
+<p>Xưởng giảm khoảng 15.000 kWh một năm, chưa tính phần điện hao trên chấn lưu của đèn cũ. LED cũng sáng ngay khi bật, không phải chờ đèn nguội rồi mới bật lại như đèn cao áp.</p>
+<h2>Các bước kiểm tra trước khi thay</h2>
+<ul>
+<li><strong>Đo độ rọi hiện tại:</strong> đèn cũ thường đã giảm sáng nhiều, so với mức cần thiết chứ đừng so với đèn đang dùng.</li>
+<li><strong>Bỏ chấn lưu, tụ kích:</strong> đèn LED có nguồn riêng, đấu thẳng điện 220-240 V.</li>
+<li><strong>Chia lại nhánh điện:</strong> tối đa 6 đèn trên một aptomat 16 A loại B, do dòng khởi động của driver.</li>
+<li><strong>Giao thợ điện thực hiện:</strong> ngắt nguồn và xả tụ trước khi tháo bộ cũ.</li>
+</ul>
+<h2>Thông số kỹ thuật BY239P LED195</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>BY239P LED195 PSU GM G2</td></tr>
+<tr><td>Mã đặt hàng của hãng</td><td>911401640407 (4000K), 911401640307 (6500K)</td></tr>
+<tr><td>Công suất</td><td>150W</td></tr>
+<tr><td>Quang thông</td><td>19.500 lm</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>130 lm/W</td></tr>
+<tr><td>Nhiệt độ màu</td><td>4000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>&gt;80</td></tr>
+<tr><td>Điện áp</td><td>220-240 V, 50/60 Hz</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>0,95</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65, IK06</td></tr>
+<tr><td>Điều chỉnh độ sáng</td><td>Không hỗ trợ</td></tr>
+<tr><td>Nhiệt độ môi trường</td><td>-20 đến 45 °C</td></tr>
+<tr><td>Tuổi thọ</td><td>30.000 giờ (ở môi trường 35 °C)</td></tr>
+<tr><td>Số đèn tối đa trên aptomat 16 A loại B</td><td>6 đèn</td></tr>
+<tr><td>Kích thước (đường kính x cao)</td><td>319 x 93 mm</td></tr>
+<tr><td>Khối lượng</td><td>1,89 kg</td></tr>
+</tbody>
+</table>
+<h2>Báo giá theo số đèn cần thay</h2>
+<p>Bạn gửi số lượng và công suất đèn cũ cùng chiều cao trần qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>. Kỹ sư HLB kiểm tra có thể thay một đổi một hay cần đổi vị trí đèn, rồi báo giá kèm thời hạn bảo hành. Bạn cũng có thể so với mẫu khác trong nhóm <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/"">đèn Philips 150W</a>.</p>",taxable,1,,"Đèn LED nhà xưởng 150w, Đèn LED nhà xưởng 150w > Đèn LED nhà xưởng Philips"
+simple,BY239P LED260 PSU GM G2,Đèn LED nhà xưởng Philips BY239P LED260 PSU GM G2 200W,-1,0,visible,"<p>Đèn LED nhà xưởng Philips BY239P LED260 PSU GM G2 là bản 200W, sáng nhất trong dòng SmartBright Highbay G2 với 26.000 lm. Đèn dành cho nhà xưởng lớn, trần cao, nơi số lượng đèn nhiều và việc chia đường điện quan trọng không kém việc chọn đèn.</p>
+<h2>Xưởng 1.440 m² cần mấy đèn, mấy nhánh điện?</h2>
+<p>Xưởng 60 x 24 m, giả sử cần 300 lux, có bụi vừa nên hệ số duy trì lấy 0,7, hệ số sử dụng 0,8:</p>
+<ol>
+<li>Số đèn: (300 x 1.440) / (26.000 x 0,8 x 0,7) = 29,7, làm tròn thành 30 đèn.</li>
+<li>Bố trí: 3 hàng dọc xưởng, mỗi hàng 10 đèn, tổng công suất 6.000W.</li>
+<li>Đường điện: mỗi aptomat 16 A loại B chỉ nên gánh 6 đèn, vì vậy cần ít nhất 5 nhánh.</li>
+</ol>
+<p>Giới hạn 6 đèn đến từ dòng khởi động 54 A của mỗi driver, không phải từ công suất. Bỏ qua điểm này, aptomat dễ nhảy khi bật đồng loạt dù tổng tải vẫn thấp.</p>
+<h2>Nhiệt độ dưới mái tôn ảnh hưởng thế nào?</h2>
+<p>Đèn làm việc trong môi trường từ -20 đến 45 °C, còn tuổi thọ 30.000 giờ được tính ở 35 °C. Sát mái tôn mùa hè, không khí có thể nóng hơn mức này. Bạn nên hạ đèn xuống dưới mái một khoảng và giữ quạt thông gió hoạt động để đèn bền hơn.</p>
+<h2>Thông số đèn Philips BY239P LED260</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>BY239P LED260 PSU GM G2</td></tr>
+<tr><td>Mã đặt hàng của hãng</td><td>911401640607 (4000K), 911401640507 (6500K)</td></tr>
+<tr><td>Công suất</td><td>200W</td></tr>
+<tr><td>Quang thông</td><td>26.000 lm</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>130 lm/W</td></tr>
+<tr><td>Nhiệt độ màu</td><td>4000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>&gt;80</td></tr>
+<tr><td>Điện áp</td><td>220-240 V, 50/60 Hz</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>0,95</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65, IK06</td></tr>
+<tr><td>Điều chỉnh độ sáng</td><td>Không hỗ trợ</td></tr>
+<tr><td>Nhiệt độ môi trường</td><td>-20 đến 45 °C</td></tr>
+<tr><td>Tuổi thọ</td><td>30.000 giờ (ở môi trường 35 °C)</td></tr>
+<tr><td>Số đèn tối đa trên aptomat 16 A loại B</td><td>6 đèn</td></tr>
+<tr><td>Kích thước (đường kính x cao)</td><td>355 x 93 mm</td></tr>
+<tr><td>Khối lượng</td><td>2,58 kg</td></tr>
+</tbody>
+</table>
+<h2>Khi nào nên chọn mẫu khác?</h2>
+<p>Trần dưới 7 m thì bản LED195 hoặc LED130 dễ chịu cho mắt hơn. Xưởng cần chỉnh độ sáng nên chọn đèn có tín hiệu 0-10 V, vì LED260 không hỗ trợ. Để so nhiều hãng cùng lúc, bạn xem nhóm <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/"">đèn LED nhà xưởng 200W</a>.</p>
+<p>Giá đèn tùy số lượng, HLB có chính sách chiết khấu cho dự án và đại lý. Gửi bản vẽ mặt bằng qua Zalo 0967569588 để nhận bản tính DIALux kèm báo giá và thời hạn bảo hành.</p>",taxable,1,,"Đèn LED nhà xưởng 200w, Đèn LED nhà xưởng 200w > Đèn LED nhà xưởng Philips"
