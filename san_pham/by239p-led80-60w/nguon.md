@@ -6,7 +6,7 @@
 - Ảnh là ảnh chung của cả dòng BY239 G2, không chụp riêng từng công suất.
 - Giá: Liên hệ. Bảo hành: chưa có số của hãng cho model này, cần nhà phân phối xác nhận.
 - Xuất xứ: chưa có nguồn, để trống.
-- Danh mục: website chưa có mức 60W, tạm đặt ở 50W.
+- Danh mục: website chưa có mức 60W, đặt ở 50W (người dùng chốt 28/12/2026).
 
 ## Bảng đầu trang (nhập tay)
 - Hãng sản xuất: Philips
