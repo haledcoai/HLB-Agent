@@ -4,13 +4,14 @@
 - Tuổi thọ, danh sách mã, dùng thay HPI 250W/400W: tờ dòng sản phẩm https://www.signify.com/api/assets/v1/file/Signify/content/LP_CF_BY239G2_EU.en_PH.PROF.CF/SmartBright_Highbay.pdf
 - Trang dòng tại Việt Nam, ảnh: https://www.signify.com/vi-vn/prof/indoor-luminaires/high-bay-and-low-bay/high-bay/philips-smartbright-highbay/LP_CF_BY239G2_EU/family
 - Ảnh là ảnh chung của cả dòng BY239 G2, không chụp riêng từng công suất.
-- Giá: Liên hệ. Bảo hành: chưa có số của hãng cho model này, cần nhà phân phối xác nhận.
-- Xuất xứ: chưa có nguồn, để trống.
+- Giá: Liên hệ. Bảo hành: 24 tháng, theo các trang Philips đang bán (người dùng chốt 28/12/2026); chưa có tài liệu của hãng cho model này.
+- Xuất xứ Việt Nam: theo các trang Philips đang bán (người dùng chốt 28/12/2026); chưa có tài liệu của hãng.
 - Danh mục: website chưa có mức 60W, đặt ở 50W (người dùng chốt 28/12/2026).
 
 ## Bảng đầu trang (nhập tay)
 - Hãng sản xuất: Philips
-- Bảo hành: Theo từng model, xác nhận khi báo giá
+- Bảo hành: 24 tháng
+- Xuất xứ: Việt Nam
 - Tình trạng: Mới
 - Tiêu chuẩn: IP65, IK06, CE
 
