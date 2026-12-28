@@ -194,38 +194,6 @@
       "ghi_chu_duyet": "Người dùng chọn ở outline"
     },
     {
-      "ten": "mau-nha-xuong-200m2-tong-hop.jpg",
-      "file": "anh/Bai_mau-nha-xuong-nho/mau-nha-xuong-200m2-tong-hop.jpg",
-      "nguon": "python",
-      "alt": "Mẫu nhà xưởng nhỏ: khung thép, bê tông, gác lửng, văn phòng, 2 tầng, mái vòm, kho, bốc xếp",
-      "chu_thich": "Tám kiểu nhà xưởng nhỏ, mỗi kiểu có kết cấu riêng quyết định vị trí và độ cao treo đèn",
-      "mo_ta_media": "Lưới tám ảnh nhà xưởng và nhà kho gồm khung thép mái tôn, bê tông cốt thép, gác lửng, khối văn phòng, hai tầng, mái vòm, kho kệ và khu bốc xếp.",
-      "ghi_chu_duoi_anh": "",
-      "mo_ta": "Lưới 8 ảnh minh họa 8 kiểu nhà xưởng nhỏ",
-      "url_website": null,
-      "media_id": null,
-      "dai_dien": false,
-      "ghi_chu": "Ảnh ghép dựng lại từ 8 ảnh bài cũ 3603 (media 8527-8535), bỏ tiêu đề và nhãn có chữ 200m2 của media 8531; ảnh minh họa",
-      "prompt": "",
-      "tac_gia": "",
-      "url_nguon": "",
-      "nguon_video": [],
-      "anh_goc": [
-        "media 8527",
-        "media 8528",
-        "media 8529",
-        "media 8530",
-        "media 8535",
-        "media 8533",
-        "media 8534",
-        "media 8532"
-      ],
-      "kieu": "ghep-anh-that",
-      "ly_do_doi_ten": "",
-      "khop_ngu_canh": "Đoạn đầu mục nêu 8 kiểu nhà; ảnh ghép 8 ảnh minh họa không nhãn, đúng thứ tự các kiểu trong bài (trái sang phải, trên xuống: mái tôn, bê tông, gác lửng, văn phòng, 2 tầng, mái vòm, kho, bốc xếp)",
-      "trang_thai": "cho_duyet"
-    },
-    {
       "ten": "so-do-mat-bang-nha-xuong-nho.jpg",
       "file": "anh/Bai_mau-nha-xuong-nho/so-do-mat-bang-nha-xuong-nho.jpg",
       "nguon": "python",
@@ -269,6 +237,38 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn ví dụ tính ra lưới 3 x 7 = 21 đèn và 2 x 3 = 6 đèn; sơ đồ vẽ đúng hai lưới",
+      "trang_thai": "cho_duyet"
+    },
+    {
+      "ten": "mau-nha-xuong-200m2-tong-hop.jpg",
+      "file": "anh/Bai_mau-nha-xuong-nho/tam-kieu-nha-xuong-nho-anh-ghep.jpg",
+      "nguon": "python",
+      "alt": "Tám kiểu nhà xưởng nhỏ: khung thép, bê tông, gác lửng, 2 tầng, mái vòm",
+      "chu_thich": "Tám kiểu nhà xưởng nhỏ, mỗi kiểu có kết cấu riêng quyết định chỗ treo đèn",
+      "mo_ta_media": "Lưới tám ô ảnh thật các kiểu nhà xưởng nhỏ, gồm nhà khung thép, khung bê tông, xưởng có gác lửng, xưởng có khối văn phòng kính, nhà 2 tầng, mái vòm, kho hàng và khu bốc xếp có mái đón.",
+      "ghi_chu_duoi_anh": "",
+      "mo_ta": "Lưới 8 ảnh minh họa 8 kiểu nhà xưởng nhỏ",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh ghép 8 ô từ 8 ảnh người dùng gửi, thứ tự trái sang phải, trên xuống: 01, 02, 03, 04, 06, 05, 07, 08; cắt bỏ biển hiệu ở ảnh 07 và logo nhỏ ở ảnh 04; không dùng ảnh media cũ",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "nguon_video": [],
+      "anh_goc": [
+        "nguoi-dung-01",
+        "nguoi-dung-02",
+        "nguoi-dung-03",
+        "nguoi-dung-04",
+        "nguoi-dung-06",
+        "nguoi-dung-05",
+        "nguoi-dung-07",
+        "nguoi-dung-08"
+      ],
+      "kieu": "ghep-anh-that",
+      "ly_do_doi_ten": "Tên gợi ý trùng slug ảnh media 8531 đã có trên website; đặt tên mới theo nội dung ảnh ghép 8 kiểu",
+      "khop_ngu_canh": "Đoạn nói 8 kiểu nhà xưởng nhỏ và kết cấu quyết định chỗ treo đèn; ảnh ghép 8 ô ảnh thật",
       "trang_thai": "cho_duyet"
     }
   ]
