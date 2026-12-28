@@ -23,7 +23,7 @@ return array(
 	'cam_ket' => array(
 		array( 'ban-ve', 'Tính bố trí đèn miễn phí', 'Mô phỏng bằng DIALux' ),
 		array( 'hop', 'Hàng mẫu cho dự án', 'Tối đa 2 sản phẩm, có hoàn lại' ),
-		array( 'doi', 'Lỗi đổi mới trong 15 ngày', 'Sản phẩm còn nguyên tem nhãn' ),
+		array( 'doi', 'Lỗi đổi mới trong 15 ngày', 'Còn nguyên tem nhãn' ),
 		array( 'xe', 'Giao hàng toàn quốc', 'Vận chuyển từ kho Hà Nội' ),
 	),
 
@@ -37,10 +37,10 @@ return array(
 
 	// Dự án trang chủ: phần cuối đường link bài dự án, tên hiện ra, dòng nhỏ.
 	'du_an' => array(
-		array( '__LAIRD__', 'Nhà xưởng Laird Việt Nam', 'Đèn LED nhà xưởng 100W' ),
-		array( '__NITORI__', 'Nhà xưởng Nitori Furniture', 'Đèn LED nhà xưởng 150W' ),
-		array( '__MERAP__', 'Nhà máy dược Merap', 'Đèn LED nhà xưởng 100W' ),
-		array( '__INOAC__', 'Nhà xưởng INOAC', 'Đèn LED nhà xưởng 150W' ),
+		array( 'du-an-den-led-nha-xuong-100w-cong-ty-laird', 'Nhà xưởng Laird Việt Nam', 'Đèn LED nhà xưởng 100W' ),
+		array( 'du-an-den-chieu-sang-nha-xuong-150w-cong-ty-nitori-furniture', 'Nhà xưởng Nitori Furniture', 'Đèn LED nhà xưởng 150W' ),
+		array( 'den-led-chieu-sang-nha-xuong-100w', 'Nhà máy dược Merap', 'Đèn LED chống cháy nổ 100W' ),
+		array( 'du-an-den-led-nha-xuong-150w-cong-ty-inoac', 'Nhà xưởng INOAC', 'Đèn LED nhà xưởng 150W' ),
 	),
 
 	// Thanh liên hệ ở đáy màn hình điện thoại.

@@ -52,6 +52,12 @@ function hlbgd_dang_bat() {
 function hlbgd_nho_xem_thu() {
 	if ( isset( $_GET['hlb_xem'] ) && is_string( $_GET['hlb_xem'] ) && hash_equals( hlbgd_ma_xem_thu(), $_GET['hlb_xem'] ) ) {
 		setcookie( 'hlbgd_xem', hlbgd_ma_xem_thu(), time() + DAY_IN_SECONDS, '/', '', is_ssl(), true );
+	}
+	// Chưa bật cho khách mà đang xem bản mới: không cho bộ nhớ đệm giữ trang này rồi đưa cho khách.
+	if ( '1' !== get_option( 'hlbgd_bat' ) && hlbgd_dang_bat() ) {
+		if ( ! defined( 'DONOTCACHEPAGE' ) ) {
+			define( 'DONOTCACHEPAGE', true );
+		}
 		nocache_headers();
 	}
 }
@@ -120,7 +126,7 @@ function hlbgd_bieu_tuong( $ten ) {
 /** Chữ và đèn nổi bật đặt đè lên ảnh banner đang có. Giá, ảnh đèn lấy từ sản phẩm nên tự cập nhật. */
 function hlbgd_banner() {
 	$b    = hlbgd_cai_dat( 'banner' );
-	$html = '<div class="hlbgd-banner"><div class="hlbgd-chu"><p class="hlbgd-to">' . esc_html( $b['tieu_de'] ) . '</p><p>' . esc_html( $b['mo_ta'] ) . '</p>'
+	$html = '<div class="hlbgd-banner"><div class="hlbgd-chu"><p class="hlbgd-to">' . esc_html( $b['tieu_de'] ) . '</p><p>' . str_replace( 'B-series', '<span style="white-space:nowrap">B-series</span>', esc_html( $b['mo_ta'] ) ) . '</p>'
 		. '<a class="hlbgd-nut hlbgd-cam" href="' . esc_url( home_url( $b['nut_1'][1] ) ) . '">' . esc_html( $b['nut_1'][0] ) . '</a>'
 		. '<a class="hlbgd-nut hlbgd-trang" href="' . esc_url( home_url( $b['nut_2'][1] ) ) . '">' . esc_html( $b['nut_2'][0] ) . '</a></div>';
 
@@ -154,11 +160,7 @@ function hlbgd_cam_ket() {
 }
 
 /** Link các hãng cạnh tiêu đề khối, chỉ hãng đang có sản phẩm. */
-function hlbgd_link_hang( $khop ) {
-	$dm = get_term_by( 'slug', basename( untrailingslashit( $khop[1] ) ), 'product_cat' );
-	if ( ! $dm ) {
-		return $khop[0];
-	}
+function hlbgd_link_hang( $dm ) {
 	$html = '';
 	$con  = get_terms( array( 'taxonomy' => 'product_cat', 'parent' => $dm->term_id, 'hide_empty' => true ) );
 	foreach ( hlbgd_cai_dat( 'hang' ) as $dau_link => $ten ) {
@@ -168,7 +170,7 @@ function hlbgd_link_hang( $khop ) {
 			}
 		}
 	}
-	return $html ? $khop[0] . '<div class="hlbgd-hang">' . $html . '</div>' : $khop[0];
+	return $html ? '<div class="hlbgd-hang">' . $html . '</div>' : '';
 }
 
 /** Bốn dự án trong cai-dat.php. Thiếu bài hoặc ảnh thì bỏ dự án đó. */
@@ -190,6 +192,27 @@ function hlbgd_du_an() {
 	return $html;
 }
 
+/** Thẻ sản phẩm trang chủ: thêm quang thông và IP, đọc qua plugin HLB Lọc sản phẩm. Plugin đó tắt thì không thêm. */
+function hlbgd_them_thong_so( $trang, $tat_ca ) {
+	global $wpdb;
+	$mau = '~(<h3 class="title">\s*<a href="[^"]*/([a-z0-9-]+)/"[^>]*>[^<]*</a>\s*</h3>\s*)(<div class="price">)~';
+	if ( ! $tat_ca || ! preg_match_all( $mau, $trang, $thay ) ) {
+		return $trang;
+	}
+	$slug = array_values( array_unique( $thay[2] ) );
+	$cho  = implode( ',', array_fill( 0, count( $slug ), '%s' ) );
+	$id   = array();
+	foreach ( $wpdb->get_results( $wpdb->prepare( "SELECT ID, post_name FROM $wpdb->posts WHERE post_type = 'product' AND post_status = 'publish' AND post_name IN ($cho)", $slug ) ) as $dong ) {
+		$id[ $dong->post_name ] = (int) $dong->ID;
+	}
+	$moi = preg_replace_callback( $mau, function ( $khop ) use ( $id, $tat_ca ) {
+		$ts   = isset( $id[ $khop[2] ], $tat_ca[ $id[ $khop[2] ] ] ) ? $tat_ca[ $id[ $khop[2] ] ] : array( 'lm' => '', 'ip' => '' );
+		$dong = ( $ts['lm'] ? '<b>' . esc_html( $ts['lm'] ) . ' lm</b>' : '' ) . ( $ts['ip'] ? '<b>' . esc_html( $ts['ip'] ) . '</b>' : '' );
+		return $khop[1] . ( $dong ? '<div class="hlbgd-thong-so">' . $dong . '</div>' : '' ) . $khop[3];
+	}, $trang );
+	return null === $moi ? $trang : $moi;
+}
+
 /** Chèn các khối vào mã trang chủ do theme in ra. */
 function hlbgd_sua_trang_chu( $trang ) {
 	$chen = function ( $moc, $moi ) use ( &$trang ) {
@@ -203,8 +226,8 @@ function hlbgd_sua_trang_chu( $trang ) {
 	$chen( '<div class="slider-home">', $khoi['banner'] . '<div class="slider-home">' );
 	$chen( '<div class="product-home clearfix">', $khoi['cong_suat'] . $khoi['cam_ket'] . '<div class="product-home clearfix">' );
 
-	$moi = preg_replace_callback( '~<h2><a href="([^"]*/den-led-nha-xuong-\d+w/)"[^>]*>[^<]*</a></h2>~', function ( $khop ) use ( $khoi ) {
-		return isset( $khoi['hang'][ $khop[1] ] ) ? $khop[0] . $khoi['hang'][ $khop[1] ] : $khop[0];
+	$moi = preg_replace_callback( '~<h2><a href="([^"]*/(den-led-nha-xuong-\d+w)/)"[^>]*>[^<]*</a></h2>~', function ( $khop ) use ( $khoi ) {
+		return isset( $khoi['hang'][ $khop[2] ] ) ? $khop[0] . $khoi['hang'][ $khop[2] ] : $khop[0];
 	}, $trang );
 	if ( null !== $moi ) {
 		$trang = $moi;
@@ -216,7 +239,7 @@ function hlbgd_sua_trang_chu( $trang ) {
 	if ( $khoi['du_an'] && $cuoi ) {
 		$trang = substr( $trang, 0, $dau ) . '<div class="hlbgd-du-an">' . $khoi['du_an'] . '</div></div></div>' . substr( $trang, $cuoi );
 	}
-	return $trang;
+	return hlbgd_them_thong_so( $trang, $khoi['thong_so'] );
 }
 
 /** Dựng sẵn các khối trước khi trang in ra, rồi mới bắt đầu giữ mã trang. */
@@ -226,8 +249,7 @@ function hlbgd_bat_dau() {
 	}
 	$hang = array();
 	foreach ( get_terms( array( 'taxonomy' => 'product_cat', 'parent' => 0, 'hide_empty' => true ) ) as $dm ) {
-		$link          = get_term_link( $dm );
-		$hang[ $link ] = hlbgd_link_hang( array( '', $link ) );
+		$hang[ $dm->slug ] = hlbgd_link_hang( $dm );
 	}
 	$GLOBALS['hlbgd_khoi'] = array(
 		'banner'    => hlbgd_banner(),
@@ -235,25 +257,11 @@ function hlbgd_bat_dau() {
 		'cam_ket'   => hlbgd_cam_ket(),
 		'hang'      => $hang,
 		'du_an'     => hlbgd_du_an(),
+		'thong_so'  => function_exists( 'hlb_tat_ca_san_pham' ) ? hlb_tat_ca_san_pham() : array(),
 	);
 	ob_start( 'hlbgd_sua_trang_chu' );
 }
 add_action( 'template_redirect', 'hlbgd_bat_dau', 99 );
-
-/** Thẻ sản phẩm trang chủ: thêm quang thông và IP, đọc qua plugin HLB Lọc sản phẩm. */
-function hlbgd_them_thong_so( $gia_html, $sp ) {
-	if ( is_admin() || empty( $GLOBALS['hlbgd_khoi'] ) || ! function_exists( 'hlb_tat_ca_san_pham' ) ) {
-		return $gia_html;
-	}
-	$tat_ca = hlb_tat_ca_san_pham();
-	if ( empty( $tat_ca[ $sp->get_id() ] ) ) {
-		return $gia_html;
-	}
-	$ts   = $tat_ca[ $sp->get_id() ];
-	$dong = ( $ts['lm'] ? '<b>' . esc_html( $ts['lm'] ) . ' lm</b>' : '' ) . ( $ts['ip'] ? '<b>' . esc_html( $ts['ip'] ) . '</b>' : '' );
-	return $dong ? '<span class="hlbgd-thong-so">' . $dong . '</span>' . $gia_html : $gia_html;
-}
-add_filter( 'woocommerce_get_price_html', 'hlbgd_them_thong_so', 99, 2 );
 
 
 /* ==================== 4. THANH LIÊN HỆ TRÊN ĐIỆN THOẠI ==================== */
