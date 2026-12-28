@@ -30,6 +30,7 @@ Agent nhận bộ từ khóa, nghiên cứu SERP, lập outline gửi duyệt, v
 | du_lieu_san_pham_HLB_<ngày>.csv | Mục lục 113 sản phẩm (model, đường dẫn), không phải nguồn số liệu (07/12/2026). Làm mới bằng `python tools/lam_moi_csv.py` (giữ một file mới nhất, bản cũ trong git); lọc bằng `tools/loc_san_pham.py` |
 | tieu_chuan_da_kiem.csv | Mã tiêu chuẩn đã tra nguồn, có bản thay thế |
 | tools/dang_san_pham.py | Đưa một mẫu trong `san_pham/` lên website dạng nháp: ảnh, giá, danh mục, bảng đầu trang, ô thông số của theme, Rank Math. Mặc định chỉ xem trước; `--post` khi người dùng đã đồng ý mẫu đó |
+| plugin/ | Plugin WordPress "HLB Lọc sản phẩm" (sidebar công suất, bộ lọc giá, IP, góc chiếu, thông số trên thẻ, bố cục điện thoại); file cài `hlb-loc-san-pham.zip`, hướng dẫn `HUONG_DAN_CAI.md`. Sửa mã xong phải nén lại zip |
 | tools/loc_san_pham.py | Lọc CSV sản phẩm theo từ khóa (công suất, hãng, tên dòng), để Agent không đọc cả file CSV |
 | tools/nghien_cuu.py | Lấy SERP (SerpApi), lưu văn bản bài top, lưu outline đã chốt (`luu-outline`) |
 | tools/kiem_tra_bai.py | Kiểm tra lỗi cơ học của bài (dấu gạch, từ cấm, link, độ dài SEO, định dạng số, giọng văn, heading lệch outline, đoạn trùng bài top). Thoát mã 1 khi còn LỖI |
@@ -223,6 +224,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 9. Việc còn chờ người dùng
 
+- **Cài plugin lọc sản phẩm (28/12/2026):** người dùng đã duyệt giao diện, tự cài theo `plugin/HUONG_DAN_CAI.md`; cài xong thì Agent kiểm lại website thật. Quyết định và việc còn hỏi ở `phong-van/2026-12-28-sidebar-bo-loc.md`.
 - **Sản phẩm mới đợt 1 (28/12/2026):** 12 mẫu (8 Rạng Đông, 4 Philips BY239P) ở `san_pham/`, xem ở `san_pham/xem_truoc_dot_1.html`, file nhập nháp `san_pham/nhap_woocommerce_dot_1.csv`. HB08 150W (id 9432) đã công khai trong wp-admin 28/12/2026. 11 mẫu kia là bản nháp (id ở `san_pham/<slug>/dang.json`, tạo bằng `tools/dang_san_pham.py`), không nhập file CSV nữa kẻo trùng. Bảo hành HB03, HB08 ghi 24 tháng (người dùng chốt 28/12/2026, hãng ghi 3 năm); 4 mẫu Philips ghi 24 tháng, Việt Nam (người dùng chốt 28/12/2026). Chờ người dùng: xem và đăng 11 nháp; xuất xứ "Việt Nam" của 8 mẫu Rạng Đông. Ảnh hãng: Rạng Đông, Philips đã cho phép dùng (người dùng xác nhận 28/12/2026). Danh mục: sản phẩm không có đúng mức công suất thì chỉ xếp vào mục thương hiệu gốc, `den-led-nha-xuong-philips`, `den-led-nha-xuong-rang-dong` (tạo 28/12/2026, người dùng chốt; chưa có mô tả, chưa thêm menu); đang có LED80 60W và HB02 70W. B11-50 (id 643) đang bán bị gắn nhầm Cao cấp 100w, chờ người dùng quyết định.
 
 - **Tách tiêu chí chấm có điểm riêng (đã đủ 8 bài chấm theo v3):** checklist đã có mục nhưng chưa có điểm riêng cho: so với bài top SERP (E3, D10), chất lượng ảnh (S7), đoạn trả lời nhanh và FAQ đứng riêng vẫn hiểu (I3, S8), độ mới của giá và thông số. Tách thì tăng phiên bản thang chấm (v4).
