@@ -702,6 +702,10 @@ def test_gan_nghia_chon_ung_vien():
     assert gan[0]["ten"] == "Báo giá đèn cao áp nhà xưởng" and len(gan) == 4, gan
     # Bai moi ma website da co bai cung slug: trung that, phai giu lai de bao
     assert [t["id"] for t in g.bo_chinh_no(trang[:3], "Bai_gia")] == [1, 2, 3]
+    # Tu hiem nang hon tu co o moi tieu de: "cao ap" phai hon "nha xuong"
+    ds2 = [dict(trang[2], ten=t) for t in ("Đèn nhà xưởng 100w", "Đèn nhà xưởng 150w", "Đèn nhà xưởng 200w", "Bóng cao áp", "Xích")]
+    d2 = g.diem_hiem("đèn cao áp nhà xưởng", ds2)
+    assert d2[3] > d2[0] > d2[4] == 0, d2
     nhieu = [dict(trang[2], ten="Trang %d" % i, link=web + "t%d/" % i) for i in range(12)]
     diem = [[1 - i / 100 for i in range(12)], [i / 100 for i in range(12)]]
     ten = [t["ten"] for t in g.chon(nhieu, diem, [0] * 12, khoa)]

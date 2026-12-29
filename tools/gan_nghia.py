@@ -10,6 +10,7 @@ Bài cũ đang viết lại (ID trong bai_cu.txt) và chính danh mục đang l�
 
 Điểm chỉ để XẾP THỨ TỰ ứng viên, không phải ngưỡng trùng: thử ngày 29/12/2026 với 21 bài đã viết lại, bài gốc luôn nằm
 trong 3 trang đầu, nhưng bài trùng thật (0,79-0,84) và bài chỉ cùng ngành (tới 0,79) có điểm sát nhau. Agent đọc H2 rồi kết luận.
+Điểm nghĩa cộng thêm phần chữ hiếm (TRONG_SO_CHU): các trang "đèn nhà xưởng" na ná nhau nên từ riêng như "cao áp" phải được tính thêm.
 Không có mô hình (phiên cloud) thì xếp theo chữ chung với từ khóa và báo rõ. Chỉ đọc website, không ghi gì.
 """
 import argparse
@@ -18,6 +19,7 @@ import glob
 import hashlib
 import html
 import json
+import math
 import os
 import re
 import sys
@@ -34,6 +36,7 @@ KHOA = os.path.join(audit_web.OUT, "embed_ngan.lock")
 CHO_KHOA = 600      # giây; lần đầu tính hết các trang mất khoảng 2 phút, nhiều agent chạy cùng lúc thì chờ nhau
 TOI_DA = 6
 CHU_H2 = 600        # số ký tự H2 đưa vào mô hình
+TRONG_SO_CHU = 0.1  # thử 29/12/2026: 21 bài đối chiếu không tụt hạng, bài "báo giá bóng đèn cao áp" từ hạng 17 lên 6; 0,2 thì bài gần nghĩa bị đẩy ra
 CHU_BO = {"đèn", "led", "là", "gì", "và", "cho", "các", "của"}
 
 
@@ -143,6 +146,14 @@ def diem_chu(tu_khoa, trang):
     return [len(can & tu(t["ten"])) / len(can) + 0.01 * len(can & tu(" ".join(t["h2"]))) / len(can) for t in trang]
 
 
+def diem_hiem(tu_khoa, trang):
+    """Như diem_chu nhưng chỉ xét tiêu đề và từ có ở ít trang thì nặng hơn từ có ở khắp nơi ("nhà", "xưởng")."""
+    ten = [set(nghien_cuu.chuan(t["ten"]).split()) for t in trang]
+    nang = {w: max(math.log(len(ten) / (1 + sum(w in x for x in ten))), 0.01) for w in set(nghien_cuu.chuan(tu_khoa).split()) - CHU_BO}
+    tong = sum(nang.values()) or 1
+    return [sum(v for w, v in nang.items() if w in x) / tong for x in ten]
+
+
 @contextlib.contextmanager
 def _khoa():
     os.makedirs(audit_web.OUT, exist_ok=True)
@@ -168,6 +179,8 @@ def diem_nghia(tu_khoa, trang):
         import numpy as np
         import torch
         from sentence_transformers import SentenceTransformer
+        from transformers.utils import logging as hf_log
+        hf_log.disable_progress_bar()  # thanh "Loading weights" dài hàng nghìn ký tự, tốn token của agent
     except ImportError:
         return None, "máy này chưa cài sentence-transformers"
     vao = ["title: %s | text: %s" % (t["ten"], "; ".join(t["h2"])[:CHU_H2] or "none") for t in trang]
@@ -237,6 +250,8 @@ def main():
     chu = diem_chu(a.tu_khoa[0], trang)
     diem, ly_do = diem_nghia(a.tu_khoa, trang)
     cach = "nghĩa" if diem else "chữ"
+    if diem:
+        diem = [[n + TRONG_SO_CHU * h for n, h in zip(d, diem_hiem(k, trang))] for k, d in zip(a.tu_khoa, diem)]
     gan = chon(trang, diem or [diem_chu(k, trang) for k in a.tu_khoa], chu, a.tu_khoa)
     luu_y = []
     if not diem:

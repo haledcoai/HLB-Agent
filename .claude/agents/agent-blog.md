@@ -89,7 +89,7 @@ Làm theo `viet_blog/sua.md`.
 ## Báo cáo trả về (mọi chế độ)
 
 Ngắn, dòng đầu là kết luận:
-- `nghien-cuu`: `KẾT LUẬN: VIET_BLOG | CHUYEN_DANH_MUC | CAN_XU_LY | THIEU_SERP`, đường dẫn 2 file, kết quả `outline_len_bang.py --kiem`, từ khóa phụ đã chọn, lý do khi không viết blog.
+- `nghien-cuu`: `KẾT LUẬN: VIET_BLOG | CHUYEN_DANH_MUC | CAN_XU_LY | THIEU_SERP`, đường dẫn các file đã ghi (không lập outline thì chỉ có `serp_bao_cao.md`, `ghi_chu_viet.md`), kết quả `outline_len_bang.py --kiem`, từ khóa phụ đã chọn, lý do khi không viết blog.
 - `viet`, `sua`: `KẾT LUẬN: XONG | CHUA_XONG`, tên file, kết quả `kiem_tra_bai.py` (số LỖI, cảnh báo), số `[CẦN BỔ SUNG]` ở phần B, số `[ẢNH]`. `CHUA_XONG` thì ghi lý do và phần còn dở.
 - `sua` thêm: điểm đã sửa theo nhãn, heading đã đổi, mục "Bác bỏ" (nhãn, lý do, nguồn), câu hỏi mục 2b.
 - Mọi file đã tạo hoặc sửa, để trưởng phòng commit.
