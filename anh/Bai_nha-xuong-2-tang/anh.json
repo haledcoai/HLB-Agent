@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "Tỷ lệ dầm và khoảng cách vẽ minh họa, không theo số đo thật",
       "mo_ta": "Sơ đồ mặt cắt tầng 1 có vùng khuất sáng dưới dầm và đèn đặt lệch dầm",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9536,
       "dai_dien": false,
       "ghi_chu": "Sơ đồ minh họa khái niệm, không theo số đo thật",
       "prompt": "",
@@ -22,7 +22,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói dầm sàn chắn chùm sáng ở hai bên, đèn nên đặt giữa hai dầm; ảnh minh họa đúng ý đó",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-vung-khuat-sang-duoi-dam-tang-1.jpg",
+      "sha_da_tai": "9ae0086ac572739cfa7ea755e49b7e052ecdc3426dcd043994fb4bd7931de60f",
+      "chu_thich_da_ghi": "Đặt đèn giữa hai dầm để dầm sàn che bớt ít chùm sáng nhất ở tầng 1"
     },
     {
       "ten": "den-led-dien-quang-bdq-ledbu10-50-tang-1.jpg",
@@ -45,7 +49,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn chọn đèn tầng 1 nói Điện Quang BĐQ LEDBU10-50; ảnh là đúng model đó",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-led-nha-xuong-b11-100-tang-2.jpg",
@@ -68,7 +74,9 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn chọn đèn tầng 2 nói B11-100; ảnh là đúng model đó",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "mat-cat-khung-thep-nha-xuong-2-tang.jpg",
@@ -80,7 +88,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ mặt cắt khung thép nhà xưởng hai tầng, ba nhịp 7 + 8 + 7 m, tầng 1 cao 5,3 m và tầng 2 cao 5 m",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9537,
       "dai_dien": true,
       "ghi_chu": "Sơ đồ Python, số lấy từ dòng [ẢNH] trong bài",
       "prompt": "",
@@ -91,7 +99,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói bản vẽ ví dụ ba nhịp 7 + 8 + 7 m, tầng 1 cao 5,3 m, tầng 2 cao 5 m; ảnh vẽ đúng các số đó",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/mat-cat-khung-thep-nha-xuong-2-tang.jpg",
+      "sha_da_tai": "1db1f3daa174fcef34de8c7467f82353a30fbec46c4b3bdbee7947f0d55e2a60",
+      "chu_thich_da_ghi": "Khung thép nhà xưởng 2 tầng ba nhịp, tầng 1 cao 5,3 m, tầng 2 cao 5 m"
     }
   ]
 }
