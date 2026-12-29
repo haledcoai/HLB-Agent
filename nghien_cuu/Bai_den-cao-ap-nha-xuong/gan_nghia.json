@@ -1,0 +1,65 @@
+{
+  "luc": "2026-12-29T11:12+07:00",
+  "tu_khoa": [
+    "đèn cao áp nhà xưởng",
+    "đèn cao áp nhà xưởng 250w"
+  ],
+  "cach": "nghĩa",
+  "luu_y": [],
+  "gan": [
+    {
+      "loai": "danh_muc",
+      "id": 70,
+      "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/",
+      "ten": "Đèn LED nhà xưởng 150w",
+      "diem": 0.799,
+      "vi_sao": "gần từ khóa chính",
+      "ghi_chu": ""
+    },
+    {
+      "loai": "danh_muc",
+      "id": 75,
+      "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-120w/",
+      "ten": "Đèn LED nhà xưởng 120w",
+      "diem": 0.795,
+      "vi_sao": "gần từ khóa chính",
+      "ghi_chu": ""
+    },
+    {
+      "loai": "blog",
+      "id": 2387,
+      "link": "https://denlednhaxuongcaocap.com/tu-van/den-led-nha-xuong-300w/",
+      "ten": "TOP 7 đèn LED nhà xưởng 300W bán chạy, giá tốt",
+      "diem": 0.795,
+      "vi_sao": "gần từ khóa chính",
+      "ghi_chu": ""
+    },
+    {
+      "loai": "danh_muc",
+      "id": 72,
+      "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/",
+      "ten": "Đèn LED nhà xưởng 100w",
+      "diem": 0.791,
+      "vi_sao": "gần từ khóa chính",
+      "ghi_chu": ""
+    },
+    {
+      "loai": "blog",
+      "id": 2621,
+      "link": "https://denlednhaxuongcaocap.com/tu-van/den-led-nha-xuong-philips/",
+      "ten": "99+ Đèn LED nhà xưởng Philips, đèn LED Highbay Philips bán chạy",
+      "diem": 0.79,
+      "vi_sao": "gần từ khóa chính",
+      "ghi_chu": ""
+    },
+    {
+      "loai": "danh_muc",
+      "id": 74,
+      "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/",
+      "ten": "Đèn LED nhà xưởng 250w",
+      "diem": 0.771,
+      "vi_sao": "gần từ khóa phụ \"đèn cao áp nhà xưởng 250w\"",
+      "ghi_chu": ""
+    }
+  ]
+}
