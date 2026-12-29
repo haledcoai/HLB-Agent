@@ -373,24 +373,30 @@ def doc_serp(article):
 
 
 def khop_lien(tu, src):
-    """[(vi tri trong tu, so tu, vi tri trong src)] cac doan tu N_CANH_BAO tu giong nhau LIEN TIEP o ca hai phia. Truoc 29/12/2026
-    chi hoi tung cum co trong nguon khong, nen cac cum nam rai rac bi ghep thanh mot doan dai."""
+    """[(vi tri trong tu, so tu, vi tri trong src)] cac doan tu N_CANH_BAO tu giong nhau LIEN TIEP o ca hai phia, khong
+    chong nhau, uu tien doan dai nhat (29/12/2026: quet tu trai sang lam doan ngan dung truoc cat mat doan dai)."""
     vi_tri = {}
     for p in range(len(src) - N_CANH_BAO + 1):
         vi_tri.setdefault(tuple(src[p:p + N_CANH_BAO]), []).append(p)
-    out, i = [], 0
-    while i <= len(tu) - N_CANH_BAO:
-        dai, cho = 0, None
+    khop = []
+    for i in range(len(tu) - N_CANH_BAO + 1):
         for p in vi_tri.get(tuple(tu[i:i + N_CANH_BAO]), ()):
+            if i and p and tu[i - 1] == src[p - 1]:
+                continue  # nam trong doan bat dau truoc do
             n = N_CANH_BAO
             while i + n < len(tu) and p + n < len(src) and tu[i + n] == src[p + n]:
                 n += 1
-            if n > dai:
-                dai, cho = n, p
-        if dai:
-            out.append((i, dai, cho))
-        i += dai or 1
-    return out
+            khop.append((n, i, p))
+    out, da_dung = [], [False] * len(tu)
+    for n, i, p in sorted(khop, key=lambda x: (-x[0], x[1], x[2])):
+        dau = i
+        for k in range(i, i + n + 1):  # phan con trong cua doan nay, du dai thi van tinh
+            if k == i + n or da_dung[k]:
+                if k - dau >= N_CANH_BAO:
+                    out.append((dau, k - dau, p + dau - i))
+                    da_dung[dau:k] = [True] * (k - dau)
+                dau = k + 1
+    return sorted(out)
 
 
 def tach_tu(dong_bai):

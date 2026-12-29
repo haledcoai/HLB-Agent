@@ -446,15 +446,17 @@ def chua_kiem(x, dk):
     """Ly do lan quet nay chua kiem lai duoc loi x cua lan truoc; None khi da kiem ma khong thay loi (da het).
 
     dk: toan_site, loai_quet (loai trang quet du ca loai), trang (URL chuan moi trang lan nay), da_doc (trang co HTML),
-    embed (da so nghia xong), sitemap (doc duoc), sitemap_du (doc du moi sitemap con), robots (doc duoc),
+    embed (da so nghia xong), sitemap (tap URL chuan doc duoc, None khi khong doc duoc), sitemap_du (doc du moi sitemap con), robots (doc duoc),
     moi_link ({link: cac trang chua no}), kq_link ({link: (status, dich)}).
     """
     ma, u = x["ma"], chuan_url(x["url"])
     if ma in ("mo_coi", "ngoai_sitemap", "sitemap_thieu", "sitemap_loi", "robots_sitemap", "robots_chan") and not dk["toan_site"]:
         return "chỉ kiểm khi quét toàn site"
-    if ma in ("sitemap_thieu", "ngoai_sitemap", "sitemap_loi") and not dk["sitemap"]:
+    if ma in ("sitemap_thieu", "ngoai_sitemap", "sitemap_loi") and dk["sitemap"] is None:
         return "không đọc được sitemap"
     if ma == "sitemap_loi" and not dk["sitemap_du"]:
+        return "không đọc đủ sitemap"
+    if ma == "ngoai_sitemap" and u in dk["trang"] and u not in dk["sitemap"] and not dk["sitemap_du"]:
         return "không đọc đủ sitemap"
     if ma in ("robots_sitemap", "robots_chan") and not dk["robots"]:
         return "không đọc được robots.txt"
@@ -478,8 +480,8 @@ def chua_kiem(x, dk):
         if u not in {chuan_url(s) for s in dk["moi_link"].get(link, ())}:
             return None  # trang khong con dat link nay
         status, dich = dk["kq_link"].get(link, (0, link))
-        if status in (0, 429) or (ma == "link_hong" and (status in (404, 410) or status >= 500)):
-            return "chưa mở lại được link"
+        if status == 0 or status >= 400:  # ca 401, 403: may chu tu choi, chua biet link con song khong
+            return "chưa mở lại được link" + (" (HTTP %s)" % status if status else "")
         if ma == "link_chuyen_huong" and status < 400 and chuan_url(dich) != chuan_url(link):
             return "chưa mở lại được link"
     return None
@@ -618,8 +620,10 @@ def main():
                    "Bật sitemap trong Rank Math.")
         else:
             trong_sm = {chuan_url(u) for u in sm}
+            if sm_hong:  # thieu sitemap con: khong ket luan trang nao vang mat
+                ghi_chu.append("Không đọc được sitemap con %s: không xét trang ngoài sitemap" % ", ".join(sm_hong))
             for t in trang:
-                if chuan_url(t["url"]) not in trong_sm:
+                if not sm_hong and chuan_url(t["url"]) not in trong_sm:
                     L.them(t, "ngoai_sitemap", "ky_thuat", "vua", "Trang không có trong sitemap.",
                            "Kiểm tra Rank Math: loại trang hoặc trang này có bị loại khỏi sitemap.")
             dang_co = {chuan_url(t["url"]) for t in trang}
@@ -694,7 +698,7 @@ def main():
     co_loai = {t["loai"] for t in trang}  # loai tra ve 0 trang: coi la doc loi, khong ket luan trang da go
     dk = {"toan_site": toan_site, "loai_quet": set() if urls_chon else loai_can & co_loai,
           "trang": {chuan_url(t["url"]) for t in trang}, "da_doc": {chuan_url(u) for u in parsed}, "embed": embed_ok,
-          "sitemap": sm is not None, "sitemap_du": not sm_hong, "robots": robots_ok, "moi_link": moi_link, "kq_link": kq_link}
+          "sitemap": None if sm is None else {chuan_url(u) for u in sm}, "sitemap_du": not sm_hong, "robots": robots_ok, "moi_link": moi_link, "kq_link": kq_link}
     for k, x in cu.items():
         if k in gap:
             continue

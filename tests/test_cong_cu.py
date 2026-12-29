@@ -928,7 +928,7 @@ def test_audit_chi_dong_loi_da_kiem_lai():
     a, b, link = aw.SITE + "/tu-van/a/", aw.SITE + "/tu-van/b/", "https://vi-du.com/x"
     def dk(**k):
         hai = {aw.chuan_url(a), aw.chuan_url(b)}
-        return {"toan_site": True, "loai_quet": {"blog"}, "trang": hai, "da_doc": hai, "embed": True, "sitemap": True,
+        return {"toan_site": True, "loai_quet": {"blog"}, "trang": hai, "da_doc": hai, "embed": True, "sitemap": hai,
                 "sitemap_du": True, "robots": True, "moi_link": {link: {a}}, "kq_link": {link: (200, link)}, **k}
     def loi(ma, **k):
         return {"ma": ma, "url": a, "loai_trang": "blog", **k}
@@ -940,14 +940,67 @@ def test_audit_chi_dong_loi_da_kiem_lai():
     # phep kiem bi bo qua hoac loi: khong dong
     mot = {aw.chuan_url(a)}
     for x, k in ((nghia, {"embed": False}), (nghia, {"toan_site": False, "trang": mot}), (loi("mo_coi"), {"toan_site": False}),
-                 (loi("ngoai_sitemap"), {"sitemap": False}), (loi("sitemap_loi"), {"sitemap_du": False}),
+                 (loi("ngoai_sitemap"), {"sitemap": None}), (loi("ngoai_sitemap"), {"sitemap": set(), "sitemap_du": False}), (loi("sitemap_loi"), {"sitemap_du": False}),
                  (loi("robots_chan"), {"robots": False}), (loi("title_do_dai"), {"da_doc": set()}),
                  (loi("title_trung"), {"da_doc": mot}), (hong, {"kq_link": {}}), (hong, {"kq_link": {link: (0, link)}}),
                  (loi("h1_do_dai"), {"trang": set(), "loai_quet": set()})):
         assert aw.chua_kiem(x, dk(**k)), (x, k)
+    # may chu tu choi (401, 403...): chua xac minh duoc link, khong dong
+    for st in (401, 403, 405, 451, 503):
+        for x in (hong, loi("link_chuyen_huong", url_2=link)):
+            assert "HTTP %d" % st in aw.chua_kiem(x, dk(kq_link={link: (st, link)}))
+    # thieu sitemap con nhung da thay trang trong phan doc duoc: dong
+    assert aw.chua_kiem(loi("ngoai_sitemap"), dk(sitemap_du=False)) is None
     # trang da go, link da bo khoi trang: dong
     assert aw.chua_kiem(loi("h1_do_dai"), dk(trang=set())) is None
     assert aw.chua_kiem(hong, dk(moi_link={}, kq_link={})) is None
+
+
+def test_audit_thieu_sitemap_con_khong_bao_vang_mat():
+    import audit_web as aw
+    a, b = aw.SITE + "/tu-van/a/", aw.SITE + "/tu-van/b/"
+    ten = ("OUT", "CACHE", "ds_trang", "tai_html", "mo_link", "get")
+    goc = [getattr(aw, n) for n in ten]
+
+    def get(hong):
+        def g(u, **_):
+            if u.endswith("sitemap_index.xml"):
+                return "<loc>%s/s1.xml</loc><loc>%s/s2.xml</loc>" % (aw.SITE, aw.SITE)
+            if u.endswith("s1.xml"):
+                return "<loc>%s</loc>" % a
+            if u.endswith("s2.xml") and not hong:
+                return ""
+            raise OSError("HTTP 503")
+        return g
+    try:
+        for hong, so in ((False, 1), (True, 0)):
+            with tempfile.TemporaryDirectory() as d:
+                aw.OUT, aw.CACHE = d, os.path.join(d, "cache")
+                os.makedirs(aw.CACHE)
+                aw.ds_trang = lambda _l: [{"loai": "blog", "id": i, "url": u, "ten": "T", "noi_dung": "<p>chu</p>"}
+                                          for i, u in ((1, a), (2, b))]
+                aw.tai_html = lambda u, _m: {"url": u, "status": 200, "final": u, "html": "<html></html>"}
+                aw.mo_link, aw.get = (lambda u, lan=0: (200, u)), get(hong)
+                ra = os.path.join(d, "ra.json")
+                _chay(aw.main, ["x", "--khong-embed", "--ra", ra])
+                with open(ra, encoding="utf-8") as fh:
+                    kq = json.load(fh)
+                assert sum(x["ma"] == "ngoai_sitemap" for x in kq["loi"]) == so, hong
+                assert any("s2.xml" in g for g in kq["tom_tat"]["ghi_chu"]) == hong
+    finally:
+        for n, v in zip(ten, goc):
+            setattr(aw, n, v)
+
+
+def test_khop_lien_uu_tien_doan_dai():
+    import nghien_cuu
+    k, tu = nghien_cuu.khop_lien, ["t%d" % i for i in range(60)]
+    # doan ngan dung truoc chong len doan dai: phai ra doan 29 tu, khong phai 10 va 20
+    assert k(tu[:30], tu[:10] + ["x"] + tu[1:30]) == [(1, 29, 11)]
+    # phan con du dai cua doan bi chong van tinh, khong tinh trung tu nao hai lan
+    kq = k(tu, tu[:25] + ["x"] + tu[15:60])
+    assert kq == [(0, 15, 0), (15, 45, 26)] and sum(n for _, n, _ in kq) == len(tu)
+    assert k(tu[:9], tu) == [] and k(tu[:20], tu) == [(0, 20, 0)]
 
 
 def test_csv_mat_thong_so():
