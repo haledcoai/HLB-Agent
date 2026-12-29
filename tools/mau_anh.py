@@ -47,8 +47,15 @@ from matplotlib.text import Text
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 plt.rcParams["font.family"] = ["Segoe UI", "Arial", "DejaVu Sans"]
 
-NAVY, AMBER, GRAY, LIGHT = "#1f3a5f", "#f2a71b", "#5b6573", "#eef2f7"
-AMBER_DAM, AMBER_TIEU_DE, CHU = "#b5770a", "#d48f0c", "#222222"
+# Bang mau (nguoi dung chot 29/12/2026):
+#   XANH: mau thuong hieu HLB, chi cho doi tuong chinh can nhan, moi hinh mot doi tuong, khong to mang lon
+#   VANG: chi cho anh sang (chum sang, mat phat sang, vung duoc chieu), khong dung de trang tri, canh bao
+#   THEP, NHAT, NET, GRAY: ket cau, nen, than den, duong net, kich thuoc; CHU: tieu de va chu thuong
+XANH, VANG, CHU = "#505CFD", "#FFD84D", "#222222"
+THEP, NHAT, NET, GRAY = "#8b9096", "#e4e6e8", "#55595e", "#5f6368"
+LIGHT = "#f1f2f3"
+# Mau cu, chi giu de ve_so_do.py cua bai da lam con chay duoc. Khong dung cho anh moi.
+NAVY, AMBER, AMBER_DAM, AMBER_TIEU_DE = "#1f3a5f", "#f2a71b", "#b5770a", "#d48f0c"
 
 RONG_IN, DPI, RONG_PX = 8.2, 200, 820
 MIN_CAO_IN, MAX_CAO_IN = 4.0, 8.0
@@ -78,7 +85,7 @@ def tieu_de(fig, chu, phu=None):
     if phu:
         raise SystemExit("Không ghi phụ đề trong ảnh: \"%s\". Ghi ở --ghi-chu-duoi-anh hoặc --chu-thich khi tao_anh.py ghi" % phu)
     h = fig.get_figheight()
-    fig.text(0.5, 1 - 0.42 / h, chu, ha="center", va="center", fontsize=16, weight="bold", color=NAVY)
+    fig.text(0.5, 1 - 0.42 / h, chu, ha="center", va="center", fontsize=16, weight="bold", color=CHU)
     if phu:
         fig.text(0.5, 1 - 0.78 / h, phu, ha="center", va="center", fontsize=10.5, color=GRAY)
 
@@ -143,6 +150,12 @@ def _mui_ten(ax, a, b, mau=GRAY):
     ax.annotate("", a, b, arrowprops=dict(arrowstyle="<->", color=mau, lw=1.2))
 
 
+def nen_dat(ax, a, b, y=0, day=0.35):
+    """Mat nen tu a den b o cao do y, gach cheo phia duoi (day theo don vi truc)."""
+    ax.add_patch(Rectangle((a, y - day), b - a, day, fc="white", ec=THEP, hatch="////", lw=0))
+    ax.plot([a, b], [y, y], color=NET, lw=1.6)
+
+
 # ---------- Mau ----------
 
 def luoi_bo_tri(dai, rong, so_cot, so_hang, tieu_de_anh, phu_de=None, ghi_chu=None):
@@ -163,12 +176,12 @@ def luoi_bo_tri(dai, rong, so_cot, so_hang, tieu_de_anh, phu_de=None, ghi_chu=No
     ax.set_aspect("equal")
     ax.axis("off")
 
-    ax.add_patch(Rectangle((0, 0), dai, rong, fc=LIGHT, ec=NAVY, lw=2))
+    ax.add_patch(Rectangle((0, 0), dai, rong, fc=LIGHT, ec=NET, lw=2))
     for i in range(so_cot):
         for j in range(so_hang):
             x, y = kc_dai / 2 + i * kc_dai, kc_rong / 2 + j * kc_rong
-            ax.add_patch(Circle((x, y), kc * 0.34, fc=AMBER, alpha=0.18, ec="none"))
-            ax.add_patch(Circle((x, y), kc * 0.15, fc=AMBER, ec=NAVY, lw=1))
+            ax.add_patch(Circle((x, y), kc * 0.34, fc=VANG, alpha=0.35, ec="none"))
+            ax.add_patch(Circle((x, y), kc * 0.15, fc=VANG, ec=NET, lw=1))
 
     _mui_ten(ax, (0, -2 * u), (dai, -2 * u))
     ax.text(dai / 2, -4 * u, "%s m" % so_vn(dai, 0 if dai == int(dai) else 1), ha="center", fontsize=12, color=GRAY, weight="bold")
@@ -176,13 +189,13 @@ def luoi_bo_tri(dai, rong, so_cot, so_hang, tieu_de_anh, phu_de=None, ghi_chu=No
     ax.text(-3.8 * u, rong / 2, "%s m" % so_vn(rong, 0 if rong == int(rong) else 1), va="center", rotation=90,
             fontsize=12, color=GRAY, weight="bold")
     if so_cot > 1:
-        _mui_ten(ax, (kc_dai / 2, rong + 1.2 * u), (kc_dai * 1.5, rong + 1.2 * u), NAVY)
+        _mui_ten(ax, (kc_dai / 2, rong + 1.2 * u), (kc_dai * 1.5, rong + 1.2 * u), XANH)
         ax.text(kc_dai, rong + 1.7 * u, "%s m" % so_vn(kc_dai, 0 if kc_dai == int(kc_dai) else 1), ha="center",
-                fontsize=11, color=NAVY, weight="bold")
+                fontsize=11, color=XANH, weight="bold")
     if so_hang > 1:
-        _mui_ten(ax, (dai + 1.2 * u, kc_rong / 2), (dai + 1.2 * u, kc_rong * 1.5), NAVY)
+        _mui_ten(ax, (dai + 1.2 * u, kc_rong / 2), (dai + 1.2 * u, kc_rong * 1.5), XANH)
         ax.text(dai + 1.8 * u, kc_rong, "%s m" % so_vn(kc_rong, 0 if kc_rong == int(kc_rong) else 1), va="center",
-                fontsize=11, color=NAVY, weight="bold")
+                fontsize=11, color=XANH, weight="bold")
     tieu_de(fig, tieu_de_anh, phu_de)
     chan_trang(fig, ghi_chu)
     return fig
@@ -203,10 +216,10 @@ def bang_ip(cap="54", tieu_de_anh="Cách đọc cấp bảo vệ IP của đèn 
     ax.set_ylim(0, cao)
     ax.axis("off")
     d = cao - 75  # day phan tren len khi bang dai hon
-    ax.text(60, 68.5 + d, tieu_de_anh, ha="center", fontsize=17, weight="bold", color=NAVY)
+    ax.text(60, 68.5 + d, tieu_de_anh, ha="center", fontsize=17, weight="bold", color=CHU)
     ax.text(42, 52 + d, "IP", ha="center", va="center", fontsize=40, weight="bold", color=GRAY)
-    for x, so, mau, nhan, mau_nhan in ((60, cap[0], NAVY, "Số thứ nhất\nchống bụi", NAVY),
-                                       (78, cap[1], AMBER, "Số thứ hai\nchống nước", AMBER_DAM)):
+    for x, so, mau, nhan, mau_nhan in ((60, cap[0], XANH, "Số thứ nhất\nchống bụi", XANH),
+                                       (78, cap[1], NET, "Số thứ hai\nchống nước", NET)):
         ax.add_patch(FancyBboxPatch((x - 6, 45 + d), 12, 15, boxstyle="round,pad=0.4", fc=mau, ec="none"))
         ax.text(x, 52.5 + d, so, ha="center", va="center", fontsize=38, weight="bold", color="white")
         ax.text(x, 39 + d, nhan, ha="center", va="center", fontsize=11.5, color=mau_nhan, weight="bold", linespacing=1.25)
@@ -222,8 +235,8 @@ def bang_ip(cap="54", tieu_de_anh="Cách đọc cấp bảo vệ IP của đèn 
             ax.text(x0 + 3.5, y, so, ha="center", va="center", fontsize=13, weight="bold", color=mau)
             ax.text(x0 + 7.5, y, nghia, va="center", fontsize=11, color=CHU)
 
-    bang(5, "Số thứ nhất (bụi, vật rắn)", NAVY, bui)
-    bang(61, "Số thứ hai (nước)", AMBER_TIEU_DE, nuoc)
+    bang(5, "Số thứ nhất (bụi, vật rắn)", XANH, bui)
+    bang(61, "Số thứ hai (nước)", NET, nuoc)
     if ghi_chu:
         chan_trang(fig, ghi_chu)  # bao loi: khong ghi chu trong anh (chot 02/12/2026)
     return fig
@@ -249,8 +262,8 @@ def doc_ky_hieu(phan, tieu_de_anh, rong_o=0.3):
     y = h - 0.95 - max(0, (h - 1.3 - tong) / 2)
     for i, ((k, n), c) in enumerate(zip(o, cao)):
         ax.add_patch(Rectangle((trai, y - c), phai - trai, c, fc=LIGHT, ec="none"))
-        ax.add_patch(Rectangle((trai, y - c), rong_kh, c, fc=NAVY, ec="none"))
-        ax.text(trai + rong_kh / 2, y - c / 2, k, ha="center", va="center", fontsize=13, weight="bold", color="white")
+        ax.add_patch(Rectangle((trai, y - c), rong_kh, c, fc=NHAT, ec="none"))
+        ax.text(trai + rong_kh / 2, y - c / 2, k, ha="center", va="center", fontsize=13, weight="bold", color=XANH)
         ax.text(x_nghia, y - c / 2, n, va="center", fontsize=12, color=CHU, linespacing=1.3)
         y -= c + ho
     tieu_de(fig, tieu_de_anh)
@@ -258,13 +271,14 @@ def doc_ky_hieu(phan, tieu_de_anh, rong_o=0.3):
 
 
 def bieu_do_cot(nhan, gia_tri, don_vi, tieu_de_anh, phu_de=None, ghi_chu=None, noi_bat=None, le=0):
-    """Cot dung, so tren dinh cot theo cach viet so VN. noi_bat: chi so cot to mau vang cam."""
+    """Cot dung, so tren dinh cot theo cach viet so VN. noi_bat: chi so cot to xanh HLB, cac cot khac
+    xam; None thi ca day xanh. Khong to vang (vang chi cho anh sang)."""
     if not 2 <= len(nhan) <= 8:
         raise SystemExit("Biểu đồ cột cần 2-8 cột, đang có %d" % len(nhan))
     fig = hinh(4.8)
     h = fig.get_figheight()
     ax = fig.add_axes([0.1, 0.95 / h, 0.86, 1 - (2.0 if phu_de else 1.7) / h])
-    mau = [AMBER if i == noi_bat else NAVY for i in range(len(nhan))]
+    mau = [XANH if noi_bat is None or i == noi_bat else THEP for i in range(len(nhan))]
     cot = ax.bar(range(len(nhan)), gia_tri, color=mau, width=0.6)
     tran = max(gia_tri) * 1.18
     ax.set_ylim(0, tran)
@@ -278,9 +292,9 @@ def bieu_do_cot(nhan, gia_tri, don_vi, tieu_de_anh, phu_de=None, ghi_chu=None, n
     ax.tick_params(axis="y", labelsize=10, colors=GRAY)
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
-    ax.spines["left"].set_color("#c9d1dc")
-    ax.spines["bottom"].set_color("#c9d1dc")
-    ax.grid(axis="y", color="#e3e8ef", lw=0.8)
+    ax.spines["left"].set_color("#cfd2d5")
+    ax.spines["bottom"].set_color("#cfd2d5")
+    ax.grid(axis="y", color="#e8eaec", lw=0.8)
     ax.set_axisbelow(True)
     tieu_de(fig, tieu_de_anh, phu_de)
     chan_trang(fig, ghi_chu)
@@ -300,12 +314,12 @@ def mat_cat_lap_dat(chieu_cao, goc_chieu, khoang_cach, tieu_de_anh, phu_de=None,
     ax.set_xlim(trai - 1.5, phai + 0.5)
     ax.set_ylim(-chieu_cao * 0.22, chieu_cao * 1.18)
     ax.axis("off")
-    ax.plot([trai, phai], [0, 0], color=NAVY, lw=2.5)
+    ax.plot([trai, phai], [0, 0], color=NET, lw=2.5)
     ax.plot([trai, phai], [chieu_cao, chieu_cao], color=GRAY, lw=1, ls="--")
     for x in xs:
-        ax.add_patch(Polygon([(x, chieu_cao), (x - ban_kinh, 0), (x + ban_kinh, 0)], closed=True, fc=AMBER, alpha=0.22, ec="none"))
-        ax.add_patch(Rectangle((x - 0.35, chieu_cao - 0.12), 0.7, 0.24, fc=NAVY, ec="none"))
-        ax.plot([x - ban_kinh, x + ban_kinh], [0.04, 0.04], color=AMBER, lw=5, solid_capstyle="butt")
+        ax.add_patch(Polygon([(x, chieu_cao), (x - ban_kinh, 0), (x + ban_kinh, 0)], closed=True, fc=VANG, alpha=0.4, ec="none"))
+        ax.add_patch(Rectangle((x - 0.35, chieu_cao - 0.12), 0.7, 0.24, fc=NET, ec="none"))
+        ax.plot([x - ban_kinh, x + ban_kinh], [0.04, 0.04], color=VANG, lw=5, solid_capstyle="butt")
     ho = khoang_cach - 2 * ban_kinh
     if ho > 0 and so_den > 1:
         a, b = xs[0] + ban_kinh, xs[1] - ban_kinh
@@ -315,21 +329,21 @@ def mat_cat_lap_dat(chieu_cao, goc_chieu, khoang_cach, tieu_de_anh, phu_de=None,
     ax.text(trai - 1.2, chieu_cao / 2, "%s m" % so_vn(chieu_cao, 0 if chieu_cao == int(chieu_cao) else 1),
             rotation=90, va="center", ha="center", fontsize=12, weight="bold", color=GRAY)
     if so_den > 1:
-        _mui_ten(ax, (xs[0], chieu_cao * 1.08), (xs[1], chieu_cao * 1.08), NAVY)
+        _mui_ten(ax, (xs[0], chieu_cao * 1.08), (xs[1], chieu_cao * 1.08), XANH)
         ax.text((xs[0] + xs[1]) / 2, chieu_cao * 1.11, "%s m" % so_vn(khoang_cach, 0 if khoang_cach == int(khoang_cach) else 1),
-                ha="center", fontsize=11, weight="bold", color=NAVY)
+                ha="center", fontsize=11, weight="bold", color=XANH)
     x = xs[-1]
-    _mui_ten(ax, (x - ban_kinh, -chieu_cao * 0.08), (x + ban_kinh, -chieu_cao * 0.08), AMBER_DAM)
+    _mui_ten(ax, (x - ban_kinh, -chieu_cao * 0.08), (x + ban_kinh, -chieu_cao * 0.08), NET)
     ax.text(x, -chieu_cao * 0.19, "vùng sáng khoảng %s m (ước tính)" % so_vn(2 * ban_kinh, 1),
-            ha="center", fontsize=10.5, weight="bold", color=AMBER_DAM)
-    ax.text(xs[0], chieu_cao * 0.55, "góc %s°" % so_vn(goc_chieu), ha="center", fontsize=11, weight="bold", color=NAVY)
+            ha="center", fontsize=10.5, weight="bold", color=CHU)
+    ax.text(xs[0], chieu_cao * 0.55, "góc %s°" % so_vn(goc_chieu), ha="center", fontsize=11, weight="bold", color=CHU)
     tieu_de(fig, tieu_de_anh, phu_de)
     chan_trang(fig, ghi_chu)
     return fig
 
 
 def cac_buoc(buoc, tieu_de_anh, phu_de=None, canh_bao=(), ghi_chu=None):
-    """buoc: list (ten buoc, mo ta ngan). canh_bao: so thu tu buoc (tu 1) co rui ro, ve vien vang cam
+    """buoc: list (ten buoc, mo ta ngan). canh_bao: so thu tu buoc (tu 1) co rui ro, ve vien xam dam
     va nhan 'Lưu ý an toàn' (bai lap dat, dau noi)."""
     if not 3 <= len(buoc) <= 6:
         raise SystemExit("Sơ đồ các bước cần 3-6 bước, đang có %d" % len(buoc))
@@ -346,12 +360,12 @@ def cac_buoc(buoc, tieu_de_anh, phu_de=None, canh_bao=(), ghi_chu=None):
     for i, ((ten, _), m, c) in enumerate(zip(buoc, mo_ta, cao_o), 1):
         nguy = i in canh_bao
         ax.add_patch(FancyBboxPatch((0.45, y - c), 7.3, c, boxstyle="round,pad=0,rounding_size=0.08",
-                                    fc="#fff6e5" if nguy else LIGHT, ec=AMBER if nguy else "none", lw=1.5))
-        ax.add_patch(Circle((0.85, y - c / 2), 0.2, fc=AMBER if nguy else NAVY, ec="none"))
+                                    fc="white" if nguy else LIGHT, ec=NET if nguy else "none", lw=1.5))
+        ax.add_patch(Circle((0.85, y - c / 2), 0.2, fc=NET if nguy else XANH, ec="none"))
         ax.text(0.85, y - c / 2, str(i), ha="center", va="center", fontsize=12, weight="bold", color="white")
-        ax.text(1.25, y - 0.22, ten, va="center", fontsize=12, weight="bold", color=NAVY)
+        ax.text(1.25, y - 0.22, ten, va="center", fontsize=12, weight="bold", color=CHU)
         if nguy:
-            ax.text(7.6, y - 0.22, "Lưu ý an toàn", ha="right", va="center", fontsize=10, weight="bold", color=AMBER_DAM)
+            ax.text(7.6, y - 0.22, "Lưu ý an toàn", ha="right", va="center", fontsize=10, weight="bold", color=CHU)
         ax.text(1.25, y - 0.4, m, va="top", fontsize=10.5, color=CHU, linespacing=1.3)
         y -= c + 0.14
     tieu_de(fig, tieu_de_anh, phu_de)
@@ -448,7 +462,7 @@ def san_pham_va_khong_gian(anh_sp, anh_nen, ten_sp, tieu_de_anh, phu_de=None, nh
         rong_sp, x_nen = 2.75, 3.3
         rong_nen = RONG_IN - 0.3 - x_nen
         ax.add_patch(FancyBboxPatch((0.3, y), rong_sp, o_cao, boxstyle="round,pad=0,rounding_size=0.06",
-                                    fc="white", ec="#d5dbe3", lw=1.2))
+                                    fc="white", ec="#d8dadc", lw=1.2))
         _dat_anh(fig, sp, 0.4, y + 0.1, rong_sp - 0.2, o_cao - 0.2, vua=True)
         _dat_anh(fig, _doc_anh(anh_nen, rong_nen / o_cao), x_nen, y, rong_nen, o_cao)
         if nhan_nen:
@@ -467,11 +481,11 @@ def san_pham_va_khong_gian(anh_sp, anh_nen, ten_sp, tieu_de_anh, phu_de=None, nh
         the.axis("off")
         cao_sp = min(c - 0.2, (c - 0.2) * sp.size[1] / sp.size[0]) + 0.2
         the.add_patch(FancyBboxPatch((cx, cy), c, cao_sp + chan, boxstyle="round,pad=0,rounding_size=0.05",
-                                     fc="white", ec=NAVY, lw=1.4))
+                                     fc="white", ec=NET, lw=1.4))
         a = _dat_anh(fig, sp, cx + 0.1, cy + chan, c - 0.2, cao_sp - 0.1, vua=True)
         a.set_zorder(6)
         if nhan_nen:
-            the.text(0.45, y + o_cao - 0.25, nhan_nen, va="center", fontsize=10.5, weight="bold", color=NAVY,
+            the.text(0.45, y + o_cao - 0.25, nhan_nen, va="center", fontsize=10.5, weight="bold", color=CHU,
                      bbox=dict(boxstyle="round,pad=0.3", fc="white", ec="none", alpha=0.9))
     tieu_de(fig, tieu_de_anh, phu_de)
     chan_trang(fig, ghi_chu)
@@ -510,10 +524,10 @@ def luoi_san_pham(anh, nhan=None, tieu_de_anh=None, phu_de=None, so_cot=None, kh
         y = h - tren - (r + 1) * (cao_o + cao_nhan) - r * khe + cao_nhan
         if khung:
             ax.add_patch(FancyBboxPatch((x, y - cao_nhan), rong_o, cao_o + cao_nhan,
-                                        boxstyle="round,pad=0,rounding_size=0.05", fc="white", ec="#d5dbe3", lw=1.0))
+                                        boxstyle="round,pad=0,rounding_size=0.05", fc="white", ec="#d8dadc", lw=1.0))
         _dat_anh(fig, _cat_vien_trang(_lam_trang_nen(_doc_anh(duong_dan))), x + 0.08, y + 0.05, rong_o - 0.16, cao_o - 0.1, vua=True)
         if nhan:
-            _chu_vua(ax, x + rong_o / 2, y - cao_nhan / 2, nhan[i], rong_o - 0.1, 10.5, weight="bold", color=NAVY)
+            _chu_vua(ax, x + rong_o / 2, y - cao_nhan / 2, nhan[i], rong_o - 0.1, 10.5, weight="bold", color=CHU)
     if tieu_de_anh:
         tieu_de(fig, tieu_de_anh, phu_de)
     chan_trang(fig, ghi_chu)
