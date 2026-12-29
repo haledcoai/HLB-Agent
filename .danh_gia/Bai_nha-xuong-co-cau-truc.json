@@ -1,14 +1,14 @@
 {
   "file": "Bai_nha-xuong-co-cau-truc.md",
-  "sha256": "55b8141bb8744b614d18f8dbc95276d1425b72615a2a23be06d0b46211712677",
-  "diem": 92,
+  "sha256": "faf63978d1968aca319cd72fb737845f902201dd3d685c257619df0af17ba1e1",
+  "diem": 100,
   "diem_cho_nguoi_dung": 0,
-  "diem_tinh": 92,
-  "loi_bat_buoc": 1,
+  "diem_tinh": 100,
+  "loi_bat_buoc": 0,
   "nguong": 95,
-  "ket_luan": "CAN_SUA",
-  "vong": 1,
-  "che_do": "du",
-  "thoi_gian": "2026-12-29T10:32:19+07:00",
-  "bao_cao": ".danh_gia/bao_cao/Bai_nha-xuong-co-cau-truc_202612291032_vong1.md"
+  "ket_luan": "DAT",
+  "vong": 2,
+  "che_do": "kiem-lai",
+  "thoi_gian": "2026-12-29T10:34:26+07:00",
+  "bao_cao": ".danh_gia/bao_cao/Bai_nha-xuong-co-cau-truc_202612291034_vong2.md"
 }

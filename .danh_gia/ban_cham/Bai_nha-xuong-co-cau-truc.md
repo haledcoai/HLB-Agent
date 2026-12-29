@@ -14,13 +14,13 @@
 
 # Nhà xưởng có cầu trục: treo đèn ở đâu để hết bóng đổ và va móc
 
-Trong nhà xưởng có cầu trục, thân cầu trục che đèn đúng vùng nâng hạ, còn rung khi hãm làm lỏng điểm treo. Đèn treo cao hơn dầm thì tránh được đường chạy của móc nhưng bị thân cầu trục chắn, treo thấp hơn dầm thì sáng hơn nhưng phải chừa khoảng hở với móc hàng. Bài viết này hướng dẫn bạn chọn vị trí treo, chóa 90 hay 120 độ và tính số đèn cho khoang 24 x 60 m. Bạn cũng biết cách cố định đèn để không rơi khi cầu trục chạy.
+Trong nhà xưởng có cầu trục, thân cầu trục che đèn đúng vùng nâng hạ, còn rung khi hãm làm lỏng điểm treo. Đèn treo cao hơn dầm thì tránh được đường chạy của móc nhưng bị thân cầu trục chắn, treo thấp hơn dầm thì sáng hơn nhưng phải chừa khoảng hở với móc hàng. Bài viết này giúp bạn chọn vị trí treo theo cao độ móc, chọn chóa, tính số đèn và cố định đèn chịu rung, để vùng móc hàng bớt tối và đèn không rơi khi cầu trục hãm.
 
 ## Nhà xưởng có cầu trục: vì sao đèn bị che và rung
 
 Thân cầu trục chạy trên đường ray dọc khoang xưởng, ngay trong tầng không gian mà đèn thường được treo. Vì vậy mọi đèn trong khoang này đều bị thân cầu trục che bớt hoặc phải treo sát đường chạy của nó. Mỗi lần cầu trục khởi động, hãm hay nâng tải nặng, kết cấu đỡ rung theo và kéo điểm treo đèn rung cùng.
 
-[ẢNH: Xưởng cơ khí có nhiều cầu trục dầm đơn, đèn treo thả giữa các dầm | alt: Xưởng cơ khí nhà xưởng có cầu trục dầm đơn và đèn treo giữa các dầm | tên file: xuong-co-khi-cau-truc-dam-don-den-treo.jpg]
+[ẢNH: Xưởng cơ khí có nhiều cầu trục dầm đơn, đèn treo thả giữa các dầm | alt: Nhà xưởng có cầu trục dầm đơn và đèn treo giữa các dầm | tên file: xuong-co-khi-cau-truc-dam-don-den-treo.jpg]
 
 ### Bóng đổ dưới dầm và vùng móc hàng
 
@@ -41,8 +41,6 @@ Cầu trục dầm đôi có hai dầm song song, to và nặng hơn, dùng cho 
 ### Rung khi cầu trục chạy và hãm
 
 Rung mạnh nhất lúc khởi động, dừng gấp và nâng tải gần mức tối đa. Rung lặp lại hàng nghìn lần mỗi tháng làm lỏng ren, mỏi dây treo và móc, đèn dần tụt khỏi vị trí hoặc rơi hẳn xuống khu vực nâng hạ.
-
-Vì vậy đèn hỏng sớm thường do điểm treo chứ không do bản thân đèn.
 
 Vùng dưới thân cầu trục là chỗ thiếu sáng nhất, nên câu hỏi kế tiếp là treo đèn ở trên hay dưới dầm để vùng đó vẫn có ánh sáng.
 
@@ -70,7 +68,7 @@ Nếu treo trên hay dưới dầm mà vùng móc hàng vẫn tối, bạn gắn
 
 Đây là một hạng mục lắp đặt riêng, cần đơn vị cầu trục xác nhận tải và nguồn cấp điện. Đèn loại này cũng khác đèn treo trần: phải được thiết kế để chịu rung và va đập liên tục. Bạn gửi môi trường lắp và số lượng để HLB tìm model của hãng khác phù hợp.
 
-Chọn xong vị trí treo, bước tiếp theo là chọn góc chiếu và công suất đủ sáng cho độ cao đó.
+Cao độ đáy đèn chốt ở bước này, như 8,2 m hay 11 m trong các ví dụ, là số đầu vào để chọn góc chiếu và công suất.
 
 ## Chọn chóa và công suất cho khoang cầu trục
 
@@ -82,7 +80,7 @@ Chóa 120 độ chiếu chéo nên một phần ánh sáng lọt vào vùng bị
 
 ### Ví dụ tính số đèn cho khoang 24 x 60 m
 
-Giả định: khoang rộng 24 m, dài 60 m (1.440 m²), đèn treo cao hơn dầm, cách sàn khoảng 11 m. Xưởng cơ khí bụi trung bình nên dùng BUFO3-200 (IP54, 26.000 lm). Độ rọi trung bình giả sử 200 lux, UF ước tính 0,8, MF chọn 0,7 vì bụi trung bình làm đèn bẩn dần.
+Giả định: khoang rộng 24 m, dài 60 m (1.440 m²), đèn treo cao hơn dầm, cách sàn khoảng 11 m. Xưởng cơ khí bụi trung bình nên dùng BUFO3-200 (IP54, 26.000 lm). Độ rọi trung bình giả sử 200 lux, hệ số sử dụng UF ước tính 0,8, hệ số duy trì MF chọn 0,7 vì bụi trung bình làm đèn bẩn dần.
 
 1. N = (E x S) / (Φ x UF x MF) = (200 x 1.440) / (26.000 x 0,8 x 0,7) = 288.000 / 14.560 = 19,78.
 2. Làm tròn lên: 20 đèn. Để bố trí lưới đều, chọn 3 hàng x 7 đèn = 21 đèn, hàng cách nhau 8 m, đèn trong hàng cách khoảng 8,6 m, nằm trong khoảng 8-10 m, khoảng cách lắp thông thường của đèn 200W này.
@@ -90,11 +88,11 @@ Giả định: khoang rộng 24 m, dài 60 m (1.440 m²), đèn treo cao hơn d�
 
 Kết quả này là mức tối thiểu cho độ rọi trung bình. Vùng dưới thân cầu trục vẫn thấp hơn mức trung bình, nên phải thêm đèn ở hai bên đường chạy hoặc đèn gắn trên cầu trục. Số lượng cụ thể chỉ có khi mô phỏng bằng DIALux theo mặt bằng thật. Bạn xem thêm [cách tính số đèn nhà xưởng](https://denlednhaxuongcaocap.com/tu-van/cach-chon-den-led-nha-xuong/) khi khoang có kích thước hoặc độ rọi khác.
 
-Số đèn đã có, giờ cần giữ cho chúng không rơi khi cầu trục rung.
+21 đèn trong ví dụ đều treo trên kết cấu rung theo cầu trục, nên từng điểm treo phải chịu được rung lặp lại mỗi ngày.
 
 ## Đèn chịu rung và cách cố định chắc
 
-Đèn LED chịu rung tốt hơn bóng cao áp cũ vì không có sợi đốt hay ống thủy tinh mỏng. Phần hỏng trước thường là điểm treo và dây treo, nên cố định đúng quan trọng hơn chọn đèn.
+Đèn LED chịu rung tốt hơn bóng cao áp cũ vì là linh kiện bán dẫn, không có bóng thủy tinh và ống phóng điện bên trong. Phần hỏng trước thường là điểm treo và dây treo, nên cố định đúng quan trọng hơn chọn đèn.
 
 ### Cáp an toàn, keo khóa ren, móc chịu lực
 
@@ -111,7 +109,7 @@ Hai model [đèn LED nhà xưởng 200W](https://denlednhaxuongcaocap.com/den-le
 | B7-200 | IP40; chóa 90 hoặc 120 độ | 12-14 m | 2,6 kg | 2.295.000 đồng |
 | BUFO3-200 | IP54; thấu kính 60, 90 hoặc 120 độ | trên 10 m | 4 kg | 6.800.000 đồng |
 
-[ẢNH: Đèn LED nhà xưởng B7-200 200W | alt: Đèn LED nhà xưởng B7-200 200W dùng cho khoang cao | tên file: den-led-nha-xuong-b7-200w-chong-bui.jpg]
+[ẢNH: Đèn LED nhà xưởng B7-200 200W | alt: Đèn LED nhà xưởng B7-200 200W dùng cho khoang cao | tên file: den-led-nha-xuong-b7-200w-choa-nhom.jpg]
 
 B7-200 hợp khoang xưởng khô, sạch, mái kín. Chóa rời đổi được giữa 90 và 120 độ, thân nhẹ hơn nên điểm treo ít chịu tải hơn, và giá khoảng 2,3 triệu đồng. Chọn B7-200 khi khoang cao 12 m trở lên, môi trường ít bụi và ngân sách là ưu tiên.
 
@@ -119,11 +117,11 @@ B7-200 hợp khoang xưởng khô, sạch, mái kín. Chóa rời đổi đượ
 
 BUFO3-200 đạt IP54 nên hợp xưởng bụi vừa hoặc có nước bắn khi vệ sinh, như xưởng cơ khí, và có ba góc 60, 90, 120 độ để chọn theo độ cao treo. Giá khoảng 6,8 triệu đồng, cao gấp gần ba lần B7-200, và nặng 4 kg nên cần kiểm tra tải điểm treo kỹ hơn. Chọn BUFO3-200 khi khoang có bụi và cần chọn góc chiếu theo từng độ cao. Giá thực tế nằm quanh mức này, tùy số lượng và thời điểm đặt hàng.
 
-Đèn đã chọn và cố định xong, còn lại là cách thay hoặc sửa chúng khi cầu trục vẫn nằm trên đầu.
+Cố định kỹ đến đâu thì cáp an toàn và mối ren vẫn cần kiểm tra định kỳ, và việc đó chỉ an toàn khi cầu trục đã dừng hẳn.
 
 ## Bảo trì đèn trên cao khi cầu trục đang chạy
 
-Trước khi lên sửa, cầu trục phải được ngắt nguồn, khóa lại và đưa về cuối đường ray, xa vị trí làm việc. Biển báo giúp không ai bật lại khi có người trên cao. Đèn cần sửa cũng phải ngắt điện, và việc này nên giao thợ điện có chuyên môn, làm việc trên sàn nâng có lan can hoặc đai an toàn.
+Trước khi lên sửa, cầu trục phải được ngắt nguồn, khóa lại và đưa về cuối đường ray, xa vị trí làm việc. Treo biển báo ở công tắc nguồn cầu trục để không ai bật lại khi có người đang làm việc trên cao. Đèn cần sửa cũng phải ngắt điện, và việc này nên giao thợ điện có chuyên môn, làm việc trên sàn nâng có lan can hoặc đai an toàn.
 
 Khi bố trí, hãy đặt đèn ở vị trí tiếp cận được từ một phía, để thay một đèn mà không phải dỡ cả hàng hay nâng sàn lên sát kết cấu đang rung.
 
@@ -137,11 +135,11 @@ Gửi kích thước khoang xưởng, cao độ dầm, đường chạy và lo�
 
 ### Thay đèn cao áp trong khoang cầu trục có đổi điểm treo?
 
-Không bắt buộc. Đèn LED thường nhẹ hơn bộ đèn cao áp kèm chấn lưu cùng công suất nên nhiều xưởng giữ được điểm treo cũ. Bạn vẫn cần đơn vị kết cấu xác nhận tải, và kiểm tra điểm treo cũ có gỉ hoặc nứt trước khi dùng lại.
+Không bắt buộc. Đèn LED thường nhẹ hơn bộ đèn cao áp kèm chấn lưu mà nó thay thế nên nhiều xưởng giữ được điểm treo cũ. Bạn vẫn cần đơn vị kết cấu xác nhận tải, và kiểm tra điểm treo cũ có gỉ hoặc nứt trước khi dùng lại.
 
 ### Cầu trục chạy nhiều ca thì đèn có nhanh hỏng không?
 
-Không nhất thiết. Đèn hỏng sớm hay không phụ thuộc cách cố định và khả năng chịu rung, không phụ thuộc số ca. Cầu trục chạy nhiều ca thì số lần khởi động và hãm cũng nhiều hơn, nên rung tích lũy nhanh hơn và mối ren cần được kiểm tra dày hơn.
+Không nhất thiết, nếu điểm treo được kiểm tra theo nhịp chạy của cầu trục. Chạy nhiều ca thì cầu trục khởi động, hãm nhiều lần hơn nên mối ren lỏng nhanh hơn. Đèn cũng sáng nhiều giờ hơn mỗi năm nên dùng hết tuổi thọ sớm hơn tính theo năm. Bạn nên gộp việc kiểm tra cáp an toàn và mối ren vào lịch bảo trì cầu trục để làm trong cùng một lần dừng máy.
 
 ### Có đặt chóa và công suất theo khoang cầu trục không?
 
@@ -171,7 +169,7 @@ Có. HLB nhận cấu hình theo dự án về công suất, góc chiếu và c�
 - cau-truc-dam-don-2-tan-trong-xuong-rong.jpg = ảnh bài cũ media 3664
 - cau-truc-dam-doi-20-tan-den-treo-phia-tren.jpg = ảnh bài cũ media 3665
 - so-do-mat-cat-den-treo-tren-duoi-dam-cau-truc.jpg = sơ đồ Python (dầm, móc hàng, hai vị trí đèn, khoảng hở)
-- den-led-nha-xuong-b7-200w-chong-bui.jpg = ảnh sản phẩm website B7-200
+- den-led-nha-xuong-b7-200w-choa-nhom.jpg = ảnh sản phẩm website B7-200
 - den-led-highbay-bufo3-200w-xuong-bui.jpg = ảnh sản phẩm website BUFO3-200
 - Mục "Khi nào gắn thêm đèn trên cầu trục" và "Bảo trì" không đặt chỗ ảnh (khó có ảnh thật), đúng outline.
 
@@ -197,4 +195,5 @@ Có. HLB nhận cấu hình theo dự án về công suất, góc chiếu và c�
 | Chóa 120 độ chiếu chéo vùng bị che | chóa 120 độ chiếu chéo; chóa 90 độ gom | Chóa 90 hay 120 độ khi trần cao |
 | Cáp an toàn neo cấu kiện khác | cáp an toàn phụ; cấu kiện khác với điểm treo | Cáp an toàn, keo khóa ren, móc chịu lực |
 | Keo khóa ren độ bền trung bình | keo khóa ren loại độ bền trung bình | Cáp an toàn, keo khóa ren, móc chịu lực |
+| Đèn hỏng do điểm treo | hỏng sớm thường do điểm treo; phần hỏng trước | Đèn chịu rung và cách cố định chắc |
 | Khóa cầu trục trước khi lên sửa | ngắt nguồn, khóa lại; biển báo | Bảo trì đèn trên cao khi cầu trục đang chạy |
