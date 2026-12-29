@@ -9,7 +9,7 @@
 - [Lỗi bài tủ điện](loi_hay_gap_bai_tu_dien.md) — giá tủ nguồn là tủ ngoài trời/đèn đường; giới hạn driver HLG áp cho B-series
 - [Lỗi bài nơi mua theo thành phố](loi_hay_gap_bai_dia_diem.md) — sapo đổi thành phố vẫn đúng, Zone gộp bụi, link 100W ngầm IP65
 - [Đọc lại câu gợi ý](goi-y-cau-thay-the.md) — Agent Blog chép nguyên văn; gợi ý sai chữ, vế treo thành lỗi vòng sau
-- [Văn bản xây dựng, bài nhà xưởng](nguon_van_ban_xay_dung.md) — PDF TT 34/2026 đọc được; -I bỏ PYTHONIOENCODING; sapo hứa quá thân bài
+- [Văn bản xây dựng, bài nhà xưởng](nguon_van_ban_xay_dung.md) — PDF TT 34/2026 đọc được; -I bỏ PYTHONIOENCODING; sapo hứa quá thân bài; bài khấu hao TT 45
 - [Phiếu bị chặn do file tiền nhiệm](phieu_bi_chan_file_tien_nhiem.md) — LỖI trùng file cũ chặn phieu_duyet, lưu báo cáo tay, xếp 2b
 - [cham_chung cũ: xem git diff](cham_chung_cu_xem_diff.md) — đổi chỉ cho danh mục thì đọc cham_chung là đủ; sapo 2 câu mục lục, "sợi đốt" cao áp
 - [Lỗi hay gặp ở toplist](loi_hay_gap_toplist.md) — G10 còn sót, lặp vế nhãn Ex, kết bài xếp sai loại đèn; nguồn hãng WebFetch được
