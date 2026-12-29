@@ -4,7 +4,7 @@
 |---|---|
 | Focus keyword | nhà xưởng khấu hao bao nhiêu năm |
 | SEO title | Nhà xưởng khấu hao bao nhiêu năm? Khung 25-50 năm, cách tính |
-| Meta description | Nhà xưởng khấu hao bao nhiêu năm? Xem khung 25-50 năm theo Thông tư 45, ví dụ tính xưởng 3 tỷ đồng và cách tính khi xưởng xây trên đất thuê. |
+| Meta description | Nhà xưởng khấu hao bao nhiêu năm? Xem khung 25-50 năm theo Thông tư 45/2013, ví dụ xưởng 3 tỷ đồng, cách tính khi xưởng xây trên đất thuê và tuổi thọ đèn. |
 | Slug | nha-xuong-khau-hao-bao-nhieu-nam |
 | Category | Tư vấn |
 | Tag | khấu hao nhà xưởng, Thông tư 45/2013, tài sản cố định, nhà xưởng, đèn LED nhà xưởng |
@@ -14,11 +14,11 @@
 
 # Nhà xưởng khấu hao bao nhiêu năm? Khung số năm và ví dụ tính
 
-Nhà xưởng khấu hao bao nhiêu năm? Với nhà cửa loại kiên cố, Thông tư 45/2013/TT-BTC cho doanh nghiệp tự chọn trong khung 25-50 năm, còn nhà phụ trợ và kho chứa có khung ngắn hơn. Xưởng nguyên giá 3 tỷ đồng khấu hao 25 năm thì mỗi năm trích 120 triệu đồng, kéo lên 40 năm chỉ còn 75 triệu đồng. Bài viết này giúp kế toán và chủ xưởng chọn số năm có căn cứ, đồng thời biết hệ thống đèn nằm ở đâu trong sổ tài sản.
+Nhà xưởng khấu hao bao nhiêu năm? Thông tư 45/2013/TT-BTC cho nhà cửa loại kiên cố khung 25-50 năm, doanh nghiệp tự chọn trong khung, còn nhà phụ trợ và kho chứa có khung ngắn hơn. Xưởng nguyên giá 3 tỷ đồng khấu hao 25 năm trích 120 triệu đồng mỗi năm, 40 năm còn 75 triệu đồng. Bài viết này giúp kế toán và chủ xưởng chọn số năm, biết đèn nằm ở đâu trong sổ tài sản.
 
 ## Nhà xưởng khấu hao bao nhiêu năm theo Thông tư 45
 
-Nhà xưởng là nhà cửa, vật kiến trúc dùng cho sản xuất (khái niệm và cách phân loại công trình xem ở bài [nhà xưởng là gì](https://denlednhaxuongcaocap.com/tu-van/nha-xuong-la-gi/)), nên doanh nghiệp trích khấu hao theo Thông tư 45/2013/TT-BTC của Bộ Tài chính và các thông tư sửa đổi. Văn bản này cho mỗi loại công trình một khung số năm tối thiểu và tối đa. Doanh nghiệp tự chọn số năm cụ thể trong khung, rồi thông báo với cơ quan thuế phương pháp khấu hao trước khi thực hiện.
+Nhà xưởng là nhà cửa, vật kiến trúc dùng cho sản xuất (định nghĩa xem ở bài [nhà xưởng là gì](https://denlednhaxuongcaocap.com/tu-van/nha-xuong-la-gi/)). Doanh nghiệp vì vậy trích khấu hao theo Thông tư 45/2013/TT-BTC của Bộ Tài chính và các thông tư sửa đổi. Văn bản này cho mỗi loại công trình một khung số năm tối thiểu và tối đa. Doanh nghiệp tự chọn số năm cụ thể trong khung, rồi thông báo với cơ quan thuế phương pháp khấu hao trước khi thực hiện.
 
 Thông tư 45/2018/TT-BTC có cùng chủ đề nhưng dùng cho cơ quan, tổ chức, đơn vị nhà nước, nên không phải căn cứ khấu hao của doanh nghiệp sản xuất.
 
@@ -29,7 +29,7 @@ Phụ lục I của Thông tư 45 xếp nhà xưởng vào nhóm nhà cửa, v�
 | Loại công trình | Tối thiểu (năm) | Tối đa (năm) |
 |---|---|---|
 | Nhà cửa loại kiên cố | 25 | 50 |
-| Nhà nghỉ giữa ca, nhà ăn giữa ca, nhà vệ sinh, nhà thay quần áo, nhà để xe | 6 | 25 |
+| Nhà phụ trợ cho công nhân (nhà nghỉ ca, nhà ăn, nhà vệ sinh, thay đồ, để xe) | 6 | 25 |
 | Nhà cửa khác | 6 | 25 |
 | Kho chứa, bể chứa; cầu, đường, bãi đỗ, sân phơi | 5 | 20 |
 | Vật kiến trúc khác | 5 | 10 |
@@ -40,11 +40,11 @@ Khung số năm chỉ là biên cho phép. Để một công trình được tr�
 
 ## Điều kiện để nhà xưởng được trích khấu hao
 
-Nhà xưởng được ghi nhận là tài sản cố định hữu hình khi doanh nghiệp chắc chắn thu được lợi ích kinh tế từ việc sử dụng nó, nguyên giá xác định được một cách đáng tin cậy, thời gian sử dụng trên 1 năm và nguyên giá từ 30.000.000 đồng trở lên. Một nhà xưởng gần như luôn vượt các ngưỡng này, nên điều cần kiểm tra kỹ hơn là nguyên giá gồm những gì. Đó là chi phí xây dựng, lắp đặt và các chi phí liên quan trực tiếp để đưa xưởng vào sử dụng.
+Nhà xưởng được ghi nhận là tài sản cố định hữu hình khi đủ bốn điều kiện. Một là lợi ích kinh tế thu được từ xưởng phải chắc chắn, hai là nguyên giá xác định được đáng tin cậy. Ba là thời gian sử dụng trên 1 năm, bốn là nguyên giá từ 30.000.000 đồng trở lên. Một nhà xưởng gần như luôn vượt các ngưỡng này, nên điều cần kiểm tra kỹ hơn là nguyên giá, gồm chi phí xây dựng, lắp đặt và các chi phí liên quan trực tiếp để đưa xưởng vào sử dụng.
 
 Giá trị đất tách riêng khỏi nhà xưởng. Quyền sử dụng đất lâu dài mà doanh nghiệp đã trả tiền thì không trích khấu hao, còn công trình xây trên mảnh đất đó vẫn khấu hao bình thường.
 
-Để khoản khấu hao được tính vào chi phí được trừ khi tính thuế thu nhập doanh nghiệp, công trình cần đủ hồ sơ chứng minh chi phí xây dựng mang tên doanh nghiệp. Hồ sơ thường gồm hợp đồng xây dựng, biên bản nghiệm thu, hóa đơn thanh toán và quyết toán công trình.
+Để khoản khấu hao được trừ khi xác định thuế thu nhập doanh nghiệp, công trình cần đủ hồ sơ chứng minh chi phí xây dựng mang tên doanh nghiệp. Hồ sơ thường là hóa đơn thanh toán, hợp đồng xây dựng, biên bản nghiệm thu và bản quyết toán công trình.
 
 [ẢNH: Nhà kho khung thép kiên cố, hàng xếp trên pallet | alt: Nhà xưởng kiên cố khung thép, hàng xếp trên pallet | tên file: kho-xuong-khung-thep-hang-xep-tren-pallet.jpg]
 
@@ -54,13 +54,13 @@ Hồ sơ đầy đủ là điều kiện cần, nhưng riêng xưởng xây trê
 
 Doanh nghiệp thuê đất, tự xây xưởng và giữ đủ chứng từ xây dựng mang tên mình thì vẫn trích khấu hao công trình như xưởng trên đất sở hữu. Hợp đồng thuê đất phải cho phép xây dựng, vì đó là giấy tờ chứng minh quyền sử dụng mặt bằng.
 
-Khác biệt nằm ở số năm. Khung 25-50 năm vẫn là cơ sở, nhưng thời gian khấu hao không hợp lý khi dài hơn khoảng thời gian doanh nghiệp còn được dùng xưởng. Hợp đồng thuê đất còn 18 năm mà chọn khấu hao 40 năm nghĩa là còn 22 năm giá trị chưa trích khi xưởng đã phải trả lại. Khi thời hạn thuê đất còn lại ngắn hơn mức tối thiểu của khung, kế toán cần xin ý kiến cơ quan thuế hoặc đơn vị tư vấn thuế trước khi đăng ký số năm.
+Khác biệt nằm ở số năm. Khung theo loại công trình vẫn là cơ sở, nhưng thời gian khấu hao không hợp lý khi dài hơn khoảng thời gian doanh nghiệp còn được dùng xưởng. Hợp đồng thuê đất còn 18 năm mà chọn khấu hao 40 năm nghĩa là còn 22 năm giá trị chưa trích khi xưởng đã phải trả lại. Nếu thời hạn thuê đất còn lại ngắn hơn mức tối thiểu của khung, kế toán nên xin ý kiến cơ quan thuế hoặc đơn vị tư vấn trước khi đăng ký số năm.
 
 Phần giá trị quyền sử dụng đất thuê, nếu doanh nghiệp ghi nhận thành tài sản, được khấu hao theo thời gian được phép sử dụng đất và tính riêng với nhà xưởng.
 
 ## Chọn 25 hay 50 năm: ba căn cứ chọn số năm khấu hao
 
-Trong khung 25-50 năm, số năm cụ thể nên dựa trên ba căn cứ sau.
+Với xưởng xây kiên cố, số năm cụ thể trong khung nên dựa trên ba căn cứ sau.
 
 **Kết cấu và tuổi thọ kỹ thuật.** Xưởng khung thép tiền chế trên móng bê tông, tường gạch dày, được bảo trì mái và chống thấm đều đặn dùng được lâu hơn xưởng khung nhẹ mái tôn mỏng. Số năm khấu hao không nên vượt tuổi thọ kỹ thuật mà doanh nghiệp ước tính cho công trình.
 
@@ -72,11 +72,11 @@ Số năm cuối cùng nên do kế toán trưởng hoặc đơn vị tư vấn 
 
 ## Ví dụ tính khấu hao nhà xưởng 3 tỷ đồng
 
-Giả sử một doanh nghiệp xây xưởng sản xuất cỡ nhỏ (tham khảo các [mẫu nhà xưởng nhỏ](https://denlednhaxuongcaocap.com/tu-van/mau-nha-xuong-nho-dep/)) có nguyên giá 3.000.000.000 đồng, xếp vào nhà cửa loại kiên cố. Thông tư 45 còn có phương pháp số dư giảm dần và theo sản lượng, nhưng hai phương pháp đó dành cho máy móc, thiết bị, nên nhà xưởng gần như chỉ dùng phương pháp đường thẳng. Mức khấu hao hằng năm bằng nguyên giá chia cho số năm sử dụng.
+Giả sử một doanh nghiệp xây xưởng sản xuất cỡ nhỏ (tham khảo các [mẫu nhà xưởng nhỏ](https://denlednhaxuongcaocap.com/tu-van/mau-nha-xuong-nho-dep/)) có nguyên giá 3.000.000.000 đồng, xếp vào nhà cửa loại kiên cố. Thông tư 45 còn có phương pháp số dư giảm dần và theo sản lượng. Hai phương pháp này dành cho máy móc, thiết bị, nên nhà xưởng gần như chỉ dùng phương pháp đường thẳng. Theo cách này, mức khấu hao hằng năm bằng nguyên giá chia cho số năm sử dụng.
 
 1. Chọn 25 năm: 3.000.000.000 : 25 = 120.000.000 đồng một năm, tức 10.000.000 đồng một tháng.
 2. Chọn 40 năm: 3.000.000.000 : 40 = 75.000.000 đồng một năm, tức 6.250.000 đồng một tháng.
-3. Chênh lệch giữa hai cách chọn: 120.000.000 - 75.000.000 = 45.000.000 đồng mỗi năm.
+3. Chênh lệch giữa hai cách chọn là 45.000.000 đồng mỗi năm (120 triệu trừ 75 triệu).
 
 Cùng một nguyên giá, số năm ngắn hơn 15 năm làm chi phí khấu hao mỗi năm cao hơn 45 triệu đồng. Số tiền này nhỏ dần về tổng cộng, vì cả hai cách đều trích đủ 3 tỷ đồng khi hết kỳ. Các con số ở đây là giả định để minh họa, mức nguyên giá thật lấy theo quyết toán công trình của doanh nghiệp.
 
@@ -98,29 +98,31 @@ Xưởng cũ có nguyên giá thấp nhưng thời gian khấu hao ngắn, nên 
 
 ## Đèn LED nhà xưởng tính vào xưởng hay tài sản riêng
 
-Hệ thống đèn đi vào sổ theo hai cách, tùy thời điểm lắp. Khi đèn nằm trong hợp đồng xây dựng và quyết toán của công trình, chi phí đèn thường đi cùng nguyên giá xưởng. Khi doanh nghiệp mua đèn để thay hoặc bổ sung cho xưởng đang chạy, đó là khoản mua riêng và phải đối chiếu với ngưỡng nguyên giá của tài sản cố định ở phần điều kiện phía trên.
+Hệ thống đèn đi vào sổ theo hai cách, tùy thời điểm lắp. Khi đèn nằm trong hợp đồng xây dựng và quyết toán của công trình, chi phí đèn thường đi cùng nguyên giá xưởng. Khi doanh nghiệp mua đèn để thay hoặc bổ sung cho xưởng đang chạy, đó là khoản mua riêng. Khoản này cần đối chiếu với ngưỡng nguyên giá của tài sản cố định ở phần điều kiện phía trên.
 
 Lấy ví dụ thay 40 đèn [B7-150](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/b7-150/), mỗi đèn giá 1.666.000 đồng, tổng 66.640.000 đồng (giá thực tế tùy số lượng và thời điểm đặt hàng). Mỗi đèn đứng riêng thấp hơn nhiều so với ngưỡng, còn cả lô lại vượt ngưỡng. Ghi nhận cả lô là một tài sản cố định, nhiều tài sản hay chi phí trong kỳ do kế toán trưởng quyết định theo chính sách của doanh nghiệp và chứng từ mua.
 
 [ẢNH: Đèn LED nhà xưởng B7-150 dạng chuông, có thân tản nhiệt | alt: Đèn LED nhà xưởng B7-150 150W dạng chuông, có thân tản nhiệt | tên file: den-led-b7-150-choa-va-than-tan-nhiet.jpg]
 
-Điều kỹ thuật nên đặt cạnh kỳ khấu hao là tuổi thọ đèn. Tuổi thọ là số giờ đèn chạy cho tới khi quang thông giảm xuống mức quy định, không phải tới khi đèn tắt hẳn. B7-150 công suất 150W, quang thông 19.500 lm, tuổi thọ 50.000-65.000 giờ. Xưởng chạy 16 giờ mỗi ngày, 300 ngày một năm (4.800 giờ) dùng hết tuổi thọ đó sau khoảng 10,4-13,5 năm. Xưởng chạy liên tục 24 giờ mỗi ngày (8.760 giờ một năm) chỉ khoảng 5,7-7,4 năm.
+Điều kỹ thuật nên đặt cạnh kỳ khấu hao là tuổi thọ đèn. Đó là số giờ đèn chạy cho đến lúc quang thông tụt tới ngưỡng suy giảm quy định, chứ chưa phải lúc đèn hỏng hẳn. B7-150 công suất 150W, quang thông 19.500 lm, tuổi thọ 50.000-65.000 giờ.
 
-Trong 25 năm khấu hao xưởng, một xưởng chạy hai ca vận hành khoảng 120.000 giờ, nên đèn phải thay ít nhất một lần trước khi xưởng khấu hao xong. Bụi và nhiệt độ cao làm quang thông giảm nhanh hơn, vì vậy khoản thay đèn nên được lập kế hoạch riêng, không tính chung vào kỳ khấu hao xưởng. Với xưởng cần thay đèn, bạn có thể tham khảo nhóm [đèn LED nhà xưởng 150w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/) để chọn công suất theo diện tích và chiều cao trần.
+Xưởng chạy 16 giờ mỗi ngày, 300 ngày một năm (4.800 giờ) dùng hết tuổi thọ đó sau khoảng 10,4-13,5 năm. Xưởng chạy liên tục 24 giờ mỗi ngày (8.760 giờ một năm) chỉ khoảng 5,7-7,4 năm.
+
+Trong 25 năm khấu hao xưởng, một xưởng chạy hai ca vận hành khoảng 120.000 giờ, nên đèn phải thay ít nhất một lần trước khi xưởng khấu hao xong. Bụi và nhiệt độ cao làm quang thông giảm nhanh hơn, vì vậy khoản thay đèn nên được lập kế hoạch riêng, không tính chung vào kỳ khấu hao xưởng. Với xưởng cần thay đèn, bạn có thể xem cả nhóm [đèn LED nhà xưởng 150w](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/) và chọn công suất theo diện tích, chiều cao trần.
 
 Phần cuối của quy định cần theo dõi là Thông tư 45 sẽ được thay bằng văn bản nào.
 
 ## Thông tư 45 đang được thay: điều cần theo dõi từ 2027
 
-Thông tư 45/2013/TT-BTC vẫn là căn cứ để lập kế hoạch khấu hao hiện nay và tiếp tục áp dụng cho tới khi có văn bản thay thế. Dự thảo thay thế đề xuất áp dụng từ 01/01/2027, hiện chưa ban hành, nên nội dung của dự thảo, kể cả khung số năm của nhà cửa, vẫn có thể thay đổi trước khi ký.
+Thông tư 45/2013/TT-BTC vẫn là căn cứ để lập kế hoạch khấu hao hiện nay và tiếp tục áp dụng cho tới khi có văn bản thay thế. Dự thảo thay thế đề xuất áp dụng từ 01/01/2027 nhưng chưa ban hành. Nội dung dự thảo, kể cả khung số năm của nhà cửa, vẫn có thể thay đổi trước khi ký.
 
 Trong lúc chờ, doanh nghiệp nên giữ đủ hồ sơ nguyên giá và quyết toán của từng xưởng, không đổi số năm của tài sản đang khấu hao chỉ vì dự thảo. Khi văn bản chính thức ra đời, kế toán đối chiếu hướng dẫn chuyển tiếp rồi mới điều chỉnh sổ sách.
 
 ## Nhận báo giá đèn LED nhà xưởng tại HLB
 
-Tóm lại, nhà xưởng khấu hao bao nhiêu năm tùy loại công trình và hồ sơ. Xưởng kiên cố chọn trong khung 25-50 năm, nhà phụ trợ và nhà cửa khác chọn trong khung 6-25 năm. Xưởng trên đất thuê cần xét thời hạn thuê còn lại, xưởng mua lại dùng công thức giá trị hợp lý, còn đèn nên lập kế hoạch thay riêng vì tuổi thọ ngắn hơn nhiều so với kỳ khấu hao xưởng.
+Tóm lại, nhà xưởng khấu hao bao nhiêu năm tùy loại công trình và hồ sơ. Xưởng kiên cố chọn trong khung 25-50 năm, nhà phụ trợ và nhà cửa khác chọn trong khung 6-25 năm. Xưởng trên đất thuê cần xét thời hạn thuê còn lại, xưởng mua lại dùng công thức giá trị hợp lý. Đèn nên lập kế hoạch thay riêng vì tuổi thọ ngắn hơn nhiều so với kỳ khấu hao xưởng.
 
-Khi cần thay hoặc bổ sung [đèn LED nhà xưởng](https://denlednhaxuongcaocap.com/den-led-nha-xuong/), hãy liên hệ HLB qua hotline 0967569588. Gửi diện tích xưởng, chiều cao trần và số đèn đang dùng, HLB lập bảng báo giá và công suất đề xuất cho từng khu vực.
+Khi cần thay hoặc bổ sung đèn LED nhà xưởng, bạn có thể [liên hệ HLB](https://denlednhaxuongcaocap.com/lien-he/) qua hotline 0967569588. Gửi diện tích xưởng, chiều cao trần và số đèn đang dùng, HLB lập bảng báo giá và công suất đề xuất cho từng khu vực.
 
 ## Câu hỏi thường gặp
 
@@ -134,7 +136,7 @@ Doanh nghiệp ngừng trích khấu hao khi giá trị còn lại của xưởn
 
 ### Đổi thời gian khấu hao giữa chừng được không?
 
-Có. Mỗi tài sản chỉ được đổi thời gian khấu hao một lần, số năm mới không vượt tuổi thọ kỹ thuật của công trình và việc đổi không được làm doanh nghiệp chuyển từ lãi sang lỗ hoặc ngược lại trong năm đổi. Số năm mới khác khung của Phụ lục I thì phải có phương án giải trình.
+Có. Mỗi tài sản chỉ được đổi thời gian khấu hao một lần. Số năm mới không vượt tuổi thọ kỹ thuật của công trình, và lần đổi không được làm doanh nghiệp chuyển từ lãi sang lỗ hoặc ngược lại trong năm đổi. Số năm mới khác khung của Phụ lục I thì phải có phương án giải trình.
 
 # C. Ghi chú cho người duyệt
 
@@ -149,7 +151,7 @@ Có. Mỗi tài sản chỉ được đổi thời gian khấu hao một lần, 
 - Phép tính kiểm bằng Python: 3.000.000.000/25 = 120.000.000; /12 = 10.000.000; /40 = 75.000.000; /12 = 6.250.000; chênh 45.000.000; xưởng cũ (1,2/3) x 30 = 12 năm, 1,2 tỷ/12 = 100 triệu; 40 x 1.666.000 = 66.640.000; 4.800 giờ/năm: 50.000/4.800 = 10,4 năm, 65.000/4.800 = 13,5 năm; 8.760 giờ/năm: 5,7-7,4 năm; 25 x 4.800 = 120.000 giờ, 120.000/65.000 = 1,8.
 - Ví dụ "hợp đồng thuê còn 18 năm, khấu hao 40 năm, còn 22 năm chưa trích" là số giả định, tính 40 - 18 = 22.
 
-**3. Link nội bộ trong bài (5, đã mở 200 ngày 29/12/2026):** nhà xưởng là gì; mẫu nhà xưởng nhỏ; đèn LED nhà xưởng (danh mục); đèn LED nhà xưởng 150w (danh mục); B7-150. Không có link ngoài.
+**3. Link nội bộ trong bài (5, đã mở 200 ngày 29/12/2026):** nhà xưởng là gì; mẫu nhà xưởng nhỏ; đèn LED nhà xưởng 150w (danh mục); B7-150; Liên hệ. Link /den-led-nha-xuong/ trong ghi chú nghiên cứu chuyển hướng về trang chủ nên thay bằng trang Liên hệ ở CTA. Không có link ngoài.
 
 **4. Link từ bài cũ về bài mới (đề xuất):**
 - https://denlednhaxuongcaocap.com/tu-van/nha-xuong-la-gi/ : thêm một câu về thời gian sử dụng công trình, anchor "nhà xưởng khấu hao bao nhiêu năm".
@@ -163,6 +165,8 @@ Bài cũ cập nhật tại chỗ (ID 3678), không cần link từ bài cũ v�
 Không đặt ảnh cho H2 ví dụ tính (chỉ có bảng số). Luân phiên model (file 1 mục 5.3): B7-150 theo outline, dòng B7 mới có 1 bài dùng.
 
 **6. Schema:** Article. Không đề xuất FAQPage.
+
+**6b. Slug:** giữ `nha-xuong-khau-hao-bao-nhieu-nam` (7 từ, script cảnh báo) vì bài cũ ID 3678 đang dùng slug này và được cập nhật tại chỗ; đổi slug làm hỏng URL đang có.
 
 **7. Chênh lệch giữa nguồn:** cột tối thiểu của một số bài kế toán lộn (amis: nhà nghỉ giữa ca ghi một số 25); dùng bảng có đủ hai cột. Bài dulongip.vn ghi nhà cửa khác 15-50: sai, không dùng. Một bài khác ghi khung nhà xưởng 6-20 năm: lộn dòng, không dùng.
 
