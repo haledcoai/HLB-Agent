@@ -147,6 +147,23 @@ def link_noi_bo(muc_text, moc_dung):
     return urls
 
 
+DE_XUAT = re.compile(r"Đề xuất\**\s*:\**\s*\**(viết mới|cập nhật bài cũ|đổi góc|gộp)", re.I)
+
+
+def kiem_trung_y_dinh(muc4):
+    """Đã dò trang gần nghĩa trên website và mục 4 SERP nói rõ trang gần nhất, hướng xử lý (người dùng chốt 29/12/2026)."""
+    try:
+        gan = json.loads((thu_muc / "gan_nghia.json").read_text(encoding="utf-8"))["gan"]
+    except (OSError, ValueError, KeyError):
+        loi.append("Chưa dò bài gần nghĩa: chạy python tools/gan_nghia.py %s.md \"<từ khóa chính>\" [\"<từ khóa phụ>\"] rồi ghi mục 4 SERP" % p.stem)
+        return
+    if gan and gan[0]["link"].rstrip("/") not in muc4:
+        loi.append("Mục SERP 4 chưa nhắc trang gần nghĩa nhất: %s (%s). Ghi link và vì sao gần hoặc vì sao không trùng" % (
+            gan[0]["ten"], gan[0]["link"]))
+    if not DE_XUAT.search(muc4):
+        loi.append("Mục SERP 4 thiếu dòng 'Đề xuất: viết mới | cập nhật bài cũ | đổi góc | gộp' kèm lý do")
+
+
 serp = doc(f_serp, True)
 outline = doc(f_outline, kiem_outline)
 
@@ -154,10 +171,13 @@ if serp:
     muc_serp, thieu = chia_muc(serp, 5)
     if not la_dm:  # mỗi mục SERP 1-2 câu (người dùng chốt 21/12/2026); mục 5 có thể kèm bảng ý Giữ của bài cũ
         for n in range(1, 5):
-            if n in muc_serp and len(muc_serp[n]) > 700:
+            # mục 4 còn liệt kê tối đa 3 trang gần nghĩa kèm link và đề xuất (29/12/2026)
+            if n in muc_serp and len(muc_serp[n]) > (1200 if n == 4 else 700):
                 canh_bao.append("Mục SERP %d dài %d ký tự: mỗi mục 1-2 câu, chi tiết để ở ghi_chu_viet.md" % (n, len(muc_serp[n])))
     if thieu:
         canh_bao.append("serp_bao_cao.md không thấy tiêu đề mục %s (cần đủ 5 mục SERP)" % ", ".join(map(str, thieu)))
+    if kiem_outline:
+        kiem_trung_y_dinh(muc_serp.get(4, ""))
 
 if kiem_outline and outline:
     so_muc = 8 if la_dm else 6  # blog 6 mục từ 21/12/2026 (link, dữ liệu sang ghi_chu_viet.md)

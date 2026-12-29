@@ -11,5 +11,6 @@ anh/*/_goc/
 *.preview.html
 .audit/cache/
 .audit/embed.npz
+.audit/embed_ngan.*
 .audit/bang/
 .chay_ngam/

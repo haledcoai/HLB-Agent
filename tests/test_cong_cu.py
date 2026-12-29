@@ -653,9 +653,19 @@ def test_outline_len_bang():
     with tempfile.TemporaryDirectory() as d:
         tm, ra = os.path.join(d, "nghien_cuu", "Bai_thu"), os.path.join(d, "ra.json")
         _ghi(os.path.join(tm, "serp_bao_cao.md"), "\n".join("## %d. Mục\nNội dung." % i for i in range(1, 6)))
+        serp_du = "\n".join("## %d. Mục\n%s" % (i, "- Trang gần nhất: [Bài A](https://x.vn/a/): cùng hỏi giá.\n- **Đề xuất:** đổi góc, vì bài A chỉ có giá."
+                                                if i == 4 else "Nội dung.") for i in range(1, 6))
         _ghi(os.path.join(tm, "ghi_chu_viet.md"), "## Link\n- /tu-van/a/\n- /tu-van/b/\n- /den-led/\n")
         duong_dan.ROOT = d
         try:
+            # Chua do bai gan nghia, roi do ma muc 4 SERP khong nhac: deu la LOI (29/12/2026)
+            _ghi(os.path.join(tm, "outline_de_xuat.md"), "\n\n".join(muc))
+            ma, chu = _chay(lambda: runpy.run_path(script), [script, "Bai_thu.md", "--ra", ra])
+            assert ma == 1 and "Chưa dò bài gần nghĩa" in chu, chu
+            _ghi(os.path.join(tm, "gan_nghia.json"), json.dumps({"gan": [{"ten": "Bài A", "link": "https://x.vn/a/"}]}))
+            ma, chu = _chay(lambda: runpy.run_path(script), [script, "Bai_thu.md", "--ra", ra])
+            assert ma == 1 and "chưa nhắc trang gần nghĩa nhất" in chu and "thiếu dòng 'Đề xuất" in chu, chu
+            _ghi(os.path.join(tm, "serp_bao_cao.md"), serp_du)
             for so_muc, ma_can in ((5, 1), (6, 0)):
                 _ghi(os.path.join(tm, "outline_de_xuat.md"), "\n\n".join(muc[:so_muc]))
                 ma, chu = _chay(lambda: runpy.run_path(script), [script, "Bai_thu.md", "--ra", ra])
@@ -664,6 +674,38 @@ def test_outline_len_bang():
             duong_dan.ROOT = goc
         with open(ra, encoding="utf-8") as f:
             assert json.load(f)["outline"] == "\n\n".join(muc)
+
+
+def test_gan_nghia_chon_ung_vien():
+    """Bo bai cu dang viet lai, gop ban nhap cap nhat vao bai goc, them bai dang lam; tu khoa phu co cho rieng (29/12/2026)."""
+    import gan_nghia as g
+    web = "https://denlednhaxuongcaocap.com/tu-van/"
+    trang = [{"loai": "blog", "id": i, "link": web + s + "/", "ten": t, "h2": [], "ghi_chu": ""} for i, s, t in (
+        (1, "goc", "Đèn cao áp nhà xưởng"), (2, "gia", "Báo giá đèn cao áp nhà xưởng"), (3, "xich", "Xích treo đèn"))]
+    nhap = [{"id": 90, "slug": "x", "title": {"raw": "[CẬP NHẬT #2] Giá mới"}, "content": {"raw": ""}},
+            {"id": 91, "slug": "moi", "title": {"raw": "[MỚI] Chóa đèn"}, "content": {"raw": "<h2>Chóa &amp; giá</h2><h2>Câu hỏi thường gặp</h2>"}}]
+    goc = duong_dan.ROOT
+    with tempfile.TemporaryDirectory() as d:
+        duong_dan.ROOT = d
+        try:
+            _ghi(os.path.join(d, "nghien_cuu", "Bai_cao-ap", "bai_cu.txt"), "ID: 1\nTiêu đề: x\n")
+            _ghi(os.path.join(d, "nghien_cuu", "Bai_cao-ap", "outline_de_xuat.md"), "- H1: Bài này\n")
+            _ghi(os.path.join(d, "nghien_cuu", "Bai_halide", "outline_de_xuat.md"), "- H1: Đèn metal halide\n- H2: Giá\n")
+            g.gop_nhap(trang, nhap)
+            ds = g.bo_chinh_no(trang + g.bai_trong_repo(trang), "Bai_cao-ap")
+        finally:
+            duong_dan.ROOT = goc
+    assert [t["ten"] for t in ds] == ["Báo giá đèn cao áp nhà xưởng", "Xích treo đèn", "Chóa đèn", "Đèn metal halide"], ds
+    assert "90" in ds[0]["ghi_chu"] and ds[2]["h2"] == ["Chóa & giá"]
+    khoa = ["đèn cao áp nhà xưởng", "xích treo"]
+    gan = g.chon(ds, [g.diem_chu(x, ds) for x in khoa], g.diem_chu(khoa[0], ds), khoa)
+    assert gan[0]["ten"] == "Báo giá đèn cao áp nhà xưởng" and len(gan) == 4, gan
+    # Bai moi ma website da co bai cung slug: trung that, phai giu lai de bao
+    assert [t["id"] for t in g.bo_chinh_no(trang[:3], "Bai_gia")] == [1, 2, 3]
+    nhieu = [dict(trang[2], ten="Trang %d" % i, link=web + "t%d/" % i) for i in range(12)]
+    diem = [[1 - i / 100 for i in range(12)], [i / 100 for i in range(12)]]
+    ten = [t["ten"] for t in g.chon(nhieu, diem, [0] * 12, khoa)]
+    assert len(ten) == g.TOI_DA and "Trang 0" == ten[0] and "Trang 11" in ten, ten
 
 
 def test_doi_chieu_bang():

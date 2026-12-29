@@ -36,7 +36,7 @@ Agent Danh mục viết lại nội dung cho **danh mục sản phẩm đã có*
    - `noi_dung_cu.md`: chữ của nội dung cũ để chia ý.
 2. **Chia ý nội dung cũ** thành Giữ / Bỏ vì sai hoặc lỗi thời (thông số, giá, câu ở Knowledge mục 5) / Bỏ vì không hợp trang danh mục (phần nên nằm ở bài blog). Danh sách ý bỏ và lý do ghi vào phần C.
 3. **SERP** cho từ khóa chính: đọc 5-10 kết quả đầu như `viet_blog/nghien_cuu.md` Bước 1, chú ý các trang danh mục đang lên top: khối trên dài bao nhiêu, có bảng so sánh model, bảng giá, FAQ không. Lưu văn bản các trang top bằng `python tools/nghien_cuu.py luu-serp DM_<slug>.md <url> ...` (không mở được thì WebFetch rồi `--tu-file`).
-4. **Kiểm tra trùng:** tìm bài blog trên website nhắm cùng từ khóa (ô tìm kiếm của website, Knowledge 2.4). Có bài blog cùng intent thì ghi URL, đề xuất phân vai: danh mục giữ từ khóa mua hàng, bài blog giữ từ khóa tìm hiểu, hai bên link qua lại. Chạy `python tools/trung_noi_bo.py --cung-loat DM_<slug>.md` để xem heading các danh mục, bài blog gần từ khóa (23/12/2026).
+4. **Kiểm tra trùng ý định tìm kiếm** (người dùng chốt 29/12/2026): chạy `python tools/gan_nghia.py DM_<slug>.md "<từ khóa chính>"`, đọc và ghi mục 4 của `serp_bao_cao.md` như `viet_blog/nghien_cuu.md` Bước 1 mục 4 (trang gần nhất kèm link, một dòng `Đề xuất: ...`). Có bài blog cùng intent thì ghi URL, đề xuất phân vai: danh mục giữ từ khóa mua hàng, bài blog giữ từ khóa tìm hiểu, hai bên link qua lại. Chạy `python tools/trung_noi_bo.py --cung-loat DM_<slug>.md` để xem heading các danh mục, bài blog gần từ khóa (23/12/2026).
 
 Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, gộp/tách, trùng, phạm vi), kèm bảng Giữ/Bỏ.
 

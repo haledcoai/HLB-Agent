@@ -33,6 +33,7 @@ Agent nhận bộ từ khóa, nghiên cứu SERP, lập outline gửi duyệt, v
 | tools/loc_san_pham.py | Lọc CSV sản phẩm theo từ khóa (công suất, hãng, tên dòng), để Agent không đọc cả file CSV |
 | tools/nghien_cuu.py | Lấy SERP (SerpApi), lưu văn bản bài top, lưu outline đã chốt (`luu-outline`) |
 | tools/kiem_tra_bai.py | Kiểm tra lỗi cơ học của bài (dấu gạch, từ cấm, link, độ dài SEO, định dạng số, giọng văn, heading lệch outline, đoạn trùng bài top). Thoát mã 1 khi còn LỖI |
+| tools/gan_nghia.py | Dò trang gần nghĩa với từ khóa trước outline: bài blog, danh mục đang đăng, bản nháp, bài đang làm; `outline_len_bang.py` kiểm kết quả đã ghi vào mục 4 SERP |
 | tools/trung_noi_bo.py | So câu chữ và khuôn H2 giữa các bài blog, danh mục trong repo; `--cung-loat <file>` in heading các bài gần chủ đề. `kiem_tra_bai.py` và `outline_len_bang.py` dùng chung |
 | tools/tien_ich.py | Hàm dùng chung: `sua_json` sửa file JSON trạng thái có khóa (chạy song song không mất dữ liệu), `bien_moi_truong` đọc biến môi trường, thiếu thì đọc registry Windows |
 | tests/test_cong_cu.py | Bài kiểm tự động cho công cụ (mọi dòng CSV nhận ra model, chứng nhận theo model, khóa đang chấm). Chạy `python tests/test_cong_cu.py` sau khi sửa `kiem_tra_bai.py`, `phieu_duyet.py` hoặc làm mới CSV |
@@ -86,6 +87,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **Kiểm trùng ý định trước outline (29/12/2026, người dùng chốt trong chat):** thêm `tools/gan_nghia.py`, chạy ở Bước 1 của blog và danh mục; mục 4 SERP ghi trang gần nhất kèm link và đề xuất viết mới, cập nhật bài cũ, đổi góc hay gộp; `outline_len_bang.py` báo LỖI khi thiếu. Điểm chỉ xếp thứ tự, người dùng quyết. Chưa sửa bài cũ. `viet_blog/nghien_cuu.md`, `viet_danh_muc.md`, hai file agent.
 - **Rà theo hai báo cáo Codex (29/12/2026):** bộ dò trùng chỉ tính đoạn giống liên tiếp ở cả hai bài, in kèm dòng của bài kia (quét lại 52 nội dung vẫn đúng 10 cặp trùng câu chữ); `wp_draft.py` tìm bản nháp đã có theo slug và kiểm `--draft-id` trước khi tải ảnh. Không đổi quy tắc nội dung, quy tắc chấm.
 - **Việc sửa trực tiếp trên website không ghi vào repo (28/12/2026, người dùng chốt trong chat):** thêm vào `CLAUDE.md` mục Đồng bộ code; muốn lưu gì vào repo thì hỏi trước.
 - **Đổi địa chỉ văn phòng trên website (28/12/2026, người dùng yêu cầu trong chat):** bỏ "Q. Bắc Từ Liêm", ghi "C2 Xuân Đỉnh, P. Xuân Đỉnh, Hà Nội" ở 9 bài viết, trang Bảo mật thông tin, trang Liên hệ và khối bên phải trang sản phẩm. Khối đó và ô địa chỉ chung nằm ở wp-admin, Quản Lý Trang (Theme General Settings); địa chỉ trang Liên hệ nằm ở ô ACF của trang; cả hai không sửa được qua REST API. Danh mục đèn 50W, 80W, 100W cũng đã đổi dòng địa chỉ qua wp-admin, người dùng cho phép riêng lần này, quy tắc 26/11/2026 giữ nguyên.
