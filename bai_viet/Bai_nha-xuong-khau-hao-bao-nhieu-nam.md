@@ -42,7 +42,9 @@ Khung số năm chỉ là biên cho phép. Để một công trình được tr�
 
 Theo Điều 3 Thông tư 45, nhà xưởng được ghi nhận là tài sản cố định hữu hình khi đủ ba tiêu chuẩn. Một là chắc chắn thu được lợi ích kinh tế trong tương lai từ việc dùng xưởng, hai là thời gian sử dụng trên 1 năm. Ba là nguyên giá xác định được một cách tin cậy và từ **30.000.000 đồng** trở lên.
 
-Nhà xưởng thường dễ đạt ba tiêu chuẩn này. Phần cần làm kỹ là xác định đúng nguyên giá, gồm chi phí xây dựng, lắp đặt và các chi phí liên quan trực tiếp để đưa xưởng vào sử dụng.
+Nhà xưởng thường dễ đạt ba tiêu chuẩn này. Phần cần làm kỹ là xác định đúng nguyên giá. Nguyên giá gồm tiền xây dựng và lắp đặt, các khoản thiết kế, giám sát, lệ phí trước bạ cùng thuế, phí liên quan trực tiếp đến việc đưa xưởng vào dùng.
+
+Việc trích khấu hao bắt đầu từ ngày xưởng tăng trong sổ tài sản cố định, tức ngày đưa vào sử dụng, và không phải chờ quyết toán xong. Khi chưa có số liệu quyết toán, kế toán trích theo giá trị tạm tính, sau đó điều chỉnh mức trích khi đã có giá trị quyết toán.
 
 Giá trị đất tách riêng khỏi nhà xưởng. Quyền sử dụng đất lâu dài mà doanh nghiệp đã trả tiền thì không trích khấu hao, còn công trình xây trên mảnh đất đó vẫn khấu hao bình thường.
 
@@ -56,7 +58,9 @@ Hồ sơ đầy đủ là điều kiện cần, nhưng riêng xưởng xây trê
 
 Doanh nghiệp thuê đất, tự xây xưởng và giữ đủ chứng từ xây dựng mang tên mình thì vẫn trích khấu hao công trình như xưởng trên đất sở hữu. Hồ sơ cần thêm hợp đồng thuê đất để chứng minh quyền dùng mặt bằng, và hợp đồng nên ghi rõ bên thuê được phép xây dựng công trình.
 
-Khác biệt nằm ở số năm. Khung theo loại công trình vẫn là cơ sở, nhưng thời gian khấu hao không hợp lý khi dài hơn khoảng thời gian doanh nghiệp còn được dùng xưởng. Hợp đồng thuê đất còn 18 năm mà chọn khấu hao 40 năm thì khi trả lại xưởng, doanh nghiệp mới trích được 18/40, còn 22/40 nguyên giá (55%) chưa trích. Nếu thời hạn thuê đất còn lại ngắn hơn mức tối thiểu của khung, kế toán nên xin ý kiến cơ quan thuế hoặc đơn vị tư vấn trước khi đăng ký số năm.
+Khác biệt nằm ở số năm. Xưởng xây mới trong phạm vi giấy phép đầu tư đang có còn có thể khấu hao theo thời gian còn lại của dự án.
+
+Khung theo loại công trình vẫn là cơ sở, nhưng thời gian khấu hao không hợp lý khi dài hơn khoảng thời gian doanh nghiệp còn được dùng xưởng. Hợp đồng thuê đất còn 18 năm mà chọn khấu hao 40 năm thì khi trả lại xưởng, doanh nghiệp mới trích được 18/40, còn 22/40 nguyên giá (55%) chưa trích. Nếu thời hạn thuê đất còn lại ngắn hơn mức tối thiểu của khung, kế toán nên xin ý kiến cơ quan thuế hoặc đơn vị tư vấn trước khi đăng ký số năm.
 
 Phần giá trị quyền sử dụng đất thuê, nếu doanh nghiệp ghi nhận thành tài sản, được khấu hao theo thời gian được phép sử dụng đất và tính riêng với nhà xưởng. Khi đã rõ xưởng đủ điều kiện và giới hạn do thời hạn đất đặt ra, việc còn lại là chọn một con số cụ thể trong khung 25-50 năm.
 
@@ -136,7 +140,7 @@ Phụ lục I của Thông tư 45 phân loại theo loại nhà cửa, không c�
 
 ### Nhà xưởng đã khấu hao hết nhưng vẫn dùng thì hạch toán sao?
 
-Doanh nghiệp ngừng trích khấu hao khi giá trị còn lại của xưởng bằng 0, dù xưởng vẫn sử dụng. Nguyên giá và hao mòn lũy kế vẫn được theo dõi trên sổ tài sản cố định cho tới khi thanh lý, nhượng bán hoặc phá dỡ.
+Doanh nghiệp ngừng trích khấu hao khi giá trị còn lại của xưởng bằng 0, dù xưởng vẫn sử dụng. Nguyên giá và hao mòn lũy kế vẫn được theo dõi trên sổ tài sản cố định cho tới khi thanh lý, nhượng bán hoặc phá dỡ. Tiền sửa chữa, bảo trì xưởng chi thêm từ lúc đó vẫn là chi phí hợp lý khi giữ đủ hóa đơn.
 
 ### Đổi thời gian khấu hao giữa chừng được không?
 
@@ -176,6 +180,8 @@ Không đặt ảnh cho H2 ví dụ tính (chỉ có bảng số). Luân phiên 
 
 **8. Điểm cần người dùng quyết định (câu hỏi outline chưa có trả lời):** (1) bài giữ làm bài hỗ trợ khách là chủ xưởng và kế toán, kèm H2 đèn; (2) H2 dự thảo Thông tư 45 đã đưa vào theo outline đã duyệt với mức chắc thấp (một nguồn, dự thảo chưa ban hành); nếu muốn bỏ thì bỏ cả H2 và sửa outline; (3) xác nhận từ kế toán về nhóm khấu hao của đèn.
 
+**8b. Bổ sung theo góp ý người dùng (29/12/2026):** đối chiếu lại `serp/02`, `serp/04` (Điều 9 khoản 9 Thông tư 45/2013 trích ở mitou.vn, Cục thuế trả lời), `serp/06`, `serp/05`, `bai_cu.txt`. Thêm 4 ý có nguồn: nguyên giá gồm chi phí thiết kế, giám sát, lệ phí trước bạ (dulongip.vn); thời điểm bắt đầu trích và giá trị tạm tính khi chưa quyết toán (mitou.vn, dulongip.vn); số năm theo thời gian còn lại của dự án đầu tư (mitou.vn); chi phí sửa chữa sau khi khấu hao hết (dulongip.vn, một nguồn). Chủ động bỏ: khấu hao nhanh và số dư giảm dần (không dùng cho xưởng), bảng máy móc thiết bị, Thông tư 45/2018, khung hao mòn khối nhà nước, tài sản vô hình, Quyết định 1760 và ngưỡng 100 triệu của dự thảo (một nguồn). Không thêm H2/H3.
+
 **9. Ý của bài cũ (ID 3678) đã bỏ và lý do:**
 - Mục 1.2 phạm vi tài sản cố định tính hao mòn (Thông tư 45/2018, đơn vị sự nghiệp công lập): sai văn bản, ngoài phạm vi.
 - Bảng cấp I 80 năm, cấp II 50, cấp III 25, cấp IV 15 và bảng máy móc văn phòng: khung hao mòn của khối nhà nước, không áp cho doanh nghiệp.
@@ -200,6 +206,8 @@ Không đặt ảnh cho H2 ví dụ tính (chỉ có bảng số). Luân phiên 
 | Số năm ngắn làm chi phí mỗi năm lớn, thuế giảm tạm thời | lợi nhuận kế toán | Chọn 25 hay 50 năm: ba căn cứ chọn số năm khấu hao |
 | Công thức xưởng đã qua sử dụng | giá trị hợp lý | Xưởng mua lại đã qua sử dụng |
 | Tuổi thọ đèn so với kỳ khấu hao | 50.000-65.000 giờ; 120.000 giờ | Đèn LED nhà xưởng tính vào xưởng hay tài sản riêng |
+| Khấu hao bắt đầu từ ngày đưa vào sử dụng, tạm tính khi chưa quyết toán | giá trị tạm tính | Điều kiện để nhà xưởng được trích khấu hao |
+| Số năm theo thời gian còn lại của dự án đầu tư | giấy phép đầu tư | Xưởng xây trên đất thuê: khấu hao tối đa bao lâu |
 | Dự thảo áp dụng từ 01/01/2027 | 01/01/2027 | Thông tư 45 đang được thay: điều cần theo dõi từ 2027 |
 | Đổi số năm khấu hao chỉ một lần | chỉ được đổi thời gian khấu hao một lần | Câu hỏi thường gặp |
 | Xưởng hết khấu hao ngừng trích, vẫn theo dõi sổ | ngừng trích khấu hao | Câu hỏi thường gặp |
