@@ -15,7 +15,7 @@
 
 Trưởng phòng đăng sau khi bài có phiếu ĐẠT:
 - Bài viết lại bài đã có (Bước 1 đề xuất cập nhật bài cũ): đăng với `--update <ID bài gốc>`. Bản nháp có tiêu đề `[CẬP NHẬT #ID] ...`, slug `ban-nhap-cap-nhat-ID`, không bao giờ ghi đè bài gốc.
-- Bài đã có bản nháp: thêm `--draft-id <ID bản nháp>` để ghi đè đúng bản nháp đó (nội dung, excerpt, Rank Math), không tạo bản nháp mới.
+- Bài đã có bản nháp: thêm `--draft-id <ID bản nháp>` để ghi đè đúng bản nháp đó (nội dung, excerpt, Rank Math), không tạo bản nháp mới. Quên cờ này thì script dừng trước khi tải ảnh và in ID bản nháp đã có (tìm theo slug, kể cả khi tiêu đề đã đổi).
 - Chủ đề mới: đăng với `--new`. Bản nháp có tiêu đề `[MỚI] ...`.
 - Trước khi đăng: vòng duyệt tự động trong `CLAUDE.md` (chấm, ĐẠT từ 95, tối đa 2 vòng). Không gọi được agent chấm theo tên thì gọi `general-purpose` chấm thay (CLAUDE.md), không bỏ bước chấm.
 - Luôn chạy xem trước (không có `--post`) rồi mới gửi. Chỉ gửi khi người dùng đã đồng ý đăng (bấm "Duyệt outline" trên Bảng điều phối hoặc nói trong chat) và bài có phiếu ĐẠT.
