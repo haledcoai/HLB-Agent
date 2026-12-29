@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "Ảnh bài cũ media 3661 phóng 1,34 lần nên hơi mềm. Trên dầm có khẩu hiệu an toàn và Q=5 tấn, không có logo bên kinh doanh.",
       "mo_ta": "Xưởng cơ khí có nhiều cầu trục dầm đơn, đèn treo thả giữa các dầm",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9528,
       "dai_dien": true,
       "ghi_chu": "Ảnh trong bài cũ của website HLB, media 3661, đã gỡ dấu tên website",
       "prompt": "",
@@ -24,7 +24,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói đèn trong khoang cầu trục bị thân cầu trục che; ảnh cho thấy nhiều cầu trục dầm đơn và đèn treo giữa các dầm",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/xuong-co-khi-cau-truc-dam-don-den-treo.jpg",
+      "sha_da_tai": "5f747b2d1b69d01b32968f6c99db2d93847bfc55f584b66e98c0d3a4adad6efe",
+      "chu_thich_da_ghi": "Nhà xưởng có cầu trục: đèn treo giữa các dầm bị thân cầu trục che bớt ánh sáng"
     },
     {
       "ten": "cau-truc-dam-don-2-tan-trong-xuong-rong.jpg",
@@ -36,7 +40,7 @@
       "ghi_chu_duoi_anh": "Ảnh bài cũ media 3664 phóng 1,37 lần. Trên dầm có logo nhỏ STC của nhà làm cầu trục, trong ảnh còn có người và máy bay trực thăng ở cuối xưởng (không nhận ra mặt).",
       "mo_ta": "Cầu trục dầm đơn 2 tấn trong xưởng rộng, thân cầu trục mảnh",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9529,
       "dai_dien": false,
       "ghi_chu": "Ảnh trong bài cũ của website HLB, media 3664, đã gỡ dấu tên website",
       "prompt": "",
@@ -49,7 +53,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói cầu trục dầm đơn thân mảnh, bóng đổ hẹp; ảnh cho thấy một dầm đơn 2T trong xưởng rộng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/cau-truc-dam-don-2-tan-trong-xuong-rong.jpg",
+      "sha_da_tai": "9c9181f25cedfe85188114f6a2f734b20f48125c21a6ec1359d567dfbd9e2c3e",
+      "chu_thich_da_ghi": "Cầu trục dầm đơn 2 tấn có thân mảnh nên chỉ che một dải ánh sáng hẹp"
     },
     {
       "ten": "cau-truc-dam-doi-20-tan-den-treo-phia-tren.jpg",
@@ -61,7 +69,7 @@
       "ghi_chu_duoi_anh": "Ảnh bài cũ media 3665 phóng 1,37 lần. Trên dầm còn chữ UBI TOWER và logo AVC của nhà làm cầu trục (không cắt được vì nằm trên thân dầm); cần người dùng quyết định giữ hay đổi ảnh.",
       "mo_ta": "Cầu trục dầm đôi 20 tấn, đèn treo phía trên, thân cầu trục to",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9530,
       "dai_dien": false,
       "ghi_chu": "Ảnh trong bài cũ của website HLB, media 3665, đã gỡ dấu tên website",
       "prompt": "",
@@ -74,7 +82,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói cầu trục dầm đôi to nặng, bóng đổ rộng; ảnh cho thấy dầm đôi 20t với đèn treo phía trên",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/cau-truc-dam-doi-20-tan-den-treo-phia-tren.jpg",
+      "sha_da_tai": "3f9b8b3c332ae9dcbe3b85609b9179f60732df792e705270818b6aa338cb28a8",
+      "chu_thich_da_ghi": "Cầu trục dầm đôi 20 tấn có thân to nên che vùng sáng rộng hơn bên dưới"
     },
     {
       "ten": "so-do-mat-cat-den-treo-tren-duoi-dam-cau-truc.jpg",
@@ -86,7 +98,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ mặt cắt khoang cầu trục với dầm, móc hàng, hai vị trí đèn và khoảng hở",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9531,
       "dai_dien": false,
       "ghi_chu": "Vẽ Python, script anh/Bai_nha-xuong-co-cau-truc/ve_so_do.py, không số liệu",
       "prompt": "",
@@ -97,7 +109,11 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói hai vị trí treo đèn, khoảng hở với móc hàng; sơ đồ thể hiện đúng quan hệ vị trí, không có số liệu",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-mat-cat-den-treo-tren-duoi-dam-cau-truc.jpg",
+      "sha_da_tai": "053b25fdb3c8a2d9988d0e57b50f1c379fd7dded1a6e9323ab86e9abb3e6d113",
+      "chu_thich_da_ghi": "Đèn treo cao hơn dầm tránh móc hàng, đèn treo thấp hơn dầm phải chừa khoảng hở với móc"
     },
     {
       "ten": "den-led-nha-xuong-b7-200w-choa-nhom.jpg",
@@ -109,7 +125,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn LED nhà xưởng B7-200 200W",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9532,
       "dai_dien": false,
       "ghi_chu": "Ảnh sản phẩm B7-200 media 5122 trong Media website HLB, đã gỡ dấu tên website, đặt nền trắng khung 820x615",
       "prompt": "",
@@ -122,7 +138,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn giới thiệu B7-200 chóa rời 90 và 120 độ; ảnh là đèn B7-200 trên nền trắng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-led-nha-xuong-b7-200w-choa-nhom.jpg",
+      "sha_da_tai": "85a46b7837c0b833951bd6e6b67fdd2d034e26ad374f5065cbe67cc9d8712a82",
+      "chu_thich_da_ghi": "Đèn LED nhà xưởng B7-200 chất lượng, chóa rời đổi được giữa 90 và 120 độ"
     },
     {
       "ten": "den-led-highbay-bufo3-200w-xuong-bui.jpg",
@@ -134,7 +154,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn LED nhà xưởng Highbay BUFO3-200 200W",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9533,
       "dai_dien": false,
       "ghi_chu": "Ảnh sản phẩm BUFO3-200 media 5158 trong Media website HLB, đã gỡ dấu tên website, đặt nền trắng khung 820x615",
       "prompt": "",
@@ -147,7 +167,11 @@
       "kieu": "",
       "ly_do_doi_ten": "Tên gợi ý có 'xuong-bui' nhưng ảnh chỉ là sản phẩm trên nền trắng, không thấy xưởng bụi",
       "khop_ngu_canh": "Đoạn giới thiệu BUFO3-200 IP54 cho xưởng bụi vừa; ảnh là đèn BUFO3-200 trên nền trắng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-led-highbay-bufo3-200w-than-ufo-den.jpg",
+      "sha_da_tai": "79934082ecfe83c280ae681d31f55a835719e5644f68ceb036129483e4c8ea09",
+      "chu_thich_da_ghi": "Đèn LED highbay BUFO3-200 cao cấp đạt IP54, hợp xưởng cơ khí có bụi vừa"
     }
   ]
 }

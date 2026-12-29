@@ -377,6 +377,19 @@ def dem_cho_trong(article):
     return len(re.findall(r"\[CẦN BỔ SUNG", m.group(0) if m else ""))
 
 
+def tom_tat_loi(ra, ma, toi_da=5):
+    """Dau ra kiem_tra_bai.py -> mot dong tong so loi kem vai loi dau (co so dong), de sua ngay khong phai chay lai."""
+    m = re.search(r"^## LỖI \((\d+)\)\n((?:- .*\n?)*)", ra.replace("\r\n", "\n"), re.M)
+    if not m or not int(m.group(1)):  # sai cau truc file hoac script hong: khong co muc LOI
+        cuoi = [d.strip() for d in ra.splitlines() if d.strip()][-1:]
+        return "mã thoát %d%s" % (ma, ": " + cuoi[0][:300] if cuoi else "")
+    ds = [d[2:] for d in m.group(2).splitlines()]
+    dong = ["%s LỖI" % m.group(1)] + ["    %s" % (d if len(d) <= 300 else d[:297] + "...") for d in ds[:toi_da]]
+    if len(ds) > toi_da:
+        dong.append("    ... còn %d lỗi nữa, xem đủ bằng python tools/kiem_tra_bai.py <file> --gon" % (len(ds) - toi_da))
+    return "\n".join(dong)
+
+
 def kiem(article):
     article = duong_dan.tim_bai(article)
     """Tra ve danh sach ly do chua duoc dang. Rong = duoc dang."""
@@ -399,9 +412,10 @@ def kiem(article):
                        "Gửi người dùng danh sách dữ liệu cần bổ sung; người dùng muốn đăng ngay thì tự chạy lệnh."
                        % (n_bs, MAX_CHO_TRONG))
     check = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "kiem_tra_bai.py"), article],
-                           capture_output=True, text=True, encoding="utf-8")
+                           capture_output=True, text=True, encoding="utf-8", errors="replace")
     if check.returncode != 0:
-        reasons.append("tools/kiem_tra_bai.py còn LỖI (mã thoát %d)." % check.returncode)
+        reasons.append("%s, tools/kiem_tra_bai.py: %s" % (os.path.basename(article), tom_tat_loi(
+            check.stdout + ("" if "## LỖI" in check.stdout else check.stderr), check.returncode)))
     return reasons
 
 

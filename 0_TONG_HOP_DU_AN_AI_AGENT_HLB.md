@@ -87,6 +87,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **Trạng thái audit, CSV thiếu bảng, lý do chặn nháp (29/12/2026, người dùng chốt trong chat):** `audit_web.py` chỉ ghi "đã hết" khi đúng phép kiểm đã chạy, còn lại ghi "chưa kiểm lại" kèm lý do; `lam_moi_csv.py` giữ file cũ khi có sản phẩm mất hết thông số (người dùng xác nhận cố ý thì thêm `--chap-nhan-mat-thong-so`), mất vài ô thì ghi và cảnh báo; `phieu_duyet.py` in 5 lỗi đầu kèm số dòng khi chặn. Không đổi quy tắc nội dung, quy tắc chấm.
 - **Kiểm trùng ý định trước outline (29/12/2026, người dùng chốt trong chat):** thêm `tools/gan_nghia.py`, chạy ở Bước 1 của blog và danh mục; mục 4 SERP ghi trang gần nhất kèm link và đề xuất viết mới, cập nhật bài cũ, đổi góc hay gộp; `outline_len_bang.py` báo LỖI khi thiếu. Điểm chỉ xếp thứ tự, người dùng quyết. Chưa sửa bài cũ. `viet_blog/nghien_cuu.md`, `viet_danh_muc.md`, hai file agent.
 - **Rà theo hai báo cáo Codex (29/12/2026):** bộ dò trùng chỉ tính đoạn giống liên tiếp ở cả hai bài, in kèm dòng của bài kia (quét lại 52 nội dung vẫn đúng 10 cặp trùng câu chữ); `wp_draft.py` tìm bản nháp đã có theo slug và kiểm `--draft-id` trước khi tải ảnh. Không đổi quy tắc nội dung, quy tắc chấm.
 - **Việc sửa trực tiếp trên website không ghi vào repo (28/12/2026, người dùng chốt trong chat):** thêm vào `CLAUDE.md` mục Đồng bộ code; muốn lưu gì vào repo thì hỏi trước.

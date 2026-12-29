@@ -4,6 +4,7 @@ hoac python -m unittest discover -s tests, hoac pytest.
 Chay lai moi khi sua kiem_tra_bai.py, phieu_duyet.py hoac doi file CSV san pham.
 """
 import contextlib
+import csv
 import io
 import json
 import os
@@ -920,6 +921,69 @@ def test_xoa_watermark():
         assert ty_le < x.CHUA_CO
         assert np.abs(sach[y] - goc[y]).mean() < np.abs(dau[y] - goc[y]).mean() / 4
         assert x.go(goc.astype(np.uint8))[1] > x.CHUA_CO
+
+
+def test_audit_chi_dong_loi_da_kiem_lai():
+    import audit_web as aw
+    a, b, link = aw.SITE + "/tu-van/a/", aw.SITE + "/tu-van/b/", "https://vi-du.com/x"
+    def dk(**k):
+        hai = {aw.chuan_url(a), aw.chuan_url(b)}
+        return {"toan_site": True, "loai_quet": {"blog"}, "trang": hai, "da_doc": hai, "embed": True, "sitemap": True,
+                "sitemap_du": True, "robots": True, "moi_link": {link: {a}}, "kq_link": {link: (200, link)}, **k}
+    def loi(ma, **k):
+        return {"ma": ma, "url": a, "loai_trang": "blog", **k}
+    nghia = loi("trung_nghia", url_2=b)
+    hong = loi("link_hong", url_2=link)
+    # da kiem du: moi loi deu dong duoc
+    for x in [nghia, hong] + [loi(m) for m in ("title_do_dai", "title_trung", "mo_coi", "ngoai_sitemap", "robots_chan", "trang_loi")]:
+        assert aw.chua_kiem(x, dk()) is None, x
+    # phep kiem bi bo qua hoac loi: khong dong
+    mot = {aw.chuan_url(a)}
+    for x, k in ((nghia, {"embed": False}), (nghia, {"toan_site": False, "trang": mot}), (loi("mo_coi"), {"toan_site": False}),
+                 (loi("ngoai_sitemap"), {"sitemap": False}), (loi("sitemap_loi"), {"sitemap_du": False}),
+                 (loi("robots_chan"), {"robots": False}), (loi("title_do_dai"), {"da_doc": set()}),
+                 (loi("title_trung"), {"da_doc": mot}), (hong, {"kq_link": {}}), (hong, {"kq_link": {link: (0, link)}}),
+                 (loi("h1_do_dai"), {"trang": set(), "loai_quet": set()})):
+        assert aw.chua_kiem(x, dk(**k)), (x, k)
+    # trang da go, link da bo khoi trang: dong
+    assert aw.chua_kiem(loi("h1_do_dai"), dk(trang=set())) is None
+    assert aw.chua_kiem(hong, dk(moi_link={}, kq_link={})) is None
+
+
+def test_csv_mat_thong_so():
+    m = lam_moi_csv
+    def sp(ten, **k):
+        return {**{c: "" for c in m.COLS}, "name": ten, "url": "u/" + ten, "price": "1", "regular_price": "1", **k}
+    cu = [sp("A", w="100", ip="IP65"), sp("B", w="200", ip="IP65")]
+    assert m.mat_thong_so(cu, cu) == ([], [], [])
+    het, vai, moi = m.mat_thong_so(cu, [{**sp("A"), "url": "u/doi"}, sp("B", w="200"), sp("C")])
+    assert len(het) == 1 and "A" in het[0] and len(vai) == 1 and "ip (cũ: IP65)" in vai[0] and len(moi) == 1
+    goc = m.lay_san_pham, m.ROOT
+    with tempfile.TemporaryDirectory() as d:
+        f = os.path.join(d, "du_lieu_san_pham_HLB_01-01-2026.csv")
+        with open(f, "w", encoding="utf-8-sig", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=m.COLS)
+            w.writeheader()
+            w.writerows(cu)
+        try:
+            m.ROOT = d
+            m.lay_san_pham = lambda: [sp("A"), sp("B", w="200", ip="IP65")]
+            ma, _ = _chay(m.main, ["x"])
+            assert "giữ nguyên file cũ" in str(ma) and os.listdir(d) == [os.path.basename(f)]
+            ma, _ = _chay(m.main, ["x", "--chap-nhan-mat-thong-so"])
+            assert not ma and not os.path.exists(f) and len(os.listdir(d)) == 1
+            m.lay_san_pham = lambda: [sp("A"), sp("B", w="200")]  # chi mat them mot o: van ghi, co canh bao
+            ma, ra = _chay(m.main, ["x"])
+            assert not ma and "CẢNH BÁO: mất một số thông số" in ra
+        finally:
+            m.lay_san_pham, m.ROOT = goc
+
+
+def test_phieu_neu_ro_loi_bi_chan():
+    ra = "KIỂM TRA CƠ HỌC: x\n\n## LỖI (7)\n" + "".join("- [dòng %d] lỗi %d\n" % (i, i) for i in range(1, 8)) + "\n## CẢNH BÁO (1)\n- khác\n"
+    kq = p.tom_tat_loi(ra, 1)
+    assert kq.startswith("7 LỖI") and "[dòng 5]" in kq and "[dòng 6]" not in kq and "còn 2 lỗi" in kq and "khác" not in kq
+    assert "thiếu phần B" in p.tom_tat_loi("File sai cấu trúc: thiếu phần B\n", 2)
 
 
 def load_tests(_loader, _tests, _pattern):

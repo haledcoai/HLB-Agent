@@ -13,7 +13,7 @@ import sys
 
 GOC = pathlib.Path(__file__).resolve().parent.parent / ".audit"
 GIU = ("id", "ma", "url", "url_2", "id_wp", "loai_trang", "ten", "mang", "muc", "mo_ta", "goi_y", "giao_duoc",
-       "trang_thai_lan", "thay_lan_dau", "het_ngay", "do_giong")
+       "trang_thai_lan", "thay_lan_dau", "het_ngay", "do_giong", "ly_do_chua_kiem")
 
 
 def main():

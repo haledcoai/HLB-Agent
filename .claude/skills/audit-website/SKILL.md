@@ -20,7 +20,7 @@ Người dùng chốt 10/12/2026: gõ lệnh khi cần, chạy trên máy; kiể
 3. `python dieu_phoi/audit_len_bang.py`: ghi `.audit/bang/audit.json` (bản gọn cho bảng).
 4. Đăng file đó kèm Bảng điều phối (https://claude.ai/artifact/57apPM1U3HKFqe2PVvFsXM): `get_artifact` lấy `version` và `read`, rồi `publish_files` với `slug`, `base_version`, `shared_live` (giá trị `read`), `files: [{as: "audit.json", path: "<đường dẫn tuyệt đối .audit/bang/audit.json>"}]`, không `mode` (patch, giữ `index.html`). Bảng đọc `audit.json` khi mở trang. Không ghi kết quả vào cơ sở dữ liệu của bảng; không đụng collection `audit_xu_ly` (thao tác Đã sửa, Bỏ qua, Đã giao của người dùng).
 5. Commit `.audit/<ngày>.json` (lịch sử audit, để lần sau so mới / đã hết) và push lên `main`.
-6. Trả lời ngắn trong chat: số trang đã quét, số lỗi cao / vừa / thấp, số lỗi mới và đã hết, 3-5 lỗi cao đáng làm trước (bằng lời dễ hiểu), ghi chú của script, link bảng (tab Audit).
+6. Trả lời ngắn trong chat: số trang đã quét, số lỗi cao / vừa / thấp, số lỗi mới, đã hết và chưa kiểm lại, 3-5 lỗi cao đáng làm trước (bằng lời dễ hiểu), ghi chú của script, link bảng (tab Audit).
 
 ## Ngưỡng và chuẩn
 
@@ -31,4 +31,4 @@ Người dùng chốt 10/12/2026: gõ lệnh khi cần, chạy trên máy; kiể
 ## Nút trên tab Audit
 
 - **Giao Agent sửa trang này**: bảng tạo một dòng `tu_khoa` (`nguon: "audit"`, `id_bai_cu` hoặc `link_danh_muc`, `ghi_chu` liệt kê lỗi) ở trạng thái `moi`, đi đúng luồng viết lại bài cũ trong `DIEU_PHOI.md`.
-- **Đã sửa**, **Bỏ qua**, **Mở lại**: ghi `audit_xu_ly/<id lỗi>`. Lần quét sau lỗi không còn thì tự thành "Đã hết".
+- **Đã sửa**, **Bỏ qua**, **Mở lại**: ghi `audit_xu_ly/<id lỗi>`. Lần quét sau lỗi không còn thì tự thành "Đã hết"; lỗi mà lần quét chưa kiểm lại được (quét một phần, `nhanh`, trang tải lỗi, không đọc được sitemap hoặc robots.txt) giữ nguyên và ghi "Chưa kiểm lại" kèm lý do.

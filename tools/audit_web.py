@@ -13,7 +13,9 @@ Noi dung tung trang lay tu REST (bai: content, danh muc: description, san pham: 
 the head (title, meta, canonical, robots, schema) va moi link tren trang lay tu HTML that.
 Chuan SEO dung lai hang so cua tools/kiem_tra_bai.py (title 50-60, H1 55-65 ky tu; meta 150-155; danh muc 2-6 link noi bo).
 
-Ket qua: .audit/<yyyy-mm-dd>.json (moi loi mot dong, so voi lan truoc: moi / con / da_het).
+Ket qua: .audit/<yyyy-mm-dd>.json (moi loi mot dong, so voi lan truoc: moi / con / da_het / chua_kiem).
+da_het chi ghi khi dung phep kiem do da chay tren trang do ma khong thay loi nua; phep kiem bi bo qua, trang tai loi
+hoac ngoai pham vi lan quet thi ghi chua_kiem kem ly do (ly_do_chua_kiem), van tinh la loi con.
 Dua len Bang dieu phoi: python dieu_phoi/audit_len_bang.py (tab Audit).
 So nghia: EmbeddingGemma 2 (google/embeddinggemma-2, mo hinh mo tren Hugging Face, khong can HF_TOKEN; co bien HF_TOKEN thi dung), float32 tren CPU.
 """
@@ -336,7 +338,8 @@ def _mo_link(url):
     return 0, url
 
 
-def doc_sitemap():
+def doc_sitemap(hong=None):
+    """URL trong sitemap, None khi khong doc duoc file goc. Sitemap con khong doc duoc thi ghi vao danh sach hong."""
     urls, hang = set(), [SITE + "/sitemap_index.xml"]
     da = set()
     while hang:
@@ -349,6 +352,8 @@ def doc_sitemap():
         except Exception:
             if u.endswith("sitemap_index.xml"):
                 return None
+            if hong is not None:
+                hong.append(u)
             continue
         for loc in re.findall(r"<loc>\s*([^<]+?)\s*</loc>", x):
             loc = html.unescape(loc)
@@ -432,6 +437,51 @@ def kiem_trung_nghia(L, trang, model_id, link_ra):
                                                                       y["ten"]),
                    "Thêm một link nội bộ tới %s ở đoạn liên quan." % y["url"], giao_duoc=True,
                    them={"khoa": y["url"], "url_2": y["url"], "do_giong": round(s, 3)})
+    return None
+
+
+# ---------- So voi lan truoc ----------
+
+def chua_kiem(x, dk):
+    """Ly do lan quet nay chua kiem lai duoc loi x cua lan truoc; None khi da kiem ma khong thay loi (da het).
+
+    dk: toan_site, loai_quet (loai trang quet du ca loai), trang (URL chuan moi trang lan nay), da_doc (trang co HTML),
+    embed (da so nghia xong), sitemap (doc duoc), sitemap_du (doc du moi sitemap con), robots (doc duoc),
+    moi_link ({link: cac trang chua no}), kq_link ({link: (status, dich)}).
+    """
+    ma, u = x["ma"], chuan_url(x["url"])
+    if ma in ("mo_coi", "ngoai_sitemap", "sitemap_thieu", "sitemap_loi", "robots_sitemap", "robots_chan") and not dk["toan_site"]:
+        return "chỉ kiểm khi quét toàn site"
+    if ma in ("sitemap_thieu", "ngoai_sitemap", "sitemap_loi") and not dk["sitemap"]:
+        return "không đọc được sitemap"
+    if ma == "sitemap_loi" and not dk["sitemap_du"]:
+        return "không đọc đủ sitemap"
+    if ma in ("robots_sitemap", "robots_chan") and not dk["robots"]:
+        return "không đọc được robots.txt"
+    if x["loai_trang"] == "site":
+        return None
+    if u not in dk["trang"]:  # quet du ca loai ma khong con trang: trang da go
+        return None if x["loai_trang"] in dk["loai_quet"] else "ngoài phạm vi lần quét này"
+    if ma in ("mo_coi", "ngoai_sitemap", "robots_chan", "trang_loi"):
+        return None
+    if ma in ("trung_nghia", "goi_y_link"):
+        if not dk["embed"]:
+            return "lần quét này không so nghĩa"
+        kia = x.get("url_2")
+        return None if not kia or chuan_url(kia) in dk["trang"] or dk["toan_site"] else "trang còn lại ngoài phạm vi lần quét này"
+    if u not in dk["da_doc"]:
+        return "trang không tải được"
+    if ma in ("title_trung", "meta_trung"):
+        return None if dk["toan_site"] and dk["trang"] <= dk["da_doc"] else "chưa đọc đủ các trang để so trùng"
+    if ma in ("link_hong", "link_chuyen_huong"):
+        link = x.get("url_2") or ""
+        if u not in {chuan_url(s) for s in dk["moi_link"].get(link, ())}:
+            return None  # trang khong con dat link nay
+        status, dich = dk["kq_link"].get(link, (0, link))
+        if status in (0, 429) or (ma == "link_hong" and (status in (404, 410) or status >= 500)):
+            return "chưa mở lại được link"
+        if ma == "link_chuyen_huong" and status < 400 and chuan_url(dich) != chuan_url(link):
+            return "chưa mở lại được link"
     return None
 
 
@@ -544,6 +594,7 @@ def main():
                        them={"khoa": u, "url_2": final})
 
     ghi_chu = []
+    sm, sm_hong, robots_ok, embed_ok = None, [], False, False
     if toan_site:
         # Trang mo coi: khong bai, danh muc, san pham, trang chu nao link toi (ke ca menu). Trang luu tru (/tu-van/,
         # /du-an/ phan trang) khong quet, nen trang chi vao duoc qua trang luu tru van tinh la mo coi.
@@ -561,7 +612,7 @@ def main():
                        "trang lưu trữ, sitemap).",
                        "Thêm link từ danh mục, bài liên quan hoặc menu.", giao_duoc=True)
         # Sitemap, robots
-        sm = doc_sitemap()
+        sm = doc_sitemap(sm_hong)
         if sm is None:
             L.them(None, "sitemap_thieu", "ky_thuat", "cao", "Không đọc được sitemap_index.xml.",
                    "Bật sitemap trong Rank Math.")
@@ -592,6 +643,7 @@ def main():
                     for t in bi_chan[:50]:
                         L.them(t, "robots_chan", "ky_thuat", "cao", "robots.txt chặn trang này (%s)." % line.strip(),
                                "Sửa robots.txt nếu không cố ý.")
+            robots_ok = True
         except Exception:
             ghi_chu.append("Không đọc được robots.txt")
     else:
@@ -619,6 +671,7 @@ def main():
     else:
         print("So nghĩa bằng %s..." % a.model, flush=True)
         loi = kiem_trung_nghia(L, trang, a.model, link_ra)
+        embed_ok = not loi
         if loi:
             ghi_chu.append("Chưa so nghĩa: " + loi)
 
@@ -638,14 +691,19 @@ def main():
     for x in ds:
         x["trang_thai_lan"] = "con" if x["id"] in cu else "moi"
         x["thay_lan_dau"] = cu.get(x["id"], {}).get("thay_lan_dau", ngay)
-    pham_vi_url = {chuan_url(t["url"]) for t in trang}
+    co_loai = {t["loai"] for t in trang}  # loai tra ve 0 trang: coi la doc loi, khong ket luan trang da go
+    dk = {"toan_site": toan_site, "loai_quet": set() if urls_chon else loai_can & co_loai,
+          "trang": {chuan_url(t["url"]) for t in trang}, "da_doc": {chuan_url(u) for u in parsed}, "embed": embed_ok,
+          "sitemap": sm is not None, "sitemap_du": not sm_hong, "robots": robots_ok, "moi_link": moi_link, "kq_link": kq_link}
     for k, x in cu.items():
         if k in gap:
             continue
-        if toan_site or (x["loai_trang"] in loai_can and not urls_chon) or chuan_url(x["url"]) in pham_vi_url:
-            ds.append({**x, "trang_thai_lan": "da_het", "het_ngay": ngay})
+        ly_do = chua_kiem(x, dk)
+        if ly_do:
+            ds.append({**x, "trang_thai_lan": "chua_kiem", "ly_do_chua_kiem": ly_do})
         else:
-            ds.append(x)  # ngoai pham vi lan nay: giu nguyen
+            ds.append({**{n: v for n, v in x.items() if n != "ly_do_chua_kiem"}, "trang_thai_lan": "da_het",
+                       "het_ngay": ngay})
     ds.sort(key=lambda x: (x["trang_thai_lan"] == "da_het", MUC_SO[x["muc"]], x["mang"], x["url"], x["ma"]))
     con = [x for x in ds if x["trang_thai_lan"] != "da_het"]
     tom = {
@@ -653,6 +711,7 @@ def main():
         "so_trang": {k: sum(t["loai"] == k for t in trang) for k in ("blog", "danh_muc", "san_pham")},
         "so_loi": {m: sum(x["muc"] == m for x in con) for m in ("cao", "vua", "thap")},
         "moi": sum(x["trang_thai_lan"] == "moi" for x in ds), "da_het": sum(x["trang_thai_lan"] == "da_het" for x in ds),
+        "chua_kiem": sum(x["trang_thai_lan"] == "chua_kiem" for x in ds),
         "theo_mang": {m: sum(x["mang"] == m for x in con) for m in ("noi_dung", "seo", "ky_thuat")},
         "model": None if a.khong_embed else a.model, "nguong": {"trung_nghia": TRUNG_NGHIA, "goi_y_link": GOI_Y_LINK},
         "ghi_chu": ghi_chu, "giay": round(time.time() - bat_dau),
@@ -661,7 +720,7 @@ def main():
         json.dump({"tom_tat": tom, "loi": ds}, fh, ensure_ascii=False, indent=1)
     print("\nXONG trong %ds. Ghi %s" % (tom["giay"], os.path.relpath(ra, ROOT)))
     print("Lỗi còn: cao %(cao)d, vừa %(vua)d, thấp %(thap)d" % tom["so_loi"],
-          "| mới %d, đã hết %d" % (tom["moi"], tom["da_het"]))
+          "| mới %d, đã hết %d, chưa kiểm lại %d" % (tom["moi"], tom["da_het"], tom["chua_kiem"]))
     print("Theo mảng: nội dung %(noi_dung)d, SEO %(seo)d, kỹ thuật %(ky_thuat)d" % tom["theo_mang"])
     dem = {}
     for x in con:

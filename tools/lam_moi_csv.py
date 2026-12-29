@@ -3,10 +3,12 @@
 Cach dung:
   python tools/lam_moi_csv.py            # doc lai gia, thong so 113 san pham, ghi du_lieu_san_pham_HLB_<dd-mm-yyyy>.csv
   python tools/lam_moi_csv.py --xem      # chi in khac biet so voi file CSV moi nhat, khong ghi file
+  python tools/lam_moi_csv.py --chap-nhan-mat-thong-so  # nguoi dung xac nhan da co y go bang thong so tren website
 
 Gia lay tu API WooCommerce Store: price = prices.price (gia dang ban, muc thap nhat), regular_price =
 prices.regular_price (muc cao nhat; bang price khi san pham chi co mot gia).
 Thong so lay tu 2 bang tren trang san pham (khoi dau trang va bang "Thong so ky thuat").
+San pham mat het thong so so voi file cu (trang tai duoc nhung thieu bang): giu file cu. Mat vai o: van ghi, in canh bao.
 Ghi file moi va xoa file cu (lich su con trong git). In danh sach thay doi gia, thong so,
 san pham moi, san pham bi go de agent biet bai nao co the da cu.
 Chay dau moi luot dieu phoi (DIEU_PHOI.md muc 4) va truoc khi viet bai co gia.
@@ -148,6 +150,26 @@ def khac_biet(old_rows, new_rows):
     return out
 
 
+def mat_thong_so(old_rows, new_rows):
+    """(san pham mat het thong so, san pham mat vai o, san pham moi khong co thong so nao).
+    Doi chieu theo URL, URL doi thi theo ten."""
+    ts = [c for c in COLS if c not in ("name", "price", "regular_price", "url")]
+    theo_url, theo_ten = {r["url"]: r for r in old_rows}, {r["name"]: r for r in old_rows}
+    het, vai, moi = [], [], []
+    for r in new_rows:
+        o = theo_url.get(r["url"]) or theo_ten.get(r["name"]) or {}
+        co = [c for c in ts if (r.get(c) or "").strip()]
+        mat = [c for c in ts if (o.get(c) or "").strip() and c not in co]
+        dong = "%s (%s)" % (r["name"], r["url"])
+        if mat and not co:
+            het.append(dong)
+        elif mat:
+            vai.append("%s: mất %s" % (dong, ", ".join("%s (cũ: %s)" % (c, o[c]) for c in mat)))
+        elif not co:
+            moi.append(dong)
+    return het, vai, moi
+
+
 def doc_csv(path):
     with open(path, encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
@@ -157,6 +179,8 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(allow_abbrev=False)
     ap.add_argument("--xem", action="store_true", help="chi in khac biet, khong ghi file")
+    ap.add_argument("--chap-nhan-mat-thong-so", action="store_true",
+                    help="ghi file du co san pham mat het thong so (chi khi nguoi dung xac nhan)")
     args = ap.parse_args()
 
     rows = lay_san_pham()
@@ -170,10 +194,22 @@ def main():
     print("So với %s: %d thay đổi" % (os.path.basename(cu) if cu else "(chưa có file)", len(diff)))
     for d in diff:
         print("- " + d)
+    # trang khong mo duoc da bao rieng o tren, khong tinh la thieu bang
+    het, vai, moi = mat_thong_so(old_rows, [r for r in rows if r not in loi])
+    for ten_nhom, ds in (("MẤT HẾT THÔNG SỐ, trang tải được nhưng không đọc thấy bảng", het),
+                         ("CẢNH BÁO: mất một số thông số so với file cũ, kiểm tra lại trang", vai),
+                         ("CẢNH BÁO: sản phẩm chưa có thông số nào", moi)):
+        if ds:
+            print("\n%s (%d sản phẩm):" % (ten_nhom, len(ds)))
+            for d in ds:
+                print("- " + d)
     if args.xem:
         return
     if loi:
         sys.exit("Có trang sản phẩm không mở được, giữ nguyên file cũ. Chạy lại sau.")
+    if het and not args.chap_nhan_mat_thong_so:
+        sys.exit("Có %d sản phẩm mất hết thông số, giữ nguyên file cũ. Mở trang kiểm tra: website lỗi thì chạy lại sau; "
+                 "người dùng xác nhận cố ý gỡ bảng thì chạy lại với --chap-nhan-mat-thong-so." % len(het))
     ten = "du_lieu_san_pham_HLB_%s.csv" % tien_ich.bay_gio().strftime("%d-%m-%Y")
     path = os.path.join(ROOT, ten)
     with open(path + ".tmp", "w", encoding="utf-8-sig", newline="") as f:
