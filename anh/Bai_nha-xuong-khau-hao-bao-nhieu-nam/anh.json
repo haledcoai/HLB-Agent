@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "Ảnh gốc 600 px, phóng 1,02 lần nên hơi mềm",
       "mo_ta": "Đèn LED nhà xưởng B7-150 dạng chuông, có thân tản nhiệt",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9539,
       "dai_dien": false,
       "ghi_chu": "Ảnh trong Media website HLB, media 5064, đã gỡ dấu tên website",
       "prompt": "",
@@ -24,7 +24,11 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn nói lô 40 đèn B7-150 tính tài sản cố định hay chi phí; ảnh cho thấy đúng model B7-150",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-led-b7-150-choa-va-than-tan-nhiet.jpg",
+      "sha_da_tai": "e849193f21b42e109164f83ce3e624457eb676819d33d829dae9f483873a749b",
+      "chu_thich_da_ghi": "Đèn LED nhà xưởng B7-150 chất lượng, công suất 150W cho xưởng trần cao"
     },
     {
       "file": "anh/Bai_nha-xuong-la-gi/den-treo-tren-keo-thep-trong-nha-xuong.jpg",
@@ -46,7 +50,8 @@
       "dai_dien": true,
       "dung_lai_tu": "Bai_nha-xuong-la-gi--den-treo-tren-keo-thep-trong-nha-xuong.jpg",
       "khop_ngu_canh": "Đoạn nói hồ sơ chứng minh chi phí xây dựng nhà xưởng; ảnh cho thấy xưởng khung thép, hàng xếp pallet",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     }
   ]
 }
