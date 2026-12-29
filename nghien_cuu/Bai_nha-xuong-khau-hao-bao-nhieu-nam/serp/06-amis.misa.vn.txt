@@ -1,0 +1,192 @@
+URL: https://amis.misa.vn/34144/khung-khau-hao-tai-san-co-dinh/
+Lưu: 2026-12-29
+
+Thời gian trích khấu hao tài sản cố định (TSCĐ) ảnh hưởng trực tiếp đến chi phí và kết quả kinh doanh của doanh nghiệp. Vậy doanh nghiệp có được thay đổi thời gian trích khấu hao TSCĐ đã đăng ký hay không? Được thay đổi bao nhiêu lần và cần đáp ứng những điều kiện gì? Cùng tìm hiểu quy định chi tiết theo Thông tư 45/2013/TT-BTC và các văn bản sửa đổi, bổ sung liên quan trong bài viết dưới đây của phần mềm kế toán MISA AMIS Kế toán.
+Mục lục
+Hiện
+1. Cách tính thời gian khấu hao tài sản cố định
+1.1. Thời gian trích khấu hao TSCĐ mới
+1.2 Thời gian trích khấu hao TSCĐ đã qua sử dụng
+1.3. Tài sản cố định không phải trích khấu hao
+2. Khung khấu hao tài sản cố định mới nhất
+3. Có được thay đổi thời gian trích khấu hao TSCĐ không?
+Kết luận
+1. Cách tính thời gian khấu hao tài sản cố định
+Dựa vào đặc điểm, thời gian sử dụng dự kiến của TSCĐ và khung thời gian trích khấu hao theo quy định hiện hành để kế toán xác định thời gian trích khấu hao phù hợp.
+Khoản 10 điều 2 Thông tư 45/2013/TT-BTC (đã được sửa đổi và bổ sung) quy định thời gian trích khấu hai TSCĐ là thời gian cần thiết để doanh nghiệp thực hiện trích khấu hao để thu hồi vốn đầu tư TSCĐ.
+1.1. Thời gian trích khấu hao TSCĐ mới
+Đối với TSCĐ hữu hình mới, chưa qua sử dụng, doanh nghiệp căn cứ vào khung thời gian trích khấu hao quy định tại Phụ lục I ban hành kèm theo Thông tư 45/2013/TT-BTC , đã được sửa đổi, bổ sung theo các văn bản hiện hành, để xác định thời gian trích khấu hao phù hợp với đặc điểm và thời gian sử dụng tài sản.
+Thời gian trích khấu hao được xác định trong khung thời gian tối thiểu và tối đa quy định đối với từng nhóm tài sản, trừ trường hợp doanh nghiệp thực hiện điều chỉnh thời gian trích khấu hao theo quy định pháp luật.
+Quy định về thời gian trích khấu hao TSCĐ
+Đối với TSCĐ vô hình, thời gian trích khấu hao do doanh nghiệp tự xác định nhưng tối đa không quá 20 năm, trừ các trường hợp đặc biệt được quy định tại Điều 11 Thông tư 45/2013/TT-BTC.
+Một số trường hợp đặc biệt gồm:
+Đối với TSCĐ vô hình là quyền sử dụng đất có thời hạn, quyền sử dụng đất thuê, thời gian trích khấu hao là thời gian được phép sử dụng đất của doanh nghiệp.
+Đối với TSCĐ vô hình là quyền tác giả, quyền sở hữu trí tuệ, quyền đối với giống cây trồng, thời gian trích khấu hao là thời hạn bảo hộ được ghi trên văn bằng bảo hộ theo quy định, không tính thời hạn bảo hộ được gia hạn thêm.
+Xem thêm: Mẫu đăng ký phương pháp trích khấu hao tài sản cố định mới nhất
+Doanh nghiệp của bạn cần chuyển đổi số cho bộ phận Tài chính - Kế toán? Tham khảo ngay giải pháp MISA AMIS Kế toán!
+1.2 Thời gian trích khấu hao TSCĐ đã qua sử dụng
+Đối với TSCĐ đã qua sử dụng, doanh nghiệp xác định thời gian trích khấu hao theo khoản 2 Điều 10 Thông tư 45/2013/TT-BTC, đã được sửa đổi, bổ sung theo quy định hiện hành.
+Công thức tính thời gian trích khấu hao TSCĐ đã qua sử dụng như sau:
+Trong đó:
+Giá trị hợp lý của TSCĐ : Là giá trị mua hoặc trao đổi thực tế trong trường hợp mua bán, trao đổi; giá trị còn lại của TSCĐ hoặc giá trị theo đánh giá của tổ chức có chức năng thẩm định giá trong trường hợp được cho, được biếu, được cấp, được điều chuyển đến và các trường hợp khác
+Thời gian trích khấu hao TSCĐ mới cùng loại : Được xác định theo khung thời gian trích khấu hao tại Phụ lục I ban hành kèm theo Thông tư 45/2013/TT-BTC và các văn bản sửa đổi, bổ sung hiện hành.
+Xem thêm: Cách tính khấu hao tài sản cố định theo 3 phương pháp
+1.3. Tài sản cố định không phải trích khấu hao
+Theo Điều 9 Thông tư 45/2013/TT-BTC, đã được sửa đổi, bổ sung theo quy định hiện hành, doanh nghiệp thực hiện trích khấu hao đối với TSCĐ hiện có, trừ các trường hợp không phải trích khấu hao theo quy định.
+Một số trường hợp TSCĐ không phải trích khấu hao gồm có:
+TSCĐ đã khấu hao hết giá trị nhưng vẫn đang được sử dụng trong hoạt động sản xuất, kinh doanh.
+TSCĐ khấu hao chưa hết bị mất.
+TSCĐ do doanh nghiệp quản lý nhưng không thuộc quyền sở hữu của doanh nghiệp, trừ TSCĐ thuê tài chính.
+TSCĐ không được quản lý, theo dõi, hạch toán trong sổ sách kế toán của doanh nghiệp.
+TSCĐ sử dụng trong hoạt động phúc lợi phục vụ người lao động, trừ các trường hợp được quy định cụ thể tại Điều 9.
+TSCĐ từ nguồn viện trợ không hoàn lại sau khi được bàn giao để phục vụ công tác nghiên cứu khoa học.
+TSCĐ vô hình là quyền sử dụng đất lâu dài có thu tiền sử dụng đất hoặc nhận chuyển nhượng quyền sử dụng đất lâu dài hợp pháp.
+Các trường hợp không phải trích khâu hao TSCĐ
+Doanh nghiệp cần căn cứ vào từng trường hợp cụ thể tại Điều 9 để xác định nghĩa vụ trích khấu hao, không áp dụng các quy định về tài sản công để xác định trường hợp miễn trích khấu hao đối với TSCĐ của doanh nghiệp.
+Xem thêm: 10 nghiệp vụ quan trọng cần lưu ý trong kế toán tài sản cố định
+2. Khung khấu hao tài sản cố định mới nhất
+Khung thời gian trích khấu hao tài sản cố định (TSCĐ) quy định thời gian tối thiểu và tối đa mà doanh nghiệp được áp dụng khi thực hiện trích khấu hao đối với từng nhóm tài sản. Việc xác định thời gian khấu hao phù hợp giúp doanh nghiệp phân bổ nguyên giá TSCĐ vào chi phí trong quá trình sử dụng, đồng thời bảo đảm tuân thủ quy định pháp luật về quản lý và trích khấu hao tài sản.
+Theo quy định hiện hành tại thời điểm tháng 12/2026, doanh nghiệp áp dụng khung thời gian trích khấu hao tại Phụ lục I ban hành kèm theo Thông tư 45/2013/TT-BTC, đã được sửa đổi, bổ sung bởi Thông tư 147/2016/TT-BTC, Thông tư 28/2017/TT-BTC, Thông tư 30/2025/TT-BTC và Quyết định 3165/QĐ-BTC năm 2025.
+Dưới đây là khung thời gian trích khấu hao TSCĐ theo quy định áp dụng cho doanh nghiệp:
+Danh mục các nhóm tài sản cố định
+Thời gian trích khấu hao tối thiểu (năm)
+Thời gian trích khấu hao tối đa (năm)
+A – Máy móc, thiết bị động lực
+1. Máy phát động lực
+15
+2. Máy phát điện, thuỷ điện, nhiệt điện, phong điện, hỗn hợp khí.
+20
+3. Máy biến áp và thiết bị nguồn điện
+15
+4. Máy móc, thiết bị động lực khác
+15
+B – Máy móc, thiết bị công tác
+1. Máy công cụ
+15
+2. Máy móc thiết bị dùng trong ngành khai khoáng
+15
+3. Máy kéo
+15
+4. Máy dùng cho nông, lâm nghiệp
+15
+5. Máy bơm nước và xăng dầu
+15
+6. Thiết bị luyện kim, gia công bề mặt chống gỉ và ăn mòn kim loại
+15
+7. Thiết bị chuyên dùng sản xuất các loại hoá chất
+15
+8. Máy móc, thiết bị chuyên dùng sản xuất vật liệu xây dựng, đồ sành sứ, thuỷ tinh
+10
+20
+9. Thiết bị chuyên dùng sản xuất các linh kiện và điện tử, quang học, cơ khí chính xác
+15
+10. Máy móc, thiết bị dùng trong các ngành sản xuất da, in văn phòng phẩm và văn hoá phẩm
+15
+11. Máy móc, thiết bị dùng trong ngành dệt
+10
+15
+12. Máy móc, thiết bị dùng trong ngành may mặc
+10
+13. Máy móc, thiết bị dùng trong ngành giấy
+15
+14. Máy móc, thiết bị sản xuất, chế biến lương thực, thực phẩm
+15
+15. Máy móc, thiết bị điện ảnh, y tế
+15
+16. Máy móc, thiết bị viễn thông, thông tin, điện tử, tin học và truyền hình
+15
+17. Máy móc, thiết bị sản xuất dược phẩm
+10
+18. Máy móc, thiết bị công tác khác
+12
+19. Máy móc, thiết bị dùng trong ngành lọc hoá dầu
+10
+20
+20. Máy móc, thiết bị dùng trong thăm dò khai thác dầu khí.
+10
+21. Máy móc thiết bị xây dựng
+15
+22. Cần cẩu
+10
+20
+C – Dụng cụ làm việc đo lường, thí nghiệm
+1. Thiết bị đo lường, thử nghiệm các đại lượng cơ học, âm học và nhiệt học
+10
+2. Thiết bị quang học và quang phổ
+10
+3. Thiết bị điện và điện tử
+10
+4. Thiết bị đo và phân tích lý hoá
+10
+5. Thiết bị và dụng cụ đo phóng xạ
+10
+6. Thiết bị chuyên ngành đặc biệt
+10
+7. Các thiết bị đo lường, thí nghiệm khác
+10
+8. Khuôn mẫu dùng trong công nghiệp đúc
+D – Thiết bị và phương tiện vận tải
+1. Phương tiện vận tải đường bộ
+10
+2. Phương tiện vận tải đường sắt
+15
+3. Phương tiện vận tải đường thuỷ
+15
+4. Phương tiện vận tải đường không
+20
+5. Thiết bị vận chuyển đường ống
+10
+30
+6. Phương tiện bốc dỡ, nâng hàng
+10
+7. Thiết bị và phương tiện vận tải khác
+10
+E – Dụng cụ quản lý
+1. Thiết bị tính toán, đo lường
+2. Máy móc, thiết bị thông tin, điện tử và phần mềm tin học phục vụ quản lý
+3. Phương tiện và dụng cụ quản lý khác
+10
+G – Nhà cửa, vật kiến trúc
+1. Nhà cửa loại kiên cố.
+25
+50
+2. Nhà nghỉ giữa ca, nhà ăn giữa ca, nhà vệ sinh, nhà thay quần áo, nhà để xe…
+25
+3. Nhà cửa khác.
+25
+4. Kho chứa, bể chứa; cầu, đường, đường băng sân bay; bãi đỗ, sân phơi…
+20
+5. Kè, đập, cống, kênh, mương máng.
+30
+6. Bến cảng, ụ triền đà…
+10
+40
+7. Các vật kiến trúc khác
+10
+H – Súc vật, vườn cây lâu năm
+1. Các loại súc vật
+15
+2. Vườn cây công nghiệp, vườn cây ăn quả, vườn cây lâu năm.
+40
+3. Thảm cỏ, thảm cây xanh.
+I – Các loại tài sản cố định hữu hình khác chưa quy định trong các nhóm trên.
+25
+K – Tài sản cố định vô hình khác.
+20
+Xem thêm: Bảng tính khấu hao tài sản cố định theo thông tư 133 và TT 99
+3. Có được thay đổi thời gian trích khấu hao TSCĐ không?
+Theo điểm c khoản 3 Điều 10 Thông tư 45/2013/TT-BTC về hướng dẫn chế độ quản lý, sử dụng và trích khấu hao tài sản cố định, doanh nghiệp được thay đổi thời gian trích khấu hao TSCĐ nhưng phải tuân thủ các nguyên tắc sau:
+Doanh nghiệp chỉ được thay đổi thời gian trích khấu hao TSCĐ một lần đối với mỗi tài sản.
+Việc kéo dài thời gian trích khấu hao TSCĐ không được vượt quá tuổi thọ kỹ thuật của tài sản và không làm thay đổi kết quả kinh doanh của doanh nghiệp từ lãi thành lỗ hoặc ngược lại tại năm quyết định thay đổi.
+Trường hợp doanh nghiệp thay đổi thời gian trích khấu hao TSCĐ không đúng quy định, Bộ Tài chính hoặc cơ quan thuế trực tiếp quản lý có thể yêu cầu doanh nghiệp xác định lại theo đúng quy định.
+Ngoài ra, khi thay đổi thời gian trích khấu hao khác với khung quy định, doanh nghiệp phải lập phương án giải trình và trình cấp có thẩm quyền phê duyệt theo quy định tại điểm a, điểm b khoản 3 Điều 10 Thông tư này.
+Kết luận
+Doanh nghiệp được phép thay đổi thời gian trích khấu hao tài sản cố định nhưng phải tuân thủ quy định về số lần thay đổi, giới hạn thời gian và điều kiện áp dụng. Việc thực hiện đúng quy định tại Thông tư 45/2013/TT-BTC và các văn bản sửa đổi, bổ sung giúp doanh nghiệp quản lý chi phí khấu hao hợp lý, hạn chế rủi ro khi quyết toán thuế.
+Hiện nay, nhằm đơn giản hóa các nghiệp vụ kế toán, trong đó có nghiệp vụ khấu hao tài sản cố định, các doanh nghiệp đã áp dụng các công cụ quản lý tự động giúp kế toán tiết kiệm thời gian và công sức hiệu quả. Các công cụ như phần mềm kế toán online AMIS giúp doanh nghiệp dễ dàng theo dõi khấu hao tài sản cố định, cụ thể như sau:
+Kế toán quản lý danh sách các TSCĐ chi tiết tại các phòng ban: TSCĐ nào mới được ghi tăng/giảm trong kỳ, chưa được tính khấu hao hết, đã khấu hao xong hoặc TSCĐ nào có sự điều chỉnh…
+Tự động trích khấu hao cho toàn bộ TSCĐ theo từng kỳ, từng phòng ban, từng đối tượng sử dụng để tập hợp chi phí tính giá thành sản phẩm hoặc tự động phân bổ chi phí tính khấu bao cho từng bộ phận sử dụng để tính lãi lỗ theo bộ phận.
+Lập chứng từ ghi giảm cho một hay nhiều TSCĐ cùng lúc, tự động định khoản bút toán ghi giảm.
+Tham khảo ngay phần mềm kế toán MISA AMIS để quản lý công tác tài chính – kế toán hiệu quả hơn.
+Đánh giá bài viết
+[Tổng số: 2 Trung bình: 3 ]
+Lưu ý: Nội dung bài viết được biên soạn dựa trên quy định pháp luật hiện hành tại thời điểm đăng tải, nhằm mục đích cung cấp thông tin tham khảo, không thay thế hoàn toàn tư vấn pháp lý, thuế hoặc kế toán chuyên biệt cho từng trường hợp cụ thể. Do quy định pháp luật có thể thay đổi hoặc áp dụng khác nhau tùy tình huống thực tế, MISA khuyến nghị người đọc đối chiếu văn bản pháp luật gốc (MISA có đính kèm căn cứ pháp lý gốc ở trên bài viết) hoặc liên hệ cơ quan thuế/chuyên gia tư vấn trước khi áp dụng. MISA không chịu trách nhiệm đối với thiệt hại phát sinh từ việc áp dụng thông tin trong bài viết mà không có sự xác minh phù hợp.
