@@ -4,7 +4,7 @@
 |---|---|
 | Focus keyword | nhà xưởng 2 tầng |
 | SEO title | Nhà xưởng 2 tầng: chiều cao mỗi tầng, chi phí xây và số đèn |
-| Meta description | Nhà xưởng 2 tầng cao bao nhiêu mỗi tầng, chọn khung thép hay bê tông, và tính số đèn cho tầng 1, tầng 2. Xem ví dụ xưởng 12 x 30 m, nhận tư vấn đèn. |
+| Meta description | Nhà xưởng 2 tầng cao bao nhiêu mỗi tầng, chọn khung thép hay bê tông, và tính số đèn cho tầng 1, tầng 2. Xem ví dụ xưởng 12 x 30 m, nhận tư vấn đèn ngay. |
 | Slug | mau-nha-xuong-2-tang |
 | Category | Tư vấn |
 | Tag | nhà xưởng 2 tầng, kết cấu nhà xưởng, nhà thép tiền chế, chiếu sáng nhà xưởng, nhà kho 2 tầng |
@@ -14,11 +14,11 @@
 
 # Nhà xưởng 2 tầng: chiều cao mỗi tầng, chi phí xây và số đèn
 
-Nhà xưởng 2 tầng gấp đôi diện tích sàn trên cùng lô đất, nhưng mỗi tầng cần cách chiếu sáng riêng. Tầng 1 bị sàn và dầm tầng 2 che sáng, còn tầng 2 nằm dưới mái cao hơn. Với xưởng 12 x 30 m, mỗi tầng 360 m², ví dụ tính trong bài cho khoảng 50 đèn 50W ở tầng 1 và 10 đèn 100W ở tầng 2. Bài viết này giúp bạn chọn kết cấu, ước chi phí và tính số đèn từng tầng trước khi chốt bản vẽ.
+Nhà xưởng 2 tầng gấp đôi diện tích sàn trên cùng lô đất, nhưng mỗi tầng cần cách chiếu sáng riêng. Tầng 1 bị sàn và dầm che sáng, tầng 2 nằm dưới mái cao. Ví dụ xưởng 12 x 30 m trong bài cần khoảng 50 đèn 50W ở tầng 1 và 10 đèn 100W ở tầng 2. Bài viết này giúp bạn chọn kết cấu, ước chi phí và tính số đèn từng tầng.
 
 ## Nhà xưởng 2 tầng hợp loại xưởng nào
 
-Xưởng hai tầng hợp với doanh nghiệp có lô đất hẹp và quy trình chia được thành công đoạn nặng, công đoạn nhẹ. Máy nặng và khu nhập xuất hàng nằm ở tầng 1 vì nền đất chịu tải tốt nhất và xe nâng vào thẳng được. Đóng gói, lắp ráp nhẹ hoặc kho hàng nhẹ đặt ở tầng 2.
+Xưởng hai tầng hợp với doanh nghiệp có lô đất hẹp và quy trình chia được thành công đoạn nặng, công đoạn nhẹ. Máy nặng và khu nhập xuất hàng nằm ở tầng 1 vì nền đất chịu được tải lớn và xe nâng vào thẳng được. Đóng gói, lắp ráp nhẹ hoặc kho hàng nhẹ đặt ở tầng 2.
 
 Kiểu này không hợp khi máy rung mạnh, như máy dập hoặc máy ép cỡ lớn, vì rung truyền lên sàn tầng 2 và buộc phải gia cố kết cấu đáng kể. Dây chuyền cần cầu trục chạy suốt chiều dài nhà cũng hợp với xưởng một tầng hơn.
 
@@ -26,7 +26,7 @@ Kiểu này không hợp khi máy rung mạnh, như máy dập hoặc máy ép c
 
 Ưu điểm lớn nhất là diện tích sàn gấp đôi trên cùng nền đất, nên khoản mua hoặc thuê đất giảm tương ứng. Các công đoạn nằm trong một khối nhà, đường đi nội bộ ngắn hơn, và khu văn phòng có thể đặt ngay trên khu sản xuất.
 
-Đổi lại, móng phải chịu tải lớn hơn, sàn tầng 2 và thang hàng là hạng mục phát sinh, còn thoát nạn và phòng cháy từ tầng 2 phức tạp hơn xưởng một tầng. Hàng nặng hoặc cồng kềnh muốn lên tầng 2 đều phải qua thang, nên công đoạn dùng nhiều nguyên liệu nặng nên ở lại tầng 1. Chọn xong kiểu xưởng, câu hỏi tiếp theo là dựng bằng khung thép hay bê tông.
+Đổi lại, móng phải chịu tải lớn hơn, sàn tầng 2 và thang hàng là hạng mục phát sinh, còn thoát nạn và phòng cháy từ tầng 2 phức tạp hơn xưởng một tầng. Hàng nặng hoặc cồng kềnh muốn lên tầng 2 đều phải qua thang, nên công đoạn dùng nhiều nguyên liệu nặng nên ở lại tầng 1. Chọn xong kiểu xưởng, câu hỏi tiếp theo là chọn kết cấu nào để dựng.
 
 ## Kết cấu nhà xưởng 2 tầng: khung thép hay bê tông
 
@@ -71,7 +71,7 @@ Bảng dưới là kinh nghiệm phổ biến chứ không phải tiêu chuẩn.
 | Máy lớn, xe nâng chạy thường xuyên | 6-8 m | 4-6 m |
 | Cơ khí nặng, kho kệ cao, logistics | 8-10 m | 4-6 m |
 
-Với loại có máy lớn, tổng chiều cao công trình thường rơi vào khoảng 10-14 m tùy kiểu mái. Xưởng nhẹ cao 3,5-4,5 m ở tầng 1 nghĩa là trần thực chất là đáy dầm sàn tầng trên, thấp hơn chiều cao thô vài chục centimet. Bản vẽ ví dụ dưới đây có dầm thép tiết diện I cao 600-850 mm, một mức dầm sàn hay gặp ở nhịp 7-8 m.
+Cộng hai tầng với phần mái, xưởng có máy lớn thường cao 10-14 m tính tới đỉnh mái. Ở xưởng nhẹ, trần tầng 1 thực chất là đáy dầm sàn tầng trên, thấp hơn chiều cao thô vài chục centimet. Bản vẽ ví dụ dưới đây có dầm thép tiết diện I cao 600-850 mm, một mức dầm sàn hay gặp ở nhịp 7-8 m.
 
 [ẢNH: Mặt cắt khung thép nhà xưởng hai tầng, ba nhịp 7 + 8 + 7 m, tầng 1 cao khoảng 5,5 m và tầng 2 khoảng 5 m | alt: Mặt cắt khung thép nhà xưởng 2 tầng có kích thước từng tầng | tên file: mat-cat-khung-thep-nha-xuong-2-tang.jpg]
 
@@ -113,7 +113,7 @@ Nhiều xưởng phải thẩm định thiết kế PCCC trước khi khởi cô
 
 ## Chiếu sáng nhà xưởng 2 tầng cho từng tầng
 
-Độ rọi (lượng ánh sáng rơi xuống mặt làm việc, đo bằng lux) và chiều cao lắp đều khác nhau giữa hai tầng, nên mỗi tầng được tính riêng chứ không dùng một loại đèn cho cả nhà.
+Độ rọi là lượng ánh sáng rơi xuống mặt làm việc, đo bằng lux. Độ rọi và chiều cao lắp đều khác nhau giữa hai tầng, nên mỗi tầng được tính riêng chứ không dùng một loại đèn cho cả nhà.
 
 ### Tầng 1: trần thấp, dầm và sàn che ánh sáng
 
@@ -133,7 +133,7 @@ Mái có tấm lấy sáng cho phép tắt bớt đèn vào ban ngày. Muốn t�
 
 ### Ví dụ tính số đèn xưởng 12 x 30 m hai tầng
 
-Giả sử xưởng 12 x 30 m, mỗi tầng 360 m². Công thức là N = (E x S) / (Φ x UF x MF), trong đó E là độ rọi cần đạt, S là diện tích, Φ là quang thông một đèn, UF là hệ số sử dụng và MF là hệ số duy trì. Độ rọi lấy theo QCVN 22:2016/BYT, nhóm công việc tương ứng ở mỗi tầng; xem thêm [độ rọi theo từng khu vực](https://denlednhaxuongcaocap.com/tu-van/do-roi-tieu-chuan-quy-dinh-moi/).
+Giả sử xưởng 12 x 30 m, mỗi tầng 360 m². Công thức là N = (E x S) / (Φ x UF x MF). E là độ rọi cần đạt, S là diện tích, Φ là quang thông một đèn, UF là hệ số sử dụng và MF là hệ số duy trì. Độ rọi lấy theo QCVN 22:2016/BYT, nhóm công việc tương ứng ở mỗi tầng; xem thêm [độ rọi theo từng khu vực](https://denlednhaxuongcaocap.com/tu-van/do-roi-tieu-chuan-quy-dinh-moi/).
 
 **Tầng 1**: khu lắp ráp chi tiết trung bình, trần 4,5 m, cần 300 lux. Đèn Điện Quang BĐQ LEDBU10-50 có quang thông 4.570/4.500 lm, tính theo mức thấp 4.500 lm. UF giả định 0,6 vì trần thấp và dầm che. MF giả định 0,8 vì xưởng lắp ráp sạch, lau dọn thường xuyên.
 
@@ -151,7 +151,7 @@ Hai kết quả chỉ để ước lượng ban đầu. Số lượng và vị t
 
 ### Chọn đèn cho từng tầng
 
-Tầng 1 hợp đèn 50W góc 120 độ như Điện Quang BĐQ LEDBU10-50: công suất nhỏ nên ở trần 4-5 m không chói, góc rộng phủ hết khoảng giữa hai dầm. Chỉ số hoàn màu Ra (thang tới 100, càng cao màu vật thể càng đúng) từ 80 trở lên cũng hợp khu lắp ráp cần phân biệt chi tiết. Tầng 2 hợp B11-100, đèn HLB phân phối và lắp ráp tại nhà máy HALEDCO: 13.000 lm đủ cho trần 5-6 m, góc 90 độ khi treo cao và 120 độ khi treo thấp hơn.
+Tầng 1 hợp đèn 50W góc 120 độ như Điện Quang BĐQ LEDBU10-50: công suất nhỏ nên ở trần 4-5 m không chói, góc rộng phủ hết khoảng giữa hai dầm. Chỉ số hoàn màu Ra (thang tới 100, càng cao màu vật thể càng đúng) từ 80 trở lên cũng hợp khu lắp ráp cần phân biệt chi tiết. Tầng 2 hợp B11-100, đèn HLB phân phối và lắp ráp tại nhà máy HALEDCO. Quang thông 13.000 lm đủ cho trần 5-6 m, chọn góc 90 độ khi treo cao và 120 độ khi treo thấp hơn.
 
 | Thông số | Tầng 1: Điện Quang BĐQ LEDBU10-50 | Tầng 2: B11-100 |
 |---|---|---|
@@ -166,13 +166,13 @@ Giá thực tế nằm giữa hai mức, tùy số lượng và thời điểm �
 
 [ẢNH: Đèn B11-100 dùng cho tầng 2 | alt: Đèn LED nhà xưởng B11-100 100W cho nhà xưởng 2 tầng | tên file: den-led-nha-xuong-b11-100-tang-2.jpg]
 
-Cùng phân nhóm này, bạn có thể xem thêm các mẫu trong danh mục [đèn LED nhà xưởng 50W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/) và [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/). Đèn xong, việc còn lại là nhờ tính chính xác số lượng.
+Bạn có thể xem thêm các mẫu khác trong danh mục [đèn LED nhà xưởng 50W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/) và [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/). Chọn được đèn rồi, số lượng và vị trí chính xác nên để kỹ sư tính theo mặt bằng thật.
 
 ## Nhận tư vấn đèn cho nhà xưởng 2 tầng
 
-Nhà xưởng 2 tầng có tầng dưới thấp, nhiều dầm thì ưu tiên đèn nhỏ góc rộng, nhà kho có mái cao thì ưu tiên đèn lớn góc hẹp, và xưởng có văn phòng trên tầng 2 thì tách riêng mức lux. Xưởng bụi nhiều cần đổi IP trước khi tính số lượng.
+Với nhà xưởng 2 tầng, hãy chọn đèn theo từng tầng chứ không theo cả nhà. Tầng dưới thấp, nhiều dầm hợp đèn nhỏ góc rộng, tầng trên mái cao hợp đèn lớn góc hẹp. Văn phòng ở tầng 2 phải tính mức lux riêng, còn xưởng bụi nhiều cần đổi cấp IP trước khi tính số lượng.
 
-Gửi kích thước mặt bằng, chiều cao tầng 1 và tầng 2, loại công việc từng tầng qua hotline 0967569588 (có Zalo), HLB tính số lượng và vị trí đèn từng tầng bằng DIALux cho bạn.
+Bạn gửi kích thước mặt bằng, chiều cao hai tầng và loại công việc từng tầng qua hotline 0967569588 (có Zalo). HLB sẽ tính số lượng và vị trí đèn từng tầng bằng DIALux.
 
 ## Câu hỏi thường gặp về nhà xưởng 2 tầng
 
@@ -233,7 +233,7 @@ Theo QCVN 22:2016/BYT, phòng làm việc chung cần tối thiểu 300 lux, ph�
 | Hợp lô đất hẹp, quy trình chia công đoạn nặng nhẹ | lô đất hẹp; công đoạn nặng | Nhà xưởng 2 tầng hợp loại xưởng nào |
 | Không hợp khi máy rung mạnh | máy rung mạnh | Nhà xưởng 2 tầng hợp loại xưởng nào |
 | Diện tích sàn gấp đôi, đổi lại móng, sàn, thang tốn hơn | diện tích sàn gấp đôi; móng phải chịu tải | Ưu điểm và nhược điểm so với xưởng 1 tầng |
-| So sánh thép, bê tông, hỗn hợp theo tải sàn, tốc độ, chi phí, rung | khung thép, sàn deck; ít rung | Kết cấu nhà xưởng 2 tầng: khung thép hay bê tông |
+| So sánh thép, bê tông, hỗn hợp theo tải sàn, tốc độ, chi phí, rung | máy nhẹ đến trung bình; dễ rung hơn | Kết cấu nhà xưởng 2 tầng: khung thép hay bê tông |
 | Sàn deck là tấm tôn làm ván khuôn, vượt nhịp lớn | ván khuôn; vượt được nhịp lớn | Khung thép tiền chế với sàn deck |
 | Sàn bê tông kéo theo dầm lớn che sáng tầng 1 | dầm lớn là vật che sáng | Bê tông cốt thép và kết cấu hỗn hợp |
 | Chốt tải máy trước khi vẽ, gia cố sau tốn | chốt tải trọng; gia cố sàn | Sàn tầng 2 chọn theo tải trọng máy |
