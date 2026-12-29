@@ -73,7 +73,7 @@ Bảng dưới là kinh nghiệm phổ biến chứ không phải tiêu chuẩn.
 
 Cộng hai tầng với phần mái, xưởng có máy lớn thường cao 10-14 m tính tới đỉnh mái. Ở xưởng nhẹ, trần tầng 1 thực chất là đáy dầm sàn tầng trên, thấp hơn chiều cao thô vài chục centimet. Bản vẽ ví dụ dưới đây dùng dầm thép tiết diện I cao 600-850 mm cho các nhịp 7-8 m.
 
-[ẢNH: Mặt cắt khung thép nhà xưởng hai tầng, ba nhịp 7 + 8 + 7 m, tầng 1 cao 5,3 m và tầng 2 cao 5 m | alt: Mặt cắt khung thép nhà xưởng 2 tầng có kích thước từng tầng | tên file: mat-cat-khung-thep-nha-xuong-2-tang.jpg]
+[ẢNH: Sơ đồ mặt cắt khung thép nhà xưởng hai tầng, ba nhịp 7 + 8 + 7 m, tầng 1 cao 5,3 m và tầng 2 cao 5 m | alt: Mặt cắt khung thép nhà xưởng 2 tầng có kích thước từng tầng | tên file: mat-cat-khung-thep-nha-xuong-2-tang.jpg]
 
 Đây là một mặt cắt minh họa, không phải kích thước chuẩn cho mọi xưởng. Nếu cần thêm mặt cắt, mặt bằng của xưởng nhịp 10-15 m để so, bạn xem các [bản vẽ nhà xưởng nhỏ](https://denlednhaxuongcaocap.com/tu-van/ban-ve-nha-xuong-nho/).
 

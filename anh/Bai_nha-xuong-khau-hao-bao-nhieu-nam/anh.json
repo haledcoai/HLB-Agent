@@ -1,0 +1,52 @@
+{
+  "bai": "Bai_nha-xuong-khau-hao-bao-nhieu-nam.md",
+  "anh": [
+    {
+      "ten": "den-led-b7-150-choa-va-than-tan-nhiet.jpg",
+      "file": "anh/Bai_nha-xuong-khau-hao-bao-nhieu-nam/den-led-b7-150-choa-va-than-tan-nhiet.jpg",
+      "nguon": "nguoi-dung",
+      "alt": "Đèn LED nhà xưởng B7-150 dạng chuông có thân tản nhiệt",
+      "chu_thich": "Đèn LED nhà xưởng B7-150 chất lượng, công suất 150W cho xưởng trần cao",
+      "mo_ta_media": "Đèn highbay B7-150 nhìn nghiêng, thấy chóa phản quang nhiều ô nhỏ, bo mạch chip LED ở giữa và cánh tản nhiệt phía sau.",
+      "ghi_chu_duoi_anh": "Ảnh gốc 600 px, phóng 1,02 lần nên hơi mềm",
+      "mo_ta": "Đèn LED nhà xưởng B7-150 dạng chuông, có thân tản nhiệt",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh trong Media website HLB, media 5064, đã gỡ dấu tên website",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "nguon_video": [],
+      "anh_goc": [
+        "media 5064"
+      ],
+      "kieu": "",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Đoạn nói lô 40 đèn B7-150 tính tài sản cố định hay chi phí; ảnh cho thấy đúng model B7-150",
+      "trang_thai": "cho_duyet"
+    },
+    {
+      "file": "anh/Bai_nha-xuong-la-gi/den-treo-tren-keo-thep-trong-nha-xuong.jpg",
+      "nguon": "nguoi-dung",
+      "media_id": 9425,
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-treo-tren-keo-thep-trong-nha-xuong.jpg",
+      "sha_da_tai": "91f290e887b54469f93d3adea921942796176c7a940ef204906ea4d3f25377c0",
+      "chu_thich_da_ghi": "Đèn highbay treo trên kèo thép theo từng hàng, chiếu sáng xuống sàn nhà xưởng cao",
+      "ghi_chu": "Ảnh người dùng gửi từ máy, ảnh minh họa chung, không gắn công trình",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "ten": "kho-xuong-khung-thep-hang-xep-tren-pallet.jpg",
+      "alt": "Nhà xưởng khung thép kèo cao, hàng hóa xếp trên pallet và khung chứa",
+      "chu_thich": "Nhà xưởng khung thép kiên cố là loại công trình cần hồ sơ xây dựng đầy đủ để khấu hao",
+      "mo_ta_media": "",
+      "mo_ta": "Nhà kho khung thép kiên cố, hàng xếp trên pallet",
+      "url_website": null,
+      "dai_dien": true,
+      "dung_lai_tu": "Bai_nha-xuong-la-gi--den-treo-tren-keo-thep-trong-nha-xuong.jpg",
+      "khop_ngu_canh": "Đoạn nói hồ sơ chứng minh chi phí xây dựng nhà xưởng; ảnh cho thấy xưởng khung thép, hàng xếp pallet",
+      "trang_thai": "cho_duyet"
+    }
+  ]
+}
