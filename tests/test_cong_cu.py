@@ -541,10 +541,25 @@ def test_python_chi_ve_so_do_bieu_do():
     """Nguoi dung chot 25/12/2026: Python chi ve bieu do, so do, nhan thong so, cach doc IP, Ex; bang, san pham khong duoc."""
     import tao_anh
     ok = lambda mo_ta, alt="": tao_anh.la_cho_so_do({"mo_ta": mo_ta, "alt": alt})
-    assert ok("Sơ đồ bố trí 3 đèn") and ok("Biểu đồ điện năng") and ok("Các bước đấu nối")
+    assert ok("Sơ đồ bố trí 3 đèn") and ok("Biểu đồ điện năng") and ok("Sơ đồ các bước đấu nối")
+    # Siet 25/12/2026: "cac buoc", "quy trinh" dung mot minh la canh lam that, can anh that
+    assert not ok("Các bước đấu nối") and not ok("Quy trình lắp đèn")
     assert not ok("Bảng so sánh sáu đèn") and not ok("Bảng chọn chip", "Sơ đồ chọn chip")
     assert ok("Nhãn thông số đèn 150W") and ok("Bảng cách đọc cấp bảo vệ IP54") and ok("Cách đọc ký hiệu Ex")
     assert not ok("Bảng so sánh sáu đèn theo cấp bảo vệ, ký hiệu Ex") and not ok("So sánh ba mẫu đèn") and not ok("Đèn tròn treo trần")
+
+
+def test_danh_muc_chinh_nam_trong_danh_sach():
+    """Danh muc chinh Rank Math phai la mot danh muc da gan cho san pham (29/12/2026)."""
+    import dang_san_pham
+    goc = wp_draft.call
+    wp_draft.call = lambda *_a, **_k: [{"id": 1, "name": "Cha", "parent": 0}, {"id": 2, "name": "Con", "parent": 1}]
+    try:
+        assert dang_san_pham.danh_muc("Cha > Con", "x") == ([2], 2)
+        assert dang_san_pham.danh_muc("Cha, Cha > Con", "x") == ([1, 2], 1)
+        assert dang_san_pham.danh_muc("Cha > Con, Cha", "x") == ([2, 1], 1)
+    finally:
+        wp_draft.call = goc
 
 
 def test_truoc_cham_thoat_ma_1():

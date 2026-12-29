@@ -76,7 +76,7 @@ Phiên trên máy làm ba việc (`CLAUDE.md` mục Chạy trên máy):
 Cài đặt máy (`quy_trinh/chay_tren_may.md`):
 
 - `git config core.autocrlf false` để file giữ xuống dòng LF, không thì mã kiểm tra của phiếu duyệt lệch.
-- Python 3, cài thêm `Pillow`, `matplotlib`. Audit website (`tools/audit_web.py`) cần thêm `sentence-transformers`, `torch` (CPU); lần chạy đầu tự tải mô hình `google/embeddinggemma-2` (vài GB) về bộ đệm Hugging Face, không cần token.
+- Python 3, cài thư viện: `python -m pip install -U pillow matplotlib numpy opencv-python-headless yt-dlp imageio-ffmpeg` (`opencv-python-headless`, `numpy` cho ghép ảnh sản phẩm và gỡ watermark; `yt-dlp`, `imageio-ffmpeg` cho ảnh cắt từ video). Audit website (`tools/audit_web.py`) cần thêm `sentence-transformers`, `torch` (CPU); lần chạy đầu tự tải mô hình `google/embeddinggemma-2` (vài GB) về bộ đệm Hugging Face, không cần token.
 - Giờ Việt Nam lấy bằng `TZ=UTC-7 date -Iseconds`.
 
 Biến môi trường (script đọc `os.environ`, không đọc file `.env`):

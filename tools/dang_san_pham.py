@@ -75,7 +75,8 @@ def danh_muc(chuoi, auth):
             chinh = chinh or pid
         if pid not in ids:
             ids.append(pid)
-    return ids, chinh
+    # Danh muc chinh phai nam trong danh sach gan: file chi ghi "Cha > Con" thi lay danh muc con (29/12/2026)
+    return ids, chinh if chinh in ids else ids[0]
 
 
 def main():
