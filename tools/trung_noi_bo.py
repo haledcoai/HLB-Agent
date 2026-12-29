@@ -74,15 +74,16 @@ def bai_khac(path):
 
 
 def trung_chu(path, body=None):
-    """[(tên bài khác, tỷ lệ, [(dòng, số từ, đoạn)])], bài giống nhiều nhất trước."""
+    """[(tên bài khác, tỷ lệ, [(dòng, số từ, đoạn, dòng ở bài kia)])], bài giống nhiều nhất trước."""
     minh = cau_can_so(body if body is not None else phan_b(path))
     tong = sum(len(nghien_cuu.chuan(c).split()) for _, c in minh if not c.startswith("ngatdoan")) or 1
+    tu, dong = nghien_cuu.tach_tu(minh)
     out = []
     for p in bai_khac(path):
-        nguon = " ".join(c for _, c in cau_can_so(phan_b(p), "ngatkia"))
-        doan = [(no, n, d) for no, n, d, _ in nghien_cuu.doan_trung(minh, [("", nguon)])]
+        tu_kia, dong_kia = nghien_cuu.tach_tu(cau_can_so(phan_b(p), "ngatkia"))
+        doan = [(dong[i], n, " ".join(tu[i:i + n]), dong_kia[j]) for i, n, j in nghien_cuu.khop_lien(tu, tu_kia)]
         if doan:
-            out.append((os.path.splitext(os.path.basename(p))[0], sum(n for _, n, _ in doan) / tong, doan))
+            out.append((os.path.splitext(os.path.basename(p))[0], sum(x[1] for x in doan) / tong, doan))
     return sorted(out, key=lambda x: -x[1])
 
 
@@ -150,13 +151,13 @@ def main():
         dan = trung_dan_bai([l[3:] for _, l in phan_b(p) if l.startswith("## ")], p)
         print("\n%s" % os.path.basename(p))
         for ten, ty_le, doan in chu[:3]:
-            print("  câu chữ %3.0f%% giống %s, đoạn dài nhất %d từ" % (ty_le * 100, ten, max(n for _, n, _ in doan)))
+            print("  câu chữ %3.0f%% giống %s, đoạn dài nhất %d từ" % (ty_le * 100, ten, max(x[1] for x in doan)))
         for ten, n, tong, _ in dan[:3]:
             print("  dàn bài %d/%d H2 cùng khuôn %s" % (n, tong, ten))
         if len(sys.argv) > 1:
             for ten, _, doan in chu[:3]:
-                for no, n, d in doan:
-                    print("    [dòng %d] %d từ, %s: %s" % (no, n, ten, d[:160]))
+                for no, n, d, kia in doan:
+                    print("    [dòng %d] %d từ, %s dòng %d: %s" % (no, n, ten, kia, d[:160]))
 
 
 if __name__ == "__main__":

@@ -528,6 +528,15 @@ def fill_rank_math(post_id, seo, auth):
         print("Chua dien duoc Rank Math tu dong, dien tay SEO title, meta description, focus keyword (phan A cua file bai):", e)
 
 
+def ban_nhap_trung(slug, draft_title, title, auth):
+    """ID ban nhap da co cua bai nay. Tim theo slug truoc (khong doi khi sua tieu de), roi theo dung tieu de."""
+    dau = "/wp/v2/posts?status=draft&context=edit&_fields=id,title&"
+    theo_slug = call("GET", dau + "slug=" + urllib.parse.quote(slug), auth=auth) if slug else []
+    trung = theo_slug or [p for p in call("GET", dau + "search=" + urllib.parse.quote(title[:60]), auth=auth)
+                          if p["title"]["raw"] == draft_title]
+    return trung[0]["id"] if trung else None
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(allow_abbrev=False)
@@ -633,6 +642,17 @@ def main():
 
     auth = credentials()
 
+    # Kiem ban nhap truoc khi tai anh (29/12/2026): anh len Media la cong khai ngay, dung sau buoc do thi da muon
+    if args.draft_id:
+        cur = call("GET", "/wp/v2/posts/%d?context=edit&_fields=id,status" % args.draft_id, auth=auth)
+        if cur["status"] != "draft":
+            sys.exit("Bai ID %d khong phai ban nhap (status=%s). Khong ghi de." % (args.draft_id, cur["status"]))
+    elif not args.force:
+        dup = ban_nhap_trung(draft_slug, draft_title, title, auth)
+        if dup:
+            sys.exit("Bai nay da co ban nhap (ID %s). Them --draft-id %s de ghi de ban nhap do, hoac --force neu van muon tao them."
+                     % (dup, dup))
+
     # Tai anh len thu vien Media; anh nguon website dung lai URL co san; anh da tai va chua doi thi khong tai lai
     featured = None
     if images:
@@ -650,9 +670,6 @@ def main():
         content = insert_images(content, images, lambda a: a.get("url_da_tai") or a["url_website"])
 
     if args.draft_id:
-        cur = call("GET", "/wp/v2/posts/%d?context=edit&_fields=id,status" % args.draft_id, auth=auth)
-        if cur["status"] != "draft":
-            sys.exit("Bai ID %d khong phai ban nhap (status=%s). Khong ghi de." % (args.draft_id, cur["status"]))
         # Phan A co the da doi sau lan tao ban nhap: cap nhat ca excerpt va Rank Math, khong chi noi dung
         update = {"title": draft_title, "content": content, "excerpt": seo.get("Excerpt", "")}
         if featured:
@@ -662,11 +679,6 @@ def main():
         fill_rank_math(args.draft_id, seo, auth)
         print("Mo de duyet:", "%s/wp-admin/post.php?post=%d&action=edit" % (SITE, args.draft_id))
         return
-    same = call("GET", "/wp/v2/posts?status=draft&context=edit&search=%s&_fields=id,title"
-                % urllib.parse.quote(title[:60]), auth=auth)
-    dup = [p for p in same if p["title"]["raw"] == draft_title]
-    if dup and not args.force:
-        sys.exit("Da co ban nhap trung tieu de (ID %s). Them --force neu van muon tao them." % dup[0]["id"])
 
     new_post = {
         "title": draft_title,

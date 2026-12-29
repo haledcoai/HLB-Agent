@@ -372,29 +372,42 @@ def doc_serp(article):
     return out
 
 
-def doan_trung(dong_bai, nguon):
-    """dong_bai: [(so dong, van ban)]. Tra ve [(so dong, so tu, doan, url)] cho cac doan tu N_CANH_BAO tu trung bai top."""
+def khop_lien(tu, src):
+    """[(vi tri trong tu, so tu, vi tri trong src)] cac doan tu N_CANH_BAO tu giong nhau LIEN TIEP o ca hai phia. Truoc 29/12/2026
+    chi hoi tung cum co trong nguon khong, nen cac cum nam rai rac bi ghep thanh mot doan dai."""
+    vi_tri = {}
+    for p in range(len(src) - N_CANH_BAO + 1):
+        vi_tri.setdefault(tuple(src[p:p + N_CANH_BAO]), []).append(p)
+    out, i = [], 0
+    while i <= len(tu) - N_CANH_BAO:
+        dai, cho = 0, None
+        for p in vi_tri.get(tuple(tu[i:i + N_CANH_BAO]), ()):
+            n = N_CANH_BAO
+            while i + n < len(tu) and p + n < len(src) and tu[i + n] == src[p + n]:
+                n += 1
+            if n > dai:
+                dai, cho = n, p
+        if dai:
+            out.append((i, dai, cho))
+        i += dai or 1
+    return out
+
+
+def tach_tu(dong_bai):
+    """[(so dong, van ban)] -> (cac tu da chuan hoa, so dong cua tung tu)."""
     tu, dong = [], []
     for no, text in dong_bai:
         for w in chuan(text).split():
             tu.append(w)
             dong.append(no)
-    out = []
-    for url, text in nguon:
-        src = chuan(text).split()
-        grams = {tuple(src[i:i + N_CANH_BAO]) for i in range(len(src) - N_CANH_BAO + 1)}
-        i = 0
-        while i <= len(tu) - N_CANH_BAO:
-            if tuple(tu[i:i + N_CANH_BAO]) not in grams:
-                i += 1
-                continue
-            j = i
-            while j + 1 <= len(tu) - N_CANH_BAO and tuple(tu[j + 1:j + 1 + N_CANH_BAO]) in grams:
-                j += 1
-            n = j - i + N_CANH_BAO
-            out.append((dong[i], n, " ".join(tu[i:i + n]), url))
-            i = j + N_CANH_BAO
-    return out
+    return tu, dong
+
+
+def doan_trung(dong_bai, nguon):
+    """dong_bai: [(so dong, van ban)]. Tra ve [(so dong, so tu, doan, url)] cho cac doan tu N_CANH_BAO tu trung bai top."""
+    tu, dong = tach_tu(dong_bai)
+    return [(dong[i], n, " ".join(tu[i:i + n]), url)
+            for url, text in nguon for i, n, _ in khop_lien(tu, chuan(text).split())]
 
 
 def xem(args):

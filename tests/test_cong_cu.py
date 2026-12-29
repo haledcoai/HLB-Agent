@@ -597,6 +597,35 @@ def test_chua_co_phieu_khong_dang_nhap():
     assert "Lam theo vong duyet" in str(ma), ma
 
 
+def test_kiem_ban_nhap_truoc_khi_tai_anh():
+    """Da co ban nhap cung slug (du tieu de da doi) hoac --draft-id khong phai ban nhap thi dung, chua tai anh nao (29/12/2026)."""
+    import phieu_duyet
+    ten = ("call", "gui", "credentials", "load_images", "split_images", "luu_y", "len_media")
+    goc, goc_kiem = [getattr(wp_draft, t) for t in ten], phieu_duyet.kiem
+    phieu_duyet.kiem = lambda _: []
+
+    def call(method, path, *_a, **_k):
+        assert method == "GET", "khong duoc ghi len website"
+        if "status=draft" in path and "slug=den-thu" in path:
+            return [{"id": 77, "title": {"raw": "[MỚI] Tiêu đề cũ"}}]
+        return {"id": 5, "status": "publish"} if "/posts/5?" in path else []
+    wp_draft.call, wp_draft.gui, wp_draft.credentials, wp_draft.len_media = call, _cam_mang, lambda: "x", _cam_mang
+    wp_draft.load_images = lambda _: {"a.jpg": {"nguon": "python"}}
+    wp_draft.split_images, wp_draft.luu_y = lambda im, _b: (im, []), lambda *_: []
+    with tempfile.TemporaryDirectory() as d:
+        bai = os.path.join(d, "Bai_den-thu.md")
+        _ghi(bai, "# A. SEO\n\n| Trường | Nội dung |\n|---|---|\n| Slug | den-thu |\n\n# B. Bài\n\n# Tiêu đề mới\n\nNội dung.\n\n# C. Ghi chú\n")
+        try:
+            ma, _ = _chay(wp_draft.main, ["x", bai, "--new", "--post"])
+            ma_id, _ = _chay(wp_draft.main, ["x", bai, "--new", "--post", "--draft-id", "5"])
+        finally:
+            for t, v in zip(ten, goc):
+                setattr(wp_draft, t, v)
+            phieu_duyet.kiem = goc_kiem
+    assert "ID 77" in str(ma) and "--draft-id 77" in str(ma), ma
+    assert "khong phai ban nhap" in str(ma_id), ma_id
+
+
 def test_khong_ghi_len_danh_muc():
     goc = danh_muc.get, wp_draft.call, wp_draft.gui
     danh_muc.get = wp_draft.call = wp_draft.gui = _cam_mang
@@ -776,6 +805,17 @@ def test_sapo_cau_gioi_thieu():
     assert loi("Chủ xưởng " + "rất " * 40 + "cần đèn nhà xưởng.")
 
 
+def test_doan_trung_phai_lien_tiep():
+    """Cac cum 10 tu nam rai rac trong nguon khong duoc ghep thanh mot doan dai (29/12/2026)."""
+    import nghien_cuu
+    tu = ["w%d" % i for i in range(30)]
+    roi = " x ".join(" ".join(tu[i:i + 10]) for i in range(21))
+    assert max(n for _, n, _, _ in nghien_cuu.doan_trung([(1, " ".join(tu))], [("u", roi)])) == 10
+    # Cum dau lap hai lan trong nguon: lay cho khop dai nhat
+    lien = " ".join(tu[:10]) + " khac " + " ".join(tu)
+    assert nghien_cuu.doan_trung([(7, " ".join(tu))], [("u", lien)]) == [(7, 30, " ".join(tu), "u")]
+
+
 def test_trung_noi_bo():
     """Cung cau chu, cung khuon H2 voi bai khac thi bat; chinh sach giong nhau va dau ngat thi khong."""
     import trung_noi_bo
@@ -797,6 +837,9 @@ def test_trung_noi_bo():
             _ghi(p["300w"], bai("300w", rieng))
             assert [(t, x[0][1]) for t, _, x in trung_noi_bo.trung_chu(p["100w"])] == [("DM_den-200w", 30)]
             assert trung_noi_bo.trung_chu(p["300w"]) == []
+            _, _, _, kia = trung_noi_bo.trung_chu(p["100w"])[0][2][0]
+            with open(p["200w"], encoding="utf-8") as f:
+                assert f.read().splitlines()[kia - 1] == tu_van
             assert len(trung_noi_bo.trung_dan_bai([h % "100w" for h in h2], p["100w"])) == 2
             assert trung_noi_bo.trung_dan_bai(["Trần cao 12 m lắp mấy bộ", "Thay cao áp 400W", "Khi nào nên lên 240W"], p["100w"]) == []
         finally:

@@ -1450,14 +1450,14 @@ def check_trung_noi_bo(rep, article, body):
     """Khong trung noi dung giua cac trang HLB (nguoi dung chot 23/12/2026, file 1 muc 7.1)."""
     nhe = []
     for ten, ty_le, doan in trung_noi_bo.trung_chu(article, body):
-        no, n, chu = max(doan, key=lambda x: x[1])
+        no, n, chu, kia = max(doan, key=lambda x: x[1])
         if n < trung_noi_bo.N_LOI and ty_le < trung_noi_bo.TY_LE_LOI:
             nhe.append("%s dòng %d (%d từ)" % (ten, no, n))
             continue
-        rep.error(no, "Trùng câu chữ %.0f%% với %s, %d đoạn (dòng %s), dài nhất %d từ: \"%s\". Thay bằng ý, ví dụ, tình huống "
+        rep.error(no, "Trùng câu chữ %.0f%% với %s, %d đoạn (dòng %s), dài nhất %d từ (dòng %d bài này, dòng %d bài kia): \"%s\". Thay bằng ý, ví dụ, tình huống "
                       "riêng của bài hoặc link sang bài kia, không chỉ đổi từ đồng nghĩa" % (
                           ty_le * 100, ten, len(doan), ", ".join(str(d[0]) for d in doan[:12]) + ("..." if len(doan) > 12 else ""),
-                          n, short(chu, 90)))
+                          n, no, kia, short(chu, 90)))
     if nhe:
         rep.warn(None, "Có câu giống bài HLB khác: %s. Xem đủ: python tools/trung_noi_bo.py %s" % (
             "; ".join(nhe[:4]) + ("; và %d bài nữa" % (len(nhe) - 4) if len(nhe) > 4 else ""), os.path.basename(article)))
