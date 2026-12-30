@@ -70,7 +70,7 @@ Cùng là SMD, B4 (3,8 kg) và B5 (4,5 kg) nhẹ hơn nên dễ treo hơn, B2 (7
 
 Giá đèn LED nhà xưởng 180w đi từ khoảng 1,7 đến 7,0 triệu đồng mỗi bộ. Nhóm SMD (B2 đến B5) khoảng 1,7-5,3 triệu đồng, nhóm COB (B1, B11) khoảng 4,1-7,0 triệu đồng.
 
-HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu. Dự án có thể nhận hàng mẫu miễn phí, tối đa 2 sản phẩm, khách hoàn lại hàng mẫu sau khi kiểm tra.
+HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu. HLB cũng gửi hàng mẫu cho dự án.
 
 Để nhận báo giá theo số lượng, khách hàng chỉ cần gửi model quan tâm và số bộ qua hotline 0967569588 (Zalo cùng số). Trước khi chốt model, hãy xem môi trường lắp cần cấp IP nào.
 

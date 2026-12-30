@@ -135,7 +135,7 @@ Xưởng chạy 10 giờ mỗi ngày thì mốc 30.000 giờ vẫn gần 10 năm
 
 Để nhận báo giá theo model, bạn gửi HLB kích thước xưởng (dài, rộng, chiều cao trần), độ rọi cần đạt, môi trường lắp và số lượng dự kiến. Kỹ sư HLB gợi ý mẫu, tính số đèn bằng DIALux miễn phí, kết quả gửi kèm báo giá.
 
-HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu. Dự án có thể nhận hàng mẫu miễn phí, tối đa 2 sản phẩm, khách hoàn lại hàng mẫu.
+HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu. HLB cũng gửi hàng mẫu cho dự án.
 
 Thời hạn bảo hành theo hãng:
 

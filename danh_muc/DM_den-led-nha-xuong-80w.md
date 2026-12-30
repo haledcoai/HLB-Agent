@@ -127,7 +127,7 @@ Có. HLB nhận đặt theo công suất, nhiệt độ màu, góc chiếu, cấ
 
 ### Dự án có nhận hàng mẫu không?
 
-Có. HLB cho dự án nhận tối đa 2 sản phẩm mẫu miễn phí, khách hoàn lại hàng mẫu sau khi dùng thử. Bạn liên hệ qua hotline để đăng ký.
+Có. HLB gửi hàng mẫu cho dự án, bạn liên hệ qua hotline để đăng ký.
 
 # C. Ghi chú cho người duyệt
 

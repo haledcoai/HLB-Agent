@@ -87,7 +87,7 @@ Nhân viên bán hàng có thể đổi người, và lô giao sau có thể kh�
 | 3. CO, CQ và hóa đơn VAT kèm lô hàng? | Giấy ghi đúng mã và số lượng | Hẹn bổ sung sau |
 | 4. Bảo hành thế nào? | Thời hạn ghi văn bản, nêu ai nhận đèn lỗi, ai tháo lắp | Chỉ nói miệng |
 | 5. Ngày giao? | Ngày ghi trong báo giá, rõ mã có sẵn hay phải đặt | Trả lời "có ngay" nhưng không nêu số tồn |
-| 6. Có cho xem hoặc mượn một bộ trước khi đặt cả lô? | Có phương án hàng mẫu, có điều kiện hoàn trả | Không cho xem đèn thật |
+| 6. Có cho xem hoặc mượn một bộ trước khi đặt cả lô? | Có gửi hàng mẫu cho dự án | Không cho xem đèn thật |
 | 7. Hỗ trợ hồ sơ nghiệm thu? | Gửi bộ hồ sơ theo mẫu đơn vị nghiệm thu yêu cầu | Không biết nghiệm thu cần gì |
 | 8. Linh kiện thay thế? | Driver (bộ nguồn) và phụ tùng có sẵn, nêu thời gian | Phải đặt từ nước ngoài, không nói thời gian |
 
@@ -145,7 +145,7 @@ Giá thực tế nằm giữa hai mức, tùy số lượng và thời điểm �
 
 - **Bảo hành:** đèn lỗi trong 15 ngày đầu, còn nguyên tem nhãn, được đổi mới. Sau 15 ngày và trong thời hạn bảo hành, HLB sửa hoặc thay linh kiện lỗi, xử lý khoảng 10-15 ngày, HLB chịu chi phí tháo lắp và vận chuyển. Phạm vi gồm driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành.
 - **Thời hạn:** HALEDCO, Philips, Rạng Đông mua tại HLB 2 năm, hãng khác theo giấy bảo hành của mã đó. Hotline kỹ thuật và bảo hành là 02437 918 122.
-- **Hàng mẫu:** dự án được nhận tối đa 2 sản phẩm mẫu và hoàn lại sau khi kiểm tra.
+- **Hàng mẫu:** HLB gửi hàng mẫu cho dự án để bạn kiểm tra trước khi đặt số lượng.
 - **Khảo sát:** kỹ sư HLB khảo sát công trình thực tế trên toàn quốc, và bạn cũng có thể gửi file thiết kế để được tư vấn.
 
 Phần chính sách này đi cùng báo giá, còn ba lỗi dưới đây hay làm đơn đèn Ex phát sinh sau khi đã giao.
@@ -237,7 +237,7 @@ Bài 3997 (cùng ý định mua): chưa dẫn link vì chưa chốt giữ hay g�
 - "Đơn vị chính hãng, uy tín", "thương hiệu uy tín", "chất lượng ánh sáng vượt trội", "chính sách đảm bảo": quảng cáo không nguồn.
 - "Haledco đạt tiêu chuẩn IEX, ATEX, Zone 1, Zone 2" ghi chung: thay bằng nhãn Ex theo từng model trên trang model.
 - Bảo hành "12-24 tháng" của Rạng Đông, Philips ghi chung: Philips theo model.
-- "Cung cấp hàng mẫu miễn phí": thay bằng chính sách hàng mẫu cho dự án, tối đa 2 sản phẩm, hoàn lại.
+- "Cung cấp hàng mẫu miễn phí": thay bằng "HLB gửi hàng mẫu cho dự án" (người dùng chốt 30/12/2026).
 - Tên chip hãng chung chung, ảnh cũ gắn watermark (4104 đến 4107).
 
 **10. Bảng ý**

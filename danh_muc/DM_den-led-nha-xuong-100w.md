@@ -123,7 +123,7 @@ Khách cũng chọn được hãng chip LED (Cree, Bridgelux, Osram, Philips, Sa
 
 ### Có nhận hàng mẫu để thử trước khi mua số lượng lớn không?
 
-Có, với dự án. HLB cho mượn hàng mẫu miễn phí tối đa 2 sản phẩm, khách hoàn lại hàng mẫu sau khi thử. Bạn liên hệ hotline 0967569588 và cho biết loại xưởng, chiều cao trần, số lượng dự kiến để HLB chọn model mẫu phù hợp.
+Có, với dự án. HLB gửi hàng mẫu cho dự án. Bạn liên hệ hotline 0967569588 và cho biết loại xưởng, chiều cao trần, số lượng dự kiến để HLB chọn model mẫu phù hợp.
 
 # C. Ghi chú cho người duyệt
 
