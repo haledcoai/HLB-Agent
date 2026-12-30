@@ -6,6 +6,7 @@
 - Hãng chip, hãng nguồn tùy chọn, công nghệ tản nhiệt: file 2 mục 1, mục 5.
 - Không dùng câu cũ: "không nên chiếu sáng quá 10 tiếng", "tản nhiệt gấp 3 lần", "Ra 90", "PF 0,98" (khác bảng thông số).
 - Mô tả cũ ghi treo 5-6 m; bài khuyên khoảng 6-8 m, trần 5-6 m dùng chóa 120 độ (kinh nghiệm chọn đèn 120W, tự đánh giá).
+- Tùy chọn chip COB, SMD, hãng chip, hãng nguồn: người dùng chốt 30/12/2026 (file 2). Mục này đã soạn, CHỜ DUYỆT, trang trên website chưa có.
 
 ## Tự tính, tự đánh giá
 - Số đèn: công thức ở file 2 mục 8.2.
