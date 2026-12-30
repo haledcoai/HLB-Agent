@@ -108,7 +108,7 @@ Môi trường quyết định cấp bảo vệ IP, tức mức chống bụi (s
 |---|---|---|
 | Xưởng, kho khô, sạch, mái kín | IP40 | Mọi mẫu đang bán, gồm B-series, B8 DX có Nichia trong danh sách chip |
 | Bụi vừa, nước bắn khi vệ sinh | IP54 | Các model BUFO có Nichia trong danh sách chip (trừ BUFO1-240 IP40), và các mẫu IP65 |
-| Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng, bột) | IP65 | Philips BY688P-120, BY698P-120 G3, BY239P, BPLCE-200w, BY218P-200w, BPLCE-250; Rạng Đông BD HB03L 290/100W, 350/150W, 390/250W |
+| Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng, bột) | IP65 | Philips BY688P-120, BY698P-120 G3, BY239P, BPLCE-200w, BPLCE-250; Rạng Đông BD HB03L 290/100W, 350/150W, 390/250W |
 
 Nơi rửa bằng vòi áp lực hoặc ẩm cao cần IP65 trở lên, dùng nhóm mẫu IP65 ở dòng cuối. Kho lạnh nên chọn từ IP54, vì hơi nước ngưng tụ trên thân đèn mỗi khi mở cửa.
 
