@@ -48,6 +48,14 @@ Người đọc đã tìm đến đúng một mẫu đèn, muốn biết đèn n
 | "Mái nhẹ: 12 đèn chỉ thêm khoảng 17 kg lên cả hệ xà gồ." | "Đèn chỉ nặng 1,39 kg nên có thể treo trên mái tôn khung thép nhẹ mà không cần gia cố nhiều. Trọng lượng nhẹ cũng giúp thợ thao tác dễ hơn khi lắp hoặc thay đèn trên cao." |
 | H2 "Ví dụ cho xưởng 360 m²" | H2 "Tư vấn chọn số lượng và bố trí đèn", trong đoạn văn: "Chẳng hạn, một xưởng rộng 360 m² cần độ rọi khoảng 300 lux sẽ dùng 15 đèn..." |
 
+## 4.1 Ảnh trong mô tả (người dùng chốt 30/12/2026)
+
+- Mỗi bài 2-3 ảnh, dùng lại ảnh vuông 800 x 800 đã có trong bộ ảnh của sản phẩm trên website, không lặp ảnh đại diện. Mẫu: `san_pham/by778p-led300-155w/mo_ta.html`.
+- Ảnh phải khớp đoạn văn ngay trên nó: đoạn chọn góc chiếu thì biểu đồ phân bố ánh sáng, đoạn lắp đặt thì bản vẽ kích thước hoặc ảnh móc treo, đoạn cấu tạo thì ảnh mặt lưng, hộp nguồn. Không có ảnh khớp thì bỏ trống.
+- Đặt sau trọn đoạn văn, có danh sách thì sau danh sách, không đặt giữa bảng thông số và H2 kế tiếp. Dùng `[caption id="attachment_<id>" align="aligncenter" width="500"]<img class="size-full wp-image-<id>" src alt width="500" height="500" /> chú thích[/caption]`, id và link lấy ở `dang.json`, alt ở `nguon.md`.
+- Chú thích nói đúng thứ thấy trong ảnh, có tên mẫu, mỗi bài viết khác nhau.
+- Mẫu mới: tải ảnh lên trước (`--post` lần đầu tạo bản nháp), rồi chèn ảnh theo id và chạy lại.
+
 ## 5. Dữ liệu và công cụ
 
 - Thông số lấy từ `san_pham/<slug>/nguon.md`, bảng thông số; không thêm số mới khi chưa có nguồn. **Tài liệu của hãng ghi khác nhau thì theo trang sản phẩm trên website hãng** (người dùng chốt 30/12/2026), ghi chỗ khác nhau vào `nguon.md`, không treo lại để hỏi. Hãng không ghi thì bài không nêu. Giá, bảo hành, xuất xứ theo quy tắc ở file 1, file 2.
