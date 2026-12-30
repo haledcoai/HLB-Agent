@@ -1,12 +1,8 @@
-"""Kiem mo ta san pham theo viet_san_pham.md, chep sang file nhap CSV va trang xem truoc.
+"""Kiem mo ta san pham theo viet_san_pham.md.
 
-    python tools/kiem_san_pham.py [<slug> ...]            # khong co slug thi kiem tat ca
-    python tools/kiem_san_pham.py <slug> ... --dong-bo    # 0 loi thi chep vao CSV, xem_truoc.html"""
+    python tools/kiem_san_pham.py [<slug> ...]    # khong co slug thi kiem tat ca"""
 import argparse
-import csv
-import glob
 import html
-import io
 import os
 import re
 import sys
@@ -92,39 +88,10 @@ def trung(slugs, n=25):
     return kq
 
 
-def dong_bo(slug, moi):
-    goc = moi.strip()
-    sku = re.search(r"<td>Model</td>\s*<td>(.*?)</td>|<th>Model</th>\s*<t[dh]>(.*?)</t[dh]>", goc)
-    ma = html.unescape(sku[1] or sku[2])
-    for ten in glob.glob(os.path.join(SP, "nhap_woocommerce_dot_*.csv")):
-        with open(ten, encoding="utf-8-sig", newline="") as f:
-            r = csv.DictReader(f)
-            cot, dong = r.fieldnames, list(r)
-        khop = [d for d in dong if d["SKU"] == ma]
-        if not khop:
-            continue
-        cu, khop[0]["Description"] = khop[0]["Description"].strip(), goc
-        ra = io.StringIO()
-        w = csv.DictWriter(ra, cot, lineterminator="\r\n")
-        w.writeheader()
-        w.writerows(dong)
-        xem = os.path.join(SP, slug, "xem_truoc.html")
-        x = doc(xem)
-        if x.count(cu) != 1:
-            sys.exit("Khong thay mo ta cu trong " + xem)
-        with open(ten, "w", encoding="utf-8-sig", newline="") as f:
-            f.write(ra.getvalue())
-        with open(xem, "w", encoding="utf-8", newline="\n") as f:
-            f.write(x.replace(cu, goc))
-        return
-    sys.exit("Khong thay SKU %s trong file nhap CSV" % ma)
-
-
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(allow_abbrev=False)
     ap.add_argument("slug", nargs="*")
-    ap.add_argument("--dong-bo", action="store_true")
     a = ap.parse_args()
     slugs = a.slug or sorted(s for s in os.listdir(SP) if os.path.exists(os.path.join(SP, s, "mo_ta.html")))
     tong = 0
@@ -133,8 +100,6 @@ def main():
         loi = kiem(s) + ["trùng %s: %s" % (x if y == s else y, k) for (x, y), k in tr.items() if s in (x, y)]
         tong += len(loi)
         print(s, "OK" if not loi else "\n  - " + "\n  - ".join(loi))
-        if a.dong_bo and not loi:
-            dong_bo(s, doc(os.path.join(SP, s, "mo_ta.html")))
     print("%d san pham, %d loi" % (len(slugs), tong))
     sys.exit(1 if tong else 0)
 

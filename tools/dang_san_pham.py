@@ -10,10 +10,10 @@ tru khi co --cong-khai (nguoi dung cho phep 30/12/2026): chi thay mo ta va SEO, 
 va khoi chinh sach dang co tren trang.
 San pham khong co phieu cham (phieu chi cho Bai_*.md, DM_*.md) nen cong cu nay khong kiem phieu.
 Bang thong so trong mo ta duoc chuyen sang o "Thong so ky thuat" rieng cua theme (tskt), nhu 113 san pham san co.
-Id san pham, id anh ghi o san_pham/<slug>/dang.json de chay lai khong tao trung."""
+san_pham/<slug>/dang.json giu ten, sku, gia (rong = Lien he), danh_muc va id san pham, id anh de chay lai khong tao trung.
+Mau moi: tao dang.json voi 4 muc dau, id null, anh {}. Anh de o san_pham/<slug>/anh/ (khong vao git); da co id
+trong dang.json thi khong can file anh nua."""
 import argparse
-import csv
-import glob
 import json
 import os
 import re
@@ -49,12 +49,13 @@ def doc(slug):
         mo = f.read().strip()
     with open(os.path.join(d, "nguon.md"), encoding="utf-8") as f:
         nguon = f.read()
-    dong = []
-    for ten in sorted(glob.glob(os.path.join(SP, "nhap_woocommerce_dot_*.csv"))):
-        with open(ten, encoding="utf-8-sig") as f:
-            dong += [r for r in csv.DictReader(f) if r["Description"].strip() == mo]
-    if len(dong) != 1:
-        sys.exit("Mo ta cua %s khong khop dung mot dong trong file nhap CSV" % slug)
+    with open(os.path.join(d, "dang.json"), encoding="utf-8") as f:
+        luu = json.load(f)
+    thieu = [k for k in ("ten", "sku", "gia", "danh_muc") if k not in luu or (k != "gia" and not luu[k])]
+    if thieu:
+        sys.exit("dang.json cua %s thieu: %s" % (slug, ", ".join(thieu)))
+    luu.setdefault("id", None)
+    luu.setdefault("anh", {})
     # Muc thong so: h2 roi bang co dong Model. Bang nam o o rieng cua theme nen bo ca muc khoi mo ta.
     m = re.findall(r"<h2>[^<]*</h2>\s*<table>(?:\s*<tbody>)?\s*<tr>\s*<t[dh]>Model</t[dh]>.*?</table>", mo, re.S)
     if len(m) != 1:
@@ -74,7 +75,7 @@ def doc(slug):
         if seo["Focus keyword"].lower() not in chu.lower():
             sys.exit("Tu khoa chinh khong co trong %s cua %s" % (ten, slug))
     anh = re.findall(r'^- `([^`]+\.jpg)`: alt "([^"]+)"', nguon, re.M)
-    return dong[0], mo, bang, dau, seo, [(os.path.join(d, "anh", f), alt) for f, alt in anh]
+    return luu, mo, bang, dau, seo, [(os.path.join(d, "anh", f), alt) for f, alt in anh]
 
 
 CHINH_SACH = r"<h2[^>]*>\s*(?:\d+\.\s*)?Chính sách đảm bảo"
@@ -129,10 +130,10 @@ def main():
     ap.add_argument("--post", action="store_true", help="ghi len website (mac dinh chi xem truoc)")
     ap.add_argument("--cong-khai", metavar="LOI", help="nguyen van loi nguoi dung cho sua san pham dang cong khai")
     a = ap.parse_args()
-    r, mo, bang, dau, seo, anh = doc(a.slug)
+    luu, mo, bang, dau, seo, anh = doc(a.slug)
     auth = w.credentials()
-    ids, chinh = danh_muc(r["Categories"], auth)
-    print(r["Name"], "| SKU", r["SKU"], "| gia", r["Regular price"] or "Liên hệ", "| danh muc", ids)
+    ids, chinh = danh_muc(luu["danh_muc"], auth)
+    print(luu["ten"], "| SKU", luu["sku"], "| gia", luu["gia"] or "Liên hệ", "| danh muc", ids)
     print(dau, "\n", seo, "\n", [os.path.basename(p) for p, _ in anh], "| bang", bang.count("<tr>"), "dong")
     if not a.post:
         print("Xem truoc, chua ghi gi len website.")
@@ -142,10 +143,6 @@ def main():
         sys.exit("Mo ta con loi theo viet_san_pham.md:\n- " + "\n- ".join(loi))
 
     so = os.path.join(SP, a.slug, "dang.json")
-    luu = {"id": None, "anh": {}}
-    if os.path.exists(so):
-        with open(so, encoding="utf-8") as f:
-            luu = json.load(f)
 
     def ghi():
         with open(so, "w", encoding="utf-8", newline="\n") as f:
@@ -158,7 +155,7 @@ def main():
     if luu["id"]:
         if w.call("GET", "/wc/v3/products/%d" % luu["id"], auth=auth)["status"] != "draft":
             sys.exit("San pham %d khong con la ban nhap, khong ghi de." % luu["id"])
-    elif w.call("GET", "/wc/v3/products?status=any&sku=" + urllib.parse.quote(r["SKU"], safe=""), auth=auth):
+    elif w.call("GET", "/wc/v3/products?status=any&sku=" + urllib.parse.quote(luu["sku"], safe=""), auth=auth):
         sys.exit("Website da co san pham mang SKU nay, dung lai.")
     for p, alt in anh:
         ten = os.path.basename(p)
@@ -173,8 +170,8 @@ def main():
     for k, (o, f) in O_THEME.items():
         if k in dau:
             meta += [{"key": o, "value": dau[k]}, {"key": "_" + o, "value": f}]
-    data = {"name": r["Name"], "slug": a.slug, "type": "simple", "status": "draft", "sku": r["SKU"],
-            "description": mo, "regular_price": r["Regular price"], "tax_status": "taxable", "stock_status": "instock",
+    data = {"name": luu["ten"], "slug": a.slug, "type": "simple", "status": "draft", "sku": luu["sku"],
+            "description": mo, "regular_price": luu["gia"], "tax_status": "taxable", "stock_status": "instock",
             "categories": [{"id": i} for i in ids],
             "images": [{"id": luu["anh"][os.path.basename(p)]["id"]} for p, _ in anh], "meta_data": meta}
     if luu["id"]:

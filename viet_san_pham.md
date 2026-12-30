@@ -51,6 +51,7 @@ Người đọc đã tìm đến đúng một mẫu đèn, muốn biết đèn n
 ## 5. Dữ liệu và công cụ
 
 - Thông số lấy từ `san_pham/<slug>/nguon.md`, bảng thông số; không thêm số mới khi chưa có nguồn. Giá, bảo hành, xuất xứ theo quy tắc ở file 1, file 2.
-- Viết xong tự đọc lại cả bài như người mua, câu nào nghe cụt hoặc như ghi chú thì viết lại, rồi chạy `python tools/kiem_san_pham.py <slug>`; bài sạch lỗi thì thêm `--dong-bo` để chép mô tả sang file nhập CSV và trang xem trước.
+- Viết xong tự đọc lại cả bài như người mua, câu nào nghe cụt hoặc như ghi chú thì viết lại, rồi chạy `python tools/kiem_san_pham.py <slug>` cho tới khi 0 lỗi.
+- **Mỗi mẫu chỉ lưu 3 file trong repo** (người dùng chốt 30/12/2026): `mo_ta.html`, `nguon.md`, `dang.json` (`ten`, `sku`, `gia`, `danh_muc`, `id`, `anh`). Ảnh để tạm ở `san_pham/<slug>/anh/`, không vào git; người dùng xem trên bản nháp ở website, không làm trang xem trước hay file CSV nhập.
 - SEO title, meta trong `nguon.md` phải đúng với nội dung bài: meta 150-155 ký tự, nêu đặc điểm và lợi ích của đèn, không hứa bảng so sánh hay ví dụ mà bài không có.
 - Đưa lên website: `python tools/dang_san_pham.py <slug> --post`, chỉ bản nháp. Sản phẩm đã công khai chỉ sửa khi người dùng đồng ý, thêm `--cong-khai "<nguyên văn lời người dùng>"`: chỉ thay mô tả và SEO, giữ giá, ảnh, bảng thông số và khối chính sách đang có trên trang.

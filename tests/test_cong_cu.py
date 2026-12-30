@@ -581,6 +581,13 @@ def test_san_pham_danh_so_heading():
         "<h2>1. A</h2><h2>2. B</h2><h3>2.1 C</h3><h3>2.2 D</h3>"
 
 
+def test_san_pham_doc_du_tu_ba_file():
+    import dang_san_pham as d
+    for s in os.listdir(d.SP):
+        luu, _, _, _, _, anh = d.doc(s)  # thieu muc trong dang.json thi doc() dung han
+        assert not luu["id"] or all(os.path.basename(p) in luu["anh"] for p, _ in anh), s
+
+
 def test_san_pham_cong_khai_giu_chinh_sach():
     import dang_san_pham as d
     moi = "<h2>1. A</h2>\n<h2>2. B</h2>\n<h3>2.1 100W có 10 đèn</h3>\n<h2>3. Chính sách đảm bảo của công ty</h2>\n<p>bản repo</p>"
