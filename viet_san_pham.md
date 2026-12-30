@@ -24,6 +24,8 @@ Người đọc đã tìm đến đúng một mẫu đèn, muốn biết đèn n
 - Tên H2 được đổi chữ, gộp hoặc thêm một H2 "Cấu tạo" khi nguồn có đủ dữ liệu. Các sản phẩm được dùng khung H2 giống nhau; phần khác nhau nằm ở H3, ưu điểm được chọn và lời tư vấn.
 - **Độ dài:** khoảng 650-1.000 từ (đếm theo tiếng), không tính bảng thông số và khối chính sách.
 
+- **Tùy chọn linh kiện (người dùng chốt 30/12/2026):** mẫu mang tên dòng của HLB (BUFO, B-series, B8 DX) và HALEDCO có một H3 trong phần Đặc điểm nói khách được chọn chip COB hoặc SMD, hãng chip, hãng nguồn (danh sách ở file 2, mục Chọn hãng chip), kèm lời khuyên chọn cho đúng loại xưởng của mẫu; nhắc lại ngắn ở phần Báo giá. Mỗi mẫu diễn đạt khác nhau, không chép một đoạn dùng chung. Không áp dụng cho đèn Philips, Rạng Đông, Điện Quang, MPE.
+
 ## 3. Heading
 
 - Heading là chủ đề người mua quan tâm: đặc điểm, cấu tạo, ứng dụng, cách chọn, lắp đặt, báo giá.

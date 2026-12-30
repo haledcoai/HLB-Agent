@@ -33,6 +33,7 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
   - Đặt hàng theo yêu cầu (công suất, nhiệt độ màu, góc chiếu, IP, logo): không ghi số lượng tối thiểu trong nội dung (người dùng chốt 23/12/2026, bỏ mức 100 sản phẩm), mời khách gửi cấu hình và số lượng dự kiến để HLB xác nhận.
   - Không viết "kiểm định chất lượng tại nhà máy" cho HLB: HLB chủ yếu phân phối trung gian, chất lượng được kiểm tra tại nhà máy của hãng sản xuất (HALEDCO, Rạng Đông...).
 - **Chọn hãng chip, hãng nguồn (người dùng xác nhận 22/12/2026):** mọi model mang tên dòng của HLB (BUFO, B-series, B8 DX) và mọi model thương hiệu HALEDCO đều cho khách chọn theo dự án, không cần trang sản phẩm của model đó có ghi.
+  - **Điểm khác biệt của đèn HLB (người dùng chốt 30/12/2026):** khách tự chọn linh kiện khi đặt, gồm loại chip (COB hoặc SMD), hãng chip và hãng nguồn. Mọi trang sản phẩm mang tên dòng của HLB và HALEDCO phải nêu điểm này.
   - Chip LED: Cree, Bridgelux, Osram, Philips, Samsung, Nichia, Epistar.
   - Nguồn (driver): Inventronics, Philips, Meanwell, Done.
   - Hãng ngoài danh sách (ví dụ chip Luxeon): chỉ nêu cho model có ghi hãng đó trên trang sản phẩm. Không áp cho đèn mang tên hãng khác (đèn Philips, Rạng Đông, Điện Quang).
