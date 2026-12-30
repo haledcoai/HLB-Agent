@@ -77,6 +77,15 @@ MAX_KB = 200  # nguoi dung chot 16/11/2026
 # Anh ghep co o hoac nen cat tu video: bat buoc --nguon-video de chu thich ghi ten kenh nhu anh video (nguoi dung chot 25/12/2026)
 CO_VIDEO = re.compile(r"youtu\.?be|tiktok\.com|facebook\.com|fb\.watch|instagram\.com|(?:khung|từ|nền) video", re.I)
 GACH = re.compile("[\u2013\u2014]")
+
+
+def co_nguon_ngoai(text):
+    """Anh ghep co phan lay tu video hay Facebook cua ben khac (phai ghi nguon duoi anh); trang cua HLB, HALEDCO thi khong."""
+    import anh_facebook
+    return bool(CO_VIDEO.search(re.sub(r"https://(?:[\w-]+\.)?facebook\.com/\S+",
+                                       lambda m: "" if anh_facebook.trang_hlb(m[0]) else m[0], text)))
+
+
 MAX_ALT = 100  # nguoi dung chot 23/12/2026, truoc do 125
 # Chu thich, alt (nguoi dung chot 23/12/2026, file 1 muc 7.3): chi CANH BAO, agent xem ngoai le trong quy_trinh/anh.md
 MAX_TU_CHU_THICH = 20
@@ -110,7 +119,7 @@ ANH_CU = re.compile(r"bài cũ|media website|trong media|\bmedia (?:id )?\d+", r
 # Goi y nguon theo mo ta, thu tu uu tien tu tren xuong
 GOI_Y = (("nguoi-dung", re.compile(r"công trình|dự án|thực tế|khách hàng|lắp đặt tại|đội thi công", re.I)),
          # Canh that: khung video (anh_video.py, chot 30/11/2026)
-         ("video", CANH))
+         ("facebook, video", CANH))
 
 
 TEN_HOP_LE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*\.jpg$")
@@ -337,11 +346,11 @@ def phan_loai(args):
         elif la_cho_so_do(c):
             nguon, ly_do = "python", "sơ đồ, biểu đồ, nhãn mẫu hoặc cách đọc ký hiệu"
         elif re.search(r"toàn cảnh|không gian|bên trong|đang lắp|thi công|đang sáng", c["mo_ta"], re.I):
-            nguon, ly_do = "video", "cảnh thật: thử video trước ảnh cũ"
+            nguon, ly_do = "facebook, video", "cảnh thật: thử Facebook, rồi video, trước ảnh cũ"
         elif SAN_PHAM.search(chu):
             nguon, ly_do = "nha-san-xuat", "nói về sản phẩm, website HLB không có: lấy ảnh trang hãng, cắt bỏ logo bên trung gian"
         else:
-            nguon, ly_do = "video", "không khớp mẫu nào, mặc định ảnh không gian chung"
+            nguon, ly_do = "facebook, video", "không khớp mẫu nào, mặc định ảnh không gian chung"
             if not la_canh(chu) and re.search(r"\bđèn\b", chu, re.I):
                 nguon, ly_do = "website", "nói về đèn, không phải cảnh: lấy ảnh sản phẩm, không có thì trang hãng"
             for n, mau in GOI_Y if la_canh(chu) else ():
@@ -493,17 +502,20 @@ def ghi(args):
         args.tac_gia = "%s trên %s" % (args.kenh.strip(), NEN[args.nen])
         if "cắt từ video" not in ghi_chu.lower():
             ghi_chu = ("Ảnh cắt từ video, không phải công trình HLB. " + ghi_chu).strip()
-    if args.nguon == "facebook":  # anh bai dang tren trang nguoi dung chon (chot 30/12/2026)
+    if args.nguon == "facebook":  # anh bai dang cong khai, moi trang (chot 30/12/2026)
         import anh_facebook
         if not args.url_nguon:
             sys.exit("Ảnh Facebook phải có --url-nguon (link bài đăng, dạng https://www.facebook.com/<trang>/...)")
-        trang = anh_facebook.bat_buoc_trang(args.url_nguon)
+        anh_facebook.bat_buoc_link(args.url_nguon)
+        hlb = anh_facebook.trang_hlb(args.url_nguon)
+        if not hlb and not (args.kenh or "").strip():
+            sys.exit("Ảnh Facebook không phải trang của HLB, HALEDCO phải có --kenh \"<tên trang>\" để ghi nguồn dưới ảnh")
         if not args.nganh:
             sys.exit("Ảnh Facebook phải có --nganh (xem lệnh nganh; cảnh không thuộc ngành nào thì ghi khac)")
         # Trang cua HLB: khong ghi nguon duoi anh
-        args.tac_gia = "" if trang["quyen"] == "hlb" else "%s trên Facebook" % trang["ten"]
+        args.tac_gia = "" if hlb else "%s trên Facebook" % args.kenh.strip()
         if "từ trang facebook" not in ghi_chu.lower():
-            ghi_chu = ("Ảnh từ trang Facebook %s (%s). " % (trang["ten"], anh_facebook.QUYEN[trang["quyen"]]) + ghi_chu).strip()
+            ghi_chu = ("Ảnh từ trang Facebook %s. " % (hlb["ten"] if hlb else args.kenh.strip() + ", không phải công trình HLB") + ghi_chu).strip()
     if args.nguon == "nha-san-xuat":
         if not (args.url_nguon and args.url_nguon.startswith("https://") and args.tac_gia):
             sys.exit("Ảnh trang nhà sản xuất phải có --url-nguon (link https trang sản phẩm của hãng) và --tac-gia (tên hãng)")
@@ -524,8 +536,9 @@ def ghi(args):
         nguon_video.append({"url": url, "kenh": kenh})
     if nguon_video and args.kieu != "ghep-anh-that":
         sys.exit("--nguon-video chỉ dùng cho ảnh ghép (--kieu ghep-anh-that); ảnh cắt từ một video dùng --nguon video")
-    if args.kieu == "ghep-anh-that" and not nguon_video and CO_VIDEO.search(ghi_chu + " " + (args.ghi_chu_duoi_anh or "")):
-        sys.exit("Ảnh ghép có phần cắt từ video phải ghi --nguon-video \"<link video>|<tên kênh>\" (mỗi video một lần) "
+    if args.kieu == "ghep-anh-that" and not nguon_video \
+            and co_nguon_ngoai(" ".join([ghi_chu, args.ghi_chu_duoi_anh or ""] + (args.anh_goc or []))):
+        sys.exit("Ảnh ghép có phần lấy từ video, Facebook phải ghi --nguon-video \"<link>|<tên kênh, tên trang>\" (mỗi nguồn một lần) "
                  "để dưới ảnh có tên kênh")
     anh_goc = [x.strip() for x in args.anh_goc or [] if x.strip()]
     if args.kieu == "ghep-anh-that":  # _goc/ bi xoa khi du anh: giu link de lam lai dung anh cu (nguoi dung chot 25/12/2026)
@@ -548,7 +561,7 @@ def ghi(args):
     # Anh cu nguoi dung da chon o outline (phan C) thi khong hoi lai
     if anh_cu and not ma and la_canh(c["mo_ta"]) and not (args.da_thu_video or "").strip() \
             and not (nguon_du_kien(args.article).get(args.ten) or {}).get("media_id"):
-        sys.exit("Chỗ ảnh %s là cảnh không gian, lắp đặt: thử video trước (anh_video.py tim, khung). Không có khung hợp thì ghi "
+        sys.exit("Chỗ ảnh %s là cảnh không gian, lắp đặt: thử Facebook (anh_facebook.py tim, lay), rồi video (anh_video.py tim, khung). Không có ảnh hợp thì ghi "
                  "--da-thu-video \"<từ khóa đã tìm; vì sao không dùng được>\". Ảnh đúng mã sản phẩm thì ghi --ma-san-pham" % args.ten)
     trung, giong = tim_trung({"nguon": args.nguon, "kieu": args.kieu or "", "media_id": args.media_id, "ghi_chu": ghi_chu,
                               "url_nguon": args.url_nguon or "", "file": os.path.relpath(path, ROOT)}, anh_bai_khac(args.article))
@@ -833,8 +846,8 @@ def kiem(args):
             loi.append("%s là ảnh cắt từ video nhưng thiếu link video hoặc tên kênh (ghi lại với --url-nguon, --kenh, --nen)"
                        % c["ten"])
         if a.get("kieu") == "ghep-anh-that" and not a.get("nguon_video") \
-                and CO_VIDEO.search(a.get("ghi_chu", "") + " " + a.get("ghi_chu_duoi_anh", "")):
-            loi.append("%s là ảnh ghép có phần cắt từ video nhưng thiếu tên kênh (ghi lại với --nguon-video)" % c["ten"])
+                and co_nguon_ngoai(a.get("ghi_chu", "") + " " + a.get("ghi_chu_duoi_anh", "")):
+            loi.append("%s là ảnh ghép có phần lấy từ video, Facebook nhưng thiếu tên kênh, tên trang (ghi lại với --nguon-video)" % c["ten"])
         if a["nguon"] == "facebook" and not a.get("url_nguon"):
             loi.append("%s là ảnh Facebook nhưng thiếu link bài đăng (--url-nguon)" % c["ten"])
         if a["nguon"] == "nha-san-xuat" and not (a.get("url_nguon") and a.get("tac_gia")):

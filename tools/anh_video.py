@@ -6,7 +6,7 @@ Cach dung:
   python tools/anh_video.py tim "<tu khoa>" [--nen youtube|tiktok|facebook|instagram] [--so 10]
         # YouTube: tim video CC Full HD truoc, roi video Full HD thuong; loai video co dau hieu AI.
         # TikTok, Instagram: tim qua Google (SerpApi, SERPAPI_KEY), chi noi dung cong khai.
-        # Facebook: chi cac trang trong anh/trang_facebook.json (anh bai dang: anh_facebook.py).
+        # Facebook: moi trang (anh bai dang: anh_facebook.py).
   python tools/anh_video.py khung <url | file video> [<url 2> <url 3>] --bai <file_bai.md> [--tu 0:30 --den 1:15] [--so 24]
         # nhieu link: thu lan luot, link nao loi hoac qua 90 giay thi tu chuyen link sau, dung o link dau tien ra khung.
         # Khong ghi --tu, --den: chi lay doan 45 giay (nguoi dung chot 30/12/2026, tai ca video hay loi).
@@ -142,12 +142,11 @@ def tim_serpapi(tu_khoa, nen, so):
 
 
 def tim_facebook(tu_khoa):
-    """Video tren cac trang Facebook nguoi dung chon (nguoi dung chot 30/12/2026, khong tim rong)."""
+    """Video tren Facebook, moi trang (nguoi dung chot 30/12/2026)."""
     import anh_facebook
-    trang = anh_facebook.cac_trang()
-    return [{"id": b["link"], "tieu_de": b["tieu_de"], "kenh": anh_facebook.trang_cua(b["link"])["ten"], "thoi_luong": None,
+    return [{"id": b["link"], "tieu_de": b["tieu_de"], "kenh": b["trang"], "thoi_luong": None,
              "luot_xem": None, "cc": False, "url": b["link"], "mo_ta": ""}
-            for b in anh_facebook.gom(anh_facebook.tim_google(tu_khoa + " video", trang), trang) if b["video"]]
+            for b in anh_facebook.tim_bai(tu_khoa + " video") if b["video"]]
 
 
 def tim(args):
@@ -266,10 +265,6 @@ def dung_ca_cay(p):
 def khung(args):
     """Thu lan luot tung link, dung o link dau tien ra khung. Link loi hoac qua han thi chuyen link sau."""
     ds = args.nguon
-    for u in ds:
-        if not os.path.isfile(u) and nen_tang(u) == "facebook":
-            import anh_facebook
-            anh_facebook.bat_buoc_trang(u)
     if len(ds) == 1 and os.path.isfile(ds[0]):
         args.nguon = ds[0]
         return khung_mot(args)
@@ -462,7 +457,7 @@ def kiem_google(args):
     bo_qua = ()
     if args.bo_qua_trang:
         import anh_facebook
-        bo_qua = ("facebook.com/%s/" % anh_facebook.bat_buoc_trang(args.bo_qua_trang)["trang"],)
+        bo_qua = ("facebook.com/%s/" % anh_facebook.bat_buoc_link(args.bo_qua_trang),)
     lens = "chưa kiểm tra Google Lens (không có link ảnh công khai)"
     if args.url:
         lens = google_lens(args.url, loai, bo_qua=bo_qua)

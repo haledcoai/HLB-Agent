@@ -295,7 +295,7 @@ def media_description(a):
     if a["nguon"] == "video" and a.get("url_nguon"):
         desc += " Ảnh cắt từ video của %s: %s." % (a.get("tac_gia") or "?", a["url_nguon"])
     elif a.get("nguon_video"):
-        desc += " Ảnh ghép, có phần cắt từ video của %s." % "; ".join("%s: %s" % (v["kenh"], v["url"]) for v in a["nguon_video"])
+        desc += " Ảnh ghép, có phần lấy từ %s." % "; ".join("%s: %s" % (v["kenh"], v["url"]) for v in a["nguon_video"])
     elif a.get("tac_gia"):
         desc += " Ảnh: %s." % a["tac_gia"]
     elif a["nguon"] == "python" and a.get("kieu") != "ghep-anh-that":
