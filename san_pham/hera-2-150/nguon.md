@@ -7,7 +7,7 @@
 - Giá: hãng không công bố, để trống, trang sẽ không hiện giá.
 - Khối lượng: hãng ghi "Liên hệ", không nêu trong bài; cần hỏi hãng.
 - Bảo hành: ghi 24 tháng theo file 2 mục 1.1; trang hãng ghi "Từ 24 tháng".
-- Xuất xứ "Việt Nam": theo sản phẩm Điện Quang LEDBU10 đang công khai, trang hãng không ghi cho HERA, CHỜ NGƯỜI DÙNG XÁC NHẬN.
+- Xuất xứ "Việt Nam": người dùng xác nhận 30/12/2026 (trang hãng không ghi).
 - Ba ảnh sản phẩm: hãng dùng chung một bộ ảnh cho cả bốn mẫu HERA. Ảnh thứ tư là biểu đồ tự vẽ từ file IES.
 
 ## Tự tính, tự đánh giá
