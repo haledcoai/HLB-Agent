@@ -86,7 +86,7 @@ Không ghi danh sách cố định ở đây vì website đổi thường xuyên
 - Tra: `python tools/danh_muc.py tim "<từ khóa>"`. Các mức đang có: 30W (không có trên menu), 50W, 80W, 100W, 120W, 150W, 180W, 200W, 240W, 250W, 300W, dạng `https://denlednhaxuongcaocap.com/den-led-nha-xuong-[công suất]w/`.
 
 ### 2.2 Danh mục con theo thương hiệu
-- Thương hiệu HLB đang bán: HALEDCO, Philips, Rạng Đông, Điện Quang, và các dòng BUFO, B-series, B8 DX (HLB phân phối, lắp ráp tại nhà máy HALEDCO, mục 1).
+- Thương hiệu HLB đang bán: HALEDCO, Philips, Rạng Đông, Điện Quang, MPE (người dùng xác nhận 30/12/2026, website chưa có sản phẩm công khai), và các dòng BUFO, B-series, B8 DX (HLB phân phối, lắp ráp tại nhà máy HALEDCO, mục 1).
 - **Model HLB và model HALEDCO là hai nguồn riêng (người dùng chốt 08/12/2026):**
   - Sản phẩm trên website HLB mang mã model riêng, không trang nào ghi hãng HALEDCO (`loc_san_pham.py` lọc "haledco" ra 0 dòng). Chỉ dùng chúng khi viết về sản phẩm HLB, lấy đúng tên và thông số website HLB ghi, không hỏi lại. Model chỉ có tên dòng (BUFO, B-series, B8 DX) lắp ráp tại nhà máy HALEDCO (mục 1), nhưng không lấy thông số model HALEDCO trên haledco.com gán cho model HLB.
   - Cần đưa sản phẩm HALEDCO vào bài thì lấy tên model, thông số, thông tin trên haledco.com.
