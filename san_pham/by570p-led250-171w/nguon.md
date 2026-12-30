@@ -15,7 +15,7 @@
 - Kho 40 x 25 m, 300 lux: 21,4, lắp 24 đèn (lưới 6 x 4), 4.104W, cách nhau 6,7 m và 6,25 m.
 - Vùng sáng bản HRO: ngang 2h x tan(22,5°), dọc 2h x tan(45°): 8 m là 6,6 x 16 m; 10 m là 8,3 x 20 m; 12 m là 9,9 x 24 m.
 - Datasheet mã 911401568843 (HRO 6500K kiểu PP) ghi 64W, trái với quang thông 25.000 lm, hiệu suất 146 lm/W và file đo 171W của chính mã đó; hiểu là lỗi in, dùng 171W.
-- Mã đuôi PP và SP là hai kiểu gá của hãng, tài liệu không giải thích, cần hỏi hãng.
+- Mã đuôi PP và SP là hai kiểu gá của hãng, tài liệu không giải thích. Bài không nêu, chỉ ghi điều website hãng có ghi (người dùng chốt 30/12/2026).
 - Khối chính sách: file 2 mục 1, 1.1 và khối đang dùng trên các sản phẩm đợt 1 đến 4.
 
 ## Bảng đầu trang (nhập tay)

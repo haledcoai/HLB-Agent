@@ -17,7 +17,7 @@
 - Dòng điện: 105 / (220 x 0,95) = 0,50 A.
 - Số năm sử dụng: 75.000 / 3.000 = 25 năm, tính từ tuổi thọ công bố chia số giờ bật mỗi năm trong bài.
 - Hãng dùng tên HRO, ghi "đối xứng", góc 45° x 90°; cách gọi "cho lối đi giữa kệ" theo hình dạng chùm sáng.
-- Mã đuôi PP và SP là hai kiểu gá của hãng (bản SP nặng 3,14 kg), tài liệu không giải thích, cần hỏi hãng.
+- Mã đuôi PP và SP là hai kiểu gá của hãng (bản SP nặng 3,14 kg), tài liệu không giải thích. Bài không nêu, chỉ ghi điều website hãng có ghi (người dùng chốt 30/12/2026).
 - Khối chính sách: file 2 mục 1, 1.1 và khối đang dùng trên các sản phẩm đợt 1 đến 4.
 
 ## Bảng đầu trang (nhập tay)

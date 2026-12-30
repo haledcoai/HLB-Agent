@@ -5,7 +5,7 @@
 - Hãng ghi sai số ±10% cho hiệu suất và nhiệt độ màu.
 - Chip LED: hãng ghi "Brand Điện Quang/Sanan/SSC", hiểu là hãng chip; cần hỏi lại khi khách yêu cầu đích danh.
 - Giá: để trống. Tra lại 30/12/2026: trang sản phẩm của hãng ghi "Liên hệ"; 6 file bảng giá ở https://dienquang.com/blogs/tin-khuyen-mai/bang-gia-thang-8 đã bị gỡ (404); catalogue 2019 không ghi giá; đại lý cũng không ghi giá HERA.
-- Catalogue 2019 (trang 110) khác trang sản phẩm: Ra từ 80, nhiệt độ -10 đến 40 °C, góc chiếu 60/90/120° cho mọi mẫu. Bài dùng số trên trang sản phẩm (Ra từ 70, -40 đến 45 °C), cần hỏi hãng.
+- Catalogue 2019 (trang 110) khác trang sản phẩm: Ra từ 80, nhiệt độ -10 đến 40 °C, góc chiếu 60/90/120° cho mọi mẫu. Bài dùng số trên trang sản phẩm (Ra từ 70, -40 đến 45 °C): người dùng chốt 30/12/2026 theo website hãng.
 - Khối lượng: hãng ghi "Liên hệ", không nêu trong bài; cần hỏi hãng.
 - Bảo hành: ghi 24 tháng theo file 2 mục 1.1; trang hãng ghi "Từ 24 tháng".
 - Xuất xứ "Việt Nam": người dùng xác nhận 30/12/2026 (trang hãng không ghi).
