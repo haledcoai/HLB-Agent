@@ -1092,6 +1092,24 @@ def test_anh_facebook():
     assert tao_anh.video_moc(v % 123456789)[0] == "123456789" and tao_anh.video_moc(v % 987654321)[0] == "987654321"
 
 
+def test_do_net():
+    import do_net
+    from PIL import Image, ImageDraw, ImageFilter
+    im = Image.new("RGB", (820, 500), "white")
+    d = ImageDraw.Draw(im)
+    for i in range(12):
+        d.rectangle((40 + i * 62, 60 + i * 20, 80 + i * 62, 200 + i * 20), fill=(30, 60, 20 * i))
+        d.ellipse((40 + i * 62, 300, 85 + i * 62, 345), fill=(200, 20 * i, 30))
+    mo = lambda r: do_net.chi_so(im.filter(ImageFilter.GaussianBlur(r)))
+    net = do_net.chi_so(im)
+    assert do_net.nhan_xet(*net) == "đủ nét", net
+    assert do_net.nhan_xet(*mo(3)).startswith("MỜ NẶNG"), mo(3)
+    vua = im.filter(ImageFilter.GaussianBlur(1.1))
+    truoc, sau = do_net.chi_so(vua)[0], do_net.chi_so(do_net.lam_net(vua))[0]
+    assert do_net.MO_NHE < truoc <= do_net.MO_NANG and sau < truoc, (truoc, sau)
+    assert do_net.chi_so(Image.new("RGB", (820, 500), "white")) == (None, None)
+
+
 def test_khop_lien_uu_tien_doan_dai():
     import nghien_cuu
     k, tu = nghien_cuu.khop_lien, ["t%d" % i for i in range(60)]

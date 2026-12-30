@@ -471,6 +471,14 @@ def chuan_hoa(args):
         img = img.crop((0, top, RONG, top + MAX_CAO))
     if img.height < MIN_CAO:
         sys.exit("Ảnh cao %d px, thấp hơn %d px. Tạo hoặc vẽ lại với tỷ lệ cao hơn (16:9 cho ra 461 px)." % (img.height, MIN_CAO))
+    import do_net
+    mo, rung = do_net.chi_so(img)
+    if mo is not None and do_net.MO_NHE < mo <= do_net.MO_NANG:
+        img = do_net.lam_net(img)
+        mo_moi, rung = do_net.chi_so(img)
+        print("Ảnh mờ nhẹ, đã làm nét: chỉ số mờ %.2f còn %.2f. Read lại, thấy viền gắt, hạt thì chọn ảnh khác" % (mo, mo_moi))
+        mo = mo_moi
+    print("Độ nét: %s" % do_net.nhan_xet(mo, rung))
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     quality = 88
     while True:
@@ -528,6 +536,17 @@ def ghi(args):
         if args.kieu == "so-do" and not la_cho_so_do(cho[args.ten]):
             sys.exit("Chỗ ảnh %s không phải sơ đồ, biểu đồ, nhãn thông số, cách đọc IP, Ex (Python chỉ vẽ các loại này; bảng viết thành bảng chữ trong bài): cần ảnh thật (website, trang hãng, video, thư viện, "
                      "ghép ảnh thật). Hết nguồn thì để trống, ghi vào \"Cần người dùng làm\"" % args.ten)
+    if args.kieu != "so-do" and os.path.isfile(args.file or ""):  # anh mo (nguoi dung chot 30/12/2026)
+        import do_net
+        from PIL import Image
+        mo, rung = do_net.chi_so(Image.open(args.file))
+        if mo is not None and mo > do_net.MO_NANG:
+            tb = "Ảnh %s mờ nặng (chỉ số %.2f, tối đa %.1f), làm nét không cứu được" % (args.ten, mo, do_net.MO_NANG)
+            if args.nguon in ("facebook", "video", "nha-san-xuat"):
+                sys.exit(tb + ". Chọn ảnh khác, hết nguồn thì để trống")
+            print("CẢNH BÁO: %s. Ghi vào --ghi-chu-duoi-anh để người dùng quyết" % tb)
+        elif mo is not None and do_net.nhan_xet(mo, rung).startswith("nghi rung"):
+            print("CẢNH BÁO: ảnh %s nghi rung tay, nhòe theo một hướng: Read lại, nhòe thấy rõ thì chọn ảnh khác" % args.ten)
     nguon_video = []
     for v in args.nguon_video or []:
         url, _, kenh = (x.strip() for x in v.partition("|"))
