@@ -581,6 +581,14 @@ def test_san_pham_danh_so_heading():
         "<h2>1. A</h2><h2>2. B</h2><h3>2.1 C</h3><h3>2.2 D</h3>"
 
 
+def test_san_pham_cong_khai_giu_chinh_sach():
+    import dang_san_pham as d
+    moi = "<h2>1. A</h2>\n<h2>2. B</h2>\n<h3>2.1 100W có 10 đèn</h3>\n<h2>3. Chính sách đảm bảo của công ty</h2>\n<p>bản repo</p>"
+    web = "<h2>1. Cũ</h2><h2>4. Chính sách đảm bảo của công ty</h2><h3>4.1 Bảo hành</h3><p>02 năm</p>"
+    assert d.giu_chinh_sach(moi, web) == ("<h2>1. A</h2>\n<h2>2. B</h2>\n<h3>2.1 100W có 10 đèn</h3>\n"
+                                          "<h2>3. Chính sách đảm bảo của công ty</h2><h3>3.1 Bảo hành</h3><p>02 năm</p>")
+
+
 def test_san_pham_vi_du_khong_lam_heading():
     import re
     from kiem_san_pham import HEADING_VI_DU

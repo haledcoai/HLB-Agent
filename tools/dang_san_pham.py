@@ -3,7 +3,11 @@
     python tools/dang_san_pham.py <slug>          # xem truoc, khong ghi gi
     python tools/dang_san_pham.py <slug> --post   # tai anh (cong khai ngay), tao hoac cap nhat ban nhap
 
-Chi chay --post khi nguoi dung da dong y dung mau do. Chi tao, sua ban nhap: san pham da cong khai thi dung.
+    python tools/dang_san_pham.py <slug> --post --cong-khai "<nguyen van loi nguoi dung>"
+
+Chi chay --post khi nguoi dung da dong y dung mau do. Chi tao, sua ban nhap: san pham da cong khai thi dung,
+tru khi co --cong-khai (nguoi dung cho phep 30/12/2026): chi thay mo ta va SEO, giu gia, anh, bang thong so
+va khoi chinh sach dang co tren trang.
 San pham khong co phieu cham (phieu chi cho Bai_*.md, DM_*.md) nen cong cu nay khong kiem phieu.
 Bang thong so trong mo ta duoc chuyen sang o "Thong so ky thuat" rieng cua theme (tskt), nhu 113 san pham san co.
 Id san pham, id anh ghi o san_pham/<slug>/dang.json de chay lai khong tao trung."""
@@ -73,6 +77,28 @@ def doc(slug):
     return dong[0], mo, bang, dau, seo, [(os.path.join(d, "anh", f), alt) for f, alt in anh]
 
 
+CHINH_SACH = r"<h2[^>]*>\s*(?:\d+\.\s*)?Chính sách đảm bảo"
+
+
+def giu_chinh_sach(mo, web):
+    """Mo ta moi nhung giu khoi chinh sach dang co tren trang (nguoi dung tu sua tay), danh so lai theo bai moi."""
+    a, b = re.search(CHINH_SACH, mo), re.search(CHINH_SACH, web)
+    if not a or not b:
+        sys.exit("Khong tim thay khoi chinh sach trong mo ta moi hoac tren trang.")
+    khoi = re.sub(r"<h([23])[^>]*>\s*(?:\d+(?:\.\d+)?\.?\s+)?", r"<h\1>", web[b.start():])
+    than = re.sub(r"<h([23])>\d+(?:\.\d+)?\.? ", r"<h\1>", mo[:a.start()])
+    return danh_so(than + khoi.strip())
+
+
+def cap_nhat_cong_khai(ma, mo, seo, auth):
+    p = w.call("GET", "/wc/v3/products/%d?context=edit" % ma, auth=auth)
+    if p["status"] != "publish":
+        sys.exit("San pham %d khong dang cong khai, bo --cong-khai." % ma)
+    kq = w.call("PUT", "/wc/v3/products/%d" % ma, {"description": giu_chinh_sach(mo, p["description"])}, auth=auth)
+    w.fill_rank_math(ma, seo, auth)
+    print("Da cap nhat san pham cong khai %d: %s" % (ma, kq["permalink"]))
+
+
 def danh_muc(chuoi, auth):
     ds, trang = [], 1
     while True:
@@ -101,6 +127,7 @@ def main():
     ap = argparse.ArgumentParser(allow_abbrev=False)
     ap.add_argument("slug")
     ap.add_argument("--post", action="store_true", help="ghi len website (mac dinh chi xem truoc)")
+    ap.add_argument("--cong-khai", metavar="LOI", help="nguyen van loi nguoi dung cho sua san pham dang cong khai")
     a = ap.parse_args()
     r, mo, bang, dau, seo, anh = doc(a.slug)
     auth = w.credentials()
@@ -124,6 +151,10 @@ def main():
         with open(so, "w", encoding="utf-8", newline="\n") as f:
             json.dump(luu, f, ensure_ascii=False, indent=1)
 
+    if a.cong_khai:
+        if not luu["id"]:
+            sys.exit("Chua co id san pham trong dang.json.")
+        return cap_nhat_cong_khai(luu["id"], mo, seo, auth)
     if luu["id"]:
         if w.call("GET", "/wc/v3/products/%d" % luu["id"], auth=auth)["status"] != "draft":
             sys.exit("San pham %d khong con la ban nhap, khong ghi de." % luu["id"])
