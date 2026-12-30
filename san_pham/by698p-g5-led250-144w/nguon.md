@@ -8,8 +8,8 @@
 - Ảnh sản phẩm: hãng dùng chung một bộ cho cả dòng. Bản vẽ kích thước đúng cỡ của mẫu này. Biểu đồ tự vẽ từ file đo.
 - Hãng ghi sai số ±10% cho quang thông và công suất.
 - Giá: hãng không công bố giá tại Việt Nam (tra 30/12/2026), để trống.
-- Bảo hành: datasheet của hãng ghi 5 năm. Bài đang ghi 24 tháng như các mẫu Philips khác trên website, CHỜ NGƯỜI DÙNG CHỌN.
-- Xuất xứ: tài liệu hãng không ghi, CHỜ NGƯỜI DÙNG XÁC NHẬN.
+- Bảo hành: datasheet của hãng ghi 5 năm. Bài ghi 24 tháng như các mẫu Philips khác trên website (người dùng chốt 30/12/2026).
+- Xuất xứ "Việt Nam": người dùng xác nhận 30/12/2026 (tài liệu hãng không ghi).
 
 ## Tự tính, tự đánh giá
 - Số đèn: công thức ở file 2 mục 8.2.
@@ -22,7 +22,7 @@
 ## Bảng đầu trang (nhập tay)
 - Hãng sản xuất: Philips
 - Bảo hành: 24 tháng
-- Xuất xứ: CHỜ XÁC NHẬN
+- Xuất xứ: Việt Nam
 - Tình trạng: Mới
 - Tiêu chuẩn: IP65, IK08, CE, RoHS
 
