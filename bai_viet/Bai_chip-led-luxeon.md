@@ -217,7 +217,7 @@ Gửi HLB diện tích xưởng, chiều cao lắp, độ rọi yêu cầu và h
 
 ### Đèn dùng chip Luxeon bảo hành bao lâu tại HLB?
 
-Thời hạn bảo hành đi theo dòng đèn, không theo hãng chip. Đèn Philips như BPLCE-200W bảo hành theo từng model. Dòng BUFO, B-series, B8 DX do HLB phân phối bảo hành 2 năm cho linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành.
+Thời hạn bảo hành đi theo dòng đèn, không theo hãng chip. Đèn mua tại HLB, gồm Philips như BPLCE-200W, dòng BUFO, B-series, B8 DX, bảo hành 2 năm cho linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành.
 
 Với đèn lỗi, kể cả đã lắp và đã dùng, 15 ngày đầu còn nguyên tem nhãn thì được đổi mới. Sau 15 ngày, trong thời hạn bảo hành, đèn được sửa chữa hoặc thay linh kiện lỗi. Đổi trả khi đèn không lỗi (đổi ý, đặt nhầm) là chính sách riêng: đèn phải còn mới nguyên, chưa qua sử dụng. Hotline kỹ thuật và bảo hành: 02437 918 122.
 

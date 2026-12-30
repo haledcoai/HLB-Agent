@@ -56,8 +56,8 @@ Zone 1 là khu khí cháy có thể xuất hiện khi vận hành bình thườn
 | Hãng | Dạng đèn, công suất | Nhãn Ex, vùng dùng | IP | Bảo hành |
 |---|---|---|---|---|
 | HALEDCO | Tuýp 9-80W; tròn và ốp trần 10-200W; pha 30-500W | Ex de II CT6 Gb, Zone 1 và 2 | IP66 | 2 năm |
-| Rạng Đông | Bộ tuýp 1,2 m 40W (CN01 1200/40W.PLUS) | - | IP54 | - |
-| Philips | Máng Pacific LED Gen5 WT492C (40W, 48,5W), highbay GentleSpace | ATEX, Zone 2 và 22 | IP66 (máng) | Theo từng model |
+| Rạng Đông | Bộ tuýp 1,2 m 40W (CN01 1200/40W.PLUS) | - | IP54 | 2 năm |
+| Philips | Máng Pacific LED Gen5 WT492C (40W, 48,5W), highbay GentleSpace | ATEX, Zone 2 và 22 | IP66 (máng) | 2 năm |
 
 [ẢNH: Đèn pha chống cháy nổ HALEDCO HLEP FL3-100 | alt: Đèn pha chống cháy nổ HALEDCO HLEP FL3-100 | tên file: den-pha-chong-no-haledco-hlep-fl3-100.jpg]
 
@@ -144,7 +144,7 @@ Giá thực tế nằm giữa hai mức, tùy số lượng và thời điểm �
 Đơn đèn chống cháy nổ do HLB nhận đi theo chính sách chung của HLB. Hàng vận chuyển trực tiếp từ kho Hà Nội, giao toàn quốc, thời gian tùy khu vực. Đơn trên 5 triệu đồng và trong bán kính 10 km từ văn phòng HLB được miễn phí giao hàng.
 
 - **Bảo hành:** đèn lỗi trong 15 ngày đầu, còn nguyên tem nhãn, được đổi mới. Sau 15 ngày và trong thời hạn bảo hành, HLB sửa hoặc thay linh kiện lỗi, xử lý khoảng 10-15 ngày, HLB chịu chi phí tháo lắp và vận chuyển. Phạm vi gồm driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành.
-- **Thời hạn:** HALEDCO 2 năm, Philips theo từng model, hãng khác theo giấy bảo hành của mã đó. Hotline kỹ thuật và bảo hành là 02437 918 122.
+- **Thời hạn:** HALEDCO, Philips, Rạng Đông mua tại HLB 2 năm, hãng khác theo giấy bảo hành của mã đó. Hotline kỹ thuật và bảo hành là 02437 918 122.
 - **Hàng mẫu:** dự án được nhận tối đa 2 sản phẩm mẫu và hoàn lại sau khi kiểm tra.
 - **Khảo sát:** kỹ sư HLB khảo sát công trình thực tế trên toàn quốc, và bạn cũng có thể gửi file thiết kế để được tư vấn.
 

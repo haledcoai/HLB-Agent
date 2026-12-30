@@ -187,7 +187,7 @@ Không. Chip thay phải đúng mã, đúng dòng chạy của mạch và phải
 
 ### Đèn nhà xưởng Philips tại HLB bảo hành bao lâu?
 
-Thời hạn bảo hành tính theo từng model Philips, không có một mức chung cho cả hãng. Bạn gửi tên model, HLB báo thời hạn cụ thể. Phạm vi bảo hành tại HLB gồm driver và chip LED, cần giấy tờ bảo hành, xử lý trong khoảng 10-15 ngày, HLB chịu chi phí tháo lắp và vận chuyển. Hotline kỹ thuật và bảo hành: 02437 918 122.
+Đèn Philips mua tại HLB bảo hành 24 tháng. Phạm vi bảo hành gồm driver và chip LED, cần giấy tờ bảo hành, xử lý trong khoảng 10-15 ngày, HLB chịu chi phí tháo lắp và vận chuyển. Hotline kỹ thuật và bảo hành: 02437 918 122.
 
 ### Chip Philips có dùng được cho đèn IP65 ngoài trời không?
 

@@ -50,7 +50,7 @@ IP là cấp bảo vệ chống bụi và nước. IP40 chặn vật rắn từ 
 | Philips BNX-100 | 2,7 | 3,0 | 11.000 lm | IP40, 120 độ |
 | Rạng Đông HB01L 500/100W | 2,8 | 3,2 | 8.500 lm | IP40, 120 độ |
 | Rạng Đông HB02L 430/100W | 2,5 | 2,9 | 10.000 lm | IP40, 90 độ |
-| Rạng Đông HB03L 230/100W | 2,8 | 3,2 | 11.000 lm | IP40, 120 độ |
+| Rạng Đông HB03L 230/100W | 2,8 | 3,2 | 11.000 lm | IP65, 120 độ |
 | Rạng Đông HB03L 290/100W | 1,9 | 2,3 | - | IP65, 120 độ |
 | B-series (10 model) | 1,3 | 4,2 | 13.000 lm | IP40, 90 hoặc 120 độ |
 | BUFO (4 model) | 2,8 | 4,1 | 13.000 lm | IP54; 60, 90 hoặc 120 độ (BUFO4: 90 độ) |
@@ -81,7 +81,7 @@ Chọn cấp IP theo môi trường xưởng:
 
 - **IP40:** xưởng khô, sạch, mái kín.
 - **Tối thiểu IP54:** xưởng có bụi vừa hoặc nước bắn khi vệ sinh; trong danh mục có BUFO1, BUFO2, BUFO3, BUFO4.
-- **IP65:** xưởng nhiều bụi mịn (dệt, xi măng) hoặc ẩm cao. Danh mục đang có Rạng Đông HB03L 290/100W, giá từ khoảng 1,9 triệu đồng, thấp hơn các mẫu BUFO IP54.
+- **IP65:** xưởng nhiều bụi mịn (dệt, xi măng) hoặc ẩm cao. Danh mục đang có Rạng Đông HB03L 290/100W, giá từ khoảng 1,9 triệu đồng, thấp hơn các mẫu BUFO IP54, và HB03L 230/100W từ khoảng 2,8 triệu đồng.
 
 Cần mẫu IP65 khác hoặc cấp IP cao hơn, bạn báo môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp.
 
@@ -93,7 +93,7 @@ Môi trường đã rõ, còn lại là bảo hành và giao hàng cho đơn đ�
 
 Bảo hành áp dụng cho driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành. Sản phẩm lỗi, còn nguyên tem nhãn thì **được đổi mới trong 15 ngày đầu**. Sau 15 ngày, trong thời hạn bảo hành, HLB sửa chữa hoặc thay linh kiện lỗi trong khoảng 10-15 ngày, chi phí tháo lắp và vận chuyển do HLB chịu. Hotline kỹ thuật và bảo hành: 02437 918 122.
 
-Thời hạn theo hãng: dòng BUFO, B-series và Rạng Đông bảo hành 24 tháng; Philips bảo hành theo từng model, HLB ghi thời hạn của đúng model khi báo giá. Đổi công suất hoặc model theo nhu cầu trong 15 ngày khi đèn còn mới nguyên, chưa qua sử dụng, khách chịu phí 10% giá trị hàng hóa. Hàng lỗi do nhà sản xuất đổi trả miễn phí.
+Thời hạn bảo hành là 24 tháng cho mọi thương hiệu trong danh mục, gồm dòng BUFO, B-series, Philips và Rạng Đông. Đổi công suất hoặc model theo nhu cầu trong 15 ngày khi đèn còn mới nguyên, chưa qua sử dụng, khách chịu phí 10% giá trị hàng hóa. Hàng lỗi do nhà sản xuất đổi trả miễn phí.
 
 HLB giao hàng toàn quốc từ kho Hà Nội, thời gian tùy khu vực. Đơn trên 5 triệu đồng trong bán kính 10 km từ văn phòng Xuân Đỉnh được miễn phí giao hàng.
 

@@ -141,7 +141,7 @@ Thời hạn bảo hành theo hãng:
 
 - **B-series, BUFO, B8:** 2 năm.
 - **Rạng Đông:** 24 tháng.
-- **Philips:** theo từng model, bạn hỏi HLB khi đặt hàng.
+- **Philips:** 24 tháng.
 
 Chính sách đổi mới, bảo hành và đổi trả tại HLB như sau.
 

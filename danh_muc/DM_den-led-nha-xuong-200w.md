@@ -15,7 +15,7 @@
 
 Đèn LED nhà xưởng 200w tại danh mục này có 29 lựa chọn highbay (đèn treo trần cao): 6 của Philips, 6 của Rạng Đông, 2 của MPE, 1 của Điện Quang, 14 thuộc B-series và BUFO do HLB phân phối. Mức 200W thường được tính đến khi đèn phải treo ở khoảng 8-12 m. Giá khởi điểm 2,0 triệu đồng. Tổng ánh sáng phát ra (quang thông) từ 18.000 đến 30.000 lm, riêng Philips BY778P 210W đạt 40.000 lm.
 
-Xưởng khô, sạch dùng được 13 model IP40 (cấp chống bụi, chống nước), xưởng bụi vừa chọn 4 model IP54, còn xưởng bụi nhiều hoặc ẩm chọn 9 model IP65 hoặc 1 model IP66. Cần báo giá theo số lượng hoặc tư vấn chọn model, gọi hotline 0967569588 (có Zalo).
+Xưởng khô, sạch dùng được 12 model IP40 (cấp chống bụi, chống nước), xưởng bụi vừa chọn 4 model IP54, còn xưởng bụi nhiều hoặc ẩm chọn 10 model IP65 hoặc 1 model IP66. Cần báo giá theo số lượng hoặc tư vấn chọn model, gọi hotline 0967569588 (có Zalo).
 
 [KHỐI DƯỚI]
 
@@ -58,12 +58,12 @@ Bảng dưới đặt cùng tiêu chí các nhóm đèn đang bán trong danh m�
 
 | Nhóm model | Giá thấp nhất (triệu đồng) | Giá cao nhất (triệu đồng) | IP, quang thông | Bảo hành |
 |---|---|---|---|---|
-| Philips BPLCE-200, BY239P LED260 | 2,2 | 6,3 | IP65, 26.000 lm | Theo từng model |
-| Philips BY218P-200 | 5,1 | 7,3 | IP20, 18.000 lm | Theo từng model |
-| Philips BNX-200 | 6,0 | 6,2 | IP40, 20.000 lm | Theo từng model |
-| Philips BY518P 192W, BY778P 210W | Liên hệ | Liên hệ | IP65, riêng BY778P IP66; 29.000-40.000 lm | Theo từng model |
-| Rạng Đông BD HB03L 360, HB02L 500 | 3,7 | 5,1 | IP40, 19.000-22.000 lm | 24 tháng |
-| Rạng Đông HB08, HB06 PLUS, HB03 PLUS, BD HB03L 390 | 2,0 | 4,6 | IP65, 24.000-30.000 lm | 24 tháng |
+| Philips BPLCE-200, BY239P LED260 | 2,2 | 6,3 | IP65, 26.000 lm | 24 tháng |
+| Philips BY218P-200 | 5,1 | 7,3 | IP20, 18.000 lm | 24 tháng |
+| Philips BNX-200 | 6,0 | 6,2 | IP40, 20.000 lm | 24 tháng |
+| Philips BY518P 192W, BY778P 210W | Liên hệ | Liên hệ | IP65, riêng BY778P IP66; 29.000-40.000 lm | 24 tháng |
+| Rạng Đông BD HB02L 500 | 3,7 | 4,2 | IP40, 19.000-21.000 lm | 24 tháng |
+| Rạng Đông HB08, HB06 PLUS, HB03 PLUS, BD HB03L 390, HB03L 360 | 2,0 | 5,1 | IP65, 22.000-30.000 lm | 24 tháng |
 | MPE LHB-200T | 2,1 | 2,1 | Dùng trong nhà, 26.000 lm | 24 tháng |
 | MPE HBE2-200T | 4,3 | 4,3 | IP65, 28.000 lm | 24 tháng |
 | Điện Quang HERA 3-200 | Liên hệ | Liên hệ | IP65, 26.000 lm | 24 tháng |
@@ -82,7 +82,7 @@ Về hãng, danh mục có 6 model [Philips 200W](https://denlednhaxuongcaocap.c
 
 Chọn Philips khi cần IP65 kèm góc 60 hoặc 120 độ ở mức giá thấp, với BPLCE-200 từ khoảng 2,2 triệu đồng, 26.000 lm, Ra từ 80. Nếu cần IP66 hoặc đèn cho trần từ 12 m, bạn xem BY778P LED400 210W (giá liên hệ). Chọn Rạng Đông khi ưu tiên thương hiệu trong nước hoặc cần IP65 giá thấp nhất danh mục: HB08 300/200W từ khoảng 2,0 triệu đồng, 28.000-29.000 lm, góc 90 độ. Mẫu này và HB06 PLUS 300/200W (khoảng 2,2 triệu đồng) đều có ánh sáng 4000K.
 
-Chọn dòng HLB khi cần 26.000 lm ở nhiều mức giá từ 2,0 triệu đồng, hoặc IP54 với ba góc 60, 90, 120 độ. Dòng HLB có Ra trên 70, cần IP65 thì chọn trong 9 model IP65 của Philips, Rạng Đông, MPE, Điện Quang hoặc đặt cấp IP theo yêu cầu.
+Chọn dòng HLB khi cần 26.000 lm ở nhiều mức giá từ 2,0 triệu đồng, hoặc IP54 với ba góc 60, 90, 120 độ. Dòng HLB có Ra trên 70, cần IP65 thì chọn trong 10 model IP65 của Philips, Rạng Đông, MPE, Điện Quang hoặc đặt cấp IP theo yêu cầu.
 
 Chọn MPE HBE2-200T khi cần IP65, chùm sáng rộng 110 độ và quang thông 28.000 lm, cao hơn mức 26.000 lm của BPLCE-200. Xưởng may, kho khô trần 6-8 m có thể xem MPE LHB-200T, khoảng 2,1 triệu đồng. Điện Quang HERA 3-200 (giá liên hệ) hợp khi cần góc hẹp 60 độ kèm vỏ chịu va đập IK08.
 
@@ -108,15 +108,15 @@ HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lư�
 
 Cấp IP nên chọn theo thứ thực sự có trong xưởng, không theo tên hãng. Trong ký hiệu IP, con số trước nói về bụi, con số sau nói về nước:
 
-- **Xưởng, kho khô, sạch, mái kín: IP40 là đủ.** Đây là cấp của 13 model: Philips BNX-200, Rạng Đông BD HB03L 360 và HB02L 500, cùng 10 model B-series. Philips BY218P-200 chỉ đạt IP20, chỉ lắp ở nơi khô, sạch. MPE LHB-200T là mẫu dùng trong nhà, chỉ lắp ở khu khô ráo, sạch.
+- **Xưởng, kho khô, sạch, mái kín: IP40 là đủ.** Đây là cấp của 12 model: Philips BNX-200, Rạng Đông BD HB02L 500, cùng 10 model B-series. Philips BY218P-200 chỉ đạt IP20, chỉ lắp ở nơi khô, sạch. MPE LHB-200T là mẫu dùng trong nhà, chỉ lắp ở khu khô ráo, sạch.
 - **Bụi vừa, nước bắn khi vệ sinh: IP54.** Có 4 model BUFO1-200 đến BUFO4-200, giá từ khoảng 4,6 triệu đồng.
-- **Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng), rửa bằng vòi, ẩm cao: IP65.** Có 9 model: Rạng Đông HB08 (từ khoảng 2,0 triệu đồng), HB06 PLUS, HB03 PLUS, BD HB03L 390/200W, Philips BPLCE-200 (từ khoảng 2,2 triệu đồng), BY239P LED260, BY518P 192W, MPE HBE2-200T và Điện Quang HERA 3-200. Cần cấp cao hơn thì có Philips BY778P 210W (IP66).
+- **Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng), rửa bằng vòi, ẩm cao: IP65.** Có 10 model: Rạng Đông HB08 (từ khoảng 2,0 triệu đồng), HB06 PLUS, HB03 PLUS, BD HB03L 390/200W, BD HB03L 360/200W, Philips BPLCE-200 (từ khoảng 2,2 triệu đồng), BY239P LED260, BY518P 192W, MPE HBE2-200T và Điện Quang HERA 3-200. Cần cấp cao hơn thì có Philips BY778P 210W (IP66).
 
 [ẢNH: Đèn LED nhà xưởng BUFO2-200, model IP54 dòng BUFO | alt: Đèn LED nhà xưởng Highbay BUFO2-200 IP54 200W cho xưởng có bụi vừa | tên file: den-led-nha-xuong-bufo2-200-ip54.jpg]
 
 Dùng model IP40 ở chỗ nhiều bụi hoặc ẩm ướt, bụi mịn và hơi nước dễ lọt vào thân đèn. Bụi và ẩm bám lên chip LED, driver làm đèn giảm sáng và nhanh hỏng hơn.
 
-Với xưởng gỗ, xi măng hay xưởng phải rửa nền bằng vòi, nên bỏ qua 13 model IP40, BY218P-200 (IP20) và MPE LHB-200T. Riêng phòng sơn dung môi, kho hóa chất bay hơi hay nơi bụi có thể bắt lửa thì cả 29 mẫu đều không dùng được, phải chuyển sang đèn phòng nổ.
+Với xưởng gỗ, xi măng hay xưởng phải rửa nền bằng vòi, nên bỏ qua 12 model IP40, BY218P-200 (IP20) và MPE LHB-200T. Riêng phòng sơn dung môi, kho hóa chất bay hơi hay nơi bụi có thể bắt lửa thì cả 29 mẫu đều không dùng được, phải chuyển sang đèn phòng nổ.
 
 Cần mẫu 200W có cấp IP khác, bạn gửi môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp. Chọn đúng cấp IP xong, bạn cần biết cách treo đèn lên trần cao.
 
@@ -138,7 +138,7 @@ Lắp đặt xong, phần tiếp theo là chính sách bảo hành, đổi trả
 
 ## Bảo hành, đổi trả và giao hàng đèn nhà xưởng 200w
 
-Chính sách dưới đây áp dụng cho mọi model trong danh mục. Thời hạn bảo hành từng dòng xem ở bảng so sánh; riêng Philips khác nhau theo từng model, HLB xác nhận khi báo giá.
+Chính sách dưới đây áp dụng cho mọi model trong danh mục. Thời hạn bảo hành là 24 tháng cho mọi thương hiệu trong danh mục, kể cả Philips.
 
 - **15 ngày đầu:** đèn lỗi còn nguyên tem nhãn thì được đổi mới, kể cả đã lắp và đã dùng.
 - **Sau 15 ngày, trong thời hạn bảo hành:** sửa chữa hoặc thay linh kiện lỗi. Bảo hành áp dụng cho driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành. HLB chịu chi phí tháo lắp và vận chuyển, thời gian xử lý khoảng 10-15 ngày.

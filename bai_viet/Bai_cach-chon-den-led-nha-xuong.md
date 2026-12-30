@@ -164,7 +164,7 @@ Chip LED hiếm khi là bộ phận hỏng đầu tiên. Đèn nhà xưởng h�
 - **Driver:** hỏi rõ hãng driver và điện áp làm việc. Với BUFO4-150, trang sản phẩm cho phép chọn hãng chip LED và hãng driver theo ngân sách dự án.
 - **Tản nhiệt:** thân nhôm đúc, cánh tản nhiệt đủ dày và có khe thoát khí. Đèn nhẹ bất thường so với công suất thường là dấu hiệu tản nhiệt mỏng.
 - **Bảo hành, hỏi gì:** bảo hành có gồm driver không, đổi mới hay sửa chữa, ai chịu chi phí tháo lắp.
-- **Bảo hành, thời hạn theo hãng:** dòng BUFO, B-series 2 năm cho driver (bộ nguồn) và chip LED, cần giữ giấy tờ bảo hành; HALEDCO 2 năm; Philips, Rạng Đông, Điện Quang theo chính sách từng hãng và từng model. Hỗ trợ bảo hành qua số 02437 918 122.
+- **Bảo hành:** 2 năm cho mọi thương hiệu HLB phân phối (BUFO, B-series, HALEDCO, Philips, Rạng Đông, Điện Quang), phạm vi gồm driver (bộ nguồn) và chip LED, cần giữ giấy tờ bảo hành. Hỗ trợ bảo hành qua số 02437 918 122.
 
 Đèn rẻ trở thành đắt khi phải thay sớm. Với đèn treo 9-10 m, mỗi lần thay thường cần xe nâng hoặc giàn giáo, chi phí nhân công và dừng sản xuất có khi cao hơn tiền mua một bộ đèn. Chọn đủ sáu bước rồi, ví dụ dưới đây ráp các bước đó vào một xưởng cụ thể.
 

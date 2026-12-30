@@ -88,8 +88,8 @@ Chọn đúng dòng xong, bạn cần biết đèn được bảo hành và giao
 
 ## Bảo hành, đổi trả và giao hàng đèn nhà xưởng 50w
 
-- **Thời hạn bảo hành:** dòng HLB 24 tháng, Rạng Đông 24 tháng, Điện Quang 24 tháng. Philips bảo hành theo từng model, bạn liên hệ để biết hạn của BNX-50.
-- **Phạm vi (dòng BUFO, B-series, B8 DX):** linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành. Đèn Philips, Rạng Đông, Điện Quang bảo hành theo chính sách của từng hãng.
+- **Thời hạn bảo hành:** 24 tháng cho mọi thương hiệu trong danh mục: dòng HLB, Philips, Rạng Đông, Điện Quang.
+- **Phạm vi:** linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành.
 - **Đổi mới:** sản phẩm lỗi trong 15 ngày đầu, còn nguyên tem nhãn thì được đổi mới. Hàng lỗi do nhà sản xuất đổi trả miễn phí.
 - **Sau 15 ngày:** sửa chữa hoặc thay linh kiện lỗi trong thời hạn bảo hành, xử lý khoảng 10-15 ngày. HLB chịu chi phí tháo lắp và vận chuyển khi bảo hành.
 - **Giao hàng:** toàn quốc, hàng đi trực tiếp từ kho Hà Nội. Đơn trên 5 triệu đồng và trong bán kính 10 km tính từ văn phòng Xuân Đỉnh được miễn phí giao hàng.

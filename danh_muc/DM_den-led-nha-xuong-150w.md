@@ -54,10 +54,10 @@ Ba nhóm 150W được xếp cạnh nhau trong bảng. Hai cột giá ghi mức 
 
 | Nhóm model | Giá thấp nhất (triệu đồng) | Giá cao nhất (triệu đồng) | IP, quang thông | Bảo hành |
 |---|---|---|---|---|
-| Philips BY239P LED180 PSU GM G2 | 3,3 | 4,7 | IP65, 19.500 lm | Theo từng model |
-| Philips BPLCE-150, BNX-150 | 1,9 | 3,0 | IP40, 16.500 lm | Theo từng model |
-| Rạng Đông BD HB03L 350/150W | 3,8 | 4,5 | IP65, 18.000-19.500 lm | 24 tháng |
-| Rạng Đông BD HB01L, HB02L, HB03L 310 | 2,9 | 4,3 | IP40, 12.000-16.500 lm | 24 tháng |
+| Philips BY239P LED180 PSU GM G2 | 3,3 | 4,7 | IP65, 19.500 lm | 24 tháng |
+| Philips BPLCE-150, BNX-150 | 1,9 | 3,0 | IP40, 16.500 lm | 24 tháng |
+| Rạng Đông BD HB03L 350/150W, 310/150W | 3,8 | 4,5 | IP65, 16.500-19.500 lm | 24 tháng |
+| Rạng Đông BD HB01L, HB02L | 2,9 | 3,8 | IP40, 12.000-15.000 lm | 24 tháng |
 | HLB B-series (B1-B9, B11, 10 model) | 1,5 | 6,6 | IP40, 19.500 lm | 2 năm |
 | HLB BUFO1-150 đến BUFO4-150 | 3,6 | 5,0 | IP54, 19.500 lm | 2 năm |
 
@@ -69,7 +69,7 @@ Xét theo hãng, danh mục gồm 3 model [Philips 150W](https://denlednhaxuongc
 
 Chọn Philips khi cần góc chiếu hẹp 45 độ, Ra từ 80, hoặc model IP65 giá thấp nhất danh mục (BY239P, từ khoảng 3,3 triệu đồng). Chọn Rạng Đông khi ưu tiên thương hiệu nội địa, cần Ra 80 và đa số model có góc 120 độ phủ rộng.
 
-Dòng HLB hợp khi bạn muốn 19.500 lm với nhiều mức giá, thấp nhất khoảng 1,5 triệu đồng, hoặc cần IP54 có ba góc 60, 90, 120 độ. Ra của dòng này trên 70. Cần IP65 thì dùng hai model Philips, Rạng Đông nêu trên, hoặc đặt HLB cấp IP theo yêu cầu.
+Dòng HLB hợp khi bạn muốn 19.500 lm với nhiều mức giá, thấp nhất khoảng 1,5 triệu đồng, hoặc cần IP54 có ba góc 60, 90, 120 độ. Ra của dòng này trên 70. Cần IP65 thì dùng ba model Philips, Rạng Đông nêu trên, hoặc đặt HLB cấp IP theo yêu cầu.
 
 Có dòng đèn rồi, bạn xem tiếp mức giá và cách xin báo giá khi mua nhiều bộ.
 
@@ -93,19 +93,19 @@ HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lư�
 
 IP là mã hai chữ số ghi khả năng chống bụi (số đầu) và chống nước (số sau) của vỏ đèn. Với 150W, bạn đối chiếu mã này với nơi treo đèn thay vì với tên hãng:
 
-- **Xưởng, kho khô, sạch, mái kín: IP40 là đủ.** Cấp này gồm 15 model: 10 model B-series, Philips BPLCE-150, BNX-150 và Rạng Đông BD HB01L, HB02L, HB03L 310.
+- **Xưởng, kho khô, sạch, mái kín: IP40 là đủ.** Cấp này gồm 14 model: 10 model B-series, Philips BPLCE-150, BNX-150 và Rạng Đông BD HB01L, HB02L.
 - **Bụi vừa, thỉnh thoảng bị nước bắn khi dọn: IP54.** Gồm 4 model BUFO1-150 đến BUFO4-150, giá từ khoảng 3,6 triệu đồng.
-- **Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng, bột), rửa bằng vòi, ẩm cao: IP65.** Có 2 model là Philips BY239P LED180 PSU GM G2 (từ khoảng 3,3 triệu đồng) và Rạng Đông BD HB03L 350/150W (từ khoảng 3,8 triệu đồng).
+- **Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng, bột), rửa bằng vòi, ẩm cao: IP65.** Có 3 model là Philips BY239P LED180 PSU GM G2 (từ khoảng 3,3 triệu đồng), Rạng Đông BD HB03L 350/150W và BD HB03L 310/150W (đều từ khoảng 3,8 triệu đồng).
 
 [ẢNH: Đèn LED nhà xưởng BUFO1-150, model IP54 dòng BUFO | alt: Đèn LED nhà xưởng Highbay BUFO1-150 IP54 150W cho xưởng có bụi vừa | tên file: den-led-nha-xuong-bufo1-150-ip54.jpg]
 
-Lắp nhầm IP40 vào xưởng gỗ, xi măng hay chỗ rửa nền bằng vòi thì hơi nước và bụi mịn len vào thân đèn. Chúng bám lên chip và bộ nguồn, đèn mờ dần rồi hỏng sớm. Với những nơi này, 15 model IP40 của 150W nên loại ngay từ đầu. Nơi có khí hoặc bụi dễ cháy cần đèn chống cháy nổ, loại đó không nằm trong danh mục.
+Lắp nhầm IP40 vào xưởng gỗ, xi măng hay chỗ rửa nền bằng vòi thì hơi nước và bụi mịn len vào thân đèn. Chúng bám lên chip và bộ nguồn, đèn mờ dần rồi hỏng sớm. Với những nơi này, 14 model IP40 của 150W nên loại ngay từ đầu. Nơi có khí hoặc bụi dễ cháy cần đèn chống cháy nổ, loại đó không nằm trong danh mục.
 
 Danh mục chưa có mẫu đúng cấp IP bạn cần thì gửi môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp. Chọn đúng cấp IP xong, bạn còn cần biết đèn được bảo hành và đổi trả thế nào.
 
 ## Bảo hành, đổi trả và giao hàng đèn nhà xưởng 150w
 
-Chính sách dưới đây áp dụng cho mọi model trong danh mục. Thời hạn bảo hành từng dòng xem ở bảng so sánh; riêng Philips khác nhau theo từng model, HLB xác nhận khi báo giá.
+Chính sách dưới đây áp dụng cho mọi model trong danh mục. Thời hạn bảo hành là 24 tháng cho mọi thương hiệu trong danh mục, kể cả Philips.
 
 - **15 ngày đầu:** đèn lỗi còn nguyên tem nhãn thì được đổi mới, kể cả đã lắp và đã dùng.
 - **Sau 15 ngày, trong thời hạn bảo hành:** sửa chữa hoặc thay linh kiện lỗi. Bảo hành áp dụng cho driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành. HLB chịu chi phí tháo lắp và vận chuyển, thời gian xử lý khoảng 10-15 ngày.
@@ -122,7 +122,7 @@ Tóm lại, với đèn LED nhà xưởng 150w, bạn dựa vào độ cao treo 
 
 - **Xưởng khô, sạch, trần 6-8 m, cần chi phí thấp:** model IP40 như B-series (giá từ 1,5 triệu đồng) hoặc Philips BNX-150.
 - **Xưởng có bụi vừa:** BUFO1-150 đến BUFO4-150 (IP54).
-- **Xưởng bụi nhiều hoặc phải rửa nền bằng vòi:** Philips BY239P hoặc Rạng Đông BD HB03L 350/150W (IP65).
+- **Xưởng bụi nhiều hoặc phải rửa nền bằng vòi:** Philips BY239P, Rạng Đông BD HB03L 350/150W hoặc 310/150W (IP65).
 - **Xưởng khô, trần 8-10 m:** model góc 90 độ như B-series, Philips BNX-150 hoặc Rạng Đông BD HB02L 430/150W.
 - **Trần 10-12 m, cần góc chiếu hẹp:** model có góc 60 độ như dòng BUFO, Philips BPLCE-150 hoặc BY239P, nên tính độ rọi trước khi đặt.
 

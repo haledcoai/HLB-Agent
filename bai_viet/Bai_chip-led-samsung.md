@@ -180,7 +180,7 @@ Không, trừ khi bạn có kỹ sư thiết kế đèn. Tự lắp nghĩa là t
 
 ### Bảo hành đèn có tính riêng cho chip Samsung không?
 
-Không. Bảo hành không tách riêng theo hãng chip. Tại HLB, phạm vi bảo hành gồm driver và chip LED, cần giấy tờ bảo hành, và hàng lỗi trong thời hạn được thay linh kiện hỏng. Thời hạn theo hãng đèn: dòng BUFO, B-series 2 năm, Rạng Đông 24 tháng, Philips theo từng model.
+Không. Bảo hành không tách riêng theo hãng chip. Tại HLB, phạm vi bảo hành gồm driver và chip LED, cần giấy tờ bảo hành, và hàng lỗi trong thời hạn được thay linh kiện hỏng. Thời hạn là 24 tháng cho mọi hãng đèn HLB phân phối, gồm BUFO, B-series, Philips và Rạng Đông.
 
 ### Đèn đang dùng chip Samsung có phải thay sớm vì Samsung ngừng sản xuất không?
 
