@@ -2,11 +2,11 @@
 
 - Thông số, giá, bảo hành: catalogue MPE 2026 trang 143, https://www.mpe.com.vn/media/y2cdlhfp/catalog-2026-update-11t9_2.pdf
 - Trang riêng của mẫu này trên mpe.com.vn không mở được. Trang cũ của HBE-200T còn ghi 26.000 lm, catalogue 2026 ghi 32.000 lm cho bản cải tiến; bài theo catalogue 2026.
-- Giá: 5.413.400đ, giá bán lẻ hãng công bố trong catalogue 2026. Catalogue không ghi rõ đã gồm VAT hay chưa ở mục đèn, CHỜ NGƯỜI DÙNG XÁC NHẬN.
+- Giá: 5.413.400đ, giá bán lẻ hãng công bố trong catalogue 2026. Người dùng chốt dùng giá này 30/12/2026. Catalogue không ghi rõ đã gồm VAT hay chưa ở mục đèn.
 - Hãng không có file đo IES công khai nên bài không nêu độ rọi dưới tâm đèn.
 - Ảnh sản phẩm, ảnh kích thước: lấy từ trang sản phẩm hoặc catalogue của hãng; số đo trên bản vẽ điền theo bảng thông số của mẫu.
-- Bảo hành: hãng ghi 5 năm. Bài tạm ghi 24 tháng như các hãng khác trên website, CHỜ NGƯỜI DÙNG XÁC NHẬN.
-- Xuất xứ: tài liệu hãng không ghi, CHỜ NGƯỜI DÙNG XÁC NHẬN.
+- Bảo hành: hãng ghi 5 năm. Bài ghi 24 tháng (người dùng chốt 30/12/2026).
+- Xuất xứ "Việt Nam": người dùng xác nhận 30/12/2026 (tài liệu hãng không ghi).
 - Danh mục: website chưa có danh mục MPE, tạm để danh mục theo công suất.
 
 ## Tự tính, tự đánh giá
@@ -21,7 +21,7 @@
 ## Bảng đầu trang (nhập tay)
 - Hãng sản xuất: MPE
 - Bảo hành: 24 tháng
-- Xuất xứ: CHỜ XÁC NHẬN
+- Xuất xứ: Việt Nam
 - Tình trạng: Mới
 - Tiêu chuẩn: IP65
 
