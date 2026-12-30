@@ -11448,5 +11448,755 @@
   "bai": "den-huynh-quang-chong-chay-no",
   "vong": 3,
   "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "doan-model-liet-ke-kho",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Dong 43 doan HLEP2-150 chi xep thong so, IP66 va 85-265 V chua noi tac dung (G13)",
+  "ma": "L244",
+  "bai": "den-cao-ap-chong-chay-no",
+  "vong": 3,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "sapo-hua-vuot-than-bai",
+  "muc": "bat_buoc",
+  "tieu_chi": "intent",
+  "mo_ta": "Sapo hua biet den cach nhau bao xa, than bai noi phai tinh DIALux; cau 3 phi logic",
+  "ma": "L245",
+  "bai": "nha-xuong-la-gi",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "kien-thuc-chung-chua-chinh-xac",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dinh nghia khau do vua la chieu rong xuong vua moi nhip mot khau do",
+  "ma": "L245",
+  "bai": "nha-xuong-la-gi",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "luat-thieu-dieu-kien-quy-mo",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Cap cao nhat trong bon tieu chi chi dung khi xuong khong co tang ham",
+  "ma": "L245",
+  "bai": "nha-xuong-la-gi",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 72 canh bao khoan dam chiu luc, dong 80 bao bat den vao dam san",
+  "ma": "L245",
+  "bai": "nha-xuong-la-gi",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Choa goc rong lam anh sang toa vong qua cau truc la dien dat sai vat ly",
+  "ma": "L245",
+  "bai": "nha-xuong-la-gi",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Treo xich cap vao keo xa go va tai cua keo nhac lai o hai H3",
+  "ma": "L245",
+  "bai": "nha-xuong-la-gi",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ghep-kho-hieu",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Cau dong 105 cut vang, cau dong 27 tu mau thuan",
+  "ma": "L245",
+  "bai": "nha-xuong-la-gi",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-chinh-chua-in-dam",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Than bai khong in dam y chinh, con so quan trong nao",
+  "ma": "L245",
+  "bai": "nha-xuong-la-gi",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "thuat-ngu-chua-giai-thich",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Quang thong, do roi dung lan dau chua giai thich",
+  "ma": "L245",
+  "bai": "nha-xuong-la-gi",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "H2 Cac loai nha xuong thieu cau ket dan sang H2 cap cong trinh",
+  "ma": "L245",
+  "bai": "nha-xuong-la-gi",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "alt-thieu-tu-khoa-chinh",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Khong alt nao co tu khoa chinh hoac phu; alt B2-100 ghi kho sach khong thay duoc",
+  "ma": "L245",
+  "bai": "nha-xuong-la-gi",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "phan-c-thieu-chi-tiet",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Phan C thieu muc 3 link chua xac minh, muc 8a con nhac doi chieu da xong",
+  "ma": "L245",
+  "bai": "nha-xuong-la-gi",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Khu boc xep can sang hon khu xuong: QCVN 22 khong co, muc gan nhat thap hon",
+  "ma": "L247",
+  "bai": "mau-nha-xuong-nho",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "cau-noi-ve-chinh-trang",
+  "muc": "bat_buoc",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Dong 46 va 100 noi ve chinh bai (phan duoi neu, phan nay chi neu)",
+  "ma": "L247",
+  "bai": "mau-nha-xuong-nho",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "he-so-tinh-chua-hop-ly",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Vi du 1 ghi xuong co khi voi MF 0,8 va den IP40, co khi thuong co bui",
+  "ma": "L247",
+  "bai": "mau-nha-xuong-nho",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "ly-do-chon-chua-sat-thuc-te",
+  "muc": "nen_sua",
+  "tieu_chi": "intent",
+  "mo_ta": "Sapo: them gac lung chi khi can vi doi cach treo den, ly do chua sat",
+  "ma": "L247",
+  "bai": "mau-nha-xuong-nho",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Doan 52, 70, 94 co 5 cau, cau ghep hai chu va o dong 70",
+  "ma": "L247",
+  "bai": "mau-nha-xuong-nho",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Dong 108 hai khoang tran dau cua doan tren, dong 88 gap may lan",
+  "ma": "L247",
+  "bai": "mau-nha-xuong-nho",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Cuoi H2 ket cau la cau dan rong, H2 8 mau va H2 chieu sang thieu cau ket",
+  "ma": "L247",
+  "bai": "mau-nha-xuong-nho",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "faq-lap-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "FAQ xay mat bao lau: cau dau lap than bai, chua tra loi thang so tuan",
+  "ma": "L247",
+  "bai": "mau-nha-xuong-nho",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "cau-ghep-kho-hieu",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Dong 126 cum chu ngu dai thieu dau phay truoc dong tu doi sang",
+  "ma": "L248",
+  "bai": "mau-nha-xuong-nho",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "H2 Chieu sang van ket bang cau dan link, chua noi sang H2 chon mau",
+  "ma": "L248",
+  "bai": "mau-nha-xuong-nho",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "H2 giá: câu giá nằm giữa hai mức không đúng với HB03, HB04 chỉ có một giá",
+  "ma": "L249",
+  "bai": "DM_den-led-nha-xuong-120w",
+  "vong": 1,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "phan-c-thieu-chi-tiet",
+  "muc": "nen_sua",
+  "tieu_chi": "seo",
+  "mo_ta": "Phần C dòng 28/12: thiếu URL hai trang sản phẩm, chưa ghi chỗ website khác file",
+  "ma": "L249",
+  "bai": "DM_den-led-nha-xuong-120w",
+  "vong": 1,
+  "ten_tieu_chi": "SEO và technical"
+ },
+ {
+  "nhan": "liet-ke-sai-dinh-dang",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "H2 IP: 4 mức IP vẫn dồn một đoạn, chưa sửa từ vòng 9",
+  "ma": "L249",
+  "bai": "DM_den-led-nha-xuong-120w",
+  "vong": 1,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "khuyen-nghi-thieu-dieu-kien",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Kết: HB04 thiếu tầm trần, giá trong câu chưa theo triệu đồng; câu đã được duyệt",
+  "ma": "L249",
+  "bai": "DM_den-led-nha-xuong-120w",
+  "vong": 1,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "sapo-liet-ke-muc-luc",
+  "muc": "bat_buoc",
+  "tieu_chi": "intent",
+  "mo_ta": "Sapo hai cau liet ke noi dung bai, cau Bai viet nay thieu loi ich cu the",
+  "ma": "L250",
+  "bai": "nha-xuong-co-cau-truc",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "kien-thuc-chung-chua-chinh-xac",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Den cao ap khong co soi dot; so den LED nhe hon den cao ap cung cong suat",
+  "ma": "L250",
+  "bai": "nha-xuong-co-cau-truc",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Y den hong do diem treo lap 3 lan, FAQ 2 tu mau thuan ve so ca",
+  "ma": "L250",
+  "bai": "nha-xuong-co-cau-truc",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "thuat-ngu-chua-giai-thich",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "UF, MF chua giai thich o lan dau dong 85",
+  "ma": "L250",
+  "bai": "nha-xuong-co-cau-truc",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Cau bien bao dong 126 thieu hanh dong treo bien o dau",
+  "ma": "L250",
+  "bai": "nha-xuong-co-cau-truc",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Cau ket H2 dong 73, 93, 122 chi la cau dan, thieu thong tin",
+  "ma": "L250",
+  "bai": "nha-xuong-co-cau-truc",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "mo-ta-anh-ghi-dieu-khong-thay",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Ten file B7-200 ghi chong-bui du IP40; alt anh dau lap xuong co khi nha xuong",
+  "ma": "L250",
+  "bai": "nha-xuong-co-cau-truc",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "dan-sai-dieu-khoan",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "FAQ đổi thời gian: áp điều kiện kéo dài cho mọi lần đổi, thiếu bước phê duyệt khi ngoài khung",
+  "ma": "L252",
+  "bai": "nha-xuong-khau-hao-bao-nhieu-nam",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "sapo-cau-guong",
+  "muc": "nen_sua",
+  "tieu_chi": "intent",
+  "mo_ta": "Câu đầu sapo lặp nguyên câu hỏi H1, câu trả lời dời sang câu 2",
+  "ma": "L252",
+  "bai": "nha-xuong-khau-hao-bao-nhieu-nam",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "kien-thuc-chung-chua-chinh-xac",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dòng 43 ghi bốn điều kiện, Điều 3 Thông tư 45 nêu ba tiêu chuẩn",
+  "ma": "L252",
+  "bai": "nha-xuong-khau-hao-bao-nhieu-nam",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "van-ban-da-bi-thay-the",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dòng 23 nói Thông tư 45/2018 ở thì hiện tại, nhiều khả năng đã bị thay",
+  "ma": "L252",
+  "bai": "nha-xuong-khau-hao-bao-nhieu-nam",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "cau-ghep-kho-hieu",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Câu khó hiểu hoặc lập luận lệch ở dòng 43, 55, 57, 67, 81",
+  "ma": "L252",
+  "bai": "nha-xuong-khau-hao-bao-nhieu-nam",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "liet-ke-sai-dinh-dang",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Ba căn cứ dòng 65-69 không gạch đầu dòng, thân bài thiếu in đậm số chính",
+  "ma": "L252",
+  "bai": "nha-xuong-khau-hao-bao-nhieu-nam",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "dinh-dang-so-khong-nhat-quan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Giá và nguyên giá trong câu văn viết đủ đồng thay vì tỷ, triệu đồng",
+  "ma": "L252",
+  "bai": "nha-xuong-khau-hao-bao-nhieu-nam",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "H2 điều kiện, H2 ví dụ thiếu câu kết; dòng 113 là câu dẫn rỗng",
+  "ma": "L252",
+  "bai": "nha-xuong-khau-hao-bao-nhieu-nam",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "ket-bai-thieu-tu-khoa-chinh",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Dòng 127 kết bài bỏ mất từ khóa chính khi sửa, thêm lại ở câu đầu",
+  "ma": "L253",
+  "bai": "nha-xuong-khau-hao-bao-nhieu-nam",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "sapo-thieu-loi-ich",
+  "muc": "bat_buoc",
+  "tieu_chi": "intent",
+  "mo_ta": "Sapo câu cuối chỉ liệt kê việc, thiếu người đọc và chiều cao tầng mà title hứa",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Tầng 2 cao hơn tầng 1 trái bảng chiều cao (xưởng máy lớn tầng 1 6-10 m)",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "he-so-tinh-chua-hop-ly",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "MF 0,8 cho khu lắp ráp, Knowledge 8.2 xếp lắp ráp 0,7",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Phạm vi đơn giá ghép từ nguồn khác; xếp hạng yếu tố giá; dầm hay gặp",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "trung-y-bai-cung-loat",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Đoạn mái tôn, chia mạch tầng 2 và FAQ văn phòng trùng ý bài 200m2, xưởng nhỏ",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "khuyen-nghi-thieu-dieu-kien",
+  "muc": "nen_sua",
+  "tieu_chi": "eeat",
+  "mo_ta": "Gợi ý BĐQ LEDBU10-50 bật suốt ca không nêu PF 0,5, tuổi thọ 20.000 giờ",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Chuyên môn và EEAT"
+ },
+ {
+  "nhan": "muc-ip-chua-theo-moi-truong",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "Bỏ sót Rạng Đông BD HB03L 290/100W IP65, viết như phải tìm hãng khác",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Nặng dưới nhẹ trên, qua thang, cemboard văn phòng, DIALux lặp hai chỗ",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "thuat-ngu-chua-giai-thich",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "driver, IP, cemboard, hệ số công suất chưa giải thích lần đầu",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Xe nâng phải bốc dỡ thủ công là sai chủ thể",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-chinh-chua-in-dam",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Cả bài gần như không in đậm ý chính, kết quả tính",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Câu kết H2 cùng khuôn X xong thì Y, câu kết chi phí lệch logic",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "ket-bai-thieu-truong-hop",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Kết bài chỉ tóm phần đèn, bỏ kết cấu, chiều cao; tầng dưới thấp áp chung",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "link-sai-ngu-canh",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Câu dẫn hứa cách đọc cao độ nhưng trang đích là bộ bản vẽ",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "mo-ta-anh-ghi-dieu-khong-thay",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Mặt cắt ghi tầng 1 cao 5,5 m, ảnh ghi cao độ +5.300",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "title-nhan-muc-luc",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Title đã duyệt là ba nhãn mục lục ghép lại",
+  "ma": "L254",
+  "bai": "nha-xuong-2-tang",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 100 xep tai san va ket cau la hai yeu to chinh cua don gia, nguon khong xep hang",
+  "ma": "L255",
+  "bai": "nha-xuong-2-tang",
+  "vong": 2,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Doan dong 154 sau cau, cau dau 38 tu; doan dong 164 nam cau",
+  "ma": "L255",
+  "bai": "nha-xuong-2-tang",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Dong 106 noi thu tuc PCCC phai xong truoc khi ve, dong 112 tham dinh thiet ke truoc khoi cong",
+  "ma": "L255",
+  "bai": "nha-xuong-2-tang",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "title-nhan-muc-luc",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Title da duyet la ba nhan muc luc ghep lai",
+  "ma": "L255",
+  "bai": "nha-xuong-2-tang",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "doan-mot-cau",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Dòng 61 câu giấy phép đầu tư tách đoạn, đặt trước quy tắc, thiếu nối với đất thuê",
+  "ma": "L256",
+  "bai": "nha-xuong-khau-hao-bao-nhieu-nam",
+  "vong": 3,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "ket-bai-thieu-tu-khoa-chinh",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Dòng 131 kết bài vẫn chưa có từ khóa chính, lỗi vòng 2 chưa sửa",
+  "ma": "L256",
+  "bai": "nha-xuong-khau-hao-bao-nhieu-nam",
+  "vong": 3,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 100 xep tai san va ket cau la hai yeu to chinh cua don gia, nguon khong xep hang",
+  "ma": "L257",
+  "bai": "nha-xuong-2-tang",
+  "vong": 3,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "doan-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Doan dong 154 sau cau, cau dau 38 tu; doan dong 164 nam cau",
+  "ma": "L257",
+  "bai": "nha-xuong-2-tang",
+  "vong": 3,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Dong 106 noi thu tuc PCCC phai xong truoc khi ve, dong 112 tham dinh truoc khoi cong",
+  "ma": "L257",
+  "bai": "nha-xuong-2-tang",
+  "vong": 3,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "title-nhan-muc-luc",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Title da duyet la ba nhan muc luc ghep lai",
+  "ma": "L257",
+  "bai": "nha-xuong-2-tang",
+  "vong": 3,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "khuyen-nghi-thieu-dieu-kien",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Bảng chọn trần và kết bỏ sót BY778P 210W bản 55 độ, 40.000 lm cho trần từ 12 m",
+  "ma": "L258",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 1,
+  "ten_tieu_chi": "Dữ liệu và kỹ thuật"
+ },
+ {
+  "nhan": "chon-hang-thieu-can-cu",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "Philips nêu IP65 giá thấp nhưng HB08 rẻ hơn; lý do chọn HBE2, HERA chưa riêng",
+  "ma": "L258",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và giọng văn"
+ },
+ {
+  "nhan": "bang-gop-khac-cap-ip",
+  "muc": "nen_sua",
+  "tieu_chi": "chon_mua",
+  "mo_ta": "Bảng so sánh gộp model khác cấp IP trong một dòng giá",
+  "ma": "L258",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 1,
+  "ten_tieu_chi": "Giúp chọn mua"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "Khối trên: dải 18.000-40.000 lm chèn vế 192-210W, khó đọc, dễ hiểu nhầm",
+  "ma": "L258",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 1,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
+ },
+ {
+  "nhan": "phan-c-con-ghi-chu-cu",
+  "muc": "nen_sua",
+  "tieu_chi": "seo",
+  "mo_ta": "Phần C ghi 9 trang chưa có trong CSV, CSV 30/12 đã có đủ",
+  "ma": "L258",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 1,
+  "ten_tieu_chi": "SEO và technical"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "gon",
+  "mo_ta": "Gạch đầu dòng IP40: hai câu liền nhau lặp ý chỉ lắp ở nơi khô, sạch",
+  "ma": "L259",
+  "bai": "DM_den-led-nha-xuong-200w",
+  "vong": 2,
+  "ten_tieu_chi": "Ngắn gọn, không trùng blog"
  }
 ]

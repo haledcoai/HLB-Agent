@@ -61,3 +61,4 @@ metadata:
 - Vòng 2 (DM 250w): agent tách câu gợi ý gộp thành câu riêng làm đoạn 5 câu, rút câu dài chưa đủ 30 từ; đếm lại bằng Python. cct Philips/Rạng Đông không có trong CSV, curl trang tìm "\d{4}K".
 - Lấy thông số trang sản phẩm nhanh: script tải 10 trang, in dòng sau nhãn "Điện áp vào/Góc mở/Kích thước/Cân nặng" (giá trị ô nằm dòng kế).
 - Viết lại hết trùng (200w vòng 9, 23/12): so câu mới với câu cũ trong `khac` để bắt thông tin bị rơi (ghi chú "tính từ số công bố", gợi ý trắng/vàng, môi trường ở danh sách gửi) và câu "mỗi model một mức" (kiểm trường cct trong san_pham.json).
+- Cập nhật thêm sản phẩm (DM 200w, 30/12): agent sửa số đếm đủ nhưng hay quên bảng theo trần và câu "Chọn hãng A khi..."; so từng mẫu mới (góc, lm, giá) với gợi ý cũ. san_pham.md có thể tạo từ CSV cũ, lấy bảng thông số trực tiếp từ trang.
