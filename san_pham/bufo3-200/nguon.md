@@ -1,6 +1,6 @@
 # Nguồn dữ liệu: Đèn LED nhà xưởng Highbay BUFO3-200w (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/cao-cap-200w/bufo3-200/
 - Thông số: trang sản phẩm trên website HLB; mẫu mang tên dòng của HLB nên không có tài liệu hãng khác để đối chiếu.
 - Cấu tạo: ảnh sản phẩm và mô tả cũ trên website.
@@ -19,5 +19,5 @@
 - Từ khóa chính (Rank Math): BUFO3-200
 - SEO title: Đèn LED nhà xưởng BUFO3-200 200W IP54 cho kho kệ, chọn chip
 - Meta description: Đèn LED nhà xưởng BUFO3-200 công suất 200W, 26.000 lm, IP54, góc 60, 90, 120 độ cho kho kệ trần 9-11 m. Chọn chip COB, SMD và hãng bộ nguồn LED phù hợp.
-- `ung-dung-cua-den-led-nha-xuong-BUFO3-200.jpg`: alt "Lối đi giữa hai dãy kệ cao với xe nâng đang lấy hàng dưới hàng đèn LED"
+- `ung-dung-cua-den-led-nha-xuong-BUFO3-200.jpg`: alt "Lối đi giữa hai dãy kệ cao có xe nâng, kiểu kho phù hợp với đèn LED BUFO3-200"
 - `tan-nhiet-va-bo-nguon.jpg`: alt "Đĩa tản nhiệt và cột nguồn của đèn LED nhà xưởng BUFO3-200"
