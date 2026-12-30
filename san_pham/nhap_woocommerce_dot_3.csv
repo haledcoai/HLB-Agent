@@ -1,0 +1,316 @@
+﻿Type,SKU,Name,Published,Is featured?,Visibility in catalog,Description,Tax status,In stock?,Regular price,Categories
+simple,HERA 1-100,Đèn LED highbay Điện Quang HERA 1-100,-1,0,visible,"<p>Đèn LED highbay Điện Quang HERA 100W (mã HERA 1-100) là mẫu nhỏ nhất trong bốn mẫu HERA của trang này, đường kính 280 mm, phát ra 13.000 lm. Điện Quang khuyến nghị lắp ở trần từ 6 m trở lên. Đèn dùng driver Meanwell, đạt IP65 nên kín bụi và chịu được tia nước.</p>
+<h2>Treo đèn LED highbay Điện Quang HERA 100W cao bao nhiêu?</h2>
+<p>Bảng dưới là độ rọi của một đèn mới tại điểm ngay dưới tâm đèn, tính từ dữ liệu phân bố ánh sáng của Điện Quang:</p>
+<table>
+<thead><tr><th>Khoảng cách tới mặt cần chiếu</th><th>Độ rọi dưới tâm đèn</th><th>Đường kính vùng sáng (ước tính)</th></tr></thead>
+<tbody>
+<tr><td>6 m</td><td>183 lux</td><td>12 m</td></tr>
+<tr><td>7 m</td><td>134 lux</td><td>14 m</td></tr>
+<tr><td>8 m</td><td>103 lux</td><td>16 m</td></tr>
+<tr><td>10 m</td><td>66 lux</td><td>20 m</td></tr>
+</tbody>
+</table>
+<p>Các đèn lắp cạnh nhau sẽ cộng ánh sáng, vì vậy độ rọi thật của xưởng cao hơn số của một đèn. Từ khoảng 9 m trở lên, bản 100W cần rất nhiều đèn mới đủ sáng, lúc đó nên chuyển sang bản 150W hoặc 200W.</p>
+<h2>Thông số đèn LED highbay Điện Quang HERA 100W</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>HERA 1-100</td></tr>
+<tr><td>Công suất</td><td>100W</td></tr>
+<tr><td>Quang thông</td><td>13.000 lm</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>130 lm/W</td></tr>
+<tr><td>Nhiệt độ màu</td><td>3000K, 4000K, 5000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>Từ 70</td></tr>
+<tr><td>Góc chiếu</td><td>90°</td></tr>
+<tr><td>Điện áp hoạt động</td><td>180-265 VAC</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>Từ 0,9</td></tr>
+<tr><td>Driver (bộ nguồn)</td><td>Meanwell</td></tr>
+<tr><td>Chip LED</td><td>Điện Quang, Sanan hoặc SSC</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65</td></tr>
+<tr><td>Khả năng chịu va đập</td><td>IK08</td></tr>
+<tr><td>Nhiệt độ môi trường làm việc</td><td>-40 đến 45 °C</td></tr>
+<tr><td>Tuổi thọ</td><td>50.000 giờ (L70)</td></tr>
+<tr><td>Kích thước (đường kính x cao)</td><td>280 x 175 mm</td></tr>
+<tr><td>Vật liệu thân</td><td>Hợp kim nhôm đúc, phun sơn tĩnh điện</td></tr>
+</tbody>
+</table>
+<h2>Ví dụ cho xưởng 360 m²</h2>
+<p>Xưởng dài 24 m, rộng 15 m, giả sử cần 300 lux. Lấy hệ số sử dụng 0,8 và hệ số duy trì 0,7:</p>
+<ul>
+<li><strong>Số đèn:</strong> (300 x 360) / (13.000 x 0,8 x 0,7) = 14,8, làm tròn thành 15 đèn.</li>
+<li><strong>Cách bố trí:</strong> 3 hàng, mỗi hàng 5 đèn, tổng công suất 1.500W.</li>
+</ul>
+<p>Góc xưởng và khu sát tường luôn tối hơn giữa xưởng. Nếu có bàn kiểm hàng ở đó, bạn cần thêm đèn tại chỗ hoặc tính lại vị trí bằng phần mềm DIALux.</p>
+<h2>Cấu tạo và môi trường sử dụng</h2>
+<ul>
+<li><strong>Thân đèn:</strong> hợp kim nhôm đúc, có nhiều cánh và khe hở để nhiệt thoát ra.</li>
+<li><strong>Driver:</strong> hộp Meanwell nằm tách phía trên thân, cũng có cánh tản nhiệt riêng.</li>
+<li><strong>Nhiệt độ:</strong> đèn làm việc trong khoảng -40 đến 45 °C. Xưởng mái tôn nên đo nhiệt độ ở cao độ treo vào buổi trưa trước khi đặt hàng.</li>
+<li><strong>Bụi, hơi hóa chất:</strong> đèn được thiết kế cho nơi có bụi bẩn và hơi hóa chất. Bạn nên báo tên hóa chất để HLB hỏi lại hãng về độ bền của vỏ.</li>
+</ul>
+<h2>Chọn HERA 100W hay HB08 100W?</h2>
+<p>Chọn HERA khi cần vỏ chịu va đập IK08 và tuổi thọ 50.000 giờ. Chọn <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/rang-dong-100w/hb08-255-100w/"">HB08 100W của Rạng Đông</a> khi cần sáng hơn với cùng công suất (14.500 lm), màu sắc rõ hơn (Ra 80) hoặc cần dây chờ chỉnh sáng 0-10 V. Cả hai cùng góc chiếu 90° và cùng đạt IP65.</p>
+<h2>Nhận báo giá</h2>
+<p>Giá HERA 100W tính theo số lượng và nhiệt độ màu bạn chọn. Bạn gửi kích thước xưởng, chiều cao treo qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a> hoặc Zalo 0967569588, HLB sẽ tính số đèn và báo giá.</p>
+<h2>Chính sách đảm bảo của công ty</h2>
+<h3>Chính sách bảo hành</h3>
+<ul>
+<li><strong>Bảo hành 02 năm</strong> với chính sách sửa chữa, thay thế linh kiện miễn phí. Phạm vi bảo hành gồm chip LED và bộ nguồn, cần có giấy tờ bảo hành.</li>
+<li>Trong 15 ngày đầu, sản phẩm lỗi còn nguyên tem nhãn được đổi mới.</li>
+<li>HLB chịu chi phí tháo lắp, vận chuyển khi bảo hành. Thời gian xử lý khoảng 10-15 ngày.</li>
+<li>Hết thời hạn bảo hành, công ty hỗ trợ thay linh kiện chính hãng với giá gốc.</li>
+<li>Liên hệ bộ phận bảo hành sản phẩm: <a href=""tel:02437918122""><strong>02437 918 122</strong></a></li>
+</ul>
+<h3>Chính sách vận chuyển</h3>
+<ul>
+<li>Giao hàng toàn quốc, thời gian tùy khu vực.</li>
+<li><strong>Miễn phí vận chuyển</strong> đối với đơn hàng trên 5 triệu đồng trong nội thành Hà Nội, bán kính 10 km tính từ văn phòng Xuân Đỉnh.</li>
+<li>Những trường hợp đơn khác, phí vận chuyển hàng theo quy định của công ty hoặc bên vận chuyển thứ 3 nếu khách hàng có nhu cầu.</li>
+</ul>
+<h3>Chính sách đổi trả</h3>
+<ul>
+<li>Hàng lỗi do nhà sản xuất được đổi trả miễn phí. Trường hợp còn bảo hành, chip LED hoặc nguồn bị lỗi không thể thay sẽ được đổi mới sản phẩm.</li>
+<li>Khách hàng muốn đổi công suất hoặc model được đổi trong vòng 15 ngày, phí 10% giá trị hàng hóa. Hàng đổi phải còn mới, chưa sử dụng và đủ giấy tờ mua bán.</li>
+</ul>
+<h3>Hỗ trợ dự án và đơn số lượng lớn</h3>
+<ul>
+<li><strong>Chiết khấu</strong> cho dự án, đại lý và đơn số lượng lớn, mức cụ thể tùy số lượng và loại sản phẩm.</li>
+<li>Hàng mẫu miễn phí cho dự án, tối đa 2 sản phẩm, khách hàng hoàn lại sau khi thử.</li>
+<li>Tính toán bố trí đèn bằng DIALux miễn phí, nhận khảo sát công trình và lắp đặt.</li>
+<li>Hotline và Zalo tư vấn: <a href=""tel:0967569588""><strong>0967569588</strong></a></li>
+</ul>",taxable,1,,"Đèn LED nhà xưởng 100w, Đèn LED nhà xưởng 100w > Đèn LED nhà xưởng Điện Quang"
+simple,HERA 2-150,Đèn LED highbay Điện Quang HERA 2-150,-1,0,visible,"<p>Đèn LED highbay Điện Quang HERA 150W (mã HERA 2-150) phát ra 19.500 lm, chạy được khi điện áp thay đổi trong khoảng 180-265 V. Mẫu này phù hợp với xưởng có nhiều động cơ, máy hàn, nơi điện áp hay sụt khi máy lớn khởi động. Điện Quang khuyến nghị treo từ 6 m trở lên.</p>
+<h2>Ánh sáng của đèn LED highbay Điện Quang HERA 150W tỏa ra sàn thế nào?</h2>
+<p>Theo dữ liệu phân bố ánh sáng của hãng, đèn không dồn hết ánh sáng vào giữa. Hướng sáng nhất lệch khoảng 30° so với phương thẳng đứng và mạnh hơn hướng thẳng xuống khoảng 9%. Nhờ vậy vùng giữa hai đèn được bù sáng, sàn ít bị loang từng vệt.</p>
+<p>Treo cách mặt làm việc 7 m, một đèn mới cho khoảng 201 lux ngay dưới tâm. Vùng sáng theo góc 90° rộng chừng 14 m.</p>
+<h2>Bảng thông số HERA 2-150</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>HERA 2-150</td></tr>
+<tr><td>Công suất</td><td>150W</td></tr>
+<tr><td>Quang thông</td><td>19.500 lm</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>130 lm/W</td></tr>
+<tr><td>Nhiệt độ màu</td><td>3000K, 4000K, 5000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>Từ 70</td></tr>
+<tr><td>Góc chiếu</td><td>90°</td></tr>
+<tr><td>Điện áp hoạt động</td><td>180-265 VAC</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>Từ 0,9</td></tr>
+<tr><td>Driver (bộ nguồn)</td><td>Meanwell</td></tr>
+<tr><td>Chip LED</td><td>Điện Quang, Sanan hoặc SSC</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65</td></tr>
+<tr><td>Khả năng chịu va đập</td><td>IK08</td></tr>
+<tr><td>Nhiệt độ môi trường làm việc</td><td>-40 đến 45 °C</td></tr>
+<tr><td>Tuổi thọ</td><td>50.000 giờ (L70)</td></tr>
+<tr><td>Kích thước (đường kính x cao)</td><td>340 x 184 mm</td></tr>
+<tr><td>Vật liệu thân</td><td>Hợp kim nhôm đúc, phun sơn tĩnh điện</td></tr>
+</tbody>
+</table>
+<h2>Lưới đèn cho xưởng cơ khí 36 x 20 m</h2>
+<p>Giả sử xưởng cần 300 lux, hệ số sử dụng 0,8, hệ số duy trì 0,7. Số đèn là (300 x 720) / (19.500 x 0,8 x 0,7) = 19,8, làm tròn thành 20 đèn, tổng 3.000W.</p>
+<ul>
+<li><strong>Chiều dài 36 m:</strong> 5 cột đèn, cách nhau 7,2 m.</li>
+<li><strong>Chiều rộng 20 m:</strong> 4 hàng đèn, cách nhau 5 m.</li>
+<li><strong>Mép ngoài:</strong> đèn cách tường bằng nửa khoảng cách giữa hai đèn.</li>
+</ul>
+<p>Khi có cầu trục hoặc máy cao che sáng, HLB sẽ mô phỏng lại bằng DIALux để dời vị trí đèn.</p>
+<h2>Linh kiện và độ ổn định</h2>
+<p>Bộ đèn gồm driver Meanwell, chip LED của Điện Quang, Sanan hoặc SSC, thân hợp kim nhôm đúc phun sơn tĩnh điện. Tuổi thọ 50.000 giờ tính theo mức L70, tức là sau số giờ này đèn còn khoảng 70% độ sáng ban đầu chứ không tắt hẳn.</p>
+<p>Đèn đáp ứng yêu cầu tương thích điện từ theo TCVN 7186:2018, giúp hạn chế nhiễu qua lại giữa đèn và biến tần, cảm biến, tủ điều khiển trong xưởng.</p>
+<h2>Nên chọn màu ánh sáng và mẫu nào?</h2>
+<ul>
+<li><strong>6500K, 5000K:</strong> ánh sáng trắng, dùng cho khu gia công, lắp ráp, kho.</li>
+<li><strong>4000K:</strong> trắng dịu, dùng cho khu người thợ ngồi làm nhiều giờ.</li>
+<li><strong>3000K:</strong> vàng ấm, ít dùng trong xưởng.</li>
+</ul>
+<p>Chỉ số hoàn màu từ 70 đủ cho cơ khí, đóng gói, kho hàng. Nếu xưởng may, in hoặc kiểm tra màu, bạn nên xem <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/hb08-300-150w/"">HB08 150W</a> có Ra 80 và 21.750 lm. HERA 150W có lợi hơn ở tuổi thọ, 50.000 giờ so với 30.000 giờ, và ở vỏ chịu va đập IK08.</p>
+<h2>Đặt hàng HERA 150W</h2>
+<p>Khi hỏi giá, bạn cho biết số lượng, nhiệt độ màu và điện áp thực tế tại xưởng. HLB nhận thông tin qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>, còn điều kiện bảo hành 24 tháng xem ở trang <a href=""https://denlednhaxuongcaocap.com/chinh-sach-bao-hanh/"">Bảo hành và Đổi trả</a>.</p>
+<h2>Chính sách đảm bảo của công ty</h2>
+<h3>Chính sách bảo hành</h3>
+<ul>
+<li><strong>Bảo hành 02 năm</strong> với chính sách sửa chữa, thay thế linh kiện miễn phí. Phạm vi bảo hành gồm chip LED và bộ nguồn, cần có giấy tờ bảo hành.</li>
+<li>Trong 15 ngày đầu, sản phẩm lỗi còn nguyên tem nhãn được đổi mới.</li>
+<li>HLB chịu chi phí tháo lắp, vận chuyển khi bảo hành. Thời gian xử lý khoảng 10-15 ngày.</li>
+<li>Hết thời hạn bảo hành, công ty hỗ trợ thay linh kiện chính hãng với giá gốc.</li>
+<li>Liên hệ bộ phận bảo hành sản phẩm: <a href=""tel:02437918122""><strong>02437 918 122</strong></a></li>
+</ul>
+<h3>Chính sách vận chuyển</h3>
+<ul>
+<li>Giao hàng toàn quốc, thời gian tùy khu vực.</li>
+<li><strong>Miễn phí vận chuyển</strong> đối với đơn hàng trên 5 triệu đồng trong nội thành Hà Nội, bán kính 10 km tính từ văn phòng Xuân Đỉnh.</li>
+<li>Những trường hợp đơn khác, phí vận chuyển hàng theo quy định của công ty hoặc bên vận chuyển thứ 3 nếu khách hàng có nhu cầu.</li>
+</ul>
+<h3>Chính sách đổi trả</h3>
+<ul>
+<li>Hàng lỗi do nhà sản xuất được đổi trả miễn phí. Trường hợp còn bảo hành, chip LED hoặc nguồn bị lỗi không thể thay sẽ được đổi mới sản phẩm.</li>
+<li>Khách hàng muốn đổi công suất hoặc model được đổi trong vòng 15 ngày, phí 10% giá trị hàng hóa. Hàng đổi phải còn mới, chưa sử dụng và đủ giấy tờ mua bán.</li>
+</ul>
+<h3>Hỗ trợ dự án và đơn số lượng lớn</h3>
+<ul>
+<li><strong>Chiết khấu</strong> cho dự án, đại lý và đơn số lượng lớn, mức cụ thể tùy số lượng và loại sản phẩm.</li>
+<li>Hàng mẫu miễn phí cho dự án, tối đa 2 sản phẩm, khách hàng hoàn lại sau khi thử.</li>
+<li>Tính toán bố trí đèn bằng DIALux miễn phí, nhận khảo sát công trình và lắp đặt.</li>
+<li>Hotline và Zalo tư vấn: <a href=""tel:0967569588""><strong>0967569588</strong></a></li>
+</ul>",taxable,1,,"Đèn LED nhà xưởng 150w, Đèn LED nhà xưởng 150w > Đèn LED nhà xưởng Điện Quang"
+simple,HERA 3-200,Đèn LED highbay Điện Quang HERA 3-200,-1,0,visible,"<p>Đèn LED highbay Điện Quang HERA 200W (mã HERA 3-200) dùng ống kính góc hẹp 60°, khác với bản 100W và 150W cùng dòng là 90°. Góc hẹp gom 26.000 lm xuống sàn, hợp với xưởng và kho mái cao khoảng 8-12 m. Treo thấp hơn thì mỗi đèn chỉ sáng một vùng nhỏ và dễ gây chói.</p>
+<h2>Góc 60° của đèn LED highbay Điện Quang HERA 200W khác gì góc 90°?</h2>
+<p>Với cùng lượng ánh sáng, ống kính 60° của HERA cho độ rọi dưới tâm đèn cao gấp khoảng 2 lần ống kính 90°. Đổi lại, vùng sáng hẹp hơn, nên khoảng cách giữa các đèn phải tính theo chiều cao treo:</p>
+<table>
+<thead><tr><th>Chiều cao tính từ mặt làm việc</th><th>Một đèn mới, ngay dưới tâm</th><th>Đường kính vùng sáng 60°</th></tr></thead>
+<tbody>
+<tr><td>8 m</td><td>418 lux</td><td>9,2 m</td></tr>
+<tr><td>10 m</td><td>267 lux</td><td>11,5 m</td></tr>
+<tr><td>12 m</td><td>186 lux</td><td>13,9 m</td></tr>
+</tbody>
+</table>
+<p>Xưởng thấp hơn 8 m hoặc cần ánh sáng tỏa rộng thì nên chọn <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/rang-dong-200w/hb08-300-200w/"">HB08 200W</a> có góc 90° và 29.000 lm.</p>
+<h2>Thông số kỹ thuật HERA 3-200</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>HERA 3-200</td></tr>
+<tr><td>Công suất</td><td>200W</td></tr>
+<tr><td>Quang thông</td><td>26.000 lm</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>130 lm/W</td></tr>
+<tr><td>Nhiệt độ màu</td><td>3000K, 4000K, 5000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>Từ 70</td></tr>
+<tr><td>Góc chiếu</td><td>60°</td></tr>
+<tr><td>Điện áp hoạt động</td><td>180-265 VAC</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>Từ 0,9</td></tr>
+<tr><td>Driver (bộ nguồn)</td><td>Meanwell</td></tr>
+<tr><td>Chip LED</td><td>Điện Quang, Sanan hoặc SSC</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65</td></tr>
+<tr><td>Khả năng chịu va đập</td><td>IK08</td></tr>
+<tr><td>Nhiệt độ môi trường làm việc</td><td>-40 đến 45 °C</td></tr>
+<tr><td>Tuổi thọ</td><td>50.000 giờ (L70)</td></tr>
+<tr><td>Kích thước (đường kính x cao)</td><td>400 x 184 mm</td></tr>
+<tr><td>Vật liệu thân</td><td>Hợp kim nhôm đúc, phun sơn tĩnh điện</td></tr>
+</tbody>
+</table>
+<h2>Tính đèn cho xưởng kết cấu thép 40 x 24 m</h2>
+<p>Giả sử cần 300 lux ở mặt làm việc, đèn treo cao hơn mặt này 10 m, hệ số sử dụng 0,8 và hệ số duy trì 0,7:</p>
+<ul>
+<li><strong>Kết quả tính:</strong> (300 x 960) / (26.000 x 0,8 x 0,7) = 19,8, làm tròn thành 20 đèn.</li>
+<li><strong>Lưới đèn:</strong> 5 x 4, cách nhau 8 m theo chiều dài và 6 m theo chiều rộng.</li>
+<li><strong>Tổng công suất:</strong> 4.000W.</li>
+</ul>
+<p>Hai khoảng cách này nhỏ hơn đường kính vùng sáng 11,5 m, vì vậy ánh sáng của các đèn cạnh nhau chồng lên nhau. HLB sẽ kiểm tra lại độ đều bằng DIALux trên mặt bằng thật.</p>
+<h2>Vỏ đèn chịu được gì?</h2>
+<ul>
+<li><strong>Va đập:</strong> IK08, tương đương năng lượng 5 J. Đèn vẫn phải treo cao hơn đường chạy của cầu trục.</li>
+<li><strong>Bụi và nước:</strong> IP65, phù hợp với xưởng nhiều bụi hoặc có hơi ẩm.</li>
+<li><strong>Nóng:</strong> môi trường quanh đèn tối đa 45 °C, thân nhôm đúc tản nhiệt qua các khe hở.</li>
+<li><strong>Cháy nổ:</strong> không dùng HERA ở nơi có khí, hơi dung môi hoặc bụi dễ nổ. Khu vực đó cần đèn có chứng nhận chống cháy nổ.</li>
+</ul>
+<h2>Lưu ý khi lắp trên cao</h2>
+<p>Đèn treo bằng một móc tròn trên đỉnh hộp driver. Móc phụ, xích hoặc cáp phải chịu được khối lượng đèn cộng phần dự phòng, HLB sẽ gửi khối lượng cụ thể kèm báo giá để bạn chọn phụ kiện. Thợ điện cần ngắt nguồn, nối đất cho đèn và làm kín chỗ nối dây.</p>
+<h2>Hỏi giá HERA 200W</h2>
+<p>Bạn gửi bản vẽ mặt bằng hoặc ba số dài, rộng, cao của xưởng qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>. HLB tính số đèn, đề xuất góc chiếu rồi gửi kèm báo giá theo số lượng.</p>
+<h2>Chính sách đảm bảo của công ty</h2>
+<h3>Chính sách bảo hành</h3>
+<ul>
+<li><strong>Bảo hành 02 năm</strong> với chính sách sửa chữa, thay thế linh kiện miễn phí. Phạm vi bảo hành gồm chip LED và bộ nguồn, cần có giấy tờ bảo hành.</li>
+<li>Trong 15 ngày đầu, sản phẩm lỗi còn nguyên tem nhãn được đổi mới.</li>
+<li>HLB chịu chi phí tháo lắp, vận chuyển khi bảo hành. Thời gian xử lý khoảng 10-15 ngày.</li>
+<li>Hết thời hạn bảo hành, công ty hỗ trợ thay linh kiện chính hãng với giá gốc.</li>
+<li>Liên hệ bộ phận bảo hành sản phẩm: <a href=""tel:02437918122""><strong>02437 918 122</strong></a></li>
+</ul>
+<h3>Chính sách vận chuyển</h3>
+<ul>
+<li>Giao hàng toàn quốc, thời gian tùy khu vực.</li>
+<li><strong>Miễn phí vận chuyển</strong> đối với đơn hàng trên 5 triệu đồng trong nội thành Hà Nội, bán kính 10 km tính từ văn phòng Xuân Đỉnh.</li>
+<li>Những trường hợp đơn khác, phí vận chuyển hàng theo quy định của công ty hoặc bên vận chuyển thứ 3 nếu khách hàng có nhu cầu.</li>
+</ul>
+<h3>Chính sách đổi trả</h3>
+<ul>
+<li>Hàng lỗi do nhà sản xuất được đổi trả miễn phí. Trường hợp còn bảo hành, chip LED hoặc nguồn bị lỗi không thể thay sẽ được đổi mới sản phẩm.</li>
+<li>Khách hàng muốn đổi công suất hoặc model được đổi trong vòng 15 ngày, phí 10% giá trị hàng hóa. Hàng đổi phải còn mới, chưa sử dụng và đủ giấy tờ mua bán.</li>
+</ul>
+<h3>Hỗ trợ dự án và đơn số lượng lớn</h3>
+<ul>
+<li><strong>Chiết khấu</strong> cho dự án, đại lý và đơn số lượng lớn, mức cụ thể tùy số lượng và loại sản phẩm.</li>
+<li>Hàng mẫu miễn phí cho dự án, tối đa 2 sản phẩm, khách hàng hoàn lại sau khi thử.</li>
+<li>Tính toán bố trí đèn bằng DIALux miễn phí, nhận khảo sát công trình và lắp đặt.</li>
+<li>Hotline và Zalo tư vấn: <a href=""tel:0967569588""><strong>0967569588</strong></a></li>
+</ul>",taxable,1,,"Đèn LED nhà xưởng 200w, Đèn LED nhà xưởng 200w > Đèn LED nhà xưởng Điện Quang"
+simple,HERA 4-250,Đèn LED highbay Điện Quang HERA 4-250,-1,0,visible,"<p>Đèn LED highbay Điện Quang HERA 250W (mã HERA 4-250) là mẫu sáng nhất trong bốn mẫu HERA của trang này với 32.500 lm. Ống kính tiêu chuẩn là 60°, khi đặt hàng có thể đổi sang 90° hoặc 120°. Đèn phù hợp với kho, xưởng rộng có mái cao, nơi cần giảm số điểm treo.</p>
+<h2>Chọn góc nào cho đèn LED highbay Điện Quang HERA 250W?</h2>
+<ul>
+<li><strong>60°:</strong> trần khoảng 10-14 m, hoặc cần rọi sâu xuống lối đi giữa hai dãy kệ. Treo cách mặt cần chiếu 10 m, một đèn mới cho 334 lux ngay dưới tâm, ở 12 m là 232 lux.</li>
+<li><strong>90°:</strong> trần khoảng 7-10 m, mặt bằng trống, cần sáng đều hơn là sáng tập trung.</li>
+<li><strong>120°:</strong> vùng sáng rộng nhưng độ rọi giảm nhanh theo độ cao và dễ chói, chỉ nên dùng khi bản tính ánh sáng yêu cầu.</li>
+</ul>
+<p>Các khoảng độ cao trên là gợi ý để chọn sơ bộ. Góc chiếu cần ghi rõ trong đơn hàng, nếu không đèn sẽ được giao với ống kính 60°.</p>
+<h2>Thông số HERA 4-250</h2>
+<table>
+<tbody>
+<tr><td>Model</td><td>HERA 4-250</td></tr>
+<tr><td>Công suất</td><td>250W</td></tr>
+<tr><td>Quang thông</td><td>32.500 lm</td></tr>
+<tr><td>Hiệu suất phát quang</td><td>130 lm/W</td></tr>
+<tr><td>Nhiệt độ màu</td><td>3000K, 4000K, 5000K, 6500K</td></tr>
+<tr><td>Chỉ số hoàn màu (Ra)</td><td>Từ 70</td></tr>
+<tr><td>Góc chiếu</td><td>60° (tùy chọn ống kính 90° hoặc 120°)</td></tr>
+<tr><td>Điện áp hoạt động</td><td>180-265 VAC</td></tr>
+<tr><td>Hệ số công suất (PF)</td><td>Từ 0,9</td></tr>
+<tr><td>Driver (bộ nguồn)</td><td>Meanwell</td></tr>
+<tr><td>Chip LED</td><td>Điện Quang, Sanan hoặc SSC</td></tr>
+<tr><td>Cấp bảo vệ</td><td>IP65</td></tr>
+<tr><td>Khả năng chịu va đập</td><td>IK08</td></tr>
+<tr><td>Nhiệt độ môi trường làm việc</td><td>-40 đến 45 °C</td></tr>
+<tr><td>Tuổi thọ</td><td>50.000 giờ (L70)</td></tr>
+<tr><td>Kích thước (đường kính x cao)</td><td>460 x 190 mm</td></tr>
+<tr><td>Vật liệu thân</td><td>Hợp kim nhôm đúc, phun sơn tĩnh điện</td></tr>
+</tbody>
+</table>
+<h2>28 đèn 250W hay 48 đèn 150W?</h2>
+<p>Ví dụ một kho hàng 60 x 42 m (2.520 m²), mức sáng cần đạt khoảng 200 lux. Hệ số sử dụng lấy 0,8, hệ số duy trì lấy 0,7:</p>
+<table>
+<thead><tr><th>Tiêu chí</th><th>HERA 250W</th><th>HERA 150W</th></tr></thead>
+<tbody>
+<tr><td>Số đèn theo công thức</td><td>27,7</td><td>46,2</td></tr>
+<tr><td>Số đèn lắp theo lưới đều</td><td>28 (lưới 7 x 4)</td><td>48 (lưới 8 x 6)</td></tr>
+<tr><td>Tổng công suất</td><td>7.000W</td><td>7.200W</td></tr>
+<tr><td>Số điểm treo, mối nối</td><td>28</td><td>48</td></tr>
+</tbody>
+</table>
+<p>Lượng điện của hai phương án gần bằng nhau. Bản 250W bớt được 20 điểm treo, lợi về công lắp và bảo trì khi trần cao. Với bản 150W, khi hỏng một đèn thì vùng tối nhỏ hơn. Trần dưới 8 m nên nghiêng về bản 150W.</p>
+<h2>Chuẩn bị đường điện và chỗ treo</h2>
+<p>Ở 220 V và hệ số công suất 0,9, mỗi đèn dùng khoảng 1,3 A, một hàng 7 đèn khoảng 8,8 A. Con số này là ước tính khi đèn đã sáng ổn định. Lúc bật, dòng khởi động của driver cao hơn, thợ điện cần tính thêm khi chọn aptomat và nên chia các hàng thành nhiều lộ.</p>
+<p>Đèn có đường kính 460 mm, cao 190 mm. Bạn cần chừa khoảng trống quanh thân để gió lùa qua cánh tản nhiệt, tránh ép sát mái tôn hoặc ống gió.</p>
+<h2>Vật liệu và ứng dụng</h2>
+<p>HERA 250W dùng driver Meanwell, thân hợp kim nhôm đúc và vỏ đạt IP65, IK08. Thiết kế theo TCVN 7722-1 về an toàn đèn điện. Những nơi phù hợp gồm:</p>
+<ul>
+<li>Kho hàng, kho trung chuyển có xe nâng chạy thường xuyên.</li>
+<li>Xưởng luyện, cán, gia công kim loại, với điều kiện nhiệt độ quanh đèn không quá 45 °C.</li>
+<li>Nhà máy thực phẩm có khu vực ẩm. Cần kiểm tra thêm yêu cầu vệ sinh riêng của nhà máy.</li>
+</ul>
+<p>Nếu cần Ra 80 với cùng mức 32.500 lm, bạn so thêm <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/rang-dong-250w/bd-hb03l-390-250w/"">Rạng Đông HB03L 390/250W</a> góc 95°. Nếu xưởng khô và chỉ cần IP54, <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/cao-cap-250w/ufo2-250/"">BUFO2-250</a> cũng có ba góc 60°, 90° và 120°.</p>
+<h2>Đặt HERA 250W cho dự án</h2>
+<p>Đơn hàng nên ghi số lượng, góc ống kính và nhiệt độ màu. Bạn gửi qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>, HLB xác nhận hàng, mô phỏng DIALux và báo giá.</p>
+<h2>Chính sách đảm bảo của công ty</h2>
+<h3>Chính sách bảo hành</h3>
+<ul>
+<li><strong>Bảo hành 02 năm</strong> với chính sách sửa chữa, thay thế linh kiện miễn phí. Phạm vi bảo hành gồm chip LED và bộ nguồn, cần có giấy tờ bảo hành.</li>
+<li>Trong 15 ngày đầu, sản phẩm lỗi còn nguyên tem nhãn được đổi mới.</li>
+<li>HLB chịu chi phí tháo lắp, vận chuyển khi bảo hành. Thời gian xử lý khoảng 10-15 ngày.</li>
+<li>Hết thời hạn bảo hành, công ty hỗ trợ thay linh kiện chính hãng với giá gốc.</li>
+<li>Liên hệ bộ phận bảo hành sản phẩm: <a href=""tel:02437918122""><strong>02437 918 122</strong></a></li>
+</ul>
+<h3>Chính sách vận chuyển</h3>
+<ul>
+<li>Giao hàng toàn quốc, thời gian tùy khu vực.</li>
+<li><strong>Miễn phí vận chuyển</strong> đối với đơn hàng trên 5 triệu đồng trong nội thành Hà Nội, bán kính 10 km tính từ văn phòng Xuân Đỉnh.</li>
+<li>Những trường hợp đơn khác, phí vận chuyển hàng theo quy định của công ty hoặc bên vận chuyển thứ 3 nếu khách hàng có nhu cầu.</li>
+</ul>
+<h3>Chính sách đổi trả</h3>
+<ul>
+<li>Hàng lỗi do nhà sản xuất được đổi trả miễn phí. Trường hợp còn bảo hành, chip LED hoặc nguồn bị lỗi không thể thay sẽ được đổi mới sản phẩm.</li>
+<li>Khách hàng muốn đổi công suất hoặc model được đổi trong vòng 15 ngày, phí 10% giá trị hàng hóa. Hàng đổi phải còn mới, chưa sử dụng và đủ giấy tờ mua bán.</li>
+</ul>
+<h3>Hỗ trợ dự án và đơn số lượng lớn</h3>
+<ul>
+<li><strong>Chiết khấu</strong> cho dự án, đại lý và đơn số lượng lớn, mức cụ thể tùy số lượng và loại sản phẩm.</li>
+<li>Hàng mẫu miễn phí cho dự án, tối đa 2 sản phẩm, khách hàng hoàn lại sau khi thử.</li>
+<li>Tính toán bố trí đèn bằng DIALux miễn phí, nhận khảo sát công trình và lắp đặt.</li>
+<li>Hotline và Zalo tư vấn: <a href=""tel:0967569588""><strong>0967569588</strong></a></li>
+</ul>",taxable,1,,"Đèn LED nhà xưởng 250w, Đèn LED nhà xưởng 250w > Đèn LED nhà xưởng Điện Quang"
