@@ -18,7 +18,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): B5-150
 - SEO title: Đèn LED nhà xưởng Highbay B5-150 150W chip SMD, chọn nguồn
-- Meta description: Đèn LED nhà xưởng Highbay B5-150 công suất 150W, 19.500 lm, giá khoảng 2,68 triệu đồng, cho xưởng trần 7-9 m. Được chọn chip COB, SMD, hãng nguồn LED.
+- Meta description: Đèn LED nhà xưởng Highbay B5-150 công suất 150W, 19.500 lm, giá từ 1,51 triệu đồng, cho các xưởng trần 7-9 m. Được chọn chip COB, SMD, hãng bộ nguồn LED.
 - `chip-led-cua-den-led-nha-xuong-B5-150.jpg`: alt "Mặt chip SMD dưới mặt kính của đèn LED nhà xưởng B5-150"
 - `canh-tan-nhiet-den-led-nha-xuong-B5-150.jpg`: alt "Hộp nguồn hai tầng khe thoáng và thân lá nhôm của đèn LED nhà xưởng B5-150"
 - `ung-dung-chieu-sang-cua-den-led-nha-xuong-B5-150.jpg`: alt "Kho hàng rộng có kệ, bàn đóng gói và nhiều thùng hàng dưới trần cao"

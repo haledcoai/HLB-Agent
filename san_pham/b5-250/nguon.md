@@ -18,6 +18,6 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): B5-250
 - SEO title: Đèn LED chiếu sáng nhà xưởng B5-250 250W, tự chọn bộ nguồn
-- Meta description: Đèn LED chiếu sáng nhà xưởng B5-250 công suất 250W, 32.500 lm, cao 500 mm, giá khoảng 4,57 triệu đồng cho trần 11-13 m. Tự chọn chip, hãng nguồn phù hợp.
+- Meta description: Đèn LED chiếu sáng nhà xưởng B5-250 công suất 250W, 32.500 lm, cao 500 mm, giá từ 2,74 triệu đồng, cho trần 11-13 m. Tự chọn chip, hãng nguồn phù hợp.
 - `den-led-nha-xuong-B5-250-choa-90.jpg`: alt "Chóa nhôm sâu, thân lá nhôm và hộp nguồn của đèn LED chiếu sáng nhà xưởng B5-250"
 - `canh-tan-nhiet-den-led-nha-xuong-B5-250.jpg`: alt "Khối lá nhôm to bản và hộp nguồn của đèn LED chiếu sáng nhà xưởng B5-250"

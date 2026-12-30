@@ -17,7 +17,7 @@
 
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): B5-50
-- SEO title: Đèn LED nhà xưởng B5-50 50W giá dưới 1,5 triệu, chọn chip
-- Meta description: Đèn LED nhà xưởng B5-50 công suất 50W, 6.500 lm, thân nhôm cao 300 mm, giá khoảng 1,5 triệu đồng cho kho trần 4-5 m. Tự chọn chip COB, SMD, hãng nguồn.
+- SEO title: Đèn LED nhà xưởng B5-50 50W giá từ 899.100 đồng, chọn chip
+- Meta description: Đèn LED nhà xưởng B5-50 công suất 50W, 6.500 lm, thân nhôm cao 300 mm, giá từ 899.100 đồng cho kho trần 4-5 m. Được chọn chip COB, SMD, hãng nguồn LED.
 - `bo-nguon-cua-den-led-nha-xuong-B5-50.jpg`: alt "Hộp nguồn có khe thoáng, thân lá nhôm và xích treo của đèn LED nhà xưởng B5-50"
 - `chip-led-cua-den-led-nha-xuong-B5-50.jpg`: alt "Mặt chip SMD sau kính bảo vệ của đèn LED nhà xưởng B5-50"

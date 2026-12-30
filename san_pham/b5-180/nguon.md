@@ -17,7 +17,7 @@
 
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): B5-180
-- SEO title: Đèn LED nhà xưởng B5-180 180W giá dưới 3 triệu, chọn nguồn
-- Meta description: Đèn LED nhà xưởng B5-180 công suất 180W, 23.400 lm, 180 chip SMD, giá khoảng 2,9 triệu đồng cho kho xưởng trần 8-10 m. Tự chọn chip, hãng nguồn phù hợp.
+- SEO title: Đèn LED nhà xưởng B5-180 180W giá từ 1,75 triệu, chọn nguồn
+- Meta description: Đèn LED nhà xưởng B5-180 công suất 180W, 23.400 lm, 180 chip SMD, giá từ 1,75 triệu đồng cho kho, xưởng trần 8-10 m. Tự chọn chip, hãng nguồn phù hợp.
 - `canh-tan-nhiet-den-led-nha-xuong-B5-180.jpg`: alt "Hộp nguồn có khe thoáng và thân lá nhôm của đèn LED nhà xưởng B5-180"
 - `chip-led-cua-den-led-nha-xuong-B5-180.jpg`: alt "Mặt kính và các chip SMD của đèn LED nhà xưởng B5-180"

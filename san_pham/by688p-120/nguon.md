@@ -1,8 +1,8 @@
 # Nguồn dữ liệu: Đèn LED highbay Philips BY688P-120 (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng đồng ý đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-120w/philips-120w/by688p-120/
-- Thông số: trang sản phẩm trên website HLB. Tài liệu Philips cho dòng BY688P (GreenPerform Highbay G2) ghi IP65, 50.000 giờ, trên 120 lm/W nhưng chỉ có bản 130W, 145W (7 kg); mức 120W, 16.000 lm trùng với BY698P G3. Cần đối chiếu tem đèn.
+- Thông số: trang sản phẩm trên website HLB. Tài liệu Philips cho dòng BY688P (GreenPerform Highbay G2) ghi IP65, 50.000 giờ, trên 120 lm/W nhưng chỉ có bản 130W, 145W (7 kg); mức 120W, 16.000 lm trùng với BY698P G3. quangminhlighting.com cũng ghi 120W, 16.000 lm, IP65, 6,3 kg; người dùng chốt giữ thông số cũ (30/12/2026).
 - Cấu tạo: ảnh sản phẩm trên website.
 
 ## Tự tính, tự đánh giá
