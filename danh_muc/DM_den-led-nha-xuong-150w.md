@@ -6,14 +6,14 @@
 | Term ID | 70 |
 | Link danh mục | https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/ |
 | Focus keyword | đèn led nhà xưởng 150w |
-| SEO title | Đèn LED nhà xưởng 150w: 21 mẫu highbay sáng tới 19.500 lm |
-| Meta description | Đèn LED nhà xưởng 150w: 21 mẫu Philips, Rạng Đông, HLB. Xem bảng chọn theo chiều cao trần, so sánh cấp IP, giá tham khảo và nhận báo giá theo số lượng. |
+| SEO title | Đèn LED nhà xưởng 150w: 30 mẫu highbay sáng tới 30.000 lm |
+| Meta description | Đèn LED nhà xưởng 150w: 30 mẫu Philips, Rạng Đông, HLB. Xem bảng chọn theo chiều cao trần, so sánh cấp IP, giá tham khảo và nhận báo giá theo số lượng. |
 
 # B. Nội dung danh mục
 
 [KHỐI TRÊN]
 
-Đèn LED nhà xưởng 150w trong danh mục này gồm 21 model highbay (đèn treo trần cao) của Philips, Rạng Đông và HLB. Các model hợp xưởng sản xuất, nhà kho có trần cao khoảng 6-10 m, giá từ 1,5 triệu đồng, quang thông (lượng ánh sáng đèn phát ra) 12.000-19.500 lm.
+Đèn LED nhà xưởng 150w trong danh mục này gồm 30 model highbay (đèn treo trần cao) của Philips, Rạng Đông, Điện Quang, MPE và HLB. Các model hợp xưởng sản xuất, nhà kho có trần cao khoảng 6-10 m, giá từ 1,5 triệu đồng, quang thông (lượng ánh sáng đèn phát ra) 12.000-30.000 lm.
 
 Cấp IP cho biết mức chống bụi, chống nước của đèn. Xưởng khô, sạch dùng được các model IP40, xưởng bụi vừa chọn IP54, còn xưởng bụi nhiều, ẩm cao hoặc rửa nền bằng vòi chọn IP65. Cần báo giá theo số lượng hoặc tư vấn chọn model, gọi hotline 0967569588 (có Zalo).
 
@@ -37,8 +37,9 @@ Với 150W, bạn cần quyết định ba điều theo thứ tự: góc chiếu
 
 Góc chiếu có sẵn tùy model:
 
-- **Một góc cố định:** Philips BNX-150 (90 độ), Rạng Đông BD HB02L 430/150W (90 độ), BD HB01L 500/150W, BD HB03L 310/150W và BD HB03L 350/150W (120 độ).
-- **Hai góc:** các model B-series của HLB (90 hoặc 120 độ).
+- **Một góc cố định 90-95 độ:** Philips BNX-150, Rạng Đông BD HB02L 430/150W, HB04 360/150W, HB08 300/150W, Điện Quang HERA 2-150, MPE HBE-150T (90 độ) và Rạng Đông HB03 PLUS 350/150W (95 độ).
+- **Một góc cố định 120 độ:** Rạng Đông BD HB01L 500/150W, BD HB03L 310/150W và BD HB03L 350/150W.
+- **Hai góc:** các model B-series của HLB (90 hoặc 120 độ), Philips BY698P (55 hoặc 85 độ) và BY778P (55 hoặc 90 độ).
 - **Ba góc:** BUFO1-150 đến BUFO4-150 của HLB (60, 90 hoặc 120 độ).
 - **Bốn góc:** Philips BPLCE-150 và BY239P LED180 PSU GM G2 (45, 60, 90 hoặc 120 độ).
 
@@ -46,40 +47,46 @@ Còn một lựa chọn nữa là màu ánh sáng, tùy xưởng của bạn là
 
 Ra là chỉ số hoàn màu, cho biết đèn tái hiện màu vật thể đúng đến đâu (tối đa 100). Model HLB có Ra trên 70, vừa cho kho hàng và xưởng cơ khí thô. Nếu công nhân phải so màu vải, chỉ may hay kiểm hàng theo màu, chọn model Philips hoặc Rạng Đông có Ra từ 80, riêng BY239P trên 80.
 
-Số đèn tính từ diện tích và độ rọi bạn cần ở từng khu, không có một mức cố định cho mỗi mét vuông. Độ rọi (lux) là độ sáng trên mặt sàn: chỗ lắp ráp tỉ mỉ cần nhiều lux hơn lối đi trong kho. Biết góc chiếu cần dùng rồi, bạn so tiếp ba nhóm đèn 150W ở bảng dưới.
+Số đèn tính từ diện tích và độ rọi bạn cần ở từng khu, không có một mức cố định cho mỗi mét vuông. Độ rọi (lux) là độ sáng trên mặt sàn: chỗ lắp ráp tỉ mỉ cần nhiều lux hơn lối đi trong kho. Biết góc chiếu cần dùng rồi, bạn so tiếp các nhóm đèn 150W ở bảng dưới.
 
 ## So sánh các dòng đèn highbay 150w đang bán: Philips, Rạng Đông, HLB
 
-Ba nhóm 150W được xếp cạnh nhau trong bảng. Hai cột giá ghi mức thấp nhất và cao nhất của cả nhóm, còn quang thông lấy đúng số nhà sản xuất công bố.
+Bảng dưới xếp các nhóm đèn 150W cạnh nhau theo giá đang bán, cấp IP và quang thông.
 
-| Nhóm model | Giá thấp nhất (triệu đồng) | Giá cao nhất (triệu đồng) | IP, quang thông | Bảo hành |
+| Nhóm model | Giá đang bán (triệu đồng) | IP | Quang thông (lm) | Bảo hành |
 |---|---|---|---|---|
-| Philips BY239P LED180 PSU GM G2 | 3,3 | 4,7 | IP65, 19.500 lm | 24 tháng |
-| Philips BPLCE-150, BNX-150 | 1,9 | 3,0 | IP40, 16.500 lm | 24 tháng |
-| Rạng Đông BD HB03L 350/150W, 310/150W | 3,8 | 4,5 | IP65, 16.500-19.500 lm | 24 tháng |
-| Rạng Đông BD HB01L, HB02L | 2,9 | 3,8 | IP40, 12.000-15.000 lm | 24 tháng |
-| HLB B-series (B1-B9, B11, 10 model) | 1,5 | 6,6 | IP40, 19.500 lm | 2 năm |
-| HLB BUFO1-150 đến BUFO4-150 | 3,6 | 5,0 | IP54, 19.500 lm | 2 năm |
+| Philips BNX-150, BPLCE-150 | 1,9-2,1 | IP40 | 16.500 | 24 tháng |
+| Philips BY239P LED180, LED195 | 3,3-4,2 | IP65 | 19.500 | 24 tháng |
+| Philips BY698P (144W) | Liên hệ | IP65 | 25.000 | 24 tháng |
+| Philips BY778P (155W) | Liên hệ | IP66 | 30.000 | 24 tháng |
+| Rạng Đông HB04, HB08, HB06 PLUS | 1,6-1,9 | IP65 | 14.250-22.500 | 24 tháng |
+| Rạng Đông HB03 PLUS | 3,5 | IP65 | 19.500-21.000 | 24 tháng |
+| Rạng Đông BD HB03L (2 mẫu) | 3,8 | IP65 | 16.500-19.500 | 24 tháng |
+| Rạng Đông BD HB01L, BD HB02L | 2,9-3,6 | IP40 | 12.000-15.000 | 24 tháng |
+| MPE HBE-150T | 3,2 | IP65 | 24.000 | 24 tháng |
+| Điện Quang HERA 2-150 | Liên hệ | IP65 | 19.500 | 24 tháng |
+| HLB B-series (10 mẫu) | 1,5-4,9 | IP40 | 19.500 | 24 tháng |
+| HLB BUFO1-150 đến BUFO4-150 | 3,6-5,0 | IP54 | 19.500 | 24 tháng |
 
 [ẢNH: Đèn LED nhà xưởng B7-150 trong nhóm B-series 150W | alt: Đèn LED nhà xưởng B7-150, một model B-series 150W của HLB | tên file: den-led-nha-xuong-b7-150-nhom-b-series.jpg]
 
 Chênh lệch lớn nhất nằm ở quang thông. Tính từ số công bố, 19.500 lm trên 150W tương đương 130 lm/W (hiệu suất phát quang, mỗi watt điện cho 130 lumen), 16.500 lm là 110 lm/W và 12.000 lm là 80 lm/W. Cùng 150W, model có hiệu suất cao hơn thì sáng hơn. Vì vậy trong nhóm đèn LED highbay 150w Rạng Đông, BD HB01L 500/150W (12.000 lm) khác rõ so với BD HB03L 350/150W (đến 19.500 lm).
 
-Xét theo hãng, danh mục gồm 3 model [Philips 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/), 4 model [Rạng Đông 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/) và 14 model dòng [B-series, BUFO 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/) do HLB phân phối, lắp ráp tại nhà máy HALEDCO.
+Xét theo hãng, danh mục gồm 6 model [Philips 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/), 8 model [Rạng Đông 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/), 1 model Điện Quang, 1 model MPE và 14 model dòng [B-series, BUFO 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/) do HLB phân phối, lắp ráp tại nhà máy HALEDCO.
 
-Chọn Philips khi cần góc chiếu hẹp 45 độ, Ra từ 80, hoặc model IP65 giá thấp nhất danh mục (BY239P, từ khoảng 3,3 triệu đồng). Chọn Rạng Đông khi ưu tiên thương hiệu nội địa, cần Ra 80 và đa số model có góc 120 độ phủ rộng.
+Chọn Philips khi trần cao cần góc chiếu hẹp 45-55 độ, hoặc khi bạn muốn quang thông 25.000-30.000 lm để giảm số đèn phải treo. Chọn Rạng Đông khi xưởng cần IP65 với chi phí thấp, vì HB04, HB08 và HB06 PLUS có giá từ khoảng 1,6 triệu đồng. MPE HBE-150T cho 24.000 lm ở đúng 150W, còn Điện Quang HERA 2-150 có góc 90 độ và IP65.
 
-Dòng HLB hợp khi bạn muốn 19.500 lm với nhiều mức giá, thấp nhất khoảng 1,5 triệu đồng, hoặc cần IP54 có ba góc 60, 90, 120 độ. Ra của dòng này trên 70. Cần IP65 thì dùng ba model Philips, Rạng Đông nêu trên, hoặc đặt HLB cấp IP theo yêu cầu.
+Dòng HLB hợp khi bạn muốn 19.500 lm với nhiều mức giá, từ khoảng 1,5 triệu đồng, hoặc cần IP54 có ba góc 60, 90, 120 độ. Dòng này có Ra trên 70 và cho khách chọn loại chip, hãng chip, hãng nguồn khi đặt. Nếu xưởng cần IP65, bạn chọn các model IP65 trong bảng hoặc đặt HLB cấp IP theo yêu cầu.
 
 Có dòng đèn rồi, bạn xem tiếp mức giá và cách xin báo giá khi mua nhiều bộ.
 
 ## Giá đèn LED nhà xưởng 150w và cách nhận báo giá theo số lượng
 
-Giá thấp nhất là B5-150, từ khoảng 1,5 triệu đồng, cao nhất là B11-150, đến khoảng 6,6 triệu đồng. Hai model cùng thuộc B-series, cùng IP40 và 19.500 lm, nhưng so theo giá thấp nhất thì B11-150 (khoảng 3,9 triệu đồng) vẫn gấp khoảng 2,6 lần B5-150. B6-150 có giá khoảng 2,1 triệu đồng, còn BUFO4-150 (IP54) khoảng 3,6 triệu đồng.
+Giá đang bán thấp nhất là B5-150, khoảng 1,5 triệu đồng, cao nhất là BUFO3-150, khoảng 5,0 triệu đồng. Ngay trong B-series, các model cùng IP40 và 19.500 lm vẫn chênh nhau nhiều: B11-150 khoảng 3,9 triệu đồng, gấp khoảng 2,6 lần B5-150. B6-150 có giá khoảng 2,1 triệu đồng, còn BUFO4-150 (IP54) khoảng 3,6 triệu đồng.
 
 [ẢNH: Đèn LED nhà xưởng B6-150 dòng B-series 150W | alt: Đèn LED nhà xưởng B6-150 150W, model B-series của HLB | tên file: den-led-nha-xuong-b6-150-gia-tham-khao.jpg]
 
-Một bộ 150W thường nằm giữa khoảng 1,5 và 6,6 triệu đồng như trên, giá cụ thể phụ thuộc số bộ đặt và thời điểm mua. Ở B-series và BUFO, hãng chip LED hoặc hãng driver (bộ nguồn) chọn theo dự án cũng làm giá nhích lên hay xuống. Muốn đặt các thương hiệu cạnh nhau, bạn mở [bảng giá đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/tu-van/bang-gia-den-led-nha-xuong-150w/).
+Một bộ 150W thường nằm giữa khoảng 1,5 và 5,0 triệu đồng như trên, giá cụ thể phụ thuộc số bộ đặt và thời điểm mua. Ở B-series và BUFO, hãng chip LED hoặc hãng driver (bộ nguồn) chọn theo dự án cũng làm giá nhích lên hay xuống. Muốn đặt các thương hiệu cạnh nhau, bạn mở [bảng giá đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/tu-van/bang-gia-den-led-nha-xuong-150w/).
 
 Để nhận báo giá theo số lượng, bạn gửi cho HLB:
 
@@ -95,7 +102,7 @@ IP là mã hai chữ số ghi khả năng chống bụi (số đầu) và chốn
 
 - **Xưởng, kho khô, sạch, mái kín: IP40 là đủ.** Cấp này gồm 14 model: 10 model B-series, Philips BPLCE-150, BNX-150 và Rạng Đông BD HB01L, HB02L.
 - **Bụi vừa, thỉnh thoảng bị nước bắn khi dọn: IP54.** Gồm 4 model BUFO1-150 đến BUFO4-150, giá từ khoảng 3,6 triệu đồng.
-- **Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng, bột), rửa bằng vòi, ẩm cao: IP65.** Có 3 model là Philips BY239P LED180 PSU GM G2 (từ khoảng 3,3 triệu đồng), Rạng Đông BD HB03L 350/150W và BD HB03L 310/150W (đều từ khoảng 3,8 triệu đồng).
+- **Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng, bột), rửa bằng vòi, ẩm cao: IP65 trở lên.** Có 11 model IP65: Rạng Đông HB04, HB08, HB06 PLUS (khoảng 1,6-1,9 triệu đồng), HB03 PLUS và hai mẫu BD HB03L (khoảng 3,5-3,8 triệu đồng), MPE HBE-150T (khoảng 3,2 triệu đồng), Philips BY239P LED180, LED195 (khoảng 3,3-4,2 triệu đồng), Philips BY698P và Điện Quang HERA 2-150. Philips BY778P đạt IP66.
 
 [ẢNH: Đèn LED nhà xưởng BUFO1-150, model IP54 dòng BUFO | alt: Đèn LED nhà xưởng Highbay BUFO1-150 IP54 150W cho xưởng có bụi vừa | tên file: den-led-nha-xuong-bufo1-150-ip54.jpg]
 
@@ -122,9 +129,9 @@ Tóm lại, với đèn LED nhà xưởng 150w, bạn dựa vào độ cao treo 
 
 - **Xưởng khô, sạch, trần 6-8 m, cần chi phí thấp:** model IP40 như B-series (giá từ 1,5 triệu đồng) hoặc Philips BNX-150.
 - **Xưởng có bụi vừa:** BUFO1-150 đến BUFO4-150 (IP54).
-- **Xưởng bụi nhiều hoặc phải rửa nền bằng vòi:** Philips BY239P, Rạng Đông BD HB03L 350/150W hoặc 310/150W (IP65).
+- **Xưởng bụi nhiều hoặc phải rửa nền bằng vòi:** các model IP65 như Rạng Đông HB04, HB08, HB06 PLUS nếu cần chi phí thấp, hoặc MPE HBE-150T, Philips BY239P nếu cần góc chiếu hay quang thông khác.
 - **Xưởng khô, trần 8-10 m:** model góc 90 độ như B-series, Philips BNX-150 hoặc Rạng Đông BD HB02L 430/150W.
-- **Trần 10-12 m, cần góc chiếu hẹp:** model có góc 60 độ như dòng BUFO, Philips BPLCE-150 hoặc BY239P, nên tính độ rọi trước khi đặt.
+- **Trần 10-12 m, cần góc chiếu hẹp:** model có góc 55-60 độ như dòng BUFO, Philips BPLCE-150, BY239P LED180, BY698P hoặc BY778P, nên tính độ rọi trước khi đặt.
 
 Muốn biết xưởng cần bao nhiêu bộ 150W, bạn nhắn cho HLB mặt bằng, độ cao trần, độ rọi cần đạt, môi trường xưởng và số bộ dự kiến. Kỹ sư chọn model, tính số đèn bằng DIALux miễn phí và gửi kết quả cùng báo giá. Bạn liên hệ qua hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Dự án, đại lý và nhà thầu được tư vấn chính sách chiết khấu theo số lượng.
 
@@ -142,7 +149,7 @@ Bóng cao áp dùng lâu năm còn sáng yếu đi so với lúc mới, nên đo
 
 ### Có đặt góc chiếu hoặc cấu hình theo dự án không
 
-Được, nhưng chỉ với B-series và BUFO. Nếu 150W mặc định chưa khớp, bạn có thể yêu cầu đổi công suất, màu ánh sáng, góc chiếu, cấp IP hoặc in logo. HLB xác nhận khi bạn nêu cấu hình và số lượng dự kiến. Philips và Rạng Đông giữ cấu hình của hãng: góc chiếu từng model xem ở phần chọn đèn theo chiều cao trần, nhiệt độ màu HLB xác nhận khi báo giá.
+Được, nhưng chỉ với B-series và BUFO. Nếu 150W mặc định chưa khớp, bạn có thể yêu cầu đổi công suất, màu ánh sáng, góc chiếu, cấp IP hoặc in logo. HLB xác nhận khi bạn nêu cấu hình và số lượng dự kiến. Philips, Rạng Đông, Điện Quang và MPE giữ cấu hình của hãng: góc chiếu từng model xem ở phần chọn đèn theo chiều cao trần, nhiệt độ màu HLB xác nhận khi báo giá.
 
 # C. Ghi chú cho người duyệt
 
@@ -153,6 +160,7 @@ Bóng cao áp dùng lâu năm còn sáng yếu đi so với lúc mới, nên đo
 - Người dùng chốt 23/12/2026: nội dung không giới hạn cấp IP theo hàng đang đăng, HLB nhận tìm và phân phối model hãng khác theo nhu cầu (Knowledge mục 1).
 - **Hai mức giá (người dùng chốt 23/12/2026):** bảng ghi giá thấp nhất (`price`) và giá cao nhất (`regular_price`) trên website, lấy từ `du_lieu_san_pham_HLB_23-12-2026.csv`; dòng gộp nhiều model ghi mức thấp nhất và cao nhất của cả nhóm.
 - **Lưu ý dữ liệu:** Rạng Đông BD HB03L 350/150W ghi quang thông 3 giá trị (18000/19500/19500), bảng ghi 18.000-19.500 lm. Tài liệu Signify về dòng highbay Philips thay đèn cao áp ghi quy đổi theo từng mã (ví dụ mã 160W thay HPI 400W), không có mã khớp model 150W trong danh mục, nên FAQ không nêu một con số quy đổi chung. Các mốc chiều cao và góc chiếu trong bảng là kinh nghiệm phổ biến, có nói rõ không phải tiêu chuẩn.
+- **Cập nhật 30/12/2026 (người dùng duyệt), thay số liệu và cách ghi hai mức giá của 23/12 ở trên:** 30 sản phẩm theo API cửa hàng và CSV 30/12/2026 (Philips 6, Rạng Đông 8, Điện Quang 1, MPE 1, HLB 14; IP40 14, IP54 4, IP65 11, IP66 1). Bảng so sánh và đoạn giá ghi giá đang bán (`price`), không ghi giá niêm yết. Rạng Đông BD HB02L ghi 15.000 lm theo CSV, mô tả trên trang sản phẩm ghi 16.000 lm, chưa xác minh. Chưa có góc chiếu của Rạng Đông HB06 PLUS và Philips BY239P LED195 nên không liệt kê ở phần góc chiếu.
 - **[CẦN BỔ SUNG] còn lại:** 0.
 - **Bài blog trùng intent:** "Bảng giá đèn LED nhà xưởng 150W trên thị trường" (https://denlednhaxuongcaocap.com/tu-van/bang-gia-den-led-nha-xuong-150w/). Phân vai: danh mục giữ từ khóa chọn mua và báo giá theo model đang bán, bài blog giữ từ khóa tra giá theo thương hiệu, hai bên link qua lại. Outline nhắc trỏ sang bài tính số đèn nhưng website chưa có bài này (tìm "tính số lượng", "tính số đèn", "độ rọi" không ra bài phù hợp) nên không đặt link. Đề xuất blog "cách tính số lượng đèn nhà xưởng".
 - **Danh mục khác nên nạp tiếp:** không có thêm.

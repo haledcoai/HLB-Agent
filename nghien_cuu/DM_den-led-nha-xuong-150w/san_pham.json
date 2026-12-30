@@ -1,9 +1,190 @@
 [
   {
+    "id": 9810,
+    "ten": "Đèn LED highbay MPE HBE-150T 150W",
+    "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/mpe-hbe-150t/",
+    "gia": 3248500,
+    "gia_cao": 3248500,
+    "thong_so": {
+      "brand": "MPE",
+      "bh": "24 tháng",
+      "ip": "IP65",
+      "w": "150",
+      "pf": ">0.9",
+      "lm": "24000",
+      "life": "50000",
+      "cct": "6500K",
+      "ra": ">80",
+      "cert": "",
+      "goc": "90°"
+    }
+  },
+  {
+    "id": 9797,
+    "ten": "Đèn LED highbay Philips BY778P LED300 155W",
+    "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/by778p-led300-155w/",
+    "gia": 0,
+    "gia_cao": 0,
+    "thong_so": {
+      "brand": "Philips",
+      "bh": "24 tháng",
+      "ip": "IP66, IK08, CE, RoHS",
+      "w": "155",
+      "pf": "0.95",
+      "lm": "30000",
+      "life": "100.000 giờ (L70B50, ở 35 °C)",
+      "cct": "4000K, 6500K",
+      "ra": "80",
+      "cert": "",
+      "goc": "90° (bản WB), 55° (bản NB)"
+    }
+  },
+  {
+    "id": 9767,
+    "ten": "Đèn LED highbay Philips BY698P G5 LED250 144W",
+    "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/by698p-g5-led250-144w/",
+    "gia": 0,
+    "gia_cao": 0,
+    "thong_so": {
+      "brand": "Philips",
+      "bh": "24 tháng",
+      "ip": "IP65, IK08, CE, RoHS",
+      "w": "144",
+      "pf": "0.95",
+      "lm": "25000",
+      "life": "75.000 giờ (L70B50, ở 35 °C)",
+      "cct": "4000K, 6500K",
+      "ra": "80",
+      "cert": "",
+      "goc": "85° (bản WB) hoặc 55° (bản NB)"
+    }
+  },
+  {
+    "id": 9737,
+    "ten": "Đèn LED highbay Điện Quang HERA 2-150",
+    "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/dien-quang-150w/hera-2-150/",
+    "gia": 0,
+    "gia_cao": 0,
+    "thong_so": {
+      "brand": "Điện Quang",
+      "bh": "24 tháng",
+      "ip": "IP65, IK08, TCVN 7722-1, TCVN 7186",
+      "w": "150",
+      "pf": "Từ 0,9",
+      "lm": "19500",
+      "life": "50.000 giờ (L70)",
+      "cct": "3000K, 4000K, 5000K, 6500K",
+      "ra": "Từ 70",
+      "cert": "",
+      "goc": "90°"
+    }
+  },
+  {
+    "id": 9705,
+    "ten": "Đèn LED highbay Rạng Đông HB06 PLUS 300/150W",
+    "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/hb06-plus-300-150w/",
+    "gia": 1915000,
+    "gia_cao": 1915000,
+    "thong_so": {
+      "brand": "Rạng Đông",
+      "bh": "24 tháng",
+      "ip": "IP65, TCVN 7722-2-1, TCVN 10885-2-1",
+      "w": "150",
+      "pf": "0.95",
+      "lm": "21.750 lm (3000K), 22.500 lm (4000K, 6500K)",
+      "life": "50000",
+      "cct": "3000K, 4000K, 6500K",
+      "ra": "Từ 80",
+      "cert": "",
+      "goc": ""
+    }
+  },
+  {
+    "id": 9694,
+    "ten": "Đèn LED highbay Rạng Đông HB03 PLUS 350/150W",
+    "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/hb03-plus-350-150w/",
+    "gia": 3467000,
+    "gia_cao": 3467000,
+    "thong_so": {
+      "brand": "Rạng Đông",
+      "bh": "24 tháng",
+      "ip": "IP65, IK08, TCVN 7722-2-1, TCVN 10885-2-1",
+      "w": "150",
+      "pf": "0.95",
+      "lm": "19.500 lm (3000K), 21.000 lm (4000K, 6500K)",
+      "life": "50000",
+      "cct": "3000K, 4000K, 6500K",
+      "ra": "80",
+      "cert": "",
+      "goc": "95°"
+    }
+  },
+  {
+    "id": 9481,
+    "ten": "Đèn LED nhà xưởng Philips BY239P LED195 PSU GM G2 150W",
+    "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/by239p-led195-150w/",
+    "gia": 4188100,
+    "gia_cao": 5983000,
+    "thong_so": {
+      "brand": "Philips",
+      "bh": "24 tháng",
+      "ip": "IP65, IK06, CE",
+      "w": "150",
+      "pf": "0.95",
+      "lm": "19500",
+      "life": "30.000 giờ (ở môi trường 35 °C)",
+      "cct": "4000K, 6500K",
+      "ra": ">80",
+      "cert": "",
+      "goc": ""
+    }
+  },
+  {
+    "id": 9462,
+    "ten": "Đèn LED highbay Rạng Đông HB04 360/150W",
+    "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/hb04-360-150w/",
+    "gia": 1611000,
+    "gia_cao": 1611000,
+    "thong_so": {
+      "brand": "Rạng Đông",
+      "bh": "24 tháng",
+      "ip": "IP65, TCVN 7722-2-1, TCVN 10885-2-1",
+      "w": "150",
+      "pf": "từ 0,6",
+      "lm": "14.250 lm (3000K), 15.000 lm (4000K, 6500K)",
+      "life": "25000",
+      "cct": "3000K, 4000K, 6500K",
+      "ra": "80",
+      "cert": "",
+      "goc": "90°"
+    }
+  },
+  {
+    "id": 9432,
+    "ten": "Đèn LED highbay Rạng Đông HB08 300/150W",
+    "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/hb08-300-150w/",
+    "gia": 1778000,
+    "gia_cao": 1778000,
+    "thong_so": {
+      "brand": "Rạng Đông",
+      "bh": "24 tháng",
+      "ip": "IP65, TCVN 7722-2-1, TCVN 10885-2-1",
+      "w": "150",
+      "pf": "0.95",
+      "lm": "21.000 lm (3000K), 21.750 lm (4000K, 6500K)",
+      "life": "30000",
+      "cct": "3000K, 4000K, 6500K",
+      "ra": "80",
+      "cert": "",
+      "goc": "90°"
+    }
+  },
+  {
     "id": 5478,
     "ten": "Đèn LED nhà xưởng 150w Philips BY239P LED180 PSU GM G2",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/by239p-led180-psu-gm-g2/",
     "gia": 3299000,
+    "gia_cao": 4650000,
     "thong_so": {
       "brand": "Philips",
       "bh": "24 tháng",
@@ -23,10 +204,11 @@
     "ten": "Đèn LED nhà xưởng Philips BPLCE-150",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/bplce-150/",
     "gia": 2110000,
+    "gia_cao": 2980000,
     "thong_so": {
       "brand": "Philips",
       "bh": "24 tháng",
-      "ip": "IP40, CE, RoHS",
+      "ip": "IP40/IP65, CE, RoHS",
       "w": "150",
       "pf": "0.9",
       "lm": "16500",
@@ -42,6 +224,7 @@
     "ten": "Đèn LED nhà xưởng 150w Philips BNX-150",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/bnx-150/",
     "gia": 1900000,
+    "gia_cao": 2546000,
     "thong_so": {
       "brand": "Philips",
       "bh": "24 tháng",
@@ -61,6 +244,7 @@
     "ten": "Đèn LED highbay Rạng Đông BD HB03L 350/150W",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/bd-hb03l-350-150w/",
     "gia": 3819000,
+    "gia_cao": 4523000,
     "thong_so": {
       "brand": "Rạng Đông",
       "bh": "24 tháng",
@@ -80,10 +264,11 @@
     "ten": "Đèn LED highbay Rạng Đông BD HB03L 310/150W",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/bd-hb03l-310-150w/",
     "gia": 3785000,
+    "gia_cao": 4250000,
     "thong_so": {
       "brand": "Rạng Đông",
       "bh": "24 tháng",
-      "ip": "IP40, CE, RoHS",
+      "ip": "IP65, CE, RoHS",
       "w": "150",
       "pf": "0.9",
       "lm": "16500",
@@ -99,6 +284,7 @@
     "ten": "Đèn led nhà xưởng Rạng Đông BD HB01L 500/150W",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/bd-hb01l-500-150w/",
     "gia": 3565000,
+    "gia_cao": 3789000,
     "thong_so": {
       "brand": "Rạng Đông",
       "bh": "24 tháng",
@@ -118,6 +304,7 @@
     "ten": "Đèn led nhà xưởng Rạng Đông BD HB02L 430/150W",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/bd-hb02l-430-150w/",
     "gia": 2887500,
+    "gia_cao": 3150000,
     "thong_so": {
       "brand": "Rạng Đông",
       "bh": "24 tháng",
@@ -133,48 +320,11 @@
     }
   },
   {
-    "id": 5063,
-    "ten": "Đèn LED nhà xưởng B7-150",
-    "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/b7-150/",
-    "gia": 1666000,
-    "thong_so": {
-      "brand": "Đèn led nhà xưởng cao cấp",
-      "bh": "24 tháng",
-      "ip": "IP40, CE, RoHS",
-      "w": "150",
-      "pf": "0.8",
-      "lm": "19500",
-      "life": "50000-65000",
-      "cct": "2700-3500,5500-6700",
-      "ra": ">70",
-      "cert": "CE. RoHS",
-      "goc": "90 /120"
-    }
-  },
-  {
-    "id": 5058,
-    "ten": "Đèn LED nhà xưởng B6-150",
-    "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/b6-150/",
-    "gia": 2091000,
-    "thong_so": {
-      "brand": "Đèn led nhà xưởng cao cấp",
-      "bh": "24 tháng",
-      "ip": "IP40, CE, RoHS",
-      "w": "150",
-      "pf": "0.8",
-      "lm": "19500",
-      "life": "50000-65000",
-      "cct": "2700-3500,5500-6700",
-      "ra": ">70",
-      "cert": "CE. RoHS",
-      "goc": "90 /120"
-    }
-  },
-  {
     "id": 5108,
     "ten": "Đèn LED nhà xưởng BUFO4-150",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/bufo4-150/",
     "gia": 3570000,
+    "gia_cao": 3570000,
     "thong_so": {
       "brand": "Đèn led nhà xưởng cao cấp",
       "bh": "24 tháng",
@@ -194,6 +344,7 @@
     "ten": "Đèn LED nhà xưởng Highbay BUFO3-150",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/bufo3-150/",
     "gia": 4998000,
+    "gia_cao": 4998000,
     "thong_so": {
       "brand": "Đèn led nhà xưởng cao cấp",
       "bh": "24 tháng",
@@ -213,6 +364,7 @@
     "ten": "Đèn LED nhà xưởng Highbay BUFO2-150",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/bufo2-150/",
     "gia": 4012000,
+    "gia_cao": 4012000,
     "thong_so": {
       "brand": "Đèn led nhà xưởng cao cấp",
       "bh": "24 tháng",
@@ -232,6 +384,7 @@
     "ten": "Đèn LED nhà xưởng Highbay BUFO1-150",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/bufo1-150/",
     "gia": 4250000,
+    "gia_cao": 4250000,
     "thong_so": {
       "brand": "Đèn led nhà xưởng cao cấp",
       "bh": "24 tháng",
@@ -251,6 +404,7 @@
     "ten": "Đèn LED nhà xưởng B9-150",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/b9-150/",
     "gia": 3230000,
+    "gia_cao": 3230000,
     "thong_so": {
       "brand": "Đèn led nhà xưởng cao cấp",
       "bh": "24 tháng",
@@ -270,6 +424,7 @@
     "ten": "Đèn LED nhà xưởng B8-150",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/b8-150/",
     "gia": 4930000,
+    "gia_cao": 4930000,
     "thong_so": {
       "brand": "Đèn led nhà xưởng cao cấp",
       "bh": "24 tháng",
@@ -285,10 +440,51 @@
     }
   },
   {
+    "id": 5063,
+    "ten": "Đèn LED nhà xưởng B7-150",
+    "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/b7-150/",
+    "gia": 1666000,
+    "gia_cao": 1666000,
+    "thong_so": {
+      "brand": "Đèn led nhà xưởng cao cấp",
+      "bh": "24 tháng",
+      "ip": "IP40, CE, RoHS",
+      "w": "150",
+      "pf": "0.8",
+      "lm": "19500",
+      "life": "50000-65000",
+      "cct": "2700-3500,5500-6700",
+      "ra": ">70",
+      "cert": "CE. RoHS",
+      "goc": "90 /120"
+    }
+  },
+  {
+    "id": 5058,
+    "ten": "Đèn LED nhà xưởng B6-150",
+    "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/b6-150/",
+    "gia": 2091000,
+    "gia_cao": 2091000,
+    "thong_so": {
+      "brand": "Đèn led nhà xưởng cao cấp",
+      "bh": "24 tháng",
+      "ip": "IP40, CE, RoHS",
+      "w": "150",
+      "pf": "0.8",
+      "lm": "19500",
+      "life": "50000-65000",
+      "cct": "2700-3500,5500-6700",
+      "ra": ">70",
+      "cert": "CE. RoHS",
+      "goc": "90 /120"
+    }
+  },
+  {
     "id": 1125,
     "ten": "Đèn LED nhà xưởng Highbay B4-150",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/b4-150/",
     "gia": 1887000,
+    "gia_cao": 3345000,
     "thong_so": {
       "brand": "Đèn led nhà xưởng cao cấp",
       "bh": "24 tháng",
@@ -299,7 +495,7 @@
       "life": "50000-65000",
       "cct": "2700-3500K, 5500-6700",
       "ra": ">70",
-      "cert": "ISO, CE, RoHS",
+      "cert": "CE, RoHS",
       "goc": "90/120 (°)"
     }
   },
@@ -308,6 +504,7 @@
     "ten": "Đèn LED nhà xưởng Highbay B3-150",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/b3-150/",
     "gia": 2614050,
+    "gia_cao": 4356750,
     "thong_so": {
       "brand": "Đèn led nhà xưởng cao cấp",
       "bh": "24 tháng",
@@ -327,6 +524,7 @@
     "ten": "Đèn LED nhà xưởng Highbay B1-150",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/b1-150/",
     "gia": 3829500,
+    "gia_cao": 6482500,
     "thong_so": {
       "brand": "Đèn led nhà xưởng cao cấp",
       "bh": "24 tháng",
@@ -337,7 +535,7 @@
       "life": "50000-65000",
       "cct": "2700-3500K, 5500-6700K",
       "ra": ">70",
-      "cert": "ISO, CE, RoHS",
+      "cert": "CE, RoHS",
       "goc": "90/120 (°)"
     }
   },
@@ -346,6 +544,7 @@
     "ten": "Đèn LED nhà xưởng Highbay B2-150",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/b2-150/",
     "gia": 2947050,
+    "gia_cao": 4999750,
     "thong_so": {
       "brand": "Đèn led nhà xưởng cao cấp",
       "bh": "24 tháng",
@@ -356,7 +555,7 @@
       "life": "50000-65000",
       "cct": "2700-3500K, 5500-6700K",
       "ra": ">70",
-      "cert": "ISO, CE, RoHS",
+      "cert": "CE, RoHS",
       "goc": "90/120 (°)"
     }
   },
@@ -365,6 +564,7 @@
     "ten": "Đèn LED nhà xưởng Highbay B5-150",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/b5-150/",
     "gia": 1510277,
+    "gia_cao": 2683795,
     "thong_so": {
       "brand": "Đèn led nhà xưởng cao cấp",
       "bh": "24 tháng",
@@ -375,7 +575,7 @@
       "life": "50000-65000",
       "cct": "2700-3500K, 5500-6700K",
       "ra": ">70",
-      "cert": "ISO, CE, RoHS",
+      "cert": "CE, RoHS",
       "goc": "90/120 (°)"
     }
   },
@@ -384,6 +584,7 @@
     "ten": "Đèn LED nhà xưởng Highbay B11-150",
     "link": "https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/b11-150/",
     "gia": 3889500,
+    "gia_cao": 6582500,
     "thong_so": {
       "brand": "Đèn led nhà xưởng cao cấp",
       "bh": "24 tháng",
@@ -394,7 +595,7 @@
       "life": "50000-65000",
       "cct": "2700-3500K, 5500-6700K",
       "ra": ">70",
-      "cert": "ISO, CE, RoHS",
+      "cert": "CE, RoHS",
       "goc": "90/120 (°)"
     }
   }
