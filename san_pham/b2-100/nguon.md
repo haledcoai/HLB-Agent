@@ -1,6 +1,6 @@
 # Nguồn dữ liệu: Đèn LED công nghiệp B2-100 (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/b2-100/
 - Thông số: trang sản phẩm trên website HLB; mẫu mang tên dòng của HLB nên không có tài liệu hãng khác để đối chiếu.
 - Cấu tạo: ảnh sản phẩm và mô tả cũ trên website.
