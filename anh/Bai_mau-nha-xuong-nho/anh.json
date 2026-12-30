@@ -101,7 +101,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Nhà xưởng khung thép mái tôn 1 tầng nhìn từ bên ngoài",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9718,
       "dai_dien": true,
       "ghi_chu": "Thay ảnh trùng với bài mẫu nhà xưởng 200m2 bằng khung cắt từ video, Google chưa có ảnh này; ảnh minh họa, không phải công trình HLB",
       "prompt": "",
@@ -115,7 +115,11 @@
       "da_thu_video": "",
       "ly_do_doi_ten": "Tên cũ trùng ảnh đã có trên website và không tả ảnh mới",
       "khop_ngu_canh": "Đoạn nói kiểu khung thép mái tôn 1 tầng, mái tôn hấp nhiệt; ảnh cho thấy đúng nhà thép 1 tầng mái tôn vách tôn nhìn từ ngoài",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 30/12/2026",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/nha-xuong-khung-thep-vach-ton-co-mai-hien.jpg",
+      "sha_da_tai": "40ce60e28309ec6ebe9ea9030eed40a7acfca2faeec90d2fe0679081317d3cd1",
+      "chu_thich_da_ghi": "Mái tôn phủ kín hấp nhiệt mạnh nên cần lớp cách nhiệt và đèn treo thấp hơn mái"
     },
     {
       "ten": "nha-xuong-200m2-be-tong-cot-thep.jpg",
@@ -127,7 +131,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Nhà xưởng bê tông cốt thép cột dầm to",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9719,
       "dai_dien": false,
       "ghi_chu": "Thay ảnh trùng với bài mẫu nhà xưởng 200m2 bằng ảnh số 2 bạn đã gửi; ảnh này cũng có một ô nhỏ trong ảnh ghép 8 kiểu của bài. Chưa tìm được video sạch cho kiểu này",
       "prompt": "",
@@ -141,7 +145,11 @@
       "da_thu_video": "",
       "ly_do_doi_ten": "Tên cũ trùng ảnh đã có trên website và không tả ảnh mới",
       "khop_ngu_canh": "Đoạn nói dầm bê tông to, đèn đặt lệch sang giữa hai dầm; ảnh thấy rõ dầm và khoảng trống giữa các dầm",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 30/12/2026",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/cot-dam-be-tong-cot-thep-dang-thi-cong.jpg",
+      "sha_da_tai": "5fc3089a3c26d1553936bbeba11d1bf4d716ec6fd6ce519758f6d63883acbfce",
+      "chu_thich_da_ghi": "Dầm bê tông to chia trần thành từng ô, đèn nên đặt ở khoảng giữa hai dầm"
     },
     {
       "ten": "nha-xuong-200m2-gac-lung.jpg",
@@ -153,7 +161,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Nhà xưởng có gác lửng ở đầu hồi",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9720,
       "dai_dien": false,
       "ghi_chu": "Thay ảnh trùng với bài mẫu nhà xưởng 200m2 bằng khung cắt từ video, Google chưa có ảnh này; ảnh minh họa, không phải công trình HLB",
       "prompt": "",
@@ -167,7 +175,11 @@
       "da_thu_video": "",
       "ly_do_doi_ten": "Tên cũ trùng ảnh đã có trên website và không tả ảnh mới",
       "khop_ngu_canh": "Đoạn nói gác lửng thêm sàn dùng, cần cầu thang thoát nạn; ảnh cho thấy sàn gác, lan can và cầu thang trong xưởng",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 30/12/2026",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/gac-lung-be-tong-co-lan-can-trong-nha-xuong.jpg",
+      "sha_da_tai": "be27f44b7e7f609f89d6f71f84ed27986b2eac4d0b8dc6bbabdd3445a5c2c83b",
+      "chu_thich_da_ghi": "Sàn gác lửng cho thêm diện tích dùng, khu bên dưới trần thấp cần đèn tuýp hoặc panel"
     },
     {
       "ten": "nha-xuong-200m2-ket-hop-van-phong.jpg",
@@ -179,7 +191,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Nhà xưởng có khối văn phòng phía trước",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9721,
       "dai_dien": false,
       "ghi_chu": "Thay ảnh trùng với bài mẫu nhà xưởng 200m2 bằng khung cắt từ video, Google chưa có ảnh này; ảnh minh họa, không phải công trình HLB",
       "prompt": "",
@@ -193,7 +205,11 @@
       "da_thu_video": "",
       "ly_do_doi_ten": "Tên cũ trùng ảnh đã có trên website và không tả ảnh mới",
       "khop_ngu_canh": "Đoạn nói khối văn phòng một đến hai tầng gắn với xưởng; ảnh cho thấy khối văn phòng 2 tầng liền xưởng trong cùng một nhà",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 30/12/2026",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/nha-xuong-co-khoi-van-phong-lien-ke.jpg",
+      "sha_da_tai": "7a11baedaab0e3f5e129ab26794b4baf6d5658581cd3250ec13ca591638707cd",
+      "chu_thich_da_ghi": "Khối văn phòng hai tầng nối liền xưởng, hai khu cần mức sáng và loại đèn khác nhau"
     },
     {
       "ten": "nha-xuong-200m2-2-tang.jpg",
@@ -205,7 +221,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Nhà xưởng 2 tầng nhìn từ bên ngoài",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9722,
       "dai_dien": false,
       "ghi_chu": "Thay ảnh trùng với bài mẫu nhà xưởng 200m2 bằng ảnh số 6 bạn đã gửi; ảnh này cũng có một ô nhỏ trong ảnh ghép 8 kiểu của bài. Chưa tìm được video sạch cho kiểu này",
       "prompt": "",
@@ -219,7 +235,11 @@
       "da_thu_video": "",
       "ly_do_doi_ten": "Tên cũ trùng ảnh đã có trên website và không tả ảnh mới",
       "khop_ngu_canh": "Đoạn nói xưởng 2 tầng, tầng 1 nhập xuất hàng, chọn đèn theo từng tầng; ảnh cho thấy 2 hàng cửa sổ và cửa hàng tầng 1",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 30/12/2026",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/nha-xuong-hai-tang-vach-ton-nhieu-cua-so.jpg",
+      "sha_da_tai": "bc11d35b3f95264753e9e1393d9dd140dd4bf9eefca7f9877ccc6d86f96c670e",
+      "chu_thich_da_ghi": "Mỗi tầng có chiều cao riêng nên cần chọn công suất và góc chiếu đèn riêng cho từng tầng"
     },
     {
       "ten": "nha-xuong-200m2-mai-vom.jpg",
@@ -231,7 +251,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Nhà xưởng mái vòm một nhịp",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9723,
       "dai_dien": false,
       "ghi_chu": "Thay ảnh trùng với bài mẫu nhà xưởng 200m2 bằng ảnh số 5 bạn đã gửi; ảnh này cũng có một ô nhỏ trong ảnh ghép 8 kiểu của bài. Chưa tìm được video sạch cho kiểu này",
       "prompt": "",
@@ -245,7 +265,11 @@
       "da_thu_video": "",
       "ly_do_doi_ten": "Tên cũ trùng ảnh đã có trên website và không tả ảnh mới",
       "khop_ngu_canh": "Đoạn nói đỉnh vòm cao còn hai bên thấp; ảnh thấy rõ độ cong của mái và chênh cao giữa đỉnh với hai bên",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 30/12/2026",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/nha-xuong-mai-vom-tuong-xay.jpg",
+      "sha_da_tai": "bbd74c02fa83a90adad213b52bbbd62ca54358457c77baad585f6efd9a4a9bfd",
+      "chu_thich_da_ghi": "Đỉnh vòm cao, hai bên thấp nên đèn cần dây treo chỉnh được độ dài"
     },
     {
       "ten": "nha-kho-200m2.jpg",
@@ -257,7 +281,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Nhà kho nhỏ có kệ hàng và lối đi",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9724,
       "dai_dien": false,
       "ghi_chu": "Thay ảnh trùng với bài mẫu nhà xưởng 200m2 bằng ảnh số 7 bạn đã gửi; ảnh này cũng có một ô nhỏ trong ảnh ghép 8 kiểu của bài. Chưa tìm được video sạch cho kiểu này",
       "prompt": "",
@@ -271,7 +295,11 @@
       "da_thu_video": "",
       "ly_do_doi_ten": "Tên cũ trùng ảnh đã có trên website và không tả ảnh mới",
       "khop_ngu_canh": "Đoạn nói đèn nằm thẳng trên lối đi giữa các dãy kệ; ảnh cho thấy kệ hàng hai bên và lối đi giữa kho nhỏ",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 30/12/2026",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/kho-hang-nho-xep-thung-carton-tren-ke.jpg",
+      "sha_da_tai": "4bfdb4fd03520cb1e6532293adb930da1124b5ac2941ff06f1bc9fa94e27be2d",
+      "chu_thich_da_ghi": "Kho xếp hàng cao hai bên, đèn cần nằm thẳng trên lối đi để tầng thấp đủ sáng"
     },
     {
       "ten": "nha-xuong-200m2-khu-boc-xep.jpg",
@@ -283,7 +311,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Xưởng có mái hiên bốc xếp hàng",
       "url_website": null,
-      "media_id": null,
+      "media_id": 9725,
       "dai_dien": false,
       "ghi_chu": "Thay ảnh trùng với bài mẫu nhà xưởng 200m2 bằng khung cắt từ video, Google chưa có ảnh này; ảnh minh họa, không phải công trình HLB",
       "prompt": "",
@@ -297,7 +325,11 @@
       "da_thu_video": "",
       "ly_do_doi_ten": "Tên cũ trùng ảnh đã có trên website và không tả ảnh mới",
       "khop_ngu_canh": "Đoạn nói mái hiên vươn ra cho xe vào bốc hàng, mưa hắt cần IP65; ảnh cho thấy mái hiên, cửa hàng và sân xe",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng duyệt trên bảng 30/12/2026",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/mai-hien-boc-xep-truoc-cua-cuon-nha-xuong.jpg",
+      "sha_da_tai": "1d437fe0547083bd778168314c96869e6b255cb6af54208eb4a579c951b05886",
+      "chu_thich_da_ghi": "Mái hiên che khu bốc dỡ hàng, đèn lắp tại đây cần đạt IP65 vì mưa hắt"
     }
   ]
 }
