@@ -1,12 +1,12 @@
 # Nguồn dữ liệu: Đèn led nhà xưởng Rạng Đông BD HB02L 430/100W (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/rang-dong-100w/bd-hb02l-430-100w/
 - Thông số: https://rangdong.com.vn/den-led-highbay-nha-xuong-hb02-430-100w-pr102.html
 - Hướng dẫn lắp, màu dây, lưu ý sử dụng: https://rangdong.com.vn/uploads/tailieu/hdsd/Highbay.pdf
 - Cấu tạo: ảnh sản phẩm trên website và datasheet Rạng Đông HB02 (https://en.rangdong.com.vn/static/DataSheet_Final/HB02 LED HIGH BAY LIGHT_Datasheet.pdf)
 - IP40 giữ theo website; trang hãng không ghi cấp IP cho HB02.
-- Chỗ khác với trang đang công khai: website thiếu mức 9.500 lm của bản 3000K.
+- Chỗ khác với trang trước ngày 30/12/2026: website thiếu mức 9.500 lm của bản 3000K.
 
 ## Tự tính, tự đánh giá
 - Số đèn: công thức ở file 2 mục 8.2.

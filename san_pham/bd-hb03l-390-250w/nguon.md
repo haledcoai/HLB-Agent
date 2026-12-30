@@ -1,11 +1,11 @@
 # Nguồn dữ liệu: Đèn LED highbay Rạng Đông BD HB03L 390/250W (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/rang-dong-250w/bd-hb03l-390-250w/
 - Thông số: https://rangdong.com.vn/den-led-highbay-nha-xuong-hb03-390-250w-pr2110.html
 - Hướng dẫn lắp, màu dây, lưu ý sử dụng: https://rangdong.com.vn/uploads/tailieu/hdsd/Highbay.pdf
 - Cấu tạo: ảnh sản phẩm trên website và datasheet Rạng Đông HB03 (https://en.rangdong.com.vn/static/DataSheet_Final/HB03 UFO LED HIGH BAY_Datasheet.pdf)
-- Chỗ khác với trang đang công khai: mô tả cũ ghi chip Samsung, trang hãng ghi chip Lumileds.
+- Chỗ khác với trang trước ngày 30/12/2026: mô tả cũ ghi chip Samsung, trang hãng ghi chip Lumileds.
 
 ## Tự tính, tự đánh giá
 - Số đèn: công thức ở file 2 mục 8.2.

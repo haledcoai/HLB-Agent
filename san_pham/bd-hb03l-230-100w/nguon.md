@@ -1,6 +1,6 @@
 # Nguồn dữ liệu: Đèn LED highbay Rạng Đông BD HB03L 230/100W (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/rang-dong-100w/bd-hb03l-230-100w/
 - Thông số: https://rangdong.com.vn/den-led-highbay-nha-xuong-hb03-230-100w-pr986.html
 - Hướng dẫn lắp, màu dây, lưu ý sử dụng: https://rangdong.com.vn/uploads/tailieu/hdsd/Highbay.pdf

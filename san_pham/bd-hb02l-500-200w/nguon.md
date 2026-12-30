@@ -1,12 +1,12 @@
 # Nguồn dữ liệu: Đèn LED highbay BD HB02L 500/200W Rạng Đông (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/rang-dong-200w/bd-hb02l-500-200w/
 - Thông số: https://rangdong.com.vn/den-led-highbay-nha-xuong-hb02-500-200w-pr1401.html
 - Hướng dẫn lắp, màu dây, lưu ý sử dụng: https://rangdong.com.vn/uploads/tailieu/hdsd/Highbay.pdf
 - Cấu tạo: ảnh sản phẩm trên website và datasheet Rạng Đông HB02 (https://en.rangdong.com.vn/static/DataSheet_Final/HB02 LED HIGH BAY LIGHT_Datasheet.pdf)
 - IP40 giữ theo website; trang hãng không ghi cấp IP cho HB02.
-- Chỗ khác với trang đang công khai: website xếp thứ tự quang thông và nhiệt độ màu ngược nhau: 19.000 lm là của bản 3000K.
+- Chỗ khác với trang trước ngày 30/12/2026: website xếp thứ tự quang thông và nhiệt độ màu ngược nhau: 19.000 lm là của bản 3000K.
 
 ## Tự tính, tự đánh giá
 - Số đèn: công thức ở file 2 mục 8.2.

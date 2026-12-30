@@ -1,6 +1,6 @@
 # Nguồn dữ liệu: Đèn LED highbay Rạng Đông BD HB02L 430/120W (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-120w/rang-dong-120w/bd-hb02l-430-120w/
 - Thông số: https://rangdong.com.vn/den-led-highbay-nha-xuong-hb02-430-120w-pr103.html
 - Hướng dẫn lắp, màu dây, lưu ý sử dụng: https://rangdong.com.vn/uploads/tailieu/hdsd/Highbay.pdf

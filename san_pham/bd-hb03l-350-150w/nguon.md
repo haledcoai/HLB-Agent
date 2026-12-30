@@ -1,12 +1,12 @@
 # Nguồn dữ liệu: Đèn LED highbay Rạng Đông BD HB03L 350/150W (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/bd-hb03l-350-150w/
 - Thông số: https://rangdong.com.vn/den-led-highbay-nha-xuong-hb03-350-150w-pr2077.html
 - Hướng dẫn lắp, màu dây, lưu ý sử dụng: https://rangdong.com.vn/uploads/tailieu/hdsd/Highbay.pdf
 - Cấu tạo: ảnh sản phẩm trên website và datasheet Rạng Đông HB03 (https://en.rangdong.com.vn/static/DataSheet_Final/HB03 UFO LED HIGH BAY_Datasheet.pdf)
 - Góc chiếu 120° trong bảng giữ theo website; trang hãng không ghi, datasheet xuất khẩu ghi 90° (đặt được 60/90/120°). Phần văn không nêu góc.
-- Chỗ khác với trang đang công khai: trang hãng ghi quang thông 18.000/19.500/19.500 nhưng hiệu suất 130/130/120 cạnh 6500K/4000K/3000K, nên mức 18.000 lm là của bản 3000K.
+- Chỗ khác với trang trước ngày 30/12/2026: trang hãng ghi quang thông 18.000/19.500/19.500 nhưng hiệu suất 130/130/120 cạnh 6500K/4000K/3000K, nên mức 18.000 lm là của bản 3000K.
 
 ## Tự tính, tự đánh giá
 - Số đèn: công thức ở file 2 mục 8.2.

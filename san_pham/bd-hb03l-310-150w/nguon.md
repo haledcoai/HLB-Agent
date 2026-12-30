@@ -1,6 +1,6 @@
 # Nguồn dữ liệu: Đèn LED highbay Rạng Đông BD HB03L 310/150W (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/bd-hb03l-310-150w/
 - Thông số: trang sản phẩm trên website HLB; Rạng Đông không còn trang riêng cho mã này.
 - Cấu tạo: ảnh sản phẩm trên website và datasheet Rạng Đông HB03 (https://en.rangdong.com.vn/static/DataSheet_Final/HB03 UFO LED HIGH BAY_Datasheet.pdf)

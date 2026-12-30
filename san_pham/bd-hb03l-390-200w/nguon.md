@@ -1,6 +1,6 @@
 # Nguồn dữ liệu: Đèn LED highbay 200w BD HB03L 390/200W Rạng Đông (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/rang-dong-200w/bd-hb03l-390-200w/
 - Thông số: https://rangdong.com.vn/den-led-highbay-nha-xuong-hb03-390-200w-pr989.html
 - Hướng dẫn lắp, màu dây, lưu ý sử dụng: https://rangdong.com.vn/uploads/tailieu/hdsd/Highbay.pdf

@@ -1,6 +1,6 @@
 # Nguồn dữ liệu: Đèn LED highbay BD HB03L 360/200W Rạng Đông (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/rang-dong-200w/bd-hb03l-360-200w/
 - Thông số: trang sản phẩm trên website HLB; Rạng Đông không còn trang riêng cho mã này.
 - Cấu tạo: ảnh sản phẩm trên website và datasheet Rạng Đông HB03 (https://en.rangdong.com.vn/static/DataSheet_Final/HB03 UFO LED HIGH BAY_Datasheet.pdf)

@@ -1,6 +1,6 @@
 # Nguồn dữ liệu: Đèn LED highbay Rạng Đông BD HB03L 310/120W (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-120w/rang-dong-120w/bd-hb03l-310-120w/
 - Thông số: https://rangdong.com.vn/den-led-highbay-nha-xuong-hb03-310-120w-pr1310.html
 - Hướng dẫn lắp, màu dây, lưu ý sử dụng: https://rangdong.com.vn/uploads/tailieu/hdsd/Highbay.pdf

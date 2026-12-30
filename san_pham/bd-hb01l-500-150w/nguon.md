@@ -1,6 +1,6 @@
 # Nguồn dữ liệu: Đèn led nhà xưởng Rạng Đông BD HB01L 500/150W (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/bd-hb01l-500-150w/
 - Thông số: trang sản phẩm trên website HLB; Rạng Đông không còn trang riêng cho mã này.
 - Cấu tạo: ảnh sản phẩm trên website và datasheet Rạng Đông không có, theo mô tả cũ

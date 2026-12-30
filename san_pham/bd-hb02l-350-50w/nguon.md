@@ -1,6 +1,6 @@
 # Nguồn dữ liệu: Đèn led nhà xưởng Rạng Đông BD HB02L 350/50W (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/rang-dong-50w/bd-hb02l-350-50w/
 - Thông số: https://rangdong.com.vn/den-led-highbay-nha-xuong-hb02-350-50w-pr106.html
 - Hướng dẫn lắp, màu dây, lưu ý sử dụng: https://rangdong.com.vn/uploads/tailieu/hdsd/Highbay.pdf
