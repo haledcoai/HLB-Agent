@@ -17,7 +17,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED nhà xưởng Philips BY239P LED260
 - SEO title: Đèn LED nhà xưởng Philips BY239P LED260 200W: 26.000 lm
-- Meta description: Đèn LED nhà xưởng Philips BY239P LED260 200W: 26.000 lm, IP65, chịu môi trường tới 45 °C. Xem cách chia nhánh điện cho xưởng lớn, thông số và nhận báo giá.
+- Meta description: Đèn LED nhà xưởng Philips BY239P LED260 200W: 26.000 lm, IP65, nặng 2,58 kg, hợp xưởng lớn trần từ 7 m. Xem ưu điểm, cách bố trí đèn và nhận báo giá ngay.
 - `den-led-nha-xuong-philips-by239p-led260.jpg`: alt "Đèn LED nhà xưởng Philips BY239P LED260 200W"
 - `mat-den-nha-xuong-philips-by239p-led260.jpg`: alt "Mặt thấu kính của đèn nhà xưởng Philips BY239P LED260"
 - `tan-nhiet-den-philips-by239p-led260.jpg`: alt "Mặt sau và cánh tản nhiệt của đèn Philips BY239P LED260"

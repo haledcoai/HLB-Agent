@@ -24,7 +24,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB03 PLUS 100W
 - SEO title: Đèn LED highbay Rạng Đông HB03 PLUS 100W cho xưởng nóng
-- Meta description: Đèn LED highbay Rạng Đông HB03 PLUS 100W chạy ở môi trường -10 đến 60 °C: 14.000 lm, IP65, IK08. Xem thông số, ví dụ tính số đèn cho xưởng, nhận báo giá.
+- Meta description: Đèn LED highbay Rạng Đông HB03 PLUS 100W: 14.000 lm, chịu môi trường tới 60 °C, IP65, IK08. Xem ưu điểm, cấu tạo, cách chọn số lượng đèn và nhận báo giá.
 - `den-led-highbay-rang-dong-hb03-plus-100w.jpg`: alt "Đèn LED highbay Rạng Đông HB03 PLUS 100W"
 - `mat-den-highbay-rang-dong-hb03-plus-100w.jpg`: alt "Mặt phát sáng và viền tản nhiệt của đèn highbay Rạng Đông HB03 PLUS 100W"
 - `moc-treo-den-highbay-rang-dong-hb03-plus-100w.jpg`: alt "Móc treo và dây nguồn của đèn highbay Rạng Đông HB03 PLUS 100W"

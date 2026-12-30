@@ -28,7 +28,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Philips BY778P LED400
 - SEO title: Đèn LED highbay Philips BY778P LED400 210W, 40.000 lm, IP66
-- Meta description: Đèn LED highbay Philips BY778P LED400 210W: 40.000 lm, góc 55° hoặc 90°, IP66, IK08 cho trần 10-16 m. Xem ví dụ nhà máy 2.160 m² chỉ cần 30 đèn, báo giá.
+- Meta description: Đèn LED highbay Philips BY778P LED400 210W: 40.000 lm, 190 lm/W, IP66, IK08 cho nhà máy trần 10-16 m. Xem ưu điểm, cách chọn góc chiếu và nhận báo giá.
 - `den-led-highbay-philips-by778p-led400.jpg`: alt "Đèn LED highbay Philips BY778P LED400 210W"
 - `den-highbay-philips-by778p-led400-dang-sang.jpg`: alt "Đèn highbay Philips BY778P LED400 hình tròn đang bật sáng"
 - `kich-thuoc-den-highbay-philips-by778p-led400.jpg`: alt "Bản vẽ kích thước đèn highbay Philips BY778P LED400, đường kính x cao 480 x 109 mm"

@@ -15,6 +15,7 @@
 - Xưởng 27 x 16 m, 300 lux: 15,4, lắp 16 đèn (lưới 4 x 4), 1.680W, cách nhau 6,75 m và 4 m.
 - Vùng sáng bản HRO ở 7 m: 2 x 7 x tan(22,5°) = 5,8 m và 2 x 7 x tan(45°) = 14 m.
 - Dòng điện: 105 / (220 x 0,95) = 0,50 A.
+- Số năm sử dụng: 75.000 / 3.000 = 25 năm, tính từ tuổi thọ công bố chia số giờ bật mỗi năm trong bài.
 - Hãng dùng tên HRO, ghi "đối xứng", góc 45° x 90°; cách gọi "cho lối đi giữa kệ" theo hình dạng chùm sáng.
 - Mã đuôi PP và SP là hai kiểu gá của hãng (bản SP nặng 3,14 kg), tài liệu không giải thích, cần hỏi hãng.
 - Khối chính sách: file 2 mục 1, 1.1 và khối đang dùng trên các sản phẩm đợt 1 đến 4.
@@ -29,7 +30,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Philips BY570P LED150
 - SEO title: Đèn LED highbay Philips BY570P LED150 105W, 3 kiểu thấu kính
-- Meta description: Đèn LED highbay Philips BY570P LED150 105W: thân chữ nhật, 15.000 lm, IP65, có thấu kính riêng cho lối đi giữa kệ. Xem cách chọn góc chiếu và nhận báo giá.
+- Meta description: Đèn LED highbay Philips BY570P LED150 105W: 15.000 lm, IP65, ba kiểu thấu kính cho xưởng trống và lối đi giữa kệ. Xem cách chọn góc chiếu, nhận báo giá.
 - `den-led-highbay-philips-by570p-led150.jpg`: alt "Đèn LED highbay Philips BY570P LED150 105W"
 - `den-highbay-philips-by570p-led150-dang-sang.jpg`: alt "Đèn highbay Philips BY570P LED150 hình chữ nhật đang bật sáng"
 - `kich-thuoc-den-highbay-philips-by570p-led150.jpg`: alt "Bản vẽ kích thước đèn highbay Philips BY570P LED150, dài x rộng x cao 340 x 236 x 110 mm"

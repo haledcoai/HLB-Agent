@@ -30,7 +30,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Philips BY518P SE LED140
 - SEO title: Đèn LED highbay Philips BY518P SE LED140 98W, nặng 1,39 kg
-- Meta description: Đèn LED highbay Philips BY518P SE LED140 98W: 14.000 lm, IP65, chỉ 1,39 kg. Xem ví dụ xưởng 300 m², cách chia lộ điện, nên dùng khi nào và nhận báo giá.
+- Meta description: Đèn LED highbay Philips BY518P SE LED140 98W: 14.000 lm, chỉ nặng 1,39 kg, tuổi thọ 50.000 giờ, IP65. Xem ưu điểm, cách bố trí cho trần 5-7 m, báo giá.
 - `den-led-highbay-philips-by518p-se-led140.jpg`: alt "Đèn LED highbay Philips BY518P SE LED140 98W"
 - `kich-thuoc-den-highbay-philips-by518p-se-led140.jpg`: alt "Bản vẽ kích thước đèn highbay Philips BY518P SE LED140, đường kính x cao 273 x 93 mm"
 - `phan-bo-anh-sang-den-highbay-philips-by518p-se-led140.jpg`: alt "Biểu đồ phân bố ánh sáng góc 90 độ của đèn highbay Philips BY518P SE LED140"

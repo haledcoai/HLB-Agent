@@ -26,7 +26,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB03 PLUS 200W
 - SEO title: Đèn LED highbay Rạng Đông HB03 PLUS 200W cho xưởng mái cao
-- Meta description: Đèn LED highbay Rạng Đông HB03 PLUS 200W: 28.000 lm, góc chiếu 95°, nặng 4,5 kg. Xem vùng sáng theo độ cao, tải trọng treo, cách chia mạch điện và giá.
+- Meta description: Đèn LED highbay Rạng Đông HB03 PLUS 200W: 28.000 lm, góc chiếu 95°, IP65, IK08 cho kho, xưởng mái cao. Xem ưu điểm, cấu tạo, cách bố trí và nhận báo giá.
 - `den-led-highbay-rang-dong-hb03-plus-200w.jpg`: alt "Đèn LED highbay Rạng Đông HB03 PLUS 200W"
 - `mat-den-highbay-rang-dong-hb03-plus-200w.jpg`: alt "Mặt phát sáng nhìn nghiêng của đèn highbay Rạng Đông HB03 PLUS 200W"
 - `than-den-highbay-rang-dong-hb03-plus-200w.jpg`: alt "Thân nhìn ngang và móc treo của đèn highbay Rạng Đông HB03 PLUS 200W"

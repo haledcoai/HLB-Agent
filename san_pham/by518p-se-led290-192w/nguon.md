@@ -27,7 +27,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Philips BY518P SE LED290
 - SEO title: Đèn LED highbay Philips BY518P SE LED290 192W, 29.000 lm
-- Meta description: Đèn LED highbay Philips BY518P SE LED290 192W: 29.000 lm, 151 lm/W, IP65. Xem độ rọi từ 7 đến 10 m, ví dụ xưởng 1.008 m² với 20 đèn và nhận báo giá.
+- Meta description: Đèn LED highbay Philips BY518P SE LED290 192W: 29.000 lm, 151 lm/W, góc chiếu 90°, IP65. Xem ưu điểm, cách bố trí cho xưởng trần 7-10 m và nhận báo giá.
 - `den-led-highbay-philips-by518p-se-led290.jpg`: alt "Đèn LED highbay Philips BY518P SE LED290 192W"
 - `kich-thuoc-den-highbay-philips-by518p-se-led290.jpg`: alt "Bản vẽ kích thước đèn highbay Philips BY518P SE LED290, đường kính x cao 355 x 93 mm"
 - `phan-bo-anh-sang-den-highbay-philips-by518p-se-led290.jpg`: alt "Biểu đồ phân bố ánh sáng góc 90 độ của đèn highbay Philips BY518P SE LED290"

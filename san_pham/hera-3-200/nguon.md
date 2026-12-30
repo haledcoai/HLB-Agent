@@ -28,7 +28,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Điện Quang HERA 200W
 - SEO title: Đèn LED highbay Điện Quang HERA 200W góc 60° cho trần cao
-- Meta description: Đèn LED highbay Điện Quang HERA 200W: 26.000 lm, góc 60° gom sáng cho trần 8-12 m, IP65, IK08. Xem độ rọi theo độ cao, ví dụ xưởng 960 m², nhận báo giá.
+- Meta description: Đèn LED highbay Điện Quang HERA 200W: 26.000 lm, góc 60° gom sáng cho trần 8-12 m, IP65, IK08. Xem ưu điểm, khoảng cách lắp, số lượng và nhận báo giá.
 - `den-led-highbay-dien-quang-hera-200w.jpg`: alt "Đèn LED highbay Điện Quang HERA 200W"
 - `than-moc-treo-den-highbay-dien-quang-hera-200w.jpg`: alt "Thân tản nhiệt, móc treo và dây nguồn của đèn highbay Điện Quang HERA 200W"
 - `driver-den-highbay-dien-quang-hera-200w.jpg`: alt "Hộp driver có cánh tản nhiệt của đèn highbay Điện Quang HERA 200W"

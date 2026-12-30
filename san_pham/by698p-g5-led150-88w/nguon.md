@@ -27,7 +27,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Philips BY698P LED150
 - SEO title: Đèn LED highbay Philips BY698P LED150 88W, 15.000 lm, IP65
-- Meta description: Đèn LED highbay Philips BY698P LED150 88W: 15.000 lm, 170 lm/W, UGR từ 22, IP65. So với đèn 100W thông thường, xem ví dụ xưởng may 360 m² và nhận báo giá.
+- Meta description: Đèn LED highbay Philips BY698P LED150 88W: 15.000 lm, 170 lm/W, IP65, hai góc chiếu 55° và 85°. Xem ưu điểm, ứng dụng, cách bố trí đèn và nhận báo giá.
 - `den-led-highbay-philips-by698p-led150.jpg`: alt "Đèn LED highbay Philips BY698P LED150 88W"
 - `den-highbay-philips-by698p-led150-dang-sang.jpg`: alt "Đèn highbay Philips BY698P LED150 đang bật sáng, treo bằng ống"
 - `kich-thuoc-den-highbay-philips-by698p-led150.jpg`: alt "Bản vẽ kích thước đèn highbay Philips BY698P LED150, đường kính 290 mm"

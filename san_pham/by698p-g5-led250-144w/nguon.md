@@ -17,6 +17,7 @@
 - So BY239P LED260 200W 26.000 lm: ít hơn 56W (28%), quang thông thấp hơn 3,8%.
 - Hiệu suất cao nhất trong 5 mức của bản PSU: 166, 170, 169, 173, 171 lm/W.
 - Vùng sáng: 2 x h x tan(42,5°) và 2 x h x tan(27,5°).
+- Số năm sử dụng: 75.000 / 5.000 = 15 năm, tính từ tuổi thọ công bố chia số giờ bật mỗi năm trong bài.
 - Khối chính sách: file 2 mục 1, 1.1 và khối đang dùng trên các sản phẩm đợt 1, 2, 3.
 
 ## Bảng đầu trang (nhập tay)
@@ -29,7 +30,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Philips BY698P LED250
 - SEO title: Đèn LED highbay Philips BY698P LED250 144W, 25.000 lm, IP65
-- Meta description: Đèn LED highbay Philips BY698P LED250 144W: 25.000 lm, 173 lm/W, IP65, IK08, chịu 50 °C. Xem cách chọn góc theo chiều cao, ví dụ xưởng 864 m², báo giá.
+- Meta description: Đèn LED highbay Philips BY698P LED250 144W: 25.000 lm, 173 lm/W, IP65, IK08 cho nhà xưởng trần 7-10 m. Xem ưu điểm, cách chọn góc chiếu, nhận báo giá.
 - `den-led-highbay-philips-by698p-led250.jpg`: alt "Đèn LED highbay Philips BY698P LED250 144W"
 - `den-highbay-philips-by698p-led250-dang-sang.jpg`: alt "Đèn highbay Philips BY698P LED250 đang bật sáng, treo bằng ống"
 - `kich-thuoc-den-highbay-philips-by698p-led250.jpg`: alt "Bản vẽ kích thước đèn highbay Philips BY698P LED250, đường kính 393 mm"

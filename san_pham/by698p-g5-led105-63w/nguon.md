@@ -27,7 +27,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Philips BY698P LED105
 - SEO title: Đèn LED highbay Philips BY698P LED105 63W cho trần 4-6 m
-- Meta description: Đèn LED highbay Philips BY698P LED105 63W: 10.500 lm, IP65, nặng 1,99 kg. Xem độ rọi theo độ cao, ví dụ phòng 216 m² và cách chọn góc chiếu 85° hay 55°.
+- Meta description: Đèn LED highbay Philips BY698P LED105 63W: 10.500 lm, 166 lm/W, IP65, nặng 1,99 kg cho xưởng trần 4-6 m. Xem ưu điểm, cách chọn góc chiếu và nhận giá.
 - `den-led-highbay-philips-by698p-led105.jpg`: alt "Đèn LED highbay Philips BY698P LED105 63W"
 - `den-highbay-philips-by698p-led105-dang-sang.jpg`: alt "Đèn highbay Philips BY698P LED105 đang bật sáng, treo bằng ống"
 - `kich-thuoc-den-highbay-philips-by698p-led105.jpg`: alt "Bản vẽ kích thước đèn highbay Philips BY698P LED105, đường kính 290 mm"

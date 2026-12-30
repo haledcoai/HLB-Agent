@@ -28,7 +28,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay MPE HBE-240T
 - SEO title: Đèn LED highbay MPE HBE-240T 240W, 36.000 lm cho trần cao
-- Meta description: Đèn LED highbay MPE HBE-240T 240W: 36.000 lm, 150 lm/W, IP65, đường kính 310 mm. Xem ví dụ xưởng 1.440 m² với 24 đèn, so với bản 200W và nhận báo giá.
+- Meta description: Đèn LED highbay MPE HBE-240T 240W: 36.000 lm, IP65, chống sét 6 kV, thân gọn 310 mm cho trần 9-12 m. Xem ưu điểm, cách bố trí, số đèn và nhận báo giá.
 - `den-led-highbay-mpe-hbe-240t.jpg`: alt "Đèn LED highbay MPE HBE-240T 240W"
 - `den-highbay-mpe-hbe-240t-goc-nghieng.jpg`: alt "Mặt trước đèn highbay MPE HBE-240T nhìn nghiêng"
 - `den-highbay-mpe-hbe-240t-kich-thuoc.jpg`: alt "Bản vẽ kích thước đèn highbay MPE HBE-240T đường kính x cao 310 x 164 mm"

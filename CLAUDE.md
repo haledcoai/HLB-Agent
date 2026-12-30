@@ -12,6 +12,7 @@ Quy tắc nội dung chung (cốt lõi, dữ liệu, thương hiệu, giọng v�
 
 - Nhận một nhóm từ khóa (một bài; dòng đầu là từ khóa chính, các dòng sau là phụ): `viet_blog/nghien_cuu.md`, Nhóm từ khóa.
 - Nội dung danh mục sản phẩm (`DM_*.md`, Trang nháp, ghi lên danh mục): `viet_danh_muc.md`.
+- Viết, sửa mô tả sản phẩm (`san_pham/`): `viet_san_pham.md`.
 - Cài đặt máy Windows, giờ Việt Nam, biến môi trường: `quy_trinh/chay_tren_may.md`.
 - Kết thúc vòng duyệt (ghi nhật ký, cập nhật Lịch sử chấm, chạy `doi_chieu_bang.py`), đổi thang chấm, gặp hook nhắc, lệnh cho agent đánh giá: `quy_trinh/nhat_ky_cham_va_bang.md`.
 - Đặt `[ẢNH]` trong bài: Knowledge mục 9.5. Gọi `tao-anh`, đưa ảnh lên bảng, xử lý ảnh đã duyệt: `quy_trinh/anh.md`.

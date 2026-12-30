@@ -24,7 +24,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB06 PLUS 150W
 - SEO title: Đèn LED highbay Rạng Đông HB06 PLUS 150W: 22.500 lm, IP65
-- Meta description: Đèn LED highbay Rạng Đông HB06 PLUS 150W: 22.500 lm, 150 lm/W, tuổi thọ 50.000 giờ. So tổng chi phí với HB08, HB04 cho xưởng 1.000 m² và nhận báo giá.
+- Meta description: Đèn LED highbay Rạng Đông HB06 PLUS 150W: 22.500 lm, 150 lm/W, IP65, tuổi thọ 50.000 giờ cho xưởng lớn. Xem ưu điểm, cách tính số đèn và nhận báo giá.
 - `den-led-highbay-rang-dong-hb06-plus-150w.jpg`: alt "Đèn LED highbay Rạng Đông HB06 PLUS 150W"
 - `mat-den-highbay-rang-dong-hb06-plus-150w.jpg`: alt "Mặt phát sáng nhìn nghiêng của đèn highbay Rạng Đông HB06 PLUS 150W"
 - `than-den-highbay-rang-dong-hb06-plus-150w.jpg`: alt "Thân nhìn ngang và móc treo của đèn highbay Rạng Đông HB06 PLUS 150W"

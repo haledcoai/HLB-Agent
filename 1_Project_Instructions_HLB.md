@@ -19,6 +19,7 @@ Thứ tự ưu tiên khi các file khác nhau: file này, rồi file riêng củ
 |---|---|---|---|
 | Bài blog (mục Tư vấn) | `agent-blog` | `viet_blog/nghien_cuu.md`, `viet.md`, `sua.md` | `danh-gia-noi-dung-blog`, `cham_chung.md`, `cham_blog.md` |
 | Nội dung danh mục sản phẩm | `agent-danh-muc` | `viet_danh_muc.md` | `danh-gia-danh-muc`, `cham_chung.md` (mục 1-6, chung), `cham_danh_muc.md` |
+| Mô tả sản phẩm (`san_pham/<slug>/mo_ta.html`) | Chưa có, phiên chat viết | `viet_san_pham.md` | Người dùng duyệt bản nháp, `tools/kiem_san_pham.py` kiểm phần đếm được |
 | Ảnh | `tao-anh` | `quy_trinh/anh.md` | Người dùng duyệt trên Bảng điều phối |
 
 `agent-blog` có phần "Quy tắc luôn nhớ" trong `.claude/agents/agent-blog.md` (nạp tự động mỗi lần gọi). Đó là bản chép tóm tắt mục 3 và mục 6 "Cấm" của file này; file này là bản đúng. Các agent con khác không có bản chép, chỉ trỏ về file này. Đổi quy tắc ở mục 3 hoặc mục 6 thì sửa file này trước, rồi sửa đúng chỗ đó trong `agent-blog.md` trong cùng lượt, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac` nếu quy tắc chấm đổi.

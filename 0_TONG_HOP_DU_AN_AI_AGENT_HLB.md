@@ -29,6 +29,8 @@ Agent nhận bộ từ khóa, nghiên cứu SERP, lập outline gửi duyệt, v
 | nghien_cuu/ | Kết quả SERP, outline đã chốt, văn bản bài top của từng bài (`tools/nghien_cuu.py`) |
 | du_lieu_san_pham_HLB_<ngày>.csv | Mục lục 113 sản phẩm (model, đường dẫn), không phải nguồn số liệu (07/12/2026). Làm mới bằng `python tools/lam_moi_csv.py` (giữ một file mới nhất, bản cũ trong git); lọc bằng `tools/loc_san_pham.py` |
 | tieu_chuan_da_kiem.csv | Mã tiêu chuẩn đã tra nguồn, có bản thay thế |
+| viet_san_pham.md | Quy tắc viết mô tả sản phẩm `san_pham/<slug>/mo_ta.html` (30/12/2026) |
+| tools/kiem_san_pham.py | Kiểm mô tả sản phẩm: heading là ví dụ, câu cụt, độ dài, trùng câu giữa các mẫu; `--dong-bo` chép sang CSV và trang xem trước |
 | tools/dang_san_pham.py | Đưa một mẫu trong `san_pham/` lên website dạng nháp: ảnh, giá, danh mục, bảng đầu trang, ô thông số của theme, Rank Math. Mặc định chỉ xem trước; `--post` khi người dùng đã đồng ý mẫu đó |
 | tools/loc_san_pham.py | Lọc CSV sản phẩm theo từ khóa (công suất, hãng, tên dòng), để Agent không đọc cả file CSV |
 | tools/nghien_cuu.py | Lấy SERP (SerpApi), lưu văn bản bài top, lưu outline đã chốt (`luu-outline`) |
@@ -89,6 +91,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **Viết lại toàn bộ mô tả sản phẩm đợt 1-6 (30/12/2026, người dùng yêu cầu trong chat):** người dùng bác văn phong cộc lốc kiểu tổng hợp thông tin và việc lấy ví dụ làm H2. Nguyên nhân: chưa có quy tắc riêng cho sản phẩm. Thêm `viet_san_pham.md`, `tools/kiem_san_pham.py`; `dang_san_pham.py` không ghi lên website khi mô tả còn lỗi. Không đổi thông số, giá, ảnh. 21 bản nháp đã cập nhật lên website; 19 sản phẩm đang công khai mới sửa trong repo, chờ người dùng đồng ý mới ghi (chỉ mô tả và SEO, giữ giá người dùng đã đặt).
 - **Lọc và làm nét ảnh mờ (30/12/2026, người dùng chốt trong chat):** thêm `tools/do_net.py`. Thử làm mờ rồi làm nét lại ảnh đã duyệt: mờ nhẹ cứu được, mờ nặng thì không. Ngưỡng lấy theo 245 ảnh đã duyệt (đều từ 1,0 trở xuống): trên 1,05 tự làm nét, trên 1,5 loại.
 - **Mở Facebook cho mọi trang, rà chỗ dễ hiểu nhầm (30/12/2026, người dùng chốt trong chat: "Lấy hết, miễn là ảnh phù hợp với ngữ cảnh"):** thay giới hạn "chỉ trang người dùng chọn" cùng ngày. Trang khác HLB, HALEDCO bắt buộc `--kenh`, ghi nguồn dưới ảnh, kể cả khi ghép. Sửa các chỗ mâu thuẫn: câu cấm lấy ảnh đại lý, cửa hàng nay nêu rõ ngoại lệ Facebook; thứ tự nguồn Facebook, video, ảnh cũ; nguồn dự kiến ở outline và phần C thêm "ảnh Facebook hoặc khung video". Chép thương hiệu MPE (đã chốt ở Knowledge) sang file chấm, agent blog, agent ảnh.
 - **Ảnh từ trang Facebook người dùng chọn (30/12/2026, người dùng chốt trong chat):** thêm `tools/anh_facebook.py` (tìm qua Google Hình ảnh trong đúng các trang ở `anh/trang_facebook.json`, tải ảnh ngang cỡ gốc từ bài đăng công khai), nguồn `facebook` trong `tao_anh.py ghi`, thử trước video. Không tìm rộng vì thử 4 video công khai đều dính logo, chữ, ảnh AI. Video quay dọc nay lấy bản 1080x1920 thay vì 540x960.

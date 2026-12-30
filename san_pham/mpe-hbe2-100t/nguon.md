@@ -27,7 +27,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay MPE HBE2-100T
 - SEO title: Đèn LED highbay MPE HBE2-100T 100W, gắn được cảm biến
-- Meta description: Đèn LED highbay MPE HBE2-100T 100W: 14.000 lm, góc 110°, IP65, IK07, gắn thêm cảm biến chuyển động. Xem ví dụ kho 360 m², mức điện tiết kiệm và báo giá.
+- Meta description: Đèn LED highbay MPE HBE2-100T 100W: 14.000 lm, góc 110°, IP65, IK07, gắn thêm được cảm biến. Xem ứng dụng, cách chọn số lượng, cảm biến và nhận báo giá.
 - `den-led-highbay-mpe-hbe2-100t.jpg`: alt "Đèn LED highbay MPE HBE2-100T 100W"
 - `den-highbay-mpe-hbe2-100t-mat-lung.jpg`: alt "Mặt lưng tản nhiệt của đèn highbay MPE HBE2-100T"
 - `den-highbay-mpe-hbe2-100t-cam-bien.jpg`: alt "Cảm biến MS-HBE2 gắn giữa mặt đèn highbay MPE HBE2-100T"

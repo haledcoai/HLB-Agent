@@ -24,7 +24,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB06 PLUS 200W
 - SEO title: Đèn LED highbay Rạng Đông HB06 PLUS 200W cho kho lớn
-- Meta description: Đèn LED highbay Rạng Đông HB06 PLUS 200W: 30.000 lm, nặng 1,9 kg, IP65. So phương án ít đèn 200W với nhiều đèn 150W cho kho rộng 2.400 m², nhận báo giá.
+- Meta description: Đèn LED highbay Rạng Đông HB06 PLUS 200W: 30.000 lm, nặng 1,9 kg, IP65, tuổi thọ 50.000 giờ cho kho lớn. Xem ưu điểm, cách bố trí đèn và nhận báo giá.
 - `den-led-highbay-rang-dong-hb06-plus-200w.jpg`: alt "Đèn LED highbay Rạng Đông HB06 PLUS 200W"
 - `mat-den-highbay-rang-dong-hb06-plus-200w.jpg`: alt "Mặt phát sáng nhìn nghiêng của đèn highbay Rạng Đông HB06 PLUS 200W"
 - `than-den-highbay-rang-dong-hb06-plus-200w.jpg`: alt "Thân nhìn ngang và móc treo của đèn highbay Rạng Đông HB06 PLUS 200W"

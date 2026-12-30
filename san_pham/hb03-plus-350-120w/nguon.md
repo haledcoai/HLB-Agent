@@ -23,8 +23,8 @@
 
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB03 PLUS 120W
-- SEO title: Đèn LED highbay Rạng Đông HB03 PLUS 120W khác bản thường?
-- Meta description: Đèn LED highbay Rạng Đông HB03 PLUS 120W: 15.600 lm, tuổi thọ 50.000 giờ, IP65, IK08. So sánh với bản HB03 thường để biết khi nào nên chọn, nhận báo giá.
+- SEO title: Đèn LED highbay Rạng Đông HB03 PLUS 120W bền 50.000 giờ
+- Meta description: Đèn LED highbay Rạng Đông HB03 PLUS 120W: 15.600 lm, tuổi thọ 50.000 giờ, IP65, điện áp 100-277 V. Xem ưu điểm, cấu tạo, cách bố trí đèn và nhận báo giá.
 - `den-led-highbay-rang-dong-hb03-plus-120w.jpg`: alt "Đèn LED highbay Rạng Đông HB03 PLUS 120W"
 - `mat-den-highbay-rang-dong-hb03-plus-120w.jpg`: alt "Mặt phát sáng nhìn nghiêng của đèn highbay Rạng Đông HB03 PLUS 120W"
 - `than-den-highbay-rang-dong-hb03-plus-120w.jpg`: alt "Thân nhìn ngang và móc treo của đèn highbay Rạng Đông HB03 PLUS 120W"

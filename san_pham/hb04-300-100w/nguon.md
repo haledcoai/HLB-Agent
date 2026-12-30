@@ -16,7 +16,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB04 100W
 - SEO title: Đèn LED highbay Rạng Đông HB04 100W mỏng 30 mm, IP65
-- Meta description: Đèn LED highbay Rạng Đông HB04 100W thân mỏng 30 mm, nặng 1,2 kg, IP65, hợp xưởng trần thấp cần tiết kiệm vốn. Xem độ rọi, thông số và nhận báo giá ngay.
+- Meta description: Đèn LED highbay Rạng Đông HB04 100W thân mỏng 30 mm, nặng 1,2 kg, đạt IP65, hợp xưởng trần thấp 4-5 m. Xem ưu điểm, thông số, cách bố trí và nhận báo giá.
 - `den-led-highbay-rang-dong-hb04-100w.jpg`: alt "Đèn LED highbay Rạng Đông HB04 100W"
 - `mat-den-highbay-rang-dong-hb04-100w.jpg`: alt "Mặt phát sáng của đèn highbay Rạng Đông HB04 100W"
 - `than-mong-den-highbay-rang-dong-hb04-100w.jpg`: alt "Thân mỏng nhìn ngang của đèn highbay Rạng Đông HB04 100W"

@@ -28,7 +28,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay MPE HBE-150T
 - SEO title: Đèn LED highbay MPE HBE-150T 150W, 24.000 lm, 160 lm/W
-- Meta description: Đèn LED highbay MPE HBE-150T 150W: 24.000 lm, góc chiếu 90°, IP65, chống sét 6 kV. Xem ví dụ xưởng 600 m² lắp 15 đèn, cách đấu dây an toàn và nhận báo giá.
+- Meta description: Đèn LED highbay MPE HBE-150T 150W: 24.000 lm, góc chiếu 90°, IP65, chống sét 6 kV. Xem ưu điểm, cách tính số lượng, cách đấu dây an toàn và nhận báo giá.
 - `den-led-highbay-mpe-hbe-150t.jpg`: alt "Đèn LED highbay MPE HBE-150T 150W"
 - `den-highbay-mpe-hbe-150t-goc-nghieng.jpg`: alt "Mặt trước đèn highbay MPE HBE-150T nhìn nghiêng"
 - `den-highbay-mpe-hbe-150t-kich-thuoc.jpg`: alt "Bản vẽ kích thước đèn highbay MPE HBE-150T đường kính x cao 310 x 164 mm"

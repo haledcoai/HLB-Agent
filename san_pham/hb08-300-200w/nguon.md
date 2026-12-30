@@ -16,7 +16,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB08 200W
 - SEO title: Đèn LED highbay Rạng Đông HB08 200W cho kho trần 9-12 m
-- Meta description: Đèn LED highbay Rạng Đông HB08 200W: 29.000 lm, IP65, cho kho và xưởng trần 9-12 m. Xem độ rọi theo chiều cao, lưu ý khi có kệ hàng và nhận báo giá ngay.
+- Meta description: Đèn LED highbay Rạng Đông HB08 200W: 29.000 lm, IP65, chỉ nặng 2,1 kg, cho kho và xưởng trần 9-12 m. Xem ưu điểm, thông số, cách bố trí và báo giá ngay.
 - `den-led-highbay-rang-dong-hb08-200w.jpg`: alt "Đèn LED highbay Rạng Đông HB08 200W"
 - `mat-den-highbay-rang-dong-hb08-200w.jpg`: alt "Mặt phát sáng của đèn highbay Rạng Đông HB08 200W"
 - `moc-treo-den-highbay-rang-dong-hb08-200w.jpg`: alt "Móc treo và hộp driver của đèn highbay Rạng Đông HB08 200W"

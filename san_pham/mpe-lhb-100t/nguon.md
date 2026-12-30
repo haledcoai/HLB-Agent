@@ -28,7 +28,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay MPE LHB-100T
 - SEO title: Đèn LED highbay MPE LHB-100T 100W dạng thanh, dày 51 mm
-- Meta description: Đèn LED highbay MPE LHB-100T 100W dạng thanh: 13.000 lm, dày 51 mm, có 3 màu ánh sáng. Xem ví dụ xưởng 216 m² với 9 đèn, nơi nên lắp và nhận báo giá.
+- Meta description: Đèn LED highbay MPE LHB-100T 100W dạng thanh: 13.000 lm, dày 51 mm cho trần thấp, có 3 màu ánh sáng. Xem ưu điểm, cách bố trí, số đèn và nhận báo giá.
 - `den-led-highbay-mpe-lhb-100t.jpg`: alt "Đèn LED highbay MPE LHB-100T 100W"
 - `den-highbay-mpe-lhb-100t-mat-lung.jpg`: alt "Mặt sau đèn highbay MPE LHB-100T"
 - `den-highbay-mpe-lhb-100t-goc-nghieng.jpg`: alt "Góc nghiêng đèn highbay MPE LHB-100T"

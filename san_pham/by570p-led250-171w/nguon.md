@@ -28,7 +28,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Philips BY570P LED250
 - SEO title: Đèn LED highbay Philips BY570P LED250 171W cho kho kệ cao
-- Meta description: Đèn LED highbay Philips BY570P LED250 171W: 25.000 lm, thấu kính 45° x 90° cho lối đi kho kệ, IP65. Xem cách bố trí theo lối đi, ví dụ kho 1.000 m², giá.
+- Meta description: Đèn LED highbay Philips BY570P LED250 171W: 25.000 lm, IP65, thấu kính 45° x 90° cho lối đi kho kệ. Xem ưu điểm, cách bố trí theo mặt bằng và báo giá.
 - `den-led-highbay-philips-by570p-led250.jpg`: alt "Đèn LED highbay Philips BY570P LED250 171W"
 - `kich-thuoc-den-highbay-philips-by570p-led250.jpg`: alt "Bản vẽ kích thước đèn highbay Philips BY570P LED250, dài x rộng x cao 328 x 320 x 130 mm"
 - `phan-bo-anh-sang-den-highbay-philips-by570p-led250.jpg`: alt "Biểu đồ phân bố ánh sáng góc 93 độ và 45 x 90 độ của đèn highbay Philips BY570P LED250"

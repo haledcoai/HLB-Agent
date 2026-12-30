@@ -27,7 +27,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Điện Quang HERA 100W
 - SEO title: Đèn LED highbay Điện Quang HERA 100W cho trần từ 6 m, IP65
-- Meta description: Đèn LED highbay Điện Quang HERA 100W: 13.000 lm, driver Meanwell, IP65, IK08. Xem độ rọi theo chiều cao treo, tính số đèn cho xưởng 360 m² và nhận báo giá.
+- Meta description: Đèn LED highbay Điện Quang HERA 100W: 13.000 lm, driver Meanwell, IP65, IK08, cho trần từ 6 m. Xem ưu điểm, ứng dụng, cách chọn số lượng và nhận báo giá.
 - `den-led-highbay-dien-quang-hera-100w.jpg`: alt "Đèn LED highbay Điện Quang HERA 100W"
 - `than-moc-treo-den-highbay-dien-quang-hera-100w.jpg`: alt "Thân tản nhiệt, móc treo và dây nguồn của đèn highbay Điện Quang HERA 100W"
 - `driver-den-highbay-dien-quang-hera-100w.jpg`: alt "Hộp driver có cánh tản nhiệt của đèn highbay Điện Quang HERA 100W"

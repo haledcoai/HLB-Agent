@@ -17,6 +17,7 @@ import sys
 import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kiem_san_pham
 import wp_draft as w
 
 SP = os.path.join(w.ROOT, "san_pham")
@@ -109,6 +110,9 @@ def main():
     if not a.post:
         print("Xem truoc, chua ghi gi len website.")
         return
+    loi = kiem_san_pham.kiem(a.slug)
+    if loi:
+        sys.exit("Mo ta con loi theo viet_san_pham.md:\n- " + "\n- ".join(loi))
 
     so = os.path.join(SP, a.slug, "dang.json")
     luu = {"id": None, "anh": {}}

@@ -24,7 +24,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB03 PLUS 150W
 - SEO title: Đèn LED highbay Rạng Đông HB03 PLUS 150W chịu va đập IK08
-- Meta description: Đèn LED highbay Rạng Đông HB03 PLUS 150W: 21.000 lm, IP65, chịu va đập IK08, hợp nhà thi đấu và xưởng có cầu trục. Xem ví dụ tính số đèn và nhận báo giá.
+- Meta description: Đèn LED highbay Rạng Đông HB03 PLUS 150W: 21.000 lm, IP65, chịu va đập IK08, hợp nhà thi đấu và xưởng có cầu trục. Xem cấu tạo, cách lắp, nhận báo giá.
 - `den-led-highbay-rang-dong-hb03-plus-150w.jpg`: alt "Đèn LED highbay Rạng Đông HB03 PLUS 150W"
 - `mat-den-highbay-rang-dong-hb03-plus-150w.jpg`: alt "Mặt phát sáng nhìn nghiêng của đèn highbay Rạng Đông HB03 PLUS 150W"
 - `than-den-highbay-rang-dong-hb03-plus-150w.jpg`: alt "Thân nhìn ngang và móc treo của đèn highbay Rạng Đông HB03 PLUS 150W"

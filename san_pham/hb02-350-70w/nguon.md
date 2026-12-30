@@ -16,7 +16,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB02 70W
 - SEO title: Đèn LED highbay Rạng Đông HB02 70W: chóa nhôm, góc 110°
-- Meta description: Đèn LED highbay Rạng Đông HB02 70W chóa nhôm, góc chiếu 110°, nặng 1,3 kg, cho xưởng nhỏ trần thấp và khô ráo. Xem thông số, cách tính đèn, nhận báo giá.
+- Meta description: Đèn LED highbay Rạng Đông HB02 70W chóa nhôm, góc chiếu 110°, nặng 1,3 kg, cho xưởng nhỏ trần thấp 4-6 m. Xem ưu điểm, thông số, cách bố trí và báo giá.
 - `den-led-highbay-rang-dong-hb02-70w.jpg`: alt "Đèn LED highbay Rạng Đông HB02 70W"
 - `chip-led-den-highbay-rang-dong-hb02-70w.jpg`: alt "Chóa nhôm và chip LED của đèn highbay Rạng Đông HB02 70W"
 - `moc-treo-den-highbay-rang-dong-hb02-70w.jpg`: alt "Móc treo và thân tản nhiệt của đèn highbay Rạng Đông HB02 70W"

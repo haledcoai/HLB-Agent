@@ -29,7 +29,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay MPE LHB-200T
 - SEO title: Đèn LED highbay MPE LHB-200T 200W dạng thanh, 26.000 lm
-- Meta description: Đèn LED highbay MPE LHB-200T 200W dạng thanh: 26.000 lm, dài 581 mm, góc 110°. Xem ví dụ xưởng may 576 m² với 12 đèn, so với đèn tròn và nhận báo giá.
+- Meta description: Đèn LED highbay MPE LHB-200T 200W dạng thanh: 26.000 lm, góc 110°, 3 màu ánh sáng. Xem ứng dụng, cách chọn hướng đặt đèn, số lượng đèn và nhận báo giá.
 - `den-led-highbay-mpe-lhb-200t.jpg`: alt "Đèn LED highbay MPE LHB-200T 200W"
 - `den-highbay-mpe-lhb-200t-mat-lung.jpg`: alt "Mặt sau đèn highbay MPE LHB-200T"
 - `den-highbay-mpe-lhb-200t-goc-nghieng.jpg`: alt "Góc nghiêng đèn highbay MPE LHB-200T"

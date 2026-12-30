@@ -28,7 +28,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Điện Quang HERA 250W
 - SEO title: Đèn LED highbay Điện Quang HERA 250W: 32.500 lm, 3 góc chiếu
-- Meta description: Đèn LED highbay Điện Quang HERA 250W: 32.500 lm, ống kính 60°, 90° hoặc 120°, IP65, IK08. So với phương án dùng đèn 150W cho kho 2.520 m² và nhận báo giá.
+- Meta description: Đèn LED highbay Điện Quang HERA 250W: 32.500 lm, thấu kính 60°, 90° hoặc 120°, IP65, IK08. Xem cách chọn góc chiếu cho kho, xưởng lớn và nhận báo giá.
 - `den-led-highbay-dien-quang-hera-250w.jpg`: alt "Đèn LED highbay Điện Quang HERA 250W"
 - `than-moc-treo-den-highbay-dien-quang-hera-250w.jpg`: alt "Thân tản nhiệt, móc treo và dây nguồn của đèn highbay Điện Quang HERA 250W"
 - `driver-den-highbay-dien-quang-hera-250w.jpg`: alt "Hộp driver có cánh tản nhiệt của đèn highbay Điện Quang HERA 250W"

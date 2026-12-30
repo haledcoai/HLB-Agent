@@ -28,7 +28,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Điện Quang HERA 150W
 - SEO title: Đèn LED highbay Điện Quang HERA 150W, driver Meanwell, IP65
-- Meta description: Đèn LED highbay Điện Quang HERA 150W: 19.500 lm, góc 90°, điện áp 180-265 V. Xem cách ánh sáng tỏa ra sàn, ví dụ xưởng 720 m² và cách chọn màu ánh sáng.
+- Meta description: Đèn LED highbay Điện Quang HERA 150W: 19.500 lm, góc 90°, chạy ổn định ở 180-265 V, IP65. Xem ưu điểm, cách chọn màu ánh sáng, số lượng và nhận báo giá.
 - `den-led-highbay-dien-quang-hera-150w.jpg`: alt "Đèn LED highbay Điện Quang HERA 150W"
 - `than-moc-treo-den-highbay-dien-quang-hera-150w.jpg`: alt "Thân tản nhiệt, móc treo và dây nguồn của đèn highbay Điện Quang HERA 150W"
 - `driver-den-highbay-dien-quang-hera-150w.jpg`: alt "Hộp driver có cánh tản nhiệt của đèn highbay Điện Quang HERA 150W"

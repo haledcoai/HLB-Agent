@@ -28,7 +28,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Philips BY698P LED200
 - SEO title: Đèn LED highbay Philips BY698P LED200 121W thay đèn LED 150W
-- Meta description: Đèn LED highbay Philips BY698P LED200 121W: 20.500 lm, 169 lm/W, góc 85° hoặc 55°. Xem điện giảm mỗi năm so với đèn 150W, ví dụ xưởng 600 m², nhận báo giá.
+- Meta description: Đèn LED highbay Philips BY698P LED200 121W: 20.500 lm, 169 lm/W, IP65, thay được đèn LED 150W. Xem ưu điểm, cách chọn góc 85° hay 55° và nhận báo giá.
 - `den-led-highbay-philips-by698p-led200.jpg`: alt "Đèn LED highbay Philips BY698P LED200 121W"
 - `den-highbay-philips-by698p-led200-dang-sang.jpg`: alt "Đèn highbay Philips BY698P LED200 đang bật sáng, treo bằng ống"
 - `kich-thuoc-den-highbay-philips-by698p-led200.jpg`: alt "Bản vẽ kích thước đèn highbay Philips BY698P LED200, đường kính 330 mm"

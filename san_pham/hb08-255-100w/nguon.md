@@ -16,7 +16,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB08 100W
 - SEO title: Đèn LED highbay Rạng Đông HB08 100W: 14.500 lm, IP65
-- Meta description: Đèn LED highbay Rạng Đông HB08 100W sáng 14.500 lm, gần bằng HB04 150W mà bớt 50W điện. Xem độ rọi theo chiều cao, cách tính số đèn và nhận báo giá ngay.
+- Meta description: Đèn LED highbay Rạng Đông HB08 100W: 14.500 lm, 145 lm/W, IP65, có dây chờ chỉnh sáng 0-10 V. Xem ưu điểm, thông số, cách bố trí đèn và nhận báo giá ngay.
 - `den-led-highbay-rang-dong-hb08-100w.jpg`: alt "Đèn LED highbay Rạng Đông HB08 100W"
 - `mat-den-highbay-rang-dong-hb08-100w.jpg`: alt "Mặt phát sáng của đèn highbay Rạng Đông HB08 100W"
 - `moc-treo-den-highbay-rang-dong-hb08-100w.jpg`: alt "Móc treo và hộp driver của đèn highbay Rạng Đông HB08 100W"

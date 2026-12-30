@@ -24,7 +24,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB06 PLUS 100W
 - SEO title: Đèn LED highbay Rạng Đông HB06 PLUS 100W nhỏ gọn, IP65
-- Meta description: Đèn LED highbay Rạng Đông HB06 PLUS 100W đạt 150 lm/W, nặng 1,6 kg, tuổi thọ 50.000 giờ. So chi phí theo giờ sáng với HB08 100W, xem thông số, báo giá.
+- Meta description: Đèn LED highbay Rạng Đông HB06 PLUS 100W: 15.000 lm, 150 lm/W, nặng 1,6 kg, IP65, tuổi thọ 50.000 giờ. Xem ưu điểm, cách lắp cho xưởng nhỏ và báo giá.
 - `den-led-highbay-rang-dong-hb06-plus-100w.jpg`: alt "Đèn LED highbay Rạng Đông HB06 PLUS 100W"
 - `mat-den-highbay-rang-dong-hb06-plus-100w.jpg`: alt "Mặt phát sáng nhìn nghiêng của đèn highbay Rạng Đông HB06 PLUS 100W"
 - `than-den-highbay-rang-dong-hb06-plus-100w.jpg`: alt "Thân nhìn ngang và móc treo của đèn highbay Rạng Đông HB06 PLUS 100W"

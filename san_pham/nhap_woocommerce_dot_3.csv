@@ -1,18 +1,14 @@
 ﻿Type,SKU,Name,Published,Is featured?,Visibility in catalog,Description,Tax status,In stock?,Regular price,Categories
-simple,HERA 1-100,Đèn LED highbay Điện Quang HERA 1-100,-1,0,visible,"<p>Đèn LED highbay Điện Quang HERA 100W (mã HERA 1-100) là mẫu nhỏ nhất trong bốn mẫu HERA của trang này, đường kính 280 mm, phát ra 13.000 lm. Điện Quang khuyến nghị lắp ở trần từ 6 m trở lên. Đèn dùng driver Meanwell, đạt IP65 nên kín bụi và chịu được tia nước.</p>
-<h2>Treo đèn LED highbay Điện Quang HERA 100W cao bao nhiêu?</h2>
-<p>Bảng dưới là độ rọi của một đèn mới tại điểm ngay dưới tâm đèn, tính từ dữ liệu phân bố ánh sáng của Điện Quang:</p>
-<table>
-<thead><tr><th>Khoảng cách tới mặt cần chiếu</th><th>Độ rọi dưới tâm đèn</th><th>Đường kính vùng sáng (ước tính)</th></tr></thead>
-<tbody>
-<tr><td>6 m</td><td>183 lux</td><td>12 m</td></tr>
-<tr><td>7 m</td><td>134 lux</td><td>14 m</td></tr>
-<tr><td>8 m</td><td>103 lux</td><td>16 m</td></tr>
-<tr><td>10 m</td><td>66 lux</td><td>20 m</td></tr>
-</tbody>
-</table>
-<p>Các đèn lắp cạnh nhau sẽ cộng ánh sáng, vì vậy độ rọi thật của xưởng cao hơn số của một đèn. Từ khoảng 9 m trở lên, bản 100W cần rất nhiều đèn mới đủ sáng, lúc đó nên chuyển sang bản 150W hoặc 200W.</p>
-<h2>Thông số đèn LED highbay Điện Quang HERA 100W</h2>
+simple,HERA 1-100,Đèn LED highbay Điện Quang HERA 1-100,-1,0,visible,"<p>Đèn LED highbay Điện Quang HERA 100W (mã HERA 1-100) là đèn nhà xưởng dạng tròn, quang thông 13.000 lm, góc chiếu 90°. Đèn sử dụng bộ nguồn Meanwell đặt trong hộp riêng phía trên thân, giúp dòng điện cấp cho chip LED ổn định và phần nguồn không phải chịu thêm nhiệt từ mặt đèn.</p>
+<p>Với đường kính chỉ 280 mm và mức công suất vừa phải, sản phẩm phù hợp với các xưởng sản xuất, kho hàng quy mô vừa có trần từ 6 m trở lên. Vỏ đèn đạt cấp bảo vệ IP65, nhờ đó đèn vẫn làm việc ổn định trong môi trường có bụi hoặc hơi ẩm.</p>
+<h2>Đặc điểm nổi bật của đèn LED highbay Điện Quang HERA 100W</h2>
+<h3>Bộ nguồn Meanwell tách rời thân đèn</h3>
+<p>Bộ nguồn (driver) là bộ phận quyết định đèn có sáng ổn định hay không. HERA 100W dùng nguồn Meanwell, đặt trong hộp kim loại có cánh tản nhiệt riêng ở phía trên. Cách bố trí này tách nguồn khỏi khu vực chip LED nóng nhất, nhờ vậy cả hai bộ phận đều thoát nhiệt tốt hơn khi đèn bật liên tục.</p>
+<h3>Vỏ nhôm đúc kín bụi, chịu va đập</h3>
+<p>Thân đèn bằng hợp kim nhôm đúc, phun sơn tĩnh điện chống gỉ, xung quanh có nhiều cánh và khe hở để không khí lưu thông. Vỏ đạt IP65 nên bụi không lọt vào bên trong và đèn chịu được tia nước. Khả năng chịu va đập IK08 giúp đèn hạn chế hư hỏng khi bị vật dụng chạm phải trong lúc bốc xếp hoặc bảo trì.</p>
+<h3>Tuổi thọ 50.000 giờ, bốn lựa chọn màu ánh sáng</h3>
+<p>Đèn có tuổi thọ công bố 50.000 giờ theo mức L70, nghĩa là sau thời gian này đèn còn giữ khoảng 70% độ sáng ban đầu. Bạn có thể chọn ánh sáng 3000K, 4000K, 5000K hoặc 6500K tùy công việc trong xưởng. Trong đó, 5000K và 6500K cho ánh sáng trắng dễ quan sát, còn 4000K dịu mắt hơn với người phải làm việc lâu dưới đèn.</p>
+<h2>Thông số kỹ thuật đèn Điện Quang HERA 100W</h2>
 <table>
 <tbody>
 <tr><td>Model</td><td>HERA 1-100</td></tr>
@@ -34,24 +30,20 @@ simple,HERA 1-100,Đèn LED highbay Điện Quang HERA 1-100,-1,0,visible,"<p>Đ
 <tr><td>Vật liệu thân</td><td>Hợp kim nhôm đúc, phun sơn tĩnh điện</td></tr>
 </tbody>
 </table>
-<h2>Ví dụ cho xưởng 360 m²</h2>
-<p>Xưởng dài 24 m, rộng 15 m, giả sử cần 300 lux. Lấy hệ số sử dụng 0,8 và hệ số duy trì 0,7:</p>
-<ul>
-<li><strong>Số đèn:</strong> (300 x 360) / (13.000 x 0,8 x 0,7) = 14,8, làm tròn thành 15 đèn.</li>
-<li><strong>Cách bố trí:</strong> 3 hàng, mỗi hàng 5 đèn, tổng công suất 1.500W.</li>
-</ul>
-<p>Góc xưởng và khu sát tường luôn tối hơn giữa xưởng. Nếu có bàn kiểm hàng ở đó, bạn cần thêm đèn tại chỗ hoặc tính lại vị trí bằng phần mềm DIALux.</p>
-<h2>Cấu tạo và môi trường sử dụng</h2>
-<ul>
-<li><strong>Thân đèn:</strong> hợp kim nhôm đúc, có nhiều cánh và khe hở để nhiệt thoát ra.</li>
-<li><strong>Driver:</strong> hộp Meanwell nằm tách phía trên thân, cũng có cánh tản nhiệt riêng.</li>
-<li><strong>Nhiệt độ:</strong> đèn làm việc trong khoảng -40 đến 45 °C. Xưởng mái tôn nên đo nhiệt độ ở cao độ treo vào buổi trưa trước khi đặt hàng.</li>
-<li><strong>Bụi, hơi hóa chất:</strong> đèn được thiết kế cho nơi có bụi bẩn và hơi hóa chất. Bạn nên báo tên hóa chất để HLB hỏi lại hãng về độ bền của vỏ.</li>
-</ul>
-<h2>Chọn HERA 100W hay HB08 100W?</h2>
-<p>Chọn HERA khi cần vỏ chịu va đập IK08 và tuổi thọ 50.000 giờ. Chọn <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/rang-dong-100w/hb08-255-100w/"">HB08 100W của Rạng Đông</a> khi cần sáng hơn với cùng công suất (14.500 lm), màu sắc rõ hơn (Ra 80) hoặc cần dây chờ chỉnh sáng 0-10 V. Cả hai cùng góc chiếu 90° và cùng đạt IP65.</p>
-<h2>Nhận báo giá</h2>
-<p>Giá HERA 100W tính theo số lượng và nhiệt độ màu bạn chọn. Bạn gửi kích thước xưởng, chiều cao treo qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a> hoặc Zalo 0967569588, HLB sẽ tính số đèn và báo giá.</p>
+<h2>Ứng dụng của đèn Điện Quang HERA 100W</h2>
+<p>HERA 100W được dùng cho xưởng cơ khí nhỏ, xưởng đóng gói, kho hàng và khu vực bốc xếp. Đèn làm việc được trong khoảng nhiệt độ từ -40 đến 45 °C. Vì vậy, với xưởng mái tôn, bạn nên đo nhiệt độ gần mái vào buổi trưa để chọn độ cao treo phù hợp. Nếu xưởng có hơi hóa chất, hãy cho HLB biết loại hóa chất đang sử dụng để được tư vấn mẫu đèn thích hợp.</p>
+<p>Đèn có chỉ số hoàn màu Ra từ 70, đáp ứng tốt việc gia công, đóng gói và lưu kho. Những công việc cần nhận biết màu sắc kỹ hơn nên dùng đèn có Ra 80 như <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/rang-dong-100w/hb08-255-100w/"">đèn Rạng Đông HB08 100W</a>, mẫu này còn có sẵn dây chờ để chỉnh độ sáng.</p>
+<h2>Tư vấn chọn số lượng và bố trí đèn</h2>
+<h3>Chiều cao treo phù hợp</h3>
+<p>Điện Quang khuyến nghị lắp HERA 100W ở độ cao từ 6 m trở lên. Trong khoảng 6-8 m, góc chiếu 90° tạo vùng sáng đủ rộng để ánh sáng của các đèn cạnh nhau chồng lên nhau, sàn xưởng nhờ đó sáng đều. Khi trần cao từ 9 m, bạn nên chuyển sang bản 150W hoặc 200W cùng dòng để không phải lắp quá nhiều đèn.</p>
+<h3>Số lượng đèn cho xưởng quy mô vừa</h3>
+<p>Để dự trù số lượng, bạn cần biết diện tích và độ rọi mong muốn. Ví dụ, một xưởng dài 24 m, rộng 15 m cần độ rọi trung bình khoảng 300 lux. Với hệ số sử dụng 0,8 và hệ số duy trì 0,7, xưởng cần 15 đèn HERA 100W, chia thành 3 hàng, mỗi hàng 5 đèn.</p>
+<p>Khu vực sát tường và góc xưởng thường tối hơn phần giữa. Nếu đặt bàn kiểm hàng ở những vị trí này, bạn nên bổ sung đèn tại chỗ hoặc gửi mặt bằng để HLB điều chỉnh vị trí treo bằng phần mềm DIALux.</p>
+<h2>Hướng dẫn lắp đặt và sử dụng</h2>
+<p>Đèn được treo bằng móc ở phía trên hộp nguồn, có thể kết hợp với xích, cáp hoặc cần treo. Khi chọn vị trí, bạn nên để thân đèn cách mái và các vật cản một khoảng, vì các khe tản nhiệt chỉ phát huy tác dụng khi không khí đi qua được.</p>
+<p>Thợ điện cần ngắt nguồn trước khi đấu dây, nối đất cho đèn và bọc kín mối nối để giữ khả năng chống nước. Trong quá trình sử dụng, bạn nên vệ sinh mặt đèn và các khe tản nhiệt định kỳ, đặc biệt là ở xưởng có nhiều bụi.</p>
+<h2>Báo giá đèn Điện Quang HERA 100W</h2>
+<p>Giá đèn phụ thuộc vào số lượng và màu ánh sáng bạn chọn, sản phẩm được bảo hành 24 tháng. Bạn hãy gửi kích thước xưởng và chiều cao trần qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a> hoặc Zalo 0967569588, HLB sẽ tính số đèn cần dùng rồi báo giá.</p>
 <h2>Chính sách đảm bảo của công ty</h2>
 <h3>Chính sách bảo hành</h3>
 <ul>
@@ -79,11 +71,16 @@ simple,HERA 1-100,Đèn LED highbay Điện Quang HERA 1-100,-1,0,visible,"<p>Đ
 <li>Tính toán bố trí đèn bằng DIALux miễn phí, nhận khảo sát công trình và lắp đặt.</li>
 <li>Hotline và Zalo tư vấn: <a href=""tel:0967569588""><strong>0967569588</strong></a></li>
 </ul>",taxable,1,,"Đèn LED nhà xưởng 100w, Đèn LED nhà xưởng 100w > Đèn LED nhà xưởng Điện Quang"
-simple,HERA 2-150,Đèn LED highbay Điện Quang HERA 2-150,-1,0,visible,"<p>Đèn LED highbay Điện Quang HERA 150W (mã HERA 2-150) phát ra 19.500 lm, chạy được khi điện áp thay đổi trong khoảng 180-265 V. Mẫu này phù hợp với xưởng có nhiều động cơ, máy hàn, nơi điện áp hay sụt khi máy lớn khởi động. Điện Quang khuyến nghị treo từ 6 m trở lên.</p>
-<h2>Ánh sáng của đèn LED highbay Điện Quang HERA 150W tỏa ra sàn thế nào?</h2>
-<p>Theo dữ liệu phân bố ánh sáng của hãng, đèn không dồn hết ánh sáng vào giữa. Hướng sáng nhất lệch khoảng 30° so với phương thẳng đứng và mạnh hơn hướng thẳng xuống khoảng 9%. Nhờ vậy vùng giữa hai đèn được bù sáng, sàn ít bị loang từng vệt.</p>
-<p>Treo cách mặt làm việc 7 m, một đèn mới cho khoảng 201 lux ngay dưới tâm. Vùng sáng theo góc 90° rộng chừng 14 m.</p>
-<h2>Bảng thông số HERA 2-150</h2>
+simple,HERA 2-150,Đèn LED highbay Điện Quang HERA 2-150,-1,0,visible,"<p>Đèn LED highbay Điện Quang HERA 150W (mã HERA 2-150) có quang thông 19.500 lm, góc chiếu 90°, dùng để chiếu sáng chung cho nhà xưởng và nhà kho có trần cao. Đèn hoạt động được trong dải điện áp từ 180 đến 265 V, nên vẫn sáng bình thường khi điện áp trong xưởng lên xuống trong khoảng này.</p>
+<p>Đặc điểm trên rất cần thiết với xưởng cơ khí hoặc xưởng có nhiều động cơ, máy hàn, vì điện áp thường sụt mỗi khi máy lớn khởi động. Bên cạnh đó, vỏ nhôm đúc đạt IP65 và IK08 giúp đèn làm việc bền trong môi trường nhiều bụi, dễ xảy ra va chạm.</p>
+<h2>Đặc điểm nổi bật của đèn LED highbay Điện Quang HERA 150W</h2>
+<h3>Hoạt động ổn định khi điện áp thay đổi</h3>
+<p>HERA 150W kết hợp bộ nguồn Meanwell với dải điện áp làm việc 180-265 V. Khi lưới điện của xưởng không ổn định, bộ nguồn tự điều chỉnh để cấp dòng phù hợp cho chip LED, qua đó hạn chế tình trạng đèn nhấp nháy theo máy móc. Hệ số công suất từ 0,9 trở lên cũng giúp giảm phần điện hao phí trên đường dây.</p>
+<h3>Hạn chế gây nhiễu cho thiết bị trong xưởng</h3>
+<p>Nhiều xưởng hiện dùng biến tần, cảm biến và tủ điều khiển đặt gần hệ thống chiếu sáng. Đèn đáp ứng yêu cầu tương thích điện từ theo TCVN 7186:2018, nhờ đó giảm khả năng gây nhiễu qua lại giữa đèn và các thiết bị này.</p>
+<h3>Ánh sáng trải đều trên mặt sàn</h3>
+<p>Góc chiếu 90° cho vùng sáng rộng, trong đó ánh sáng không dồn hết vào điểm ngay dưới đèn mà được tỏa nhiều sang xung quanh. Nhờ cách phân bố này, khoảng giữa hai đèn vẫn đủ sáng và mặt sàn ít bị loang thành từng vệt sáng tối.</p>
+<h2>Bảng thông số kỹ thuật HERA 2-150</h2>
 <table>
 <tbody>
 <tr><td>Model</td><td>HERA 2-150</td></tr>
@@ -105,26 +102,20 @@ simple,HERA 2-150,Đèn LED highbay Điện Quang HERA 2-150,-1,0,visible,"<p>Đ
 <tr><td>Vật liệu thân</td><td>Hợp kim nhôm đúc, phun sơn tĩnh điện</td></tr>
 </tbody>
 </table>
-<h2>Lưới đèn cho xưởng cơ khí 36 x 20 m</h2>
-<p>Giả sử xưởng cần 300 lux, hệ số sử dụng 0,8, hệ số duy trì 0,7. Số đèn là (300 x 720) / (19.500 x 0,8 x 0,7) = 19,8, làm tròn thành 20 đèn, tổng 3.000W.</p>
-<ul>
-<li><strong>Chiều dài 36 m:</strong> 5 cột đèn, cách nhau 7,2 m.</li>
-<li><strong>Chiều rộng 20 m:</strong> 4 hàng đèn, cách nhau 5 m.</li>
-<li><strong>Mép ngoài:</strong> đèn cách tường bằng nửa khoảng cách giữa hai đèn.</li>
-</ul>
-<p>Khi có cầu trục hoặc máy cao che sáng, HLB sẽ mô phỏng lại bằng DIALux để dời vị trí đèn.</p>
-<h2>Linh kiện và độ ổn định</h2>
-<p>Bộ đèn gồm driver Meanwell, chip LED của Điện Quang, Sanan hoặc SSC, thân hợp kim nhôm đúc phun sơn tĩnh điện. Tuổi thọ 50.000 giờ tính theo mức L70, tức là sau số giờ này đèn còn khoảng 70% độ sáng ban đầu chứ không tắt hẳn.</p>
-<p>Đèn đáp ứng yêu cầu tương thích điện từ theo TCVN 7186:2018, giúp hạn chế nhiễu qua lại giữa đèn và biến tần, cảm biến, tủ điều khiển trong xưởng.</p>
-<h2>Nên chọn màu ánh sáng và mẫu nào?</h2>
-<ul>
-<li><strong>6500K, 5000K:</strong> ánh sáng trắng, dùng cho khu gia công, lắp ráp, kho.</li>
-<li><strong>4000K:</strong> trắng dịu, dùng cho khu người thợ ngồi làm nhiều giờ.</li>
-<li><strong>3000K:</strong> vàng ấm, ít dùng trong xưởng.</li>
-</ul>
-<p>Chỉ số hoàn màu từ 70 đủ cho cơ khí, đóng gói, kho hàng. Nếu xưởng may, in hoặc kiểm tra màu, bạn nên xem <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/hb08-300-150w/"">HB08 150W</a> có Ra 80 và 21.750 lm. HERA 150W có lợi hơn ở tuổi thọ, 50.000 giờ so với 30.000 giờ, và ở vỏ chịu va đập IK08.</p>
-<h2>Đặt hàng HERA 150W</h2>
-<p>Khi hỏi giá, bạn cho biết số lượng, nhiệt độ màu và điện áp thực tế tại xưởng. HLB nhận thông tin qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>, còn điều kiện bảo hành 24 tháng xem ở trang <a href=""https://denlednhaxuongcaocap.com/chinh-sach-bao-hanh/"">Bảo hành và Đổi trả</a>.</p>
+<h2>Ứng dụng của đèn Điện Quang HERA 150W</h2>
+<p>Sản phẩm phù hợp với xưởng cơ khí, xưởng đóng gói, xưởng gia công kim loại và kho hàng có trần từ 6 m. Vỏ đèn chịu được va đập nhẹ nên có thể lắp ở khu vực có xe nâng hoặc thường xuyên di chuyển vật tư. Đèn có tuổi thọ công bố 50.000 giờ, đáp ứng nhu cầu của những xưởng bật đèn nhiều giờ mỗi ngày.</p>
+<p>Chỉ số hoàn màu của đèn từ 70, đủ dùng cho phần lớn công việc sản xuất. Riêng xưởng may, xưởng in hoặc khu vực kiểm tra màu sắc nên chọn đèn có Ra 80 để nhìn màu chính xác hơn, chẳng hạn <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/hb08-300-150w/"">đèn Rạng Đông HB08 150W</a>.</p>
+<h2>Tư vấn chọn màu ánh sáng và số lượng đèn</h2>
+<h3>Nên chọn màu ánh sáng nào?</h3>
+<p>Đèn có bốn mức nhiệt độ màu để bạn lựa chọn. Khu gia công, lắp ráp và nhà kho nên dùng ánh sáng trắng 5000K hoặc 6500K để dễ quan sát chi tiết. Ở khu vực công nhân ngồi làm việc nhiều giờ, ánh sáng 4000K dịu hơn nên đỡ mỏi mắt. Bản 3000K có màu vàng ấm, thường chỉ dùng khi không gian có yêu cầu riêng.</p>
+<h3>Cách bố trí đèn trong xưởng</h3>
+<p>Khi bố trí, các đèn nên được xếp thành lưới đều, đèn ngoài cùng cách tường bằng một nửa khoảng cách giữa hai đèn. Lấy một xưởng cơ khí dài 36 m, rộng 20 m làm ví dụ, với độ rọi khoảng 300 lux, hệ số sử dụng 0,8 và hệ số duy trì 0,7, xưởng cần 20 đèn. Số đèn này xếp vừa thành 4 hàng, mỗi hàng 5 đèn, cách nhau 7,2 m theo chiều dài và 5 m theo chiều rộng.</p>
+<p>Nếu xưởng có cầu trục hoặc máy móc cao che ánh sáng, vị trí đèn cần được điều chỉnh lại. HLB hỗ trợ mô phỏng bằng DIALux trên mặt bằng thực tế để tránh các khoảng tối này.</p>
+<h2>Hướng dẫn lắp đặt và sử dụng</h2>
+<p>Trước khi lắp, bạn cần kiểm tra xà gồ hoặc điểm treo có đủ chắc chắn, sau đó dùng móc, cáp hoặc xích phù hợp để cố định đèn. Ở xưởng có cầu trục, đèn phải nằm cao hơn đường di chuyển của thiết bị. Nhiệt độ quanh đèn không nên vượt quá 45 °C, vì vậy hãy tránh treo sát mái tôn hoặc gần nguồn nhiệt.</p>
+<p>Việc đấu nối cần do thợ điện thực hiện sau khi đã ngắt nguồn, có dây tiếp địa đầy đủ. Bạn cũng nên chia đèn theo từng hàng công tắc để có thể tắt bớt khu vực không làm việc.</p>
+<h2>Báo giá đèn Điện Quang HERA 150W</h2>
+<p>Để nhận giá HERA 150W, bạn cho HLB biết số lượng, màu ánh sáng và tình trạng điện áp tại xưởng qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>. Chúng tôi sẽ tư vấn cấu hình phù hợp và báo giá theo đơn hàng. Đèn được bảo hành 24 tháng, điều kiện cụ thể có tại trang <a href=""https://denlednhaxuongcaocap.com/chinh-sach-bao-hanh/"">Bảo hành và Đổi trả</a>.</p>
 <h2>Chính sách đảm bảo của công ty</h2>
 <h3>Chính sách bảo hành</h3>
 <ul>
@@ -152,18 +143,15 @@ simple,HERA 2-150,Đèn LED highbay Điện Quang HERA 2-150,-1,0,visible,"<p>Đ
 <li>Tính toán bố trí đèn bằng DIALux miễn phí, nhận khảo sát công trình và lắp đặt.</li>
 <li>Hotline và Zalo tư vấn: <a href=""tel:0967569588""><strong>0967569588</strong></a></li>
 </ul>",taxable,1,,"Đèn LED nhà xưởng 150w, Đèn LED nhà xưởng 150w > Đèn LED nhà xưởng Điện Quang"
-simple,HERA 3-200,Đèn LED highbay Điện Quang HERA 3-200,-1,0,visible,"<p>Đèn LED highbay Điện Quang HERA 200W (mã HERA 3-200) dùng ống kính góc hẹp 60°, khác với bản 100W và 150W cùng dòng là 90°. Góc hẹp gom 26.000 lm xuống sàn, hợp với xưởng và kho mái cao khoảng 8-12 m. Treo thấp hơn thì mỗi đèn chỉ sáng một vùng nhỏ và dễ gây chói.</p>
-<h2>Góc 60° của đèn LED highbay Điện Quang HERA 200W khác gì góc 90°?</h2>
-<p>Với cùng lượng ánh sáng, ống kính 60° của HERA cho độ rọi dưới tâm đèn cao gấp khoảng 2 lần ống kính 90°. Đổi lại, vùng sáng hẹp hơn, nên khoảng cách giữa các đèn phải tính theo chiều cao treo:</p>
-<table>
-<thead><tr><th>Chiều cao tính từ mặt làm việc</th><th>Một đèn mới, ngay dưới tâm</th><th>Đường kính vùng sáng 60°</th></tr></thead>
-<tbody>
-<tr><td>8 m</td><td>418 lux</td><td>9,2 m</td></tr>
-<tr><td>10 m</td><td>267 lux</td><td>11,5 m</td></tr>
-<tr><td>12 m</td><td>186 lux</td><td>13,9 m</td></tr>
-</tbody>
-</table>
-<p>Xưởng thấp hơn 8 m hoặc cần ánh sáng tỏa rộng thì nên chọn <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/rang-dong-200w/hb08-300-200w/"">HB08 200W</a> có góc 90° và 29.000 lm.</p>
+simple,HERA 3-200,Đèn LED highbay Điện Quang HERA 3-200,-1,0,visible,"<p>Đèn LED highbay Điện Quang HERA 200W (mã HERA 3-200) được thiết kế cho nhà xưởng, nhà kho có trần cao khoảng 8-12 m. Đèn có quang thông 26.000 lm và dùng thấu kính góc hẹp 60°, giúp gom ánh sáng chiếu thẳng xuống khu vực làm việc thay vì tỏa nhiều sang hai bên.</p>
+<p>Khi đèn treo càng cao, ánh sáng xuống tới sàn càng yếu. Góc chiếu 60° khắc phục được điều này, nhờ đó mặt sàn vẫn đủ sáng mà xưởng không phải tăng quá nhiều công suất. Đèn dùng bộ nguồn Meanwell, vỏ nhôm đúc đạt IP65 và tuổi thọ công bố 50.000 giờ.</p>
+<h2>Đặc điểm nổi bật của đèn LED highbay Điện Quang HERA 200W</h2>
+<h3>Góc chiếu 60° gom sáng cho trần cao</h3>
+<p>Với cùng một lượng ánh sáng, thấu kính 60° cho độ rọi ngay dưới đèn cao gấp khoảng 2 lần so với thấu kính 90°. Ở khoảng cách 10 m, một đèn mới cho khoảng 267 lux tại điểm ngay bên dưới. Vì vậy, đèn chiếu tốt xuống mặt sàn ở những công trình có trần cao mà loại góc rộng thường không đủ sáng.</p>
+<h3>Thân nhôm đúc cứng cáp, thoát nhiệt nhanh</h3>
+<p>Đèn công suất lớn tỏa nhiều nhiệt hơn, nên khả năng tản nhiệt ảnh hưởng trực tiếp tới độ bền. HERA 200W có thân hợp kim nhôm đúc đường kính 400 mm, bề mặt phun sơn tĩnh điện và nhiều khe hở để không khí đi xuyên qua. Kết cấu này đạt mức chịu va đập IK08, phù hợp với môi trường sản xuất nặng.</p>
+<h3>Kín bụi, kín nước theo cấp bảo vệ IP65</h3>
+<p>Ở trần cao, việc vệ sinh hoặc sửa chữa đèn tốn nhiều công sức. Vỏ IP65 ngăn bụi xâm nhập và chịu được tia nước, giúp chip LED và các linh kiện bên trong được bảo vệ tốt hơn. Nhờ đó, bạn chỉ cần lau mặt ngoài theo lịch bảo trì của xưởng.</p>
 <h2>Thông số kỹ thuật HERA 3-200</h2>
 <table>
 <tbody>
@@ -186,25 +174,20 @@ simple,HERA 3-200,Đèn LED highbay Điện Quang HERA 3-200,-1,0,visible,"<p>Đ
 <tr><td>Vật liệu thân</td><td>Hợp kim nhôm đúc, phun sơn tĩnh điện</td></tr>
 </tbody>
 </table>
-<h2>Tính đèn cho xưởng kết cấu thép 40 x 24 m</h2>
-<p>Giả sử cần 300 lux ở mặt làm việc, đèn treo cao hơn mặt này 10 m, hệ số sử dụng 0,8 và hệ số duy trì 0,7:</p>
-<ul>
-<li><strong>Kết quả tính:</strong> (300 x 960) / (26.000 x 0,8 x 0,7) = 19,8, làm tròn thành 20 đèn.</li>
-<li><strong>Lưới đèn:</strong> 5 x 4, cách nhau 8 m theo chiều dài và 6 m theo chiều rộng.</li>
-<li><strong>Tổng công suất:</strong> 4.000W.</li>
-</ul>
-<p>Hai khoảng cách này nhỏ hơn đường kính vùng sáng 11,5 m, vì vậy ánh sáng của các đèn cạnh nhau chồng lên nhau. HLB sẽ kiểm tra lại độ đều bằng DIALux trên mặt bằng thật.</p>
-<h2>Vỏ đèn chịu được gì?</h2>
-<ul>
-<li><strong>Va đập:</strong> IK08, tương đương năng lượng 5 J. Đèn vẫn phải treo cao hơn đường chạy của cầu trục.</li>
-<li><strong>Bụi và nước:</strong> IP65, phù hợp với xưởng nhiều bụi hoặc có hơi ẩm.</li>
-<li><strong>Nóng:</strong> môi trường quanh đèn tối đa 45 °C, thân nhôm đúc tản nhiệt qua các khe hở.</li>
-<li><strong>Cháy nổ:</strong> không dùng HERA ở nơi có khí, hơi dung môi hoặc bụi dễ nổ. Khu vực đó cần đèn có chứng nhận chống cháy nổ.</li>
-</ul>
-<h2>Lưu ý khi lắp trên cao</h2>
-<p>Đèn treo bằng một móc tròn trên đỉnh hộp driver. Móc phụ, xích hoặc cáp phải chịu được khối lượng đèn cộng phần dự phòng, HLB sẽ gửi khối lượng cụ thể kèm báo giá để bạn chọn phụ kiện. Thợ điện cần ngắt nguồn, nối đất cho đèn và làm kín chỗ nối dây.</p>
-<h2>Hỏi giá HERA 200W</h2>
-<p>Bạn gửi bản vẽ mặt bằng hoặc ba số dài, rộng, cao của xưởng qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>. HLB tính số đèn, đề xuất góc chiếu rồi gửi kèm báo giá theo số lượng.</p>
+<h2>Ứng dụng của đèn Điện Quang HERA 200W</h2>
+<p>HERA 200W phù hợp với xưởng kết cấu thép, xưởng cơ khí nặng, nhà kho và trung tâm phân phối mái cao. Góc chiếu hẹp cũng có lợi khi cần tập trung ánh sáng xuống một khu vực rõ ràng như dãy máy hoặc lối đi chính. Nhiệt độ môi trường quanh đèn không nên quá 45 °C.</p>
+<p>Nếu trần thấp hơn 8 m hoặc bạn muốn ánh sáng tỏa rộng, <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/rang-dong-200w/hb08-300-200w/"">đèn Rạng Đông HB08 200W</a> với góc chiếu 90° sẽ hợp hơn. Khu vực có khí, hơi dung môi hoặc bụi dễ cháy cần loại đèn có chứng nhận chống cháy nổ.</p>
+<h2>Tư vấn chọn khoảng cách và số lượng đèn</h2>
+<h3>Khoảng cách giữa các đèn</h3>
+<p>Do vùng sáng của góc 60° hẹp hơn loại thông thường, khoảng cách giữa các đèn cần được tính theo chiều cao treo. Khi đèn cách mặt làm việc 10 m, vùng sáng chính có đường kính khoảng 11,5 m. Bạn nên đặt các đèn gần hơn con số này để ánh sáng chồng lên nhau, tránh xuất hiện vệt tối ở giữa.</p>
+<h3>Số lượng đèn cần dùng</h3>
+<p>Giả sử một xưởng kết cấu thép dài 40 m, rộng 24 m cần độ rọi 300 lux. Áp dụng hệ số sử dụng 0,8 và hệ số duy trì 0,7, số đèn cần lắp là 20 bộ, xếp thành 4 hàng, mỗi hàng 5 đèn. Các đèn cách nhau 8 m theo chiều dài và 6 m theo chiều rộng, đều nằm trong phạm vi vùng sáng nêu trên.</p>
+<p>Đây là con số ước lượng để bạn dự trù kinh phí. Trước khi thi công, HLB sẽ dùng phần mềm DIALux kiểm tra lại độ sáng và độ đồng đều theo mặt bằng của xưởng.</p>
+<h2>Hướng dẫn lắp đặt trên cao</h2>
+<p>Đèn được treo bằng móc tròn trên đỉnh hộp nguồn. Móc phụ, xích hoặc cáp phải chịu được khối lượng của đèn cộng thêm phần dự phòng, HLB sẽ gửi khối lượng cụ thể kèm báo giá để bạn chuẩn bị phụ kiện. Nếu xưởng có cầu trục, vị trí đèn cần cao hơn đường chạy của cầu trục để tránh va chạm.</p>
+<p>Công việc lắp đặt nên giao cho thợ điện có kinh nghiệm và đầy đủ thiết bị bảo hộ khi làm trên cao. Người thợ phải ngắt nguồn trước khi đấu dây, nối đất cho từng đèn và làm kín chỗ nối.</p>
+<h2>Báo giá đèn Điện Quang HERA 200W</h2>
+<p>Bạn có thể gửi bản vẽ hoặc ba kích thước dài, rộng, cao của xưởng qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>. Dựa trên thông tin này, HLB sẽ kiểm tra góc chiếu 60° có phù hợp hay không, tính số đèn và gửi báo giá theo số lượng. Sản phẩm được bảo hành 24 tháng.</p>
 <h2>Chính sách đảm bảo của công ty</h2>
 <h3>Chính sách bảo hành</h3>
 <ul>
@@ -232,15 +215,16 @@ simple,HERA 3-200,Đèn LED highbay Điện Quang HERA 3-200,-1,0,visible,"<p>Đ
 <li>Tính toán bố trí đèn bằng DIALux miễn phí, nhận khảo sát công trình và lắp đặt.</li>
 <li>Hotline và Zalo tư vấn: <a href=""tel:0967569588""><strong>0967569588</strong></a></li>
 </ul>",taxable,1,,"Đèn LED nhà xưởng 200w, Đèn LED nhà xưởng 200w > Đèn LED nhà xưởng Điện Quang"
-simple,HERA 4-250,Đèn LED highbay Điện Quang HERA 4-250,-1,0,visible,"<p>Đèn LED highbay Điện Quang HERA 250W (mã HERA 4-250) là mẫu sáng nhất trong bốn mẫu HERA của trang này với 32.500 lm. Ống kính tiêu chuẩn là 60°, khi đặt hàng có thể đổi sang 90° hoặc 120°. Đèn phù hợp với kho, xưởng rộng có mái cao, nơi cần giảm số điểm treo.</p>
-<h2>Chọn góc nào cho đèn LED highbay Điện Quang HERA 250W?</h2>
-<ul>
-<li><strong>60°:</strong> trần khoảng 10-14 m, hoặc cần rọi sâu xuống lối đi giữa hai dãy kệ. Treo cách mặt cần chiếu 10 m, một đèn mới cho 334 lux ngay dưới tâm, ở 12 m là 232 lux.</li>
-<li><strong>90°:</strong> trần khoảng 7-10 m, mặt bằng trống, cần sáng đều hơn là sáng tập trung.</li>
-<li><strong>120°:</strong> vùng sáng rộng nhưng độ rọi giảm nhanh theo độ cao và dễ chói, chỉ nên dùng khi bản tính ánh sáng yêu cầu.</li>
-</ul>
-<p>Các khoảng độ cao trên là gợi ý để chọn sơ bộ. Góc chiếu cần ghi rõ trong đơn hàng, nếu không đèn sẽ được giao với ống kính 60°.</p>
-<h2>Thông số HERA 4-250</h2>
+simple,HERA 4-250,Đèn LED highbay Điện Quang HERA 4-250,-1,0,visible,"<p>Đèn LED highbay Điện Quang HERA 250W (mã HERA 4-250) là mẫu đèn công suất lớn dành cho nhà kho, nhà xưởng diện tích rộng và có mái cao. Quang thông 32.500 lm giúp mỗi đèn chiếu sáng được một khu vực lớn, nhờ vậy công trình cần ít vị trí treo hơn so với khi dùng đèn công suất nhỏ.</p>
+<p>Khác với nhiều mẫu highbay chỉ có một góc chiếu cố định, HERA 250W cho phép chọn thấu kính 60°, 90° hoặc 120° khi đặt hàng. Bạn có thể dựa vào chiều cao trần và cách bố trí mặt bằng để chọn phiên bản phù hợp cho công trình.</p>
+<h2>Đặc điểm nổi bật của đèn LED highbay Điện Quang HERA 250W</h2>
+<h3>Quang thông lớn, giảm số điểm treo</h3>
+<p>Mỗi bộ đèn cho 32.500 lm, tương ứng hiệu suất phát quang 130 lm/W. Khi dùng ít đèn hơn, chủ đầu tư giảm được số điểm treo, chiều dài dây dẫn và số mối nối phải kiểm tra định kỳ. Lợi ích này thể hiện rõ ở công trình trần cao, nơi việc lắp đặt và bảo trì cần tới xe nâng.</p>
+<h3>Ba lựa chọn góc chiếu 60°, 90° và 120°</h3>
+<p>Thấu kính tiêu chuẩn của đèn là 60°, tập trung ánh sáng xuống sàn nên phù hợp với trần rất cao. Bản 90° tỏa sáng rộng hơn, dùng tốt cho mặt bằng thông thoáng. Bản 120° có vùng sáng rộng nhất nhưng độ rọi giảm nhanh theo chiều cao, vì vậy chỉ nên chọn khi đã có bản tính chiếu sáng cụ thể.</p>
+<h3>Linh kiện và kết cấu cho môi trường công nghiệp</h3>
+<p>Đèn dùng bộ nguồn Meanwell, chip LED Điện Quang, Sanan hoặc SSC và thân hợp kim nhôm đúc. Vỏ đạt IP65, IK08, giúp đèn chống bụi, chịu tia nước và va đập trong quá trình vận hành. Thiết kế của đèn theo TCVN 7722-1 về an toàn đèn điện, thuận tiện cho dự án cần hồ sơ kỹ thuật rõ ràng.</p>
+<h2>Thông số kỹ thuật HERA 4-250</h2>
 <table>
 <tbody>
 <tr><td>Model</td><td>HERA 4-250</td></tr>
@@ -262,31 +246,20 @@ simple,HERA 4-250,Đèn LED highbay Điện Quang HERA 4-250,-1,0,visible,"<p>Đ
 <tr><td>Vật liệu thân</td><td>Hợp kim nhôm đúc, phun sơn tĩnh điện</td></tr>
 </tbody>
 </table>
-<h2>28 đèn 250W hay 48 đèn 150W?</h2>
-<p>Ví dụ một kho hàng 60 x 42 m (2.520 m²), mức sáng cần đạt khoảng 200 lux. Hệ số sử dụng lấy 0,8, hệ số duy trì lấy 0,7:</p>
-<table>
-<thead><tr><th>Tiêu chí</th><th>HERA 250W</th><th>HERA 150W</th></tr></thead>
-<tbody>
-<tr><td>Số đèn theo công thức</td><td>27,7</td><td>46,2</td></tr>
-<tr><td>Số đèn lắp theo lưới đều</td><td>28 (lưới 7 x 4)</td><td>48 (lưới 8 x 6)</td></tr>
-<tr><td>Tổng công suất</td><td>7.000W</td><td>7.200W</td></tr>
-<tr><td>Số điểm treo, mối nối</td><td>28</td><td>48</td></tr>
-</tbody>
-</table>
-<p>Lượng điện của hai phương án gần bằng nhau. Bản 250W bớt được 20 điểm treo, lợi về công lắp và bảo trì khi trần cao. Với bản 150W, khi hỏng một đèn thì vùng tối nhỏ hơn. Trần dưới 8 m nên nghiêng về bản 150W.</p>
-<h2>Chuẩn bị đường điện và chỗ treo</h2>
-<p>Ở 220 V và hệ số công suất 0,9, mỗi đèn dùng khoảng 1,3 A, một hàng 7 đèn khoảng 8,8 A. Con số này là ước tính khi đèn đã sáng ổn định. Lúc bật, dòng khởi động của driver cao hơn, thợ điện cần tính thêm khi chọn aptomat và nên chia các hàng thành nhiều lộ.</p>
-<p>Đèn có đường kính 460 mm, cao 190 mm. Bạn cần chừa khoảng trống quanh thân để gió lùa qua cánh tản nhiệt, tránh ép sát mái tôn hoặc ống gió.</p>
-<h2>Vật liệu và ứng dụng</h2>
-<p>HERA 250W dùng driver Meanwell, thân hợp kim nhôm đúc và vỏ đạt IP65, IK08. Thiết kế theo TCVN 7722-1 về an toàn đèn điện. Những nơi phù hợp gồm:</p>
-<ul>
-<li>Kho hàng, kho trung chuyển có xe nâng chạy thường xuyên.</li>
-<li>Xưởng luyện, cán, gia công kim loại, với điều kiện nhiệt độ quanh đèn không quá 45 °C.</li>
-<li>Nhà máy thực phẩm có khu vực ẩm. Cần kiểm tra thêm yêu cầu vệ sinh riêng của nhà máy.</li>
-</ul>
-<p>Nếu cần Ra 80 với cùng mức 32.500 lm, bạn so thêm <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/rang-dong-250w/bd-hb03l-390-250w/"">Rạng Đông HB03L 390/250W</a> góc 95°. Nếu xưởng khô và chỉ cần IP54, <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/cao-cap-250w/ufo2-250/"">BUFO2-250</a> cũng có ba góc 60°, 90° và 120°.</p>
-<h2>Đặt HERA 250W cho dự án</h2>
-<p>Đơn hàng nên ghi số lượng, góc ống kính và nhiệt độ màu. Bạn gửi qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>, HLB xác nhận hàng, mô phỏng DIALux và báo giá.</p>
+<h2>Ứng dụng của đèn Điện Quang HERA 250W</h2>
+<p>Đèn phù hợp với kho trung chuyển có xe nâng hoạt động liên tục, xưởng cán, gia công kim loại và nhà máy thực phẩm có khu vực ẩm. Với xưởng có lò nung hoặc nguồn nhiệt lớn, bạn cần bảo đảm nhiệt độ quanh đèn không vượt quá 45 °C. Nhà máy thực phẩm nên đối chiếu thêm yêu cầu vệ sinh riêng trước khi chọn đèn.</p>
+<p>Trong trường hợp cần chỉ số hoàn màu cao hơn, bạn có thể tham khảo <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/rang-dong-250w/bd-hb03l-390-250w/"">đèn Rạng Đông HB03L 390/250W</a> với Ra 80. Còn với xưởng khô ráo, chỉ cần cấp bảo vệ IP54, mẫu <a href=""https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/cao-cap-250w/ufo2-250/"">BUFO2-250</a> cũng có đủ ba góc chiếu để lựa chọn.</p>
+<h2>Tư vấn chọn góc chiếu và bố trí đèn</h2>
+<h3>Chọn góc chiếu theo chiều cao trần</h3>
+<p>Nếu trần cao khoảng 10-14 m hoặc cần chiếu xuống lối đi giữa các dãy kệ, bạn nên dùng thấu kính 60°. Trần cao khoảng 7-10 m với mặt bằng trống sẽ hợp với góc 90° vì ánh sáng trải đều hơn. Bạn cần ghi rõ góc chiếu khi đặt hàng, nếu không đèn sẽ được giao với thấu kính 60° tiêu chuẩn.</p>
+<h3>Dự trù số lượng cho nhà kho lớn</h3>
+<p>Với một nhà kho dài 60 m, rộng 42 m và độ rọi yêu cầu 200 lux, phép tính theo hệ số sử dụng 0,8, hệ số duy trì 0,7 cho kết quả 28 đèn HERA 250W, xếp 4 hàng, mỗi hàng 7 đèn. Nếu dùng bản 150W, kho phải lắp tới 48 đèn trong khi tổng công suất gần như tương đương. Như vậy, bản 250W giúp bớt đi 20 vị trí treo.</p>
+<p>Ngược lại, trần dưới 8 m nên dùng bản 150W với số đèn nhiều hơn để ánh sáng đều và ít chói. HLB có thể lập cả hai phương án trên DIALux để bạn so sánh trước khi quyết định.</p>
+<h2>Hướng dẫn lắp đặt và đấu điện</h2>
+<p>Đèn có đường kính 460 mm, cao 190 mm, do đó cần chừa khoảng trống xung quanh để không khí lưu thông qua các cánh tản nhiệt. Bạn không nên ép đèn sát mái tôn, ống gió hoặc vật liệu cách nhiệt.</p>
+<p>Ở điện áp 220 V, mỗi đèn dùng khoảng 1,3 A khi đã sáng ổn định, còn lúc mới bật dòng điện sẽ cao hơn. Vì vậy, thợ điện nên chia các hàng đèn thành nhiều lộ và chọn aptomat có tính đến dòng khởi động. Mọi thao tác đấu nối đều phải thực hiện khi đã ngắt điện và đèn phải được nối đất.</p>
+<h2>Báo giá đèn Điện Quang HERA 250W</h2>
+<p>Khi yêu cầu báo giá, bạn ghi rõ số lượng, góc chiếu và nhiệt độ màu mong muốn, sau đó gửi qua <a href=""https://denlednhaxuongcaocap.com/lien-he/"">trang Liên hệ</a>. HLB sẽ xác nhận hàng, mô phỏng chiếu sáng miễn phí và báo giá cho dự án. Thời hạn bảo hành của đèn là 24 tháng.</p>
 <h2>Chính sách đảm bảo của công ty</h2>
 <h3>Chính sách bảo hành</h3>
 <ul>

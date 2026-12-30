@@ -28,7 +28,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Philips BY778P LED300
 - SEO title: Đèn LED highbay Philips BY778P LED300 155W, 194 lm/W, IP66
-- Meta description: Đèn LED highbay Philips BY778P LED300 155W: 30.000 lm, 194 lm/W, tuổi thọ 100.000 giờ, IP66. Xem điện giảm mỗi năm so với đèn 200W tại xưởng 1.008 m².
+- Meta description: Đèn LED highbay Philips BY778P LED300 155W: 30.000 lm, 194 lm/W, tuổi thọ 100.000 giờ, IP66. Xem ưu điểm, cách chọn góc chiếu, số lượng đèn và báo giá.
 - `den-led-highbay-philips-by778p-led300.jpg`: alt "Đèn LED highbay Philips BY778P LED300 155W"
 - `den-highbay-philips-by778p-led300-dang-sang.jpg`: alt "Đèn highbay Philips BY778P LED300 hình tròn đang bật sáng"
 - `kich-thuoc-den-highbay-philips-by778p-led300.jpg`: alt "Bản vẽ kích thước đèn highbay Philips BY778P LED300, đường kính x cao 430 x 95 mm"

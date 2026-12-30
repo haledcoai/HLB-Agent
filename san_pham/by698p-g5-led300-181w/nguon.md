@@ -28,7 +28,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Philips BY698P LED300
 - SEO title: Đèn LED highbay Philips BY698P LED300 181W cho kho trần cao
-- Meta description: Đèn LED highbay Philips BY698P LED300 181W: 31.000 lm, góc 55° hoặc 85°, IP65, IK08. So 28 đèn LED300 với 40 đèn LED200 cho xưởng 1.440 m², nhận báo giá.
+- Meta description: Đèn LED highbay Philips BY698P LED300 181W: 31.000 lm, góc 55° hoặc 85°, IP65, IK08 cho kho trần cao 9-14 m. Xem ưu điểm, cách bố trí và nhận báo giá.
 - `den-led-highbay-philips-by698p-led300.jpg`: alt "Đèn LED highbay Philips BY698P LED300 181W"
 - `den-highbay-philips-by698p-led300-dang-sang.jpg`: alt "Đèn highbay Philips BY698P LED300 đang bật sáng, treo bằng ống"
 - `kich-thuoc-den-highbay-philips-by698p-led300.jpg`: alt "Bản vẽ kích thước đèn highbay Philips BY698P LED300, đường kính 393 mm"

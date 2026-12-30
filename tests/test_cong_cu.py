@@ -581,6 +581,15 @@ def test_san_pham_danh_so_heading():
         "<h2>1. A</h2><h2>2. B</h2><h3>2.1 C</h3><h3>2.2 D</h3>"
 
 
+def test_san_pham_vi_du_khong_lam_heading():
+    import re
+    from kiem_san_pham import HEADING_VI_DU
+    for h in ("Ví dụ cho xưởng 360 m²", "Xếp 18 đèn cho xưởng 36 x 24 m", "28 đèn 250W hay 48 đèn 150W?", "Tính cho kho 1.000 m²"):
+        assert re.search(HEADING_VI_DU, h, re.I), h
+    for h in ("Tư vấn chọn số lượng và bố trí đèn", "Cách ước tính số lượng đèn", "Ứng dụng của đèn HB08 150W"):
+        assert not re.search(HEADING_VI_DU, h, re.I), h
+
+
 def test_ma_san_pham_phai_co_trong_doan_van():
     import tao_anh
     c = {"mo_ta": "Đèn BUFO4-50 treo trần", "alt": "", "doan_truoc": "", "doan_sau": ""}

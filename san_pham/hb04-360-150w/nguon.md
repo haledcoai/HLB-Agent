@@ -15,8 +15,8 @@
 
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay Rạng Đông HB04 150W
-- SEO title: Đèn LED highbay Rạng Đông HB04 150W, so nhanh với HB08
-- Meta description: Đèn LED highbay Rạng Đông HB04 150W: 15.000 lm, IP65, thân mỏng 30 mm. So số đèn, tiền điện với HB08 150W để chọn đúng cho xưởng của bạn, nhận báo giá.
+- SEO title: Đèn LED highbay Rạng Đông HB04 150W thân mỏng, 15.000 lm
+- Meta description: Đèn LED highbay Rạng Đông HB04 150W: 15.000 lm, IP65, thân mỏng 30 mm, hợp khu bốc xếp, mái che, trần 4-7 m. Xem ưu điểm, thông số và nhận báo giá ngay.
 - `den-led-highbay-rang-dong-hb04-150w.jpg`: alt "Đèn LED highbay Rạng Đông HB04 150W"
 - `mat-den-highbay-rang-dong-hb04-150w.jpg`: alt "Mặt phát sáng của đèn highbay Rạng Đông HB04 150W"
 - `than-mong-den-highbay-rang-dong-hb04-150w.jpg`: alt "Thân mỏng nhìn ngang của đèn highbay Rạng Đông HB04 150W"

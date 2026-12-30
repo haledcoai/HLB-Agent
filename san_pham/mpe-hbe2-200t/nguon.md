@@ -28,7 +28,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED highbay MPE HBE2-200T
 - SEO title: Đèn LED highbay MPE HBE2-200T 200W, 28.000 lm, góc 110°
-- Meta description: Đèn LED highbay MPE HBE2-200T 200W: 28.000 lm, góc chiếu rộng 110°, IP65, IK07. Xem cách xếp 18 đèn cho xưởng 864 m² và khi nào nên dùng bản HBE-200T.
+- Meta description: Đèn LED highbay MPE HBE2-200T 200W: 28.000 lm, góc chiếu rộng 110°, IP65, IK07 cho trần 7-10 m. Xem ưu điểm, cách bố trí, tính số đèn và nhận báo giá.
 - `den-led-highbay-mpe-hbe2-200t.jpg`: alt "Đèn LED highbay MPE HBE2-200T 200W"
 - `den-highbay-mpe-hbe2-200t-mat-lung.jpg`: alt "Mặt lưng tản nhiệt của đèn highbay MPE HBE2-200T"
 - `den-highbay-mpe-hbe2-200t-cam-bien.jpg`: alt "Cảm biến MS-HBE2 gắn giữa mặt đèn highbay MPE HBE2-200T"
