@@ -22,6 +22,7 @@ def doc(ten):
 
 
 def chu(s):
+    s = re.sub(r"\[caption.*?\[/caption\]", " ", s, flags=re.S)  # anh va chu thich khong tinh vao van
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
 
 
@@ -39,6 +40,9 @@ def kiem(slug):
     for the in ("p", "ul", "ol", "li", "h2", "h3", "table", "tbody", "tr", "td", "th", "strong", "a"):
         if len(re.findall(r"<%s[ >]" % the, mo)) != mo.count("</%s>" % the):
             loi.append("thẻ <%s> mở, đóng không đều" % the)
+    for a in re.findall(r"<img[^>]*>", mo):
+        if not re.search(r'alt="[^"]{10,}"', a):
+            loi.append("ảnh thiếu alt: " + a[:80])
     dau = re.findall(r"<h([23])>(.*?)</h\1>", than)
     for _, h in dau:
         h = chu(h)
