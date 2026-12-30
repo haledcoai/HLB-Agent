@@ -6,7 +6,9 @@ Cach dung:
   python tools/anh_video.py tim "<tu khoa>" [--nen youtube|tiktok|facebook|instagram] [--so 10]
         # YouTube: tim video CC Full HD truoc, roi video Full HD thuong; loai video co dau hieu AI.
         # TikTok, Facebook, Instagram: tim qua Google (SerpApi, SERPAPI_KEY), chi noi dung cong khai.
-  python tools/anh_video.py khung <url | file video> --bai <file_bai.md> [--tu 0:30 --den 3:00] [--so 24]
+  python tools/anh_video.py khung <url | file video> [<url 2> <url 3>] --bai <file_bai.md> [--tu 0:30 --den 1:15] [--so 24]
+        # nhieu link: thu lan luot, link nao loi hoac qua 90 giay thi tu chuyen link sau, dung o link dau tien ra khung.
+        # Khong ghi --tu, --den: chi lay doan 45 giay (nguoi dung chot 30/12/2026, tai ca video hay loi).
         # tai doan video (toi da 1080p, chi hinh), cat khung, bo khung mo, toi, trung nhau, trung thumbnail,
         # bo 5% dau va cuoi video; xuat bang-xem.jpg (luoi khung co so va moc thoi gian) va khung.json
   python tools/anh_video.py kiem-google <file_anh.jpg> [--wp | --url <link anh cong khai>] [--video <id>]
@@ -35,6 +37,8 @@ import tien_ich  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Bo loc tim kiem YouTube (tham so sp): Full HD + Creative Commons, Full HD
 SP_CC_HD, SP_HD = "EgQgATAB", "EgIgAQ%3D%3D"
+DOAN_MAC_DINH = 45  # giay; doan ngan it loi tai hon ca video (nguoi dung chot 30/12/2026)
+HAN_MOI_VIDEO = 90  # giay cho mot link, qua thi chuyen link sau
 DAU_HIEU_AI = re.compile(r"\bAI[- ]?(generated|video|art|animation|render)|\bsora\b|\bveo ?\d?\b|\bkling\b|\brunway\b|"
                          r"midjourney|stable diffusion|\bpika\b|\bhailuo\b|text[- ]to[- ]video|"
                          r"\b3d (render|animation)|\bcgi\b|tạo bằng ai|video ai\b", re.I)
@@ -75,7 +79,7 @@ def ffmpeg_dir():
 
 def ytdlp(opts=None):
     import yt_dlp
-    o = {"quiet": True, "no_warnings": True, "noprogress": True, "ffmpeg_location": ffmpeg_dir()}
+    o = {"quiet": True, "no_warnings": True, "noprogress": True, "socket_timeout": 20, "ffmpeg_location": ffmpeg_dir()}
     o.update(opts or {})
     return yt_dlp.YoutubeDL(o)
 
@@ -156,7 +160,7 @@ def tim(args):
             " | %s lượt xem" % format(v["luot_xem"], ",") if v["luot_xem"] else "", v["url"]))
     if loai:
         print("\nĐã loại %d video: %s" % (len(loai), "; ".join("%s (%s)" % (v["tieu_de"][:50], l) for v, l in loai[:6])))
-    print("\nƯu tiên video CC khi cảnh tương đương. Tiếp theo: khung <url> --bai <file_bai.md> [--tu --den]")
+    print("\nƯu tiên video CC khi cảnh tương đương. Tiếp theo: khung <url 1> <url 2> <url 3> --bai <file_bai.md>")
 
 
 # ---------- khung ----------
@@ -197,15 +201,20 @@ def tai_video(url, out_dir, tu, den):
         info = y.extract_info(url, download=False)
     dur = info.get("duration") or 0
     if dur:
-        tu = max(tu if tu is not None else dur * 0.05, dur * 0.05)
-        den = min(den if den is not None else min(dur * 0.95, tu + 480), dur * 0.95)
+        if tu is None:  # bo phan gioi thieu dau video, nhung van du doan mac dinh voi video ngan
+            tu = min(dur * 0.25, max(dur * 0.05, dur * 0.95 - DOAN_MAC_DINH)) if den is None else max(0, den - DOAN_MAC_DINH)
+        tu = max(tu, dur * 0.05)
+        den = min(den if den is not None else tu + DOAN_MAC_DINH, dur * 0.95)
     else:
-        tu, den = tu or 0, den or (tu or 0) + 300
+        tu = tu or 0
+        den = den or tu + DOAN_MAC_DINH
     if den - tu < 3:
         sys.exit("Đoạn cắt quá ngắn (%s đến %s)" % (mmss(tu), mmss(den)))
     opts = {"format": "bv*[height<=1080][ext=mp4]/bv*[height<=1080]/b[height<=1080]/b",
             "outtmpl": os.path.join(out_dir, "video.%(ext)s"), "download_ranges": yt_dlp.utils.download_range_func(None, [(tu, den)]),
             "force_keyframes_at_cuts": False, "overwrites": True}
+    for f in glob.glob(os.path.join(out_dir, "video.*")):  # file do cua lan tai loi truoc
+        os.remove(f)
     with ytdlp(opts) as y:
         info = y.extract_info(url, download=True)
     files = [f for f in glob.glob(os.path.join(out_dir, "video.*")) if not f.endswith(".part")]
@@ -231,7 +240,50 @@ def tai_thumbnail(info, out_dir):
         return None
 
 
+def dung_ca_cay(p):
+    """Dung tien trinh con cung ffmpeg no goi, khong de ffmpeg chay sot."""
+    if os.name == "nt":
+        subprocess.run(["taskkill", "/PID", str(p.pid), "/T", "/F"], capture_output=True)
+    else:
+        import signal
+        os.killpg(p.pid, signal.SIGKILL)
+    p.wait()
+
+
 def khung(args):
+    """Thu lan luot tung link, dung o link dau tien ra khung. Link loi hoac qua han thi chuyen link sau."""
+    ds = args.nguon
+    if len(ds) == 1 and os.path.isfile(ds[0]):
+        args.nguon = ds[0]
+        return khung_mot(args)
+    if len(ds) > 1 and (args.tu or args.den):
+        sys.exit("--tu, --den chỉ dùng với một link: mỗi video có mốc thời gian khác nhau")
+    loi = []
+    for url in ds:
+        cmd = [sys.executable, os.path.abspath(__file__), "khung-mot", "--bai", args.bai, "--so", str(args.so)]
+        for co, gt in (("--tu", args.tu), ("--den", args.den)):
+            cmd += [co, gt] if gt else []
+        cmd += (["--giu-video"] if args.giu_video else []) + ["--", url]
+        p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8",
+                             errors="replace", start_new_session=os.name != "nt")
+        try:
+            ra = p.communicate(timeout=HAN_MOI_VIDEO)[0]
+        except subprocess.TimeoutExpired:
+            dung_ca_cay(p)
+            ra = "Quá %d giây chưa tải xong" % HAN_MOI_VIDEO
+        if p.returncode == 0:
+            for x in loi:
+                print("Bỏ qua %s" % x)
+            print(ra.strip())
+            return
+        dong = [x for x in ra.strip().splitlines() if x.strip()]
+        loi.append("%s: %s" % (url, dong[-1] if dong else "lỗi không rõ"))
+        if "HTTP 429" in ra:
+            break
+    sys.exit("Không link nào ra khung (%d/%d đã thử):\n- %s\nĐổi video khác hoặc nền tảng khác." % (len(loi), len(ds), "\n- ".join(loi)))
+
+
+def khung_mot(args):
     import imageio_ffmpeg
     from PIL import Image
     tu, den = thoi_gian(args.tu), thoi_gian(args.den)
@@ -455,10 +507,12 @@ def main():
     p = sub.add_parser("tim"); p.add_argument("tu_khoa")
     p.add_argument("--nen", choices=("youtube", "tiktok", "facebook", "instagram"), default="youtube")
     p.add_argument("--so", type=int, default=10); p.set_defaults(func=tim)
-    p = sub.add_parser("khung"); p.add_argument("nguon", help="link video hoac file video tren may")
-    p.add_argument("--bai", required=True); p.add_argument("--tu"); p.add_argument("--den")
-    p.add_argument("--so", type=int, default=24); p.add_argument("--giu-video", action="store_true")
-    p.set_defaults(func=khung)
+    for lenh, ham in (("khung", khung), ("khung-mot", khung_mot)):  # khung-mot: khung tu goi cho tung link
+        p = sub.add_parser(lenh)
+        p.add_argument("nguon", nargs="+" if ham is khung else None, help="link video (nhieu link: thu lan luot) hoac file video tren may")
+        p.add_argument("--bai", required=True); p.add_argument("--tu"); p.add_argument("--den")
+        p.add_argument("--so", type=int, default=24); p.add_argument("--giu-video", action="store_true")
+        p.set_defaults(func=ham)
     p = sub.add_parser("kiem-google"); p.add_argument("file"); p.add_argument("--url"); p.add_argument("--video")
     p.add_argument("--wp", action="store_true", help="tai tam len Media WordPress de chay Google Lens, xoa ngay sau do")
     p.set_defaults(func=kiem_google)

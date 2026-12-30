@@ -550,6 +550,74 @@ def test_python_chi_ve_so_do_bieu_do():
     assert not ok("Bảng so sánh sáu đèn theo cấp bảo vệ, ký hiệu Ex") and not ok("So sánh ba mẫu đèn") and not ok("Đèn tròn treo trần")
 
 
+def test_anh_trung_giua_cac_bai():
+    """Anh da dung o bai khac bi bat (media, canh video, hinh); so do khac so lieu, anh khac thi khong (30/12/2026)."""
+    import random
+    import tao_anh
+    from PIL import Image
+    with tempfile.TemporaryDirectory(dir=ROOT) as d:
+        def anh(ten, hat, chat=90):
+            rd = random.Random(hat)
+            im = Image.new("L", (17, 16))
+            im.putdata([rd.randrange(256) for _ in range(17 * 16)])
+            f = os.path.join(d, ten)
+            im.resize((820, 615)).convert("RGB").save(f, quality=chat)
+            return os.path.relpath(f, ROOT)
+        a, a2, b = anh("a.jpg", 1), anh("a2.jpg", 1, 60), anh("b.jpg", 2)
+        def trung(x, y):
+            return len(tao_anh.tim_trung(x, [("Bai_khac", dict(y, ten="y.jpg"))])[0])
+        assert trung({"nguon": "nguoi-dung", "file": a}, {"nguon": "nguoi-dung", "file": a2}) == 1
+        assert trung({"nguon": "nguoi-dung", "file": a}, {"nguon": "nguoi-dung", "file": b}) == 0
+    assert trung({"nguon": "website", "media_id": 5}, {"nguon": "nguoi-dung", "ghi_chu": "Ảnh bài cũ, media 5, đã gỡ dấu"}) == 1
+    assert trung({"nguon": "website", "media_id": 5}, {"nguon": "python", "kieu": "ghep-anh-that", "ghi_chu": "media 5"}) == 0
+    v = "https://www.youtube.com/watch?v=abc&t=%ds"
+    assert trung({"nguon": "video", "url_nguon": v % 20}, {"nguon": "video", "url_nguon": v % 22}) == 1
+    assert trung({"nguon": "video", "url_nguon": v % 20}, {"nguon": "video", "url_nguon": v % 60}) == 0
+
+
+def test_ma_san_pham_phai_co_trong_doan_van():
+    import tao_anh
+    c = {"mo_ta": "Đèn BUFO4-50 treo trần", "alt": "", "doan_truoc": "", "doan_sau": ""}
+    assert tao_anh.kiem_ma_san_pham("BUFO4-50", c) == "BUFO4-50"
+    for sai in ("BUFO4-100", "BUFO4-5", "den nha xuong", "50"):
+        try:
+            tao_anh.kiem_ma_san_pham(sai, c)
+        except SystemExit:
+            continue
+        raise AssertionError(sai)
+
+
+def test_canh_khac_ten_den():
+    import tao_anh
+    assert tao_anh.la_canh("Xưởng cơ khí có nhiều cầu trục, đèn treo thả giữa các dầm")
+    assert tao_anh.la_canh("Đèn LED nhà xưởng đang lắp đặt trên trần")
+    assert not tao_anh.la_canh("Đèn LED nhà xưởng B7-200 chóa nhôm")
+
+
+def test_khung_video_tu_chuyen_link():
+    """Link dau loi thi chuyen link sau, dung o link dau tien ra khung (30/12/2026)."""
+    import types
+    import anh_video
+    class GiaPopen:
+        goi = []
+        def __init__(self, cmd, **_k):
+            self.url = cmd[-1]
+            self.goi.append(self.url)
+            self.returncode = 0 if "tot" in self.url else 1
+        def communicate(self, timeout=None):
+            return ("xong " + self.url, None)
+    that, anh_video.subprocess.Popen = anh_video.subprocess.Popen, GiaPopen
+    ra = io.StringIO()
+    try:
+        with contextlib.redirect_stdout(ra):
+            anh_video.khung(types.SimpleNamespace(nguon=["https://x/loi", "https://x/tot", "https://x/tot2"], bai="b", tu=None,
+                                                  den=None, so=12, giu_video=False))
+    finally:
+        anh_video.subprocess.Popen = that
+    assert GiaPopen.goi == ["https://x/loi", "https://x/tot"], GiaPopen.goi
+    assert "Bỏ qua https://x/loi" in ra.getvalue()
+
+
 def test_danh_muc_chinh_nam_trong_danh_sach():
     """Danh muc chinh Rank Math phai la mot danh muc da gan cho san pham (29/12/2026)."""
     import dang_san_pham

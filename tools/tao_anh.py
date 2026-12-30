@@ -17,9 +17,10 @@ Cach dung:
                                                                  # va ngu canh doan van (nguoi dung chot 01/12/2026)
                          [--url-nguon <link video co moc thoi gian> --kenh "<ten kenh>" --nen youtube|tiktok|facebook|instagram]
                                                                  # anh video bat buoc --url-nguon, --kenh, --nen (tools/anh_video.py)
-  python tools/tao_anh.py thu-vien "<tu khoa tieng Viet>"           # anh da duyet, da tai len o bai khac, dung lai duoc
-  python tools/tao_anh.py dung-lai <file_bai.md> --ten <ten> --tu <bai>--<ten file> --alt "..." --chu-thich "..." --khop-ngu-canh "..." [--dai-dien]
-                                                                 # dung lai media co san, khong tai lai
+                         [--nganh <ma nganh>]                    # bat buoc voi anh video canh nha xuong (lenh nganh)
+                         [--ma-san-pham "<ma>"]                  # cho dung lai anh dung ma san pham da co o bai khac
+                         [--da-thu-video "<tu khoa; ket qua>"]   # cho canh khong gian, lap dat ma lay anh cu, anh Media
+  python tools/tao_anh.py nganh [--bai <file_bai.md>]            # nganh nao it bai dung nhat, tu khoa tim video tung nganh
   python tools/tao_anh.py sua-chu <file_bai.md> --ten <ten> --alt "..." --chu-thich "..."   # chi sua chu, giu trang thai duyet
   python tools/tao_anh.py kiem <file_bai.md> [--khong-web]       # du anh, dung chuan, alt hop le, ten anh khong trung slug
   python tools/tao_anh.py duyet <file_bai.md> --ten <ten file> --trang-thai duyet|lam_lai|loai_bo|cho_duyet [--ghi-chu "..."]
@@ -67,7 +68,7 @@ NHAN_MAU = re.compile(r"^\s*(?:ảnh )?(?:tem )?nhãn (?:mẫu|thông số|đèn
 ANH_CHUP = re.compile(r"trên thân|in trên|dán|gắn|chụp|cận cảnh", re.I)
 CHO_BANG = re.compile(r"^\s*(?:ảnh )?bảng\b", re.I)  # bang viet thanh bang chu trong bai, khong lam anh (25/12/2026)
 # Nguoi dung chot 30/11/2026: bo han lay anh kho (Unsplash, Pixabay, Pexels). Nguon "kho-anh" chi con o anh.json cu,
-# kiem va wp_draft.py van doc duoc; khong ghi anh kho moi, khong dung lai anh kho qua thu-vien.
+# kiem va wp_draft.py van doc duoc; khong ghi anh kho moi, khong dung lai anh kho cu.
 # Anh cat tu video (tools/anh_video.py, chot 30/11/2026): chu thich ghi nguon anh (kenh, nen tang, link video)
 NEN = {"youtube": "YouTube", "tiktok": "TikTok", "facebook": "Facebook", "instagram": "Instagram"}
 RONG, MIN_RONG, MAX_RONG = 820, 800, 850
@@ -83,10 +84,33 @@ TA_GOC_CHUP = re.compile(r"ô (?:bên )?(?:trái|phải)|bên (?:trái|phải) l
                          r"từ)|góc (?:nhìn|chụp)|nền (?:trắng|xám)|hình dáng", re.I)
 TU_TUYET_DOI = re.compile(r"100%|duy nhất|số 1(?![\d.,])|hoàn hảo|tốt nhất|rẻ nhất|hot nhất|hàng đầu|vượt trội|siêu sáng|"
                           r"đứng đầu|an toàn tuyệt đối", re.I)
+# Anh khong trung giua cac bai (nguoi dung chot 30/12/2026): anh da dung o bai khac thi ghi bao loi, tru anh dung ma san pham
+# (--ma-san-pham). So bang media, link nguon va dau van tay 256 bit: <= NGUONG_TRUNG la cung mot anh, <= NGUONG_GIONG chi nhac.
+NGUONG_TRUNG, NGUONG_GIONG = 8, 16
+GIAY_CUNG_CANH = 5  # hai khung cua cung mot video cach nhau khong qua ngan nay giay la cung canh
+# Boi canh theo nganh (nguoi dung chot 30/12/2026): bai sau chon nganh it dung nhat. ma: (ten, tu khoa Viet, tu khoa Anh)
+NGANH = {
+    "co-khi": ("Cơ khí, gia công kim loại", "xưởng cơ khí gia công", "metal fabrication workshop"),
+    "may": ("May mặc, dệt, da giày", "xưởng may công nghiệp", "garment factory sewing line"),
+    "go": ("Gỗ, nội thất", "xưởng gỗ nội thất", "furniture woodworking factory"),
+    "thuc-pham": ("Thực phẩm, đồ uống", "nhà máy chế biến thực phẩm", "food processing plant"),
+    "kho-lanh": ("Kho lạnh, thủy sản", "kho lạnh công nghiệp", "cold storage warehouse"),
+    "kho-hang": ("Kho hàng, logistics", "kho hàng kệ cao", "warehouse racking logistics"),
+    "dien-tu": ("Điện tử, phòng sạch", "nhà máy lắp ráp điện tử", "electronics assembly factory"),
+    "nhua-bao-bi": ("Nhựa, bao bì, in ấn", "nhà máy nhựa bao bì", "plastic packaging factory"),
+    "o-to": ("Ô tô, xe máy, sửa chữa", "xưởng sửa chữa ô tô", "automotive workshop"),
+    "vat-lieu": ("Vật liệu xây dựng, gạch, kính", "nhà máy gạch vật liệu xây dựng", "brick tile factory"),
+    "hoa-chat": ("Hóa chất, sơn, xăng dầu", "nhà máy hóa chất sơn", "chemical paint plant"),
+    "nong-san": ("Nông sản, thức ăn chăn nuôi", "nhà máy nông sản xay xát", "grain feed mill"),
+    "ket-cau-thep": ("Dựng nhà xưởng, kết cấu thép", "thi công nhà xưởng khung thép", "steel structure building erection"),
+}
+# Cho anh canh that (khong gian, lap dat): thu video truoc, khong lay ngay anh cu
+CANH = re.compile(r"toàn cảnh|không gian|bên trong|lắp đặt|thi công|đang lắp|đang sáng|nhà xưởng|nhà kho|kho hàng|nhà máy|xưởng", re.I)
+ANH_CU = re.compile(r"bài cũ|media website|trong media|\bmedia (?:id )?\d+", re.I)
 # Goi y nguon theo mo ta, thu tu uu tien tu tren xuong
 GOI_Y = (("nguoi-dung", re.compile(r"công trình|dự án|thực tế|khách hàng|lắp đặt tại|đội thi công", re.I)),
-         # Anh khong gian chung: thu vien da duyet, roi khung video (anh_video.py, chot 30/11/2026)
-         ("thu-vien, video", re.compile(r"toàn cảnh|không gian|nhà xưởng|nhà kho|kho hàng|xưởng|nhà máy", re.I)))
+         # Canh that: khung video (anh_video.py, chot 30/11/2026)
+         ("video", CANH))
 
 
 TEN_HOP_LE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*\.jpg$")
@@ -295,6 +319,12 @@ def la_cho_so_do(c):
     return bool(CHO_SO_DO.search(chu) or (NHAN_MAU.search(c["mo_ta"]) and not ANH_CHUP.search(chu)))
 
 
+def la_canh(mo_ta):
+    """Mo ta canh that (khong gian, lap dat). "Den LED nha xuong B7-200" la ten san pham, khong phai canh."""
+    chu = re.sub(r"đèn (?:led )?(?:highbay |công nghiệp |chiếu sáng )?(?:nhà xưởng|nhà kho|nhà máy)", "đèn", mo_ta, flags=re.I)
+    return bool(CANH.search(chu))
+
+
 def phan_loai(args):
     sp = [x for x in doc_csv() if re.search(r"\d", x[2])]  # chi ma model co so, vd BUFO4-150
     for i, c in enumerate(cho_can_anh(args.article), 1):
@@ -306,11 +336,15 @@ def phan_loai(args):
             nguon, ly_do = "website", "có model %s trong CSV" % ", ".join(sorted({x[2] for x in khop}))
         elif la_cho_so_do(c):
             nguon, ly_do = "python", "sơ đồ, biểu đồ, nhãn mẫu hoặc cách đọc ký hiệu"
+        elif re.search(r"toàn cảnh|không gian|bên trong|đang lắp|thi công|đang sáng", c["mo_ta"], re.I):
+            nguon, ly_do = "video", "cảnh thật: thử video trước ảnh cũ"
         elif SAN_PHAM.search(chu):
             nguon, ly_do = "nha-san-xuat", "nói về sản phẩm, website HLB không có: lấy ảnh trang hãng, cắt bỏ logo bên trung gian"
         else:
-            nguon, ly_do = "thu-vien, video", "không khớp mẫu nào, mặc định ảnh không gian chung"
-            for n, mau in GOI_Y:
+            nguon, ly_do = "video", "không khớp mẫu nào, mặc định ảnh không gian chung"
+            if not la_canh(chu) and re.search(r"\bđèn\b", chu, re.I):
+                nguon, ly_do = "website", "nói về đèn, không phải cảnh: lấy ảnh sản phẩm, không có thì trang hãng"
+            for n, mau in GOI_Y if la_canh(chu) else ():
                 m = mau.search(chu)
                 if m:
                     nguon, ly_do = n, "mô tả có \"%s\"" % m.group(0)
@@ -364,6 +398,14 @@ def anh_bai_cu(args):
     bai = data[0]
     noi_dung = bai["content"]["rendered"]
     print("Bài cũ ID %s: %s (ảnh đại diện: media %s)" % (bai["id"], bai["link"], bai.get("featured_media")))
+    da_dung = {}
+    slug_cu = bai["link"].rstrip("/").split("/")[-1]
+    for b, a in anh_bai_khac(args.bai):
+        f = os.path.join(ROOT, "bai_viet", b + ".md")
+        if os.path.isfile(f) and slug_bai(f) == slug_cu:  # ban viet lai cua chinh bai nay
+            continue
+        for x in media_goc(a):
+            da_dung.setdefault(x, set()).add(b)
     heading, n = "", 0
     for m in re.finditer(r"<h[2-4][^>]*>(.*?)</h[2-4]>|<img[^>]*>", noi_dung, re.S):
         if m.group(1) is not None:
@@ -377,6 +419,8 @@ def anh_bai_cu(args):
             n, mid.group(1) if mid else "?", thuoc_tinh.get("width", "?"), thuoc_tinh.get("height", "?"),
             thuoc_tinh.get("src", ""), link_media(mid.group(1)) if mid else thuoc_tinh.get("src", ""),
             h.unescape(thuoc_tinh.get("alt", "")), heading))
+        if mid and da_dung.get(mid.group(1)):
+            print("   ĐÃ DÙNG Ở BÀI KHÁC, chỉ chọn khi là ảnh đúng mã sản phẩm: %s" % ", ".join(sorted(da_dung[mid.group(1)])))
     if not n:
         print("Bài cũ không có ảnh trong nội dung.")
     print("\nChọn ở outline (mục Ảnh): ảnh nào dùng ở heading nào, ảnh nào bỏ. Khi tạo ảnh: ghi ... --nguon website "
@@ -444,6 +488,8 @@ def ghi(args):
     if args.nguon == "video":
         if not (args.url_nguon and args.url_nguon.startswith("https://") and args.kenh and args.nen):
             sys.exit("Ảnh video phải có --url-nguon (link https tới video, kèm mốc thời gian), --kenh, --nen")
+        if not args.nganh:
+            sys.exit("Ảnh video phải có --nganh (xem lệnh nganh; cảnh không thuộc ngành nào thì ghi khac)")
         args.tac_gia = "%s trên %s" % (args.kenh.strip(), NEN[args.nen])
         if "cắt từ video" not in ghi_chu.lower():
             ghi_chu = ("Ảnh cắt từ video, không phải công trình HLB. " + ghi_chu).strip()
@@ -485,6 +531,21 @@ def ghi(args):
                      "đặt tên mới theo nội dung ảnh và ghi --ly-do-doi-ten" % (args.ten, os.path.basename(path)))
         if not TEN_HOP_LE.match(os.path.basename(path)):
             sys.exit("Tên file mới phải là chữ thường không dấu, số, nối bằng hyphen, đuôi .jpg: %s" % os.path.basename(path))
+    c = cho[args.ten]
+    ma = kiem_ma_san_pham(args.ma_san_pham, c) if args.ma_san_pham else ""
+    anh_cu = args.nguon == "website" or (args.nguon == "nguoi-dung" and ANH_CU.search(ghi_chu))
+    # Anh cu nguoi dung da chon o outline (phan C) thi khong hoi lai
+    if anh_cu and not ma and la_canh(c["mo_ta"]) and not (args.da_thu_video or "").strip() \
+            and not (nguon_du_kien(args.article).get(args.ten) or {}).get("media_id"):
+        sys.exit("Chỗ ảnh %s là cảnh không gian, lắp đặt: thử video trước (anh_video.py tim, khung). Không có khung hợp thì ghi "
+                 "--da-thu-video \"<từ khóa đã tìm; vì sao không dùng được>\". Ảnh đúng mã sản phẩm thì ghi --ma-san-pham" % args.ten)
+    trung, giong = tim_trung({"nguon": args.nguon, "kieu": args.kieu or "", "media_id": args.media_id, "ghi_chu": ghi_chu,
+                              "url_nguon": args.url_nguon or "", "file": os.path.relpath(path, ROOT)}, anh_bai_khac(args.article))
+    if trung and not ma:
+        sys.exit("Ảnh đã dùng ở bài khác: %s. Chọn ảnh khác. Chỉ ảnh đúng mã sản phẩm đoạn văn nói tới mới được dùng lại: "
+                 "ghi --ma-san-pham \"<mã>\"" % "; ".join(trung))
+    if giong:
+        print("CẢNH BÁO %s: khá giống ảnh ở bài khác, xem lại bằng Read: %s" % (args.ten, ", ".join(giong)))
     m = doc_manifest(args.article)
     m["anh"] = [a for a in m["anh"] if a["ten"] != args.ten]  # anh moi hoac lam lai: quay ve cho duyet
     if args.dai_dien:
@@ -509,6 +570,9 @@ def ghi(args):
         "nguon_video": nguon_video,
         "anh_goc": anh_goc,
         "kieu": args.kieu or "",
+        "nganh": args.nganh or "",
+        "ma_san_pham": ma,
+        "da_thu_video": (args.da_thu_video or "").strip(),
         "ly_do_doi_ten": ly_do_doi_ten,
         "khop_ngu_canh": args.khop_ngu_canh.strip(),
         "trang_thai": "cho_duyet",
@@ -594,62 +658,117 @@ def duyet(args):
     print("%s: %s" % (args.ten, args.trang_thai))
 
 
-def thu_vien(args):
-    """Tim anh da duyet va da tai len website o cac bai khac (nguoi-dung, video) de dung lai,
-    khong tao moi, khong tai len lai. So do python gan voi so lieu tung bai nen khong dua vao thu vien."""
-    tu = [t for t in re.split(r"\s+", args.tu_khoa.lower()) if t]
+# ---------- Anh trung giua cac bai, nganh ----------
+
+def dau_van_tay(path):
+    """dHash 16 x 16 (256 bit)."""
+    from PIL import Image
+    with Image.open(path) as im:
+        px = im.convert("L").resize((17, 16), Image.LANCZOS).tobytes()
+    return sum(1 << (r * 16 + c) for r in range(16) for c in range(16) if px[r * 17 + c] > px[r * 17 + c + 1])
+
+
+def video_moc(url):
+    """(id video, giay) cua link video; khong doc duoc thi (link bo tham so, None)."""
+    m = re.search(r"(?:[?&]v=|youtu\.be/|shorts/|/video/|/reel/|/videos/)([\w-]+)", url or "")
+    t = re.search(r"[?&]t=(\d+)", url or "")
+    return (m.group(1) if m else (url or "").split("?")[0]), (int(t.group(1)) if t else None)
+
+
+def anh_bai_khac(article):
+    """[(ten bai, muc anh)] cua moi bai khac, bo anh nguoi dung da loai bo."""
+    minh = os.path.basename(thu_muc(article))
     ds = []
-    for mf in sorted(glob.glob(os.path.join(ROOT, "anh", "Bai_*", "anh.json"))):
-        with open(mf, encoding="utf-8") as f:
-            m = json.load(f)
+    for mf in sorted(glob.glob(os.path.join(ROOT, "anh", "*", "anh.json"))):
         bai = os.path.basename(os.path.dirname(mf))
-        for a in m.get("anh", []):
-            if a.get("trang_thai") != "duyet" or a["nguon"] not in ("nguoi-dung", "video") \
-                    or not (a.get("media_id") and a.get("url_da_tai")) or a.get("dung_lai_tu"):
+        if bai == minh:
+            continue
+        with open(mf, encoding="utf-8") as f:
+            ds += [(bai, a) for a in json.load(f).get("anh", []) if a.get("trang_thai") != "loai_bo"]
+    return ds
+
+
+def la_so_do(a):
+    return a.get("kieu") == "so-do" or (a.get("nguon") == "python" and a.get("kieu") != "ghep-anh-that")
+
+
+def media_goc(a):
+    """Cac media website ma anh nay chinh la (khong tinh nguyen lieu cua anh ghep, so do)."""
+    if a.get("kieu") or a.get("nguon") == "python":
+        return set()
+    ra = {str(a["media_id"])} if a.get("media_id") else set()
+    if a.get("nguon") == "nguoi-dung":  # anh cu da go watermark: ID goc nam trong ghi chu
+        ra |= set(re.findall(r"media (?:ID )?(\d+)", a.get("ghi_chu") or "", re.I))
+    return ra
+
+
+def tim_trung(a, ds, nho={}):
+    """So muc anh a voi anh bai khac. Tra (trung, giong): danh sach "<bai>--<ten> (<ly do>)"."""
+    def van_tay(x):
+        f = os.path.join(ROOT, x.get("file") or "")
+        if f not in nho:
+            try:
+                nho[f] = dau_van_tay(f) if os.path.isfile(f) else None
+            except OSError as e:
+                print("CẢNH BÁO: không đọc được %s (%s), chưa so trùng với ảnh này" % (x.get("file"), e))
+                nho[f] = None
+        return nho[f]
+    trung, giong = [], []
+    h, media = van_tay(a), media_goc(a)
+    for bai, b in ds:
+        ten = "%s--%s" % (bai, b.get("ten"))
+        chung = media & media_goc(b)
+        if chung:
+            trung.append("%s (cùng media %s)" % (ten, ", ".join(sorted(chung))))
+            continue
+        if a.get("nguon") == b.get("nguon") == "video":
+            (va, ta), (vb, tb) = video_moc(a.get("url_nguon")), video_moc(b.get("url_nguon"))
+            if va and va == vb and (ta is None or tb is None or abs(ta - tb) <= GIAY_CUNG_CANH):
+                trung.append("%s (cùng cảnh của một video)" % ten)
                 continue
-            chu = " ".join((a["ten"], a.get("mo_ta", ""), a.get("alt", ""), a.get("prompt", ""))).lower()
-            diem = sum(1 for t in tu if t in chu)
-            if diem:
-                ds.append((diem, bai, a))
-    if not ds:
-        sys.exit("Thư viện chưa có ảnh đã duyệt khớp \"%s\". Làm ảnh mới theo thứ tự nguồn." % args.tu_khoa)
-    for diem, bai, a in sorted(ds, key=lambda x: -x[0])[:args.so]:
-        print("- %s--%s (%s, khớp %d/%d từ)\n  mô tả: %s\n  file: %s" % (bai, a["ten"], a["nguon"], diem, len(tu),
-                                                                       a.get("mo_ta", ""), a["file"]))
-    print("\nXem file bằng Read. Ảnh hợp ngữ cảnh: dung-lai <file_bai.md> --ten <tên chỗ ảnh> --tu <bài>--<tên file>")
+        k = van_tay(b)
+        if h is None or k is None:
+            continue
+        d = bin(h ^ k).count("1")
+        if la_so_do(a) or la_so_do(b):  # so do cung mau, khac so lieu trong rat giong nhau: chi chan khi y het
+            if d <= 1:
+                trung.append("%s (cùng một sơ đồ)" % ten)
+            continue
+        if d <= NGUONG_TRUNG:
+            trung.append("%s (cùng một hình)" % ten)
+        elif d <= NGUONG_GIONG:
+            giong.append(ten)
+    return trung, giong
 
 
-def dung_lai(args):
-    """Chep muc anh da duyet tu bai khac: giu media_id, url_da_tai, sha (wp_draft khong tai lai), nguon va ghi chu
-    (van ghi anh minh hoa); alt, mo ta lay theo bai nay. Anh quay ve cho_duyet vi ngu canh doan van khac."""
-    cho = {c["ten"]: c for c in doc_cho_anh(args.article)}
-    if args.ten not in cho:
-        sys.exit("Bài không có chỗ [ẢNH] với tên file %s. Các tên có: %s" % (args.ten, ", ".join(cho)))
-    kiem_chu(args)
-    bai, _, ten = args.tu.partition("--")
-    mf = os.path.join(ROOT, "anh", bai, "anh.json")
-    if not os.path.isfile(mf):
-        sys.exit("Không thấy %s" % os.path.relpath(mf, ROOT))
-    with open(mf, encoding="utf-8") as f:
-        goc = next((a for a in json.load(f)["anh"] if a["ten"] == ten), None)
-    if not goc or goc.get("trang_thai") != "duyet" or not goc.get("url_da_tai"):
-        sys.exit("%s chưa duyệt hoặc chưa tải lên website, không dùng lại được" % args.tu)
-    m = doc_manifest(args.article)
-    m["anh"] = [a for a in m["anh"] if a["ten"] != args.ten]
-    if args.dai_dien:
-        for a in m["anh"]:
-            a["dai_dien"] = False
-    moi = {k: goc.get(k) for k in ("file", "nguon", "media_id", "url_da_tai", "sha_da_tai", "chu_thich_da_ghi",
-                                   "ghi_chu", "prompt", "tac_gia", "url_nguon")}
-    moi.update(ten=args.ten, alt=args.alt.strip(), chu_thich=args.chu_thich.strip(), mo_ta_media="",
-               mo_ta=cho[args.ten]["mo_ta"], url_website=None,
-               dai_dien=bool(args.dai_dien), dung_lai_tu=args.tu, khop_ngu_canh=args.khop_ngu_canh.strip(),
-               trang_thai="cho_duyet")
-    m["anh"].append(moi)
-    os.makedirs(thu_muc(args.article), exist_ok=True)
-    with open(manifest_path(args.article), "w", encoding="utf-8") as f:
-        json.dump(m, f, ensure_ascii=False, indent=2)
-    print("Đã dùng lại %s (media %s) cho %s" % (args.tu, goc["media_id"], args.ten))
+def kiem_ma_san_pham(ma, c):
+    """--ma-san-pham chi nhan ma that (co chu va so) dang duoc nhac o cho anh hoac doan van quanh no."""
+    ma = ma.strip()
+    chu = " ".join(str(c.get(k) or "") for k in ("mo_ta", "alt", "heading", "doan_truoc", "doan_sau"))
+    if not (re.search(r"\d", ma) and re.search(r"[A-Za-z]", ma) and len(ma) >= 4):
+        sys.exit("--ma-san-pham phải là mã model có chữ và số, ví dụ BUFO4-50")
+    if not re.search(r"(?<![\w-])%s(?![\w-])" % re.escape(ma), chu, re.I):
+        sys.exit("Chỗ ảnh và đoạn văn quanh nó không nhắc mã %s: không dùng ngoại lệ ảnh đúng mã sản phẩm" % ma)
+    return ma
+
+
+def dem_nganh(article=None):
+    """{ma nganh: tap ten bai da dung}, khong tinh chinh bai nay."""
+    ds = {k: set() for k in NGANH}
+    for bai, a in anh_bai_khac(article or "-"):
+        if a.get("nganh") in ds:
+            ds[a["nganh"]].add(bai)
+    return ds
+
+
+def nganh(args):
+    dem = dem_nganh(args.article)
+    print("Ngành xếp từ ít bài dùng nhất. Bài viết riêng về một ngành thì giữ đúng ngành đó; bài chung chọn ngành ở đầu "
+          "danh sách mà vẫn khớp đoạn văn.")
+    for k in sorted(NGANH, key=lambda k: len(dem[k])):
+        ten, vi, en = NGANH[k]
+        print("- %s: %s | %d bài%s\n  tìm video: \"%s\", \"%s\"" % (
+            k, ten, len(dem[k]), " (%s)" % ", ".join(sorted(dem[k])) if dem[k] else "", vi, en))
 
 
 def kiem(args):
@@ -713,6 +832,15 @@ def kiem(args):
                        "video, hoặc ghép ảnh thật; hết nguồn thì để trống và ghi \"Cần người dùng làm\"" % c["ten"])
         if a["nguon"] == "website" and not a.get("url_website"):
             loi.append("%s nguồn website nhưng thiếu url_website" % c["ten"])
+    khac = anh_bai_khac(args.article)
+    for t, a in m.items():
+        if a.get("ma_san_pham"):
+            continue
+        trung = tim_trung(a, khac)[0]
+        if trung and a.get("trang_thai") == "duyet":  # anh nguoi dung da duyet giu nguyen, chi nhac
+            print("Nhắc: %s (đã duyệt) trùng ảnh bài khác: %s" % (t, "; ".join(trung)))
+        elif trung:
+            loi.append("%s đã dùng ở bài khác: %s. Chọn ảnh khác, hoặc ghi lại với --ma-san-pham nếu là ảnh đúng mã" % (t, "; ".join(trung)))
     if sum(1 for a in m.values() if a.get("dai_dien")) > 1:
         loi.append("Có hơn một ảnh đại diện")
     for t, a in m.items():  # anh da duyet giu nguyen, chi nhac anh con cho duyet
@@ -781,15 +909,12 @@ def main():
     p.add_argument("--kieu", choices=KIEU_PYTHON, help="anh python: so-do (so do, bieu do, nhan thong so, cach doc IP, Ex) hoac ghep-anh-that")
     p.add_argument("--kenh", help="anh video: ten kenh, tai khoan dang video")
     p.add_argument("--nen", choices=tuple(NEN), help="anh video: nen tang")
+    p.add_argument("--nganh", choices=tuple(NGANH) + ("khac",), help="nganh cua canh trong anh (lenh nganh); bat buoc voi anh video, "
+                   "canh khong thuoc nganh nao thi ghi khac")
+    p.add_argument("--ma-san-pham", help="anh dung ma san pham duoc dung lai o bai khac: ghi ma model doan van nhac")
+    p.add_argument("--da-thu-video", help="canh khong gian, lap dat lay anh cu hoac anh Media: tu khoa da tim va vi sao khong dung duoc")
     p.set_defaults(func=ghi)
-    p = sub.add_parser("thu-vien"); p.add_argument("tu_khoa"); p.add_argument("--so", type=int, default=6)
-    p.set_defaults(func=thu_vien)
-    p = sub.add_parser("dung-lai"); p.add_argument("article"); p.add_argument("--ten", required=True)
-    p.add_argument("--tu", required=True, help="<bai>--<ten file> lay tu lenh thu-vien")
-    p.add_argument("--alt", required=True, help="alt theo noi dung anh va doan van cua bai nay")
-    p.add_argument("--chu-thich", required=True, help="chu thich theo ngu canh doan van cua bai nay")
-    p.add_argument("--khop-ngu-canh", required=True, help="doan van bai nay noi gi, anh cho thay gi, vi sao khop")
-    p.add_argument("--dai-dien", action="store_true", help="dat lam anh dai dien"); p.set_defaults(func=dung_lai)
+    p = sub.add_parser("nganh"); p.add_argument("--bai", dest="article"); p.set_defaults(func=nganh)
     p = sub.add_parser("sua-chu"); p.add_argument("article"); p.add_argument("--ten", required=True)
     p.add_argument("--alt", required=True); p.add_argument("--chu-thich", required=True); p.set_defaults(func=sua_chu)
     p = sub.add_parser("kiem"); p.add_argument("article")
