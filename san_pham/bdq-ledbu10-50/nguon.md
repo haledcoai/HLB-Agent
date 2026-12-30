@@ -1,9 +1,9 @@
 # Nguồn dữ liệu: Đèn led nhà xưởng Điện Quang BĐQ LEDBU10-50 (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/dien-quang-50w/bdq-ledbu10-50/
 - Thông số: trang sản phẩm trên website HLB, đối chiếu https://congtydenled.com.vn/den-led-dui-xoay-e27/dq-ledbu10-50w-dien-quang.html (4.500/4.000 lm, đui E27, 180°, 180-240V, 139 x 139 x 248 mm, 496 g).
-- Chỗ khác với trang đang công khai: website ghi 4570/4500 lm và góc 120°. Bảng trong bài theo nguồn đối chiếu, bảng trên website chưa sửa.
+- Chỗ khác với trang trước ngày 30/12/2026: website ghi 4570/4500 lm và góc 120°. Bảng trong bài theo nguồn đối chiếu, bảng trên website đã sửa 30/12/2026 (trừ điện áp).
 - Hai ảnh trên website (7969, 7970) là đèn có chóa và khối tản nhiệt, không phải bóng bulb E27, nên không đưa vào bài.
 - Cấu tạo: ảnh sản phẩm trên website.
 

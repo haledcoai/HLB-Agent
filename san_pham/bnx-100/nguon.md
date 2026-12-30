@@ -1,9 +1,9 @@
 # Nguồn dữ liệu: Đèn LED nhà xưởng 100w Philips BNX-100 (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/philips-100w/bnx-100/
 - Thông số: trang sản phẩm trên website HLB; chưa tìm thấy tài liệu riêng của hãng cho mã này (tìm 30/12/2026).
-- Kích thước 230x152 trên website không khớp ảnh đèn có chóa rộng (trùng số của BD HB03L 230/100W), nên bỏ khỏi bảng trong bài.
+- Kích thước 230x152 trên website không khớp ảnh đèn có chóa rộng (trùng số của BD HB03L 230/100W), nên đã bỏ khỏi bảng (cả trên website, 30/12/2026).
 - Cấu tạo: ảnh sản phẩm trên website.
 
 ## Tự tính, tự đánh giá

@@ -1,6 +1,6 @@
 # Nguồn dữ liệu: Đèn led nhà xưởng Philips BNX-50 (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/philips-50w/bnx-50/
 - Thông số: trang sản phẩm trên website HLB; chưa tìm thấy tài liệu riêng của hãng cho mã này (tìm 30/12/2026).
 - Cấu tạo: ảnh sản phẩm trên website.

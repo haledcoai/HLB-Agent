@@ -1,6 +1,6 @@
 # Nguồn dữ liệu: Đèn LED nhà xưởng 150w Philips BNX-150 (đọc 30/12/2026)
 
-- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Bản này CHỜ DUYỆT, chưa đưa lên website.
+- Sản phẩm đang công khai, viết lại vì mô tả cũ trùng nhiều với mẫu cùng dòng. Người dùng duyệt, đã đưa lên website 30/12/2026.
 - Giá, ảnh, cấp IP: trang sản phẩm https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/bnx-150/
 - Thông số: trang sản phẩm trên website HLB; chưa tìm thấy tài liệu riêng của hãng cho mã này (tìm 30/12/2026).
 - Cấu tạo: ảnh sản phẩm trên website.
