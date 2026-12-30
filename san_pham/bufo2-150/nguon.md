@@ -22,3 +22,5 @@
 - `den-led-nha-xuong-BUFO2-150-dung-chip-smd.jpg`: alt "Khay 150 chip SMD và hình phóng to một chip của đèn LED nhà xưởng BUFO2-150"
 - `den-led-nha-xuong-BUFO2-150-da-dang-goc-chieu-sang.jpg`: alt "So sánh góc chiếu 60 độ và 90 độ của đèn LED nhà xưởng BUFO2-150"
 - `ung-dung-cua-den-led-nha-xuong-BUFO2-150.jpg`: alt "Các dãy kệ kho màu xanh cao sát trần với lối đi được đánh số"
+
+- Chiều cao: website cũ ghi 102 mm, sửa thành 210 mm ngày 30/12/2026 theo các mẫu cùng dòng (người dùng giao đề xuất và chốt), không có tài liệu gốc.
