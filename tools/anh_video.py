@@ -264,13 +264,16 @@ def khung(args):
         for co, gt in (("--tu", args.tu), ("--den", args.den)):
             cmd += [co, gt] if gt else []
         cmd += (["--giu-video"] if args.giu_video else []) + ["--", url]
-        p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8",
-                             errors="replace", start_new_session=os.name != "nt")
-        try:
-            ra = p.communicate(timeout=HAN_MOI_VIDEO)[0]
-        except subprocess.TimeoutExpired:
-            dung_ca_cay(p)
-            ra = "Quá %d giây chưa tải xong" % HAN_MOI_VIDEO
+        for _lan in range(2):  # ffmpeg hay loi thoang qua khi tai doan (30/12/2026): thu lai mot lan
+            p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8",
+                                 errors="replace", start_new_session=os.name != "nt")
+            try:
+                ra = p.communicate(timeout=HAN_MOI_VIDEO)[0]
+            except subprocess.TimeoutExpired:
+                dung_ca_cay(p)
+                ra = "Quá %d giây chưa tải xong" % HAN_MOI_VIDEO
+            if p.returncode == 0 or "ffmpeg exited" not in ra:
+                break
         if p.returncode == 0:
             for x in loi:
                 print("Bỏ qua %s" % x)
