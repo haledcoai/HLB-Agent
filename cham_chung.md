@@ -1,9 +1,9 @@
 # QUY TẮC CHẤM HLB (BẢN RÚT GỌN, DÙNG CHUNG CHO BLOG VÀ DANH MỤC)
 
 Phiên bản: 21/12/2026. Agent chấm blog `danh-gia-noi-dung-blog` đọc cả file, cùng `cham_blog.md`. Agent chấm danh mục `danh-gia-danh-muc` đọc mục 1-6, cùng `cham_danh_muc.md`; phần riêng của blog (đoạn trả lời nhanh, H1, slug, excerpt, tag, mục 7) không áp cho danh mục. Rút từ `1_Project_Instructions_HLB.md` (file 1, quy tắc chung), `viet_blog/nghien_cuu.md`, `viet.md` (phần riêng của blog) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
-Mã nguồn: 1_Project_Instructions_HLB.md 67756b0de3ad; viet_blog/nghien_cuu.md 374920e64e33; viet_blog/viet.md 12227f4aa97f; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 9693e01a8c4b
+Mã nguồn: 1_Project_Instructions_HLB.md 3118cfc9c3d1; viet_blog/nghien_cuu.md 374920e64e33; viet_blog/viet.md 12227f4aa97f; 2_Knowledge_Du_lieu_tham_chieu_HLB.md f07ee1f148b4
 
-Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "cham_chung.md làm từ bản quy tắc cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
+Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "cham_chung.md làm từ bản quy tắc cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, thời hạn bảo hành) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
 Ai sửa file 1, `viet_blog/` hoặc Knowledge thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac`.
 
@@ -20,7 +20,7 @@ Ai sửa file 1, `viet_blog/` hoặc Knowledge thì sửa luôn file này nếu 
 - Mốc: HALEDCO sản xuất đèn LED từ 2011; HLB phân phối đèn LED nhà xưởng từ 2018. Không cộng gộp, không tự tính "X năm kinh nghiệm".
 - Pháp nhân: trực thuộc Công ty TNHH Công nghệ và Xúc tiến Thương mại HALEDCO.
 - Liên hệ: hotline bán hàng, Zalo 0967569588 (dùng trong bài, CTA); kỹ thuật, bảo hành 02437 918 122 (phần bảo hành, sự cố); email denlednhaxuongcaocap@gmail.com. Số khác là lỗi.
-- Bảo hành dòng BUFO, B-series, B8 DX: 2 năm, linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành. Đèn HALEDCO: 2 năm. Các hãng khác thường 2 năm (viết chung được), Philips cụ thể theo từng model.
+- Bảo hành dòng BUFO, B-series, B8 DX: 2 năm, linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành. Mọi thương hiệu HLB phân phối (HALEDCO, Philips, Rạng Đông, Điện Quang, MPE) đều 24 tháng (người dùng chốt 30/12/2026); viết "Philips theo từng model" là lỗi.
 - Mức lỗi bảo hành (26/10/2026): sai thời hạn là bắt buộc; thêm điều kiện không có trong nguồn là nên sửa.
 - Rạng Đông, Điện Quang: 24 tháng theo chính sách hãng. MPE: 24 tháng (người dùng chốt 30/12/2026, dù catalogue ghi 5 năm). Philips: theo từng model, **không viết chung 24 tháng**. Nguồn Philips: nguồn uy tín và trang top SERP, không dựa riêng Signify; hàng OEM vẫn bán bình thường, không bắt lỗi vì "không có trong danh mục Signify" (16/12/2026).
 - Đổi trả theo nhu cầu (đổi công suất, model, linh kiện): trong vòng 15 ngày, khách chịu phí 10% giá trị hàng (người dùng xác nhận 04/11/2026). Áp dụng chung mọi thương hiệu (11/11/2026). Hàng đổi theo nhu cầu phải còn mới 100%, chưa qua sử dụng. Sản phẩm lỗi trong 15 ngày đầu, còn nguyên tem nhãn: đổi mới, kể cả đã lắp, đã dùng (không đòi "chưa qua sử dụng", 22/12/2026); sau 15 ngày, còn hạn bảo hành: sửa chữa hoặc thay linh kiện. Hàng lỗi do nhà sản xuất: đổi trả hoàn toàn miễn phí, không tính 10%. HLB chịu chi phí tháo lắp, vận chuyển khi bảo hành. Xử lý bảo hành khoảng 10-15 ngày. Giao từ kho Hà Nội.
@@ -32,7 +32,7 @@ Ai sửa file 1, `viet_blog/` hoặc Knowledge thì sửa luôn file này nếu 
 
 ## 3. Câu cấm chép từ website (Knowledge mục 5)
 
-"Tiết kiệm 70% điện" khi không kèm mốc so sánh (ghi kèm "so với đèn cao áp, huỳnh quang cùng độ sáng" thì được, chốt 08/12/2026), "tăng hiệu quả làm mát 30%", "không nên chiếu sáng liên tục quá 10 tiếng", ghép "ISO 9001:2015: TCVN 7722-1:2009/IEC 60598-1:2008" thành chứng nhận sản phẩm, "Graphene, TCPlus 5s" khi không ghi "theo dây chuyền sản xuất của HALEDCO", "đổi trả trong vòng tuần", "bảo hành 24 tháng" cho Philips.
+"Tiết kiệm 70% điện" khi không kèm mốc so sánh (ghi kèm "so với đèn cao áp, huỳnh quang cùng độ sáng" thì được, chốt 08/12/2026), "tăng hiệu quả làm mát 30%", "không nên chiếu sáng liên tục quá 10 tiếng", ghép "ISO 9001:2015: TCVN 7722-1:2009/IEC 60598-1:2008" thành chứng nhận sản phẩm, "Graphene, TCPlus 5s" khi không ghi "theo dây chuyền sản xuất của HALEDCO", "đổi trả trong vòng tuần".
 
 ## 4. Dữ liệu và giá (file 1 mục 4, Knowledge mục 3, 6, 8.2)
 

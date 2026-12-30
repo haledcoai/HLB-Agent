@@ -51,7 +51,7 @@ Thông tin HLB cần cho bài mà thiếu thì để `[CẦN BỔ SUNG: ...]` (t
 
 ### 1.1 Bảo hành, đổi trả, giao hàng
 
-**Đổi mới, bảo hành tại HLB (áp dụng chung cho mọi thương hiệu HLB bán; thời hạn theo bảng dưới):**
+**Đổi mới, bảo hành tại HLB (áp dụng chung cho mọi thương hiệu HLB bán; thời hạn ở cuối mục này):**
 - Phạm vi bảo hành: linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành.
 - Bảo hành (sản phẩm lỗi, kể cả đã lắp, đã dùng; người dùng xác nhận 22/12/2026): trong 15 ngày đầu, còn nguyên tem nhãn thì được đổi mới. Không đòi điều kiện "chưa qua sử dụng" cho sản phẩm lỗi.
 - Sau 15 ngày, trong thời hạn bảo hành: sửa chữa hoặc thay thế linh kiện bị lỗi, hư hỏng.
@@ -64,18 +64,10 @@ Thông tin HLB cần cho bài mà thiếu thì để `[CẦN BỔ SUNG: ...]` (t
 
 **Giao hàng:** giao toàn quốc, thời gian tùy khu vực (không nêu số ngày cụ thể). Miễn phí giao hàng khi đơn trên 5 triệu đồng và trong bán kính 10 km tính từ văn phòng Xuân Đỉnh.
 
-**Thời hạn bảo hành theo thương hiệu:**
+**Thời hạn bảo hành: 24 tháng (2 năm) cho mọi thương hiệu HLB phân phối** (người dùng chốt 30/12/2026): HALEDCO, dòng BUFO, B-series, B8 DX, Philips, Rạng Đông, Điện Quang, MPE. Đây là chính sách của HLB, áp dụng cho đèn mua tại HLB.
 
-| Hãng | Thời hạn với đèn nhà xưởng | Nguồn | Ghi chú |
-|---|---|---|---|
-| Dòng BUFO, B-series, B8 DX | 2 năm | Người dùng xác nhận | |
-| HALEDCO | 2 năm | Người dùng xác nhận | |
-| Rạng Đông | 24 tháng | rangdong.com.vn (bài "7 lợi ích của đèn LED Highbay"), trang chính sách rangdong.vn | Hàng công trình áp dụng điều khoản của hợp đồng |
-| Điện Quang | 24 tháng | https://dienquang.com/blogs/news/chinh-sach-bao-hanh | Tra hạn bằng mã QR trên tem |
-| MPE | 24 tháng | Người dùng chốt 30/12/2026 | Catalogue MPE 2026 ghi 5 năm cho seri HBE, HBE2, LHB |
-| Philips (Signify) | **Theo từng model** | https://www.signify.com/vi-vn/resources/warranties và trang model trên signify.com | Không viết một con số chung cho Philips; không dùng dòng "Bảo hành 24 tháng" trên trang sản phẩm của website cho hàng Philips. Dòng OEM có chính sách riêng, vẫn bán bình thường; Signify không có đủ model bán ở Việt Nam nên không coi đó là nguồn duy nhất (16/12/2026, file 1 mục 4.1) |
-
-Viết chung "các hãng thường bảo hành 2 năm" được; nêu model cụ thể thì ghi đúng thời hạn ở bảng.
+- Viết thẳng "bảo hành 24 tháng" hoặc "2 năm" ở trang sản phẩm, danh mục, bài blog. Không viết "Philips theo từng model", "hỏi HLB thời hạn", không treo lại để hỏi người dùng.
+- Trang hãng hoặc catalogue ghi thời hạn khác (ví dụ MPE HBE, HBE2, LHB 5 năm) thì vẫn ghi 24 tháng khi nói về đèn mua tại HLB.
 
 ---
 
@@ -160,7 +152,6 @@ Website có một số câu quảng cáo và điểm chưa thống nhất. Khôn
 | "Chứng nhận phù hợp tiêu chuẩn ISO 9001:2015: TCVN 7722-1:2009/IEC 60598-1:2008" | Ghép hệ thống quản lý chất lượng với tiêu chuẩn sản phẩm | Chỉ nêu khi người dùng xác nhận chứng nhận cụ thể |
 | "Công nghệ tản nhiệt độc quyền Graphene và TCPlus 5s" | HALEDCO công bố trên website riêng (trang Công nghệ), không có báo cáo thử nghiệm độc lập | Được nêu cho dòng BUFO, B-series, B8 DX (lắp ráp tại nhà máy HALEDCO, 08/12/2026), luôn kèm "theo dây chuyền sản xuất của HALEDCO" (người dùng chốt 22/12/2026: hàng OEM mang tên model riêng nên không ghi "theo công bố của HALEDCO"). Graphene: tản nhiệt chuyển pha lỏng sang hơi, nhận chuyển giao từ Viện Khoa học Vật liệu năm 2019. TCPlus 5s: thân nhôm tiện CNC có khe rãnh và keo tản nhiệt sau chip. Chỉ mô tả công nghệ, không nêu số liệu hiệu quả (phần trăm tăng tuổi thọ, tăng tản nhiệt, số độ C giảm), kể cả khi trang Công nghệ có ghi (người dùng chốt 22/12/2026). Không link haledco.com; không dùng hệ số dẫn nhiệt của nhôm (trang ghi 180 và 205 W/m.K, lệch nhau) |
 | "Đổi trả hàng trong vòng tuần" (trang bảo hành) | Không rõ số ngày | Viết theo mục 1.1 (15 ngày) |
-| "Bảo hành 24 tháng" trên trang sản phẩm Philips | Philips bảo hành theo từng model | Theo mục 1.1 |
 | Lời nhận xét khách hàng ở trang chủ | Không kiểm chứng được | Không dùng |
 
 ---

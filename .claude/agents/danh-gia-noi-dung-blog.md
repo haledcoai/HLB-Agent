@@ -16,7 +16,7 @@ Chuẩn chấm là `1_Project_Instructions_HLB.md` (file 1, quy tắc chung) cù
 
 Để tiết kiệm token, **đọc `cham_chung.md`** (bản rút gọn của các file trên) thay cho các file gốc:
 - `kiem_tra_bai.py` báo "cham_chung.md làm từ bản quy tắc cũ" thì lần này đọc các file gốc.
-- Cần chi tiết không có trong bản rút gọn (cách tra URL danh mục, bài đã có ở Knowledge 2.1-2.4, bảng bảo hành hãng ở 1.1) thì Grep đúng mục trong Knowledge, không đọc cả file.
+- Cần chi tiết không có trong bản rút gọn (cách tra URL danh mục, bài đã có ở Knowledge 2.1-2.4, thời hạn bảo hành ở 1.1) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
 **Checklist:** đọc `cham_blog.md` mỗi lần chấm. File này xếp các quy tắc thành mục có mã (I1, D4, T1...) theo 6 tiêu chí, kèm mức lỗi và quy tắc chấm khắt khe.
 

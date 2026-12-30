@@ -383,7 +383,7 @@ def check_text(rep, lines, gioi_thieu=(None, "")):
         for bad, good in TERMS.items():
             if bad in text:
                 rep.warn(no, "Thuật ngữ \"%s\" nên thống nhất thành \"%s\"" % (bad, good))
-        # Thoi han bao hanh da xac nhan: 2 nam (24 thang). Philips theo tung model tren signify.com (Knowledge muc 1)
+        # Thoi han bao hanh da xac nhan: 24 thang cho moi thuong hieu HLB phan phoi, ke ca Philips (Knowledge muc 1.1)
         for m in re.finditer(r"(bảo hành|bh)\D{0,20}?(\d+)\s*(năm|tháng)", text):
             months = int(m.group(2)) * (12 if m.group(3) == "năm" else 1)
             if months != 24:
@@ -391,11 +391,11 @@ def check_text(rep, lines, gioi_thieu=(None, "")):
                 if HANG_KHAC.search(text):  # bao hanh cua hang khac HLB (chot 11/12/2026): chi canh bao, kiem theo trang hang
                     rep.warn(no, msg + ", câu nói về hãng khác thì kiểm theo trang hãng")
                 elif "philips" in text:
-                    rep.warn(no, msg + ", Philips thì kiểm tra theo model, nguồn uy tín hoặc trang top SERP (không chỉ signify.com)")
+                    rep.warn(no, msg + ", đèn Philips mua tại HLB là 24 tháng, chỉ giữ số khác khi nói chính sách riêng của hãng")
                 else:
                     rep.error(no, msg)
-        if "philips" in text and re.search(r"(bảo hành|bh).{0,20}24 tháng", text):
-            rep.warn(no, "Philips bảo hành theo từng model, không viết chung 24 tháng")
+        if "philips" in text and re.search(r"theo (?:từng )?model", text) and ("bảo hành" in text or line.lstrip().startswith("|")):
+            rep.warn(no, "Philips mua tại HLB bảo hành 24 tháng (Knowledge mục 1.1), không viết \"theo từng model\"")
         for m in re.finditer(r"(?<![\d,.])0[\d .]{8,13}\d(?![\d,])", line):
             digits = re.sub(r"\D", "", m.group(0))
             if len(digits) in (10, 11) and digits not in HOTLINES:
