@@ -9,6 +9,7 @@ Bang thong so trong mo ta duoc chuyen sang o "Thong so ky thuat" rieng cua theme
 Id san pham, id anh ghi o san_pham/<slug>/dang.json de chay lai khong tao trung."""
 import argparse
 import csv
+import glob
 import json
 import os
 import re
@@ -30,8 +31,10 @@ def doc(slug):
         mo = f.read().strip()
     with open(os.path.join(d, "nguon.md"), encoding="utf-8") as f:
         nguon = f.read()
-    with open(os.path.join(SP, "nhap_woocommerce_dot_1.csv"), encoding="utf-8-sig") as f:
-        dong = [r for r in csv.DictReader(f) if r["Description"].strip() == mo]
+    dong = []
+    for ten in sorted(glob.glob(os.path.join(SP, "nhap_woocommerce_dot_*.csv"))):
+        with open(ten, encoding="utf-8-sig") as f:
+            dong += [r for r in csv.DictReader(f) if r["Description"].strip() == mo]
     if len(dong) != 1:
         sys.exit("Mo ta cua %s khong khop dung mot dong trong file nhap CSV" % slug)
     # Muc thong so: h2 roi bang co dong Model. Bang nam o o rieng cua theme nen bo ca muc khoi mo ta.
