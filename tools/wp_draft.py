@@ -348,7 +348,7 @@ def caption_html(a):
     # Anh cat tu video: chu thich ghi nguon anh, link toi video (nguoi dung chot 30/11/2026); anh ghep co phan tu
     # video cung ghi, moi kenh mot link (25/12/2026)
     nguon = [(v["url"], v["kenh"]) for v in a.get("nguon_video") or []]
-    if a["nguon"] == "video" and a.get("url_nguon") and a.get("tac_gia"):
+    if a["nguon"] in ("video", "facebook") and a.get("url_nguon") and a.get("tac_gia"):
         nguon = [(a["url_nguon"], a["tac_gia"])]
     if nguon:
         cap += " (Nguồn ảnh: %s)" % ", ".join('<a href="%s" target="_blank" rel="nofollow noopener">%s</a>' % (

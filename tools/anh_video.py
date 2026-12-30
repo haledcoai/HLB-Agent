@@ -5,13 +5,15 @@ chu thich ghi nguon anh (kenh, link video).
 Cach dung:
   python tools/anh_video.py tim "<tu khoa>" [--nen youtube|tiktok|facebook|instagram] [--so 10]
         # YouTube: tim video CC Full HD truoc, roi video Full HD thuong; loai video co dau hieu AI.
-        # TikTok, Facebook, Instagram: tim qua Google (SerpApi, SERPAPI_KEY), chi noi dung cong khai.
+        # TikTok, Instagram: tim qua Google (SerpApi, SERPAPI_KEY), chi noi dung cong khai.
+        # Facebook: chi cac trang trong anh/trang_facebook.json (anh bai dang: anh_facebook.py).
   python tools/anh_video.py khung <url | file video> [<url 2> <url 3>] --bai <file_bai.md> [--tu 0:30 --den 1:15] [--so 24]
         # nhieu link: thu lan luot, link nao loi hoac qua 90 giay thi tu chuyen link sau, dung o link dau tien ra khung.
         # Khong ghi --tu, --den: chi lay doan 45 giay (nguoi dung chot 30/12/2026, tai ca video hay loi).
         # tai doan video (toi da 1080p, chi hinh), cat khung, bo khung mo, toi, trung nhau, trung thumbnail,
         # bo 5% dau va cuoi video; xuat bang-xem.jpg (luoi khung co so va moc thoi gian) va khung.json
-  python tools/anh_video.py kiem-google <file_anh.jpg> [--wp | --url <link anh cong khai>] [--video <id>]
+  python tools/anh_video.py kiem-google <file_anh.jpg> [--wp | --url <link anh cong khai>] [--video <id>] [--bo-qua-trang <trang Facebook>]
+        # --bo-qua-trang: anh lay tu trang Facebook do, khong tinh chinh cac bai cua trang la trung
         # so voi thumbnail video va moi anh trong anh/*/ (khong dung lai mot khung cho bai khac);
         # --wp: tai tam len Media WordPress (ten kiem-lens-<ma>.jpg), chay Google Lens, xoa han media tam ngay;
         # --url: Google Lens tren link co san. Google da co anh nay o trang khac thi bao LOAI
@@ -139,8 +141,18 @@ def tim_serpapi(tu_khoa, nen, so):
     return ds
 
 
+def tim_facebook(tu_khoa):
+    """Video tren cac trang Facebook nguoi dung chon (nguoi dung chot 30/12/2026, khong tim rong)."""
+    import anh_facebook
+    trang = anh_facebook.cac_trang()
+    return [{"id": b["link"], "tieu_de": b["tieu_de"], "kenh": anh_facebook.trang_cua(b["link"])["ten"], "thoi_luong": None,
+             "luot_xem": None, "cc": False, "url": b["link"], "mo_ta": ""}
+            for b in anh_facebook.gom(anh_facebook.tim_google(tu_khoa + " video", trang), trang) if b["video"]]
+
+
 def tim(args):
-    ds = tim_youtube(args.tu_khoa, args.so) if args.nen == "youtube" else tim_serpapi(args.tu_khoa, args.nen, args.so)
+    ds = (tim_youtube(args.tu_khoa, args.so) if args.nen == "youtube" else tim_facebook(args.tu_khoa) if args.nen == "facebook"
+          else tim_serpapi(args.tu_khoa, args.nen, args.so))
     giu, loai = [], []
     for v in ds:
         chu = v["tieu_de"] + " " + v["mo_ta"]
@@ -210,7 +222,8 @@ def tai_video(url, out_dir, tu, den):
         den = den or tu + DOAN_MAC_DINH
     if den - tu < 3:
         sys.exit("Đoạn cắt quá ngắn (%s đến %s)" % (mmss(tu), mmss(den)))
-    opts = {"format": "bv*[height<=1080][ext=mp4]/bv*[height<=1080]/b[height<=1080]/b",
+    # res = canh ngan, nen video quay doc lay ban 1080x1920 chu khong phai 540x960 (30/12/2026)
+    opts = {"format": "bv*/b", "format_sort": ["res:1080", "ext:mp4"],
             "outtmpl": os.path.join(out_dir, "video.%(ext)s"), "download_ranges": yt_dlp.utils.download_range_func(None, [(tu, den)]),
             "force_keyframes_at_cuts": False, "overwrites": True}
     for f in glob.glob(os.path.join(out_dir, "video.*")):  # file do cua lan tai loi truoc
@@ -253,6 +266,10 @@ def dung_ca_cay(p):
 def khung(args):
     """Thu lan luot tung link, dung o link dau tien ra khung. Link loi hoac qua han thi chuyen link sau."""
     ds = args.nguon
+    for u in ds:
+        if not os.path.isfile(u) and nen_tang(u) == "facebook":
+            import anh_facebook
+            anh_facebook.bat_buoc_trang(u)
     if len(ds) == 1 and os.path.isfile(ds[0]):
         args.nguon = ds[0]
         return khung_mot(args)
@@ -294,7 +311,7 @@ def khung_mot(args):
     if la_file:
         vid = re.sub(r"[^a-z0-9]+", "-", os.path.splitext(os.path.basename(args.nguon))[0].lower()).strip("-")
     else:
-        m = re.search(r"(?:v=|youtu\.be/|shorts/|/video/|/reel/|/p/)([\w-]+)", args.nguon)
+        m = re.search(r"(?:v=|youtu\.be/|shorts/|/video/|/reel/|/p/|/videos/(?:[^/]+/)?(?=\d))([\w-]+)", args.nguon)
         vid = (m.group(1) if m else re.sub(r"[^\w-]+", "-", args.nguon)[-20:]).lower()
     out_dir = os.path.join(thu_muc_bai(args.bai), "_goc", "video-" + vid)
     os.makedirs(out_dir, exist_ok=True)
@@ -442,11 +459,15 @@ def kiem_google(args):
         if khoang_cach(h, dhash(t)) <= 10:
             loai.append("giống thumbnail video %s" % os.path.relpath(t, ROOT))
     # 3. Google Lens (can link anh cong khai): --url, hoac --wp tai tam len Media WordPress roi xoa ngay (chot 30/11/2026)
+    bo_qua = ()
+    if args.bo_qua_trang:
+        import anh_facebook
+        bo_qua = ("facebook.com/%s/" % anh_facebook.bat_buoc_trang(args.bo_qua_trang)["trang"],)
     lens = "chưa kiểm tra Google Lens (không có link ảnh công khai)"
     if args.url:
-        lens = google_lens(args.url, loai)
+        lens = google_lens(args.url, loai, bo_qua=bo_qua)
     elif args.wp and not loai:  # da trung anh co san thi khong can tai len
-        lens = lens_qua_wordpress(path, loai)
+        lens = lens_qua_wordpress(path, loai, bo_qua)
     if loai:
         print("LOẠI: %s" % args.file)
         for x in loai:
@@ -475,7 +496,7 @@ def google_lens(url, loai, bo_qua=()):
     return "Google Lens: không thấy trang nào có ảnh này"
 
 
-def lens_qua_wordpress(path, loai):
+def lens_qua_wordpress(path, loai, bo_qua=()):
     """Tai anh len Media WordPress voi ten tam (khong chiem ten file that, tranh trung slug khi dang that),
     chay Google Lens tren link cong khai, roi xoa han media tam du ket qua the nao."""
     import shutil
@@ -491,7 +512,7 @@ def lens_qua_wordpress(path, loai):
     try:
         media_id, url = wp_draft.gui_anh(tam, auth)  # co media_id ngay, buoc sau loi van xoa duoc anh tam
         wp_draft.call("POST", "/wp/v2/media/%d" % media_id, {"title": "Ảnh tạm kiểm tra Google Lens, tự xóa"}, auth=auth)
-        return google_lens(url, loai, bo_qua=(urllib.parse.urlparse(wp_draft.API).netloc,))
+        return google_lens(url, loai, bo_qua=(urllib.parse.urlparse(wp_draft.API).netloc,) + tuple(bo_qua))
     finally:
         shutil.rmtree(tmp_dir, ignore_errors=True)
         if media_id:
@@ -517,6 +538,7 @@ def main():
         p.add_argument("--so", type=int, default=24); p.add_argument("--giu-video", action="store_true")
         p.set_defaults(func=ham)
     p = sub.add_parser("kiem-google"); p.add_argument("file"); p.add_argument("--url"); p.add_argument("--video")
+    p.add_argument("--bo-qua-trang", help="anh lay tu trang Facebook nay: khong tinh bai cua chinh trang do")
     p.add_argument("--wp", action="store_true", help="tai tam len Media WordPress de chay Google Lens, xoa ngay sau do")
     p.set_defaults(func=kiem_google)
     for _sp in sub.choices.values():  # lenh con khong ke thua allow_abbrev: chan viet tat --pos, --bo...

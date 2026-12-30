@@ -1066,6 +1066,27 @@ def test_audit_thieu_sitemap_con_khong_bao_vang_mat():
             setattr(aw, n, v)
 
 
+def test_anh_facebook():
+    import anh_facebook as fb
+    import tao_anh
+    assert fb.ma_trang("https://www.facebook.com/DenNhaXuongCaoCap/posts/a/1") == "dennhaxuongcaocap"
+    for x in ("https://www.facebook.com/watch/?v=1", "https://www.facebook.com/groups/1/posts/2", "https://facebook.com.xau.vn/hlb/"):
+        assert fb.ma_trang(x) == "", x
+    assert fb.trang_cua("https://www.facebook.com/dennhaxuongcaocap/posts/1")["quyen"] == "hlb"
+    assert fb.trang_cua("https://www.facebook.com/trang-la/posts/1") is None
+    # moi anh giu mot link co lon nhat, giai ma ky tu trong ma trang, bo anh dai dien (-1)
+    g = "https:\\/\\/scontent.a.fbcdn.net\\/v\\/t39.30808-%s\\/%s?ctp=%s\\u0026oh=1"
+    s = '"%s" "%s" "%s"' % (g % (6, "1_n.jpg", "p600x600"), g % (6, "1_n.jpg", "p2048x2048"), g % (1, "2_n.jpg", "s720x720"))
+    assert fb.link_anh(s) == ["https://scontent.a.fbcdn.net/v/t39.30808-6/1_n.jpg?ctp=p2048x2048&oh=1"]
+    t = "https://www.facebook.com/a/posts/%d"
+    kq = fb.gom([{"link": t % 1, "original_width": 1080, "original_height": 1080}, {"link": t % 2, "original_width": 2048, "original_height": 1536},
+                 {"link": "https://www.facebook.com/b/posts/3", "original_width": 2048, "original_height": 1000}], ["a"])
+    assert [(b["link"], b["ngang"]) for b in kq] == [(t % 2, 1), (t % 1, 0)]
+    # hai video khac nhau cua mot trang khong bi coi la mot
+    v = "https://www.facebook.com/a/videos/d%%E1%%BA%%A5u/%d/"
+    assert tao_anh.video_moc(v % 123456789)[0] == "123456789" and tao_anh.video_moc(v % 987654321)[0] == "987654321"
+
+
 def test_khop_lien_uu_tien_doan_dai():
     import nghien_cuu
     k, tu = nghien_cuu.khop_lien, ["t%d" % i for i in range(60)]

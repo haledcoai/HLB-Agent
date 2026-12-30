@@ -9,7 +9,7 @@ Cach dung:
   python tools/tao_anh.py tai <url> <file_ra>                    # tai mot anh ve may
   python tools/tao_anh.py chuan-hoa <file_vao> <file_ra.jpg> [--cat] [--vung x,y,rong,cao]
                                                                  # --vung: cat vung (px tren anh goc) truoc khi doi ve 820 px
-  python tools/tao_anh.py ghi <file_bai.md> --ten <ten file trong [ANH]> --file <anh.jpg> --nguon python|website|nguoi-dung|video|nha-san-xuat
+  python tools/tao_anh.py ghi <file_bai.md> --ten <ten file trong [ANH]> --file <anh.jpg> --nguon python|website|nguoi-dung|video|facebook|nha-san-xuat
                          [--kieu so-do|ghep-anh-that]                 # bat buoc voi anh python
                          --alt "..." --chu-thich "..." --khop-ngu-canh "<doan van can gi, anh cho thay gi>" --mo-ta-media "..."
                          [--url-website URL] [--media-id ID] [--dai-dien] [--ghi-chu "..."] [--tac-gia "..."]
@@ -53,7 +53,7 @@ import duong_dan  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://denlednhaxuongcaocap.com"
 IMAGE = re.compile(r"\[ẢNH:([^\]]*)\]")
-NGUON = ("python", "website", "nguoi-dung", "video", "nha-san-xuat")
+NGUON = ("python", "website", "nguoi-dung", "video", "facebook", "nha-san-xuat")
 # Anh san pham tu trang chinh hang (nguoi dung chot 01/12/2026): duoc lay, cat ghep bo het logo, watermark, so dien thoai,
 # website cua ben trung gian (nha phan phoi, dai ly, cua hang). Logo chinh hang tren than den giu duoc. Bat buoc --url-nguon, --tac-gia (ten hang).
 # Python chi ve bieu do, so do, nhan thong so, cach doc IP, Ex (KIEU "so-do"; nguoi dung chot 25/12/2026, bo anh bang) hoac ghep tu anh that (KIEU "ghep-anh-that":
@@ -493,6 +493,17 @@ def ghi(args):
         args.tac_gia = "%s trên %s" % (args.kenh.strip(), NEN[args.nen])
         if "cắt từ video" not in ghi_chu.lower():
             ghi_chu = ("Ảnh cắt từ video, không phải công trình HLB. " + ghi_chu).strip()
+    if args.nguon == "facebook":  # anh bai dang tren trang nguoi dung chon (chot 30/12/2026)
+        import anh_facebook
+        if not args.url_nguon:
+            sys.exit("Ảnh Facebook phải có --url-nguon (link bài đăng, dạng https://www.facebook.com/<trang>/...)")
+        trang = anh_facebook.bat_buoc_trang(args.url_nguon)
+        if not args.nganh:
+            sys.exit("Ảnh Facebook phải có --nganh (xem lệnh nganh; cảnh không thuộc ngành nào thì ghi khac)")
+        # Trang cua HLB: khong ghi nguon duoi anh
+        args.tac_gia = "" if trang["quyen"] == "hlb" else "%s trên Facebook" % trang["ten"]
+        if "từ trang facebook" not in ghi_chu.lower():
+            ghi_chu = ("Ảnh từ trang Facebook %s (%s). " % (trang["ten"], anh_facebook.QUYEN[trang["quyen"]]) + ghi_chu).strip()
     if args.nguon == "nha-san-xuat":
         if not (args.url_nguon and args.url_nguon.startswith("https://") and args.tac_gia):
             sys.exit("Ảnh trang nhà sản xuất phải có --url-nguon (link https trang sản phẩm của hãng) và --tac-gia (tên hãng)")
@@ -670,7 +681,7 @@ def dau_van_tay(path):
 
 def video_moc(url):
     """(id video, giay) cua link video; khong doc duoc thi (link bo tham so, None)."""
-    m = re.search(r"(?:[?&]v=|youtu\.be/|shorts/|/video/|/reel/|/videos/)([\w-]+)", url or "")
+    m = re.search(r"(?:[?&]v=|youtu\.be/|shorts/|/video/|/reel/|/videos/(?:[^/]+/)?(?=\d))([\w-]+)", url or "")
     t = re.search(r"[?&]t=(\d+)", url or "")
     return (m.group(1) if m else (url or "").split("?")[0]), (int(t.group(1)) if t else None)
 
@@ -824,6 +835,8 @@ def kiem(args):
         if a.get("kieu") == "ghep-anh-that" and not a.get("nguon_video") \
                 and CO_VIDEO.search(a.get("ghi_chu", "") + " " + a.get("ghi_chu_duoi_anh", "")):
             loi.append("%s là ảnh ghép có phần cắt từ video nhưng thiếu tên kênh (ghi lại với --nguon-video)" % c["ten"])
+        if a["nguon"] == "facebook" and not a.get("url_nguon"):
+            loi.append("%s là ảnh Facebook nhưng thiếu link bài đăng (--url-nguon)" % c["ten"])
         if a["nguon"] == "nha-san-xuat" and not (a.get("url_nguon") and a.get("tac_gia")):
             loi.append("%s là ảnh trang nhà sản xuất nhưng thiếu link trang hãng hoặc tên hãng (--url-nguon, --tac-gia)" % c["ten"])
         if a["nguon"] == "python" and a.get("kieu") != "ghep-anh-that" and a.get("trang_thai") != "duyet" \
