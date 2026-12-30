@@ -25,6 +25,19 @@ O_THEME = {"Hãng sản xuất": ("hsx", "field_5d2e7f52c7907"), "Bảo hành": 
            "Tiêu chuẩn": ("tc", "field_5d2e7f85c790b")}
 
 
+def danh_so(mo):
+    """Danh so heading 1., 1.1 nhu cac san pham dot 1 dang cong khai (sau khi da bo muc thong so)."""
+    so = [0, 0]
+
+    def them(m):
+        if m[1] == "2":
+            so[:] = [so[0] + 1, 0]
+            return "<h2>%d. " % so[0]
+        so[1] += 1
+        return "<h3>%d.%d " % tuple(so)
+    return re.sub(r"<h([23])>(?!\d+\.)", them, mo)
+
+
 def doc(slug):
     d = os.path.join(SP, slug)
     with open(os.path.join(d, "mo_ta.html"), encoding="utf-8") as f:
@@ -45,7 +58,7 @@ def doc(slug):
     sau = mo.split(m[0])[1].lstrip()
     if not sau.startswith("<h2>"):
         print("LUU Y: sau bang thong so con doan van, se noi vao muc truoc:", sau[:200])
-    mo = re.sub(r"\n{3,}", "\n\n", mo.replace(m[0], ""))
+    mo = danh_so(re.sub(r"\n{3,}", "\n\n", mo.replace(m[0], "")))
     dau = {k: v.strip() for k, v in re.findall(r"^(?:\| |- )(%s)(?: \| |: )([^|\n]+)" % "|".join(O_THEME),
                                                nguon[nguon.index("đầu trang"):], re.M)}
     seo = {"SEO title": re.search(r"^- SEO title: (.+)$", nguon, re.M)[1].strip(),

@@ -575,6 +575,12 @@ def test_anh_trung_giua_cac_bai():
     assert trung({"nguon": "video", "url_nguon": v % 20}, {"nguon": "video", "url_nguon": v % 60}) == 0
 
 
+def test_san_pham_danh_so_heading():
+    import dang_san_pham
+    assert dang_san_pham.danh_so("<h2>A</h2><h2>B</h2><h3>C</h3><h3>D</h3>") == \
+        "<h2>1. A</h2><h2>2. B</h2><h3>2.1 C</h3><h3>2.2 D</h3>"
+
+
 def test_ma_san_pham_phai_co_trong_doan_van():
     import tao_anh
     c = {"mo_ta": "Đèn BUFO4-50 treo trần", "alt": "", "doan_truoc": "", "doan_sau": ""}

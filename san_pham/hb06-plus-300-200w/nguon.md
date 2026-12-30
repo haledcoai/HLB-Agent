@@ -5,12 +5,14 @@
 - IP65, 6 kV, vật liệu, tải trọng treo từ 10 kg: phần giới thiệu và ảnh chung của dòng HB06 PLUS trên trang sản phẩm. Góc chiếu: hãng không ghi bằng số, không nêu trong bài.
 - Bảo hành: ghi 24 tháng theo file 2 mục 1.1; trang hãng ghi 3 năm.
 - Trang hãng xếp dòng PLUS vào nhóm "Dự án": cần hỏi tồn kho và số lượng đặt tối thiểu trước khi đăng.
-- Xuất xứ "Việt Nam": theo xác nhận của người dùng cho 8 mẫu Rạng Đông đợt 1 (28/12/2026), chờ xác nhận lại cho dòng PLUS.
+- Xuất xứ "Việt Nam": người dùng xác nhận 30/12/2026.
 
 ## Tự tính, tự đánh giá
 - Số đèn: công thức ở file 2 mục 8.2.
 - Kho 2.400 m², 200 lux: 200W cần 28,6 (lắp 30, lưới 5 x 6), 150W cần 38,1 (lắp 40, lưới 5 x 8); tiền = số đèn x giá đề xuất.
 - Trang hãng của mẫu 200W ghi tải trọng treo từ 10 kg trong ảnh hướng dẫn lắp.
+- Cấu tạo, ứng dụng, cách lắp, kiểm tra xuất xưởng: phần Ưu điểm và ảnh cấu tạo trên trang sản phẩm của hãng, hướng dẫn sử dụng https://rangdong.com.vn/uploads/tailieu/hdsd/Highbay.pdf, viết lại bằng lời.
+- Khối chính sách: file 2 mục 1, 1.1 và khối đang dùng trên các sản phẩm đợt 1.
 
 ## Bảng đầu trang (nhập tay)
 - Hãng sản xuất: Rạng Đông
