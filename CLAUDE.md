@@ -25,6 +25,7 @@ Quy tắc nội dung chung (cốt lõi, dữ liệu, thương hiệu, giọng v�
 - GitHub (`haledcoai/hlb-agent`, nhánh `main`) là bản gốc. Mỗi khi người dùng chốt một phương án làm đổi code, agent, CLAUDE.md hay quy trình, đẩy thay đổi lên GitHub ngay trong lượt đó, không chờ nhắc.
 - Máy Windows (folder `AI Agent denlednhaxuong`) là bản clone của `main`. Không chép file tay giữa máy và repo.
 - **Việc sửa trực tiếp trên website (người dùng chốt 28/12/2026):** plugin, giao diện, địa chỉ, hotline và các chỉnh sửa tương tự trong WordPress thì không tạo hay sửa file trong repo. File làm việc và bản sao lưu để ở thư mục tạm ngoài repo. Thấy có thứ đáng lưu vào repo (mã plugin còn sửa tiếp, thông tin Agent viết bài cần dùng) thì hỏi người dùng, đồng ý mới thêm, commit và đẩy lên. Không áp dụng cho bài viết, danh mục, sản phẩm làm theo quy trình của dự án.
+- **File mẫu không vào repo (người dùng chốt 31/12/2026):** mẫu làm ra để người dùng xem, so sánh hoặc thử (mẫu giao diện, ảnh chụp mẫu, bản xem trước, file xuất thử) để ở `mau_thu/` (git bỏ qua) hoặc thư mục tạm ngoài repo, không commit, không `git add -f`. Lý do: file đã commit thì xóa đi vẫn nằm trong lịch sử git. Người dùng đồng ý lưu mẫu nào mới chuyển mẫu đó vào thư mục được git theo dõi. Không áp dụng cho sản phẩm của quy trình: bài, danh mục, mô tả sản phẩm, ảnh trong `anh/`, nghiên cứu, báo cáo chấm.
 
 ### Chạy trên máy (người dùng chốt 03/11/2026)
 

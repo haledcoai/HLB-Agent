@@ -1,7 +1,7 @@
 __pycache__/
 *.pyc
 .env
-anh/*/_goc/
+_goc/
 .danh_gia/_dang_cham.json
 .danh_gia/_da_kiem.json
 .danh_gia/_link_da_mo.json
@@ -15,3 +15,6 @@ anh/*/_goc/
 .audit/bang/
 .chay_ngam/
 san_pham/*/anh/
+# File mau, ban xem thu: khong dua vao repo (CLAUDE.md, Dong bo code)
+mau_thu/
+mau_giao_dien/
