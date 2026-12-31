@@ -106,7 +106,7 @@ Tóm lại, **đèn LED nhà xưởng 100w hợp trần khoảng 5-8 m**. Trần
 - **Xưởng bụi hoặc ẩm:** mẫu IP54 hoặc IP65 như phần cấp IP ở trên.
 - **Cần phân biệt màu hoặc dự án chỉ định thương hiệu:** Philips BNX-100 hoặc đèn Rạng Đông có Ra 80.
 
-Gửi diện tích, chiều cao trần, môi trường, độ rọi mong muốn (nếu có) và số lượng qua hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Kỹ sư HLB tư vấn model, tính bố trí đèn bằng DIALux miễn phí và gửi báo giá kèm chính sách cho dự án, đại lý.
+Gửi diện tích, chiều cao trần, môi trường, độ rọi mong muốn (nếu có) và số lượng qua hotline 0967569588 hoặc email denlednhaxuongcaocap@gmail.com. Kỹ sư HLB tư vấn model, tính bố trí đèn bằng DIALux miễn phí và gửi báo giá kèm chính sách cho dự án, đại lý.
 
 ## Câu hỏi thường gặp
 

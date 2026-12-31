@@ -203,7 +203,7 @@ Cách chọn đèn LED nhà xưởng đúng là tính từ độ rọi và chi�
 
 Xưởng bụi, ẩm hoặc có rửa sàn nên chốt cấp bảo vệ IP65, IP66 trước rồi mới so giá. Xưởng nóng nên chọn đèn công bố rõ dải nhiệt độ làm việc và tránh treo trên nguồn nhiệt. Kho kệ cao lối đi hẹp nên cân nhắc đèn dạng dài treo dọc lối đi.
 
-Gửi kích thước, chiều cao lắp và độ rọi mong muốn qua trang [liên hệ HLB](https://denlednhaxuongcaocap.com/lien-he/) hoặc hotline, Zalo 0967569588. Chúng tôi tính số lượng và vị trí đèn bằng DIALux cho bạn.
+Gửi kích thước, chiều cao lắp và độ rọi mong muốn qua hotline, Zalo 0967569588. Chúng tôi tính số lượng và vị trí đèn bằng DIALux cho bạn.
 
 ## Câu hỏi thường gặp khi chọn đèn LED nhà xưởng
 

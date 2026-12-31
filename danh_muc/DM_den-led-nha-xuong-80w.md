@@ -113,7 +113,7 @@ Nhìn chung, đèn LED nhà xưởng 80w hợp xưởng, kho nhỏ đến vừa,
 
 Cần giá thấp nhất thì B5-80. Xưởng ẩm, nhiều bụi thì báo HLB tìm mẫu 80W có cấp IP cao hơn. Trần trên 8 m thì xét công suất lớn hơn.
 
-Gửi kích thước xưởng, chiều cao trần, độ rọi mong muốn, môi trường và số lượng qua hotline hoặc Zalo 0967569588, email denlednhaxuongcaocap@gmail.com, hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). HLB phản hồi bằng báo giá theo số lượng kèm bố trí đèn tính bằng DIALux, miễn phí. Dự án và đại lý có chính sách riêng.
+Gửi kích thước xưởng, chiều cao trần, độ rọi mong muốn, môi trường và số lượng qua hotline hoặc Zalo 0967569588 hoặc email denlednhaxuongcaocap@gmail.com. HLB phản hồi bằng báo giá theo số lượng kèm bố trí đèn tính bằng DIALux, miễn phí. Dự án và đại lý có chính sách riêng.
 
 ## Câu hỏi thường gặp
 

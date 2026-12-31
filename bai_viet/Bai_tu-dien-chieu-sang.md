@@ -176,7 +176,7 @@ Khi xin báo giá, yêu cầu đơn vị ghi rõ hãng, dòng định mức củ
 
 Tủ điện chiếu sáng đúng với xưởng khi khớp ba thứ: dòng aptomat tổng tính từ số đèn, số nhánh theo giới hạn driver, và loại điều khiển theo cách xưởng làm việc. Xưởng một khu, ca cố định, dưới 20 kW đèn: tủ timer với aptomat tổng 50A trở xuống là đủ. Xưởng có tấm lấy sáng: thêm cảm biến cho nhóm gần tấm. Xưởng nhiều khu, nhiều ca hoặc cần giám sát từ xa: tủ PLC.
 
-Gửi diện tích, chiều cao trần, số đèn dự kiến và số ca mỗi ngày cho HLB qua hotline 0967569588 hoặc trang [liên hệ HLB](https://denlednhaxuongcaocap.com/lien-he/). HLB tính số đèn và gợi ý cách chia nhóm mạch cho người thiết kế tủ.
+Gửi diện tích, chiều cao trần, số đèn dự kiến và số ca mỗi ngày cho HLB qua hotline 0967569588. HLB tính số đèn và gợi ý cách chia nhóm mạch cho người thiết kế tủ.
 
 ## Câu hỏi thường gặp về tủ điện chiếu sáng nhà xưởng
 

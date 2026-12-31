@@ -104,7 +104,7 @@ Nhìn chung, đèn LED nhà xưởng 180w hợp xưởng trần 10-13 m. Xưởn
 - **Cần sáng đều, ưu tiên thân đèn chắc:** B3-180 hoặc B2-180 (SMD).
 - **Muốn kiểu chip COB chiếu rọi tập trung:** B1-180 hoặc B11-180 (giá từ khoảng 4,1 triệu đồng), chọn chóa theo chiều cao ở bảng trên.
 
-Gửi cho HLB kích thước xưởng (dài x rộng), chiều cao trần, độ rọi mong muốn nếu có, môi trường (khô, ẩm hay nhiều bụi) và số lượng. Kỹ sư HLB tính bố trí đèn bằng DIALux miễn phí, kết quả gửi kèm báo giá. Liên hệ hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc để lại thông tin ở trang [liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Muốn hiểu thêm về kiểu đèn treo trần cao, xem bài [đèn LED highbay là gì](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-la-gi/).
+Gửi cho HLB kích thước xưởng (dài x rộng), chiều cao trần, độ rọi mong muốn nếu có, môi trường (khô, ẩm hay nhiều bụi) và số lượng. Kỹ sư HLB tính bố trí đèn bằng DIALux miễn phí, kết quả gửi kèm báo giá. Liên hệ hotline 0967569588 hoặc email denlednhaxuongcaocap@gmail.com. Muốn hiểu thêm về kiểu đèn treo trần cao, xem bài [đèn LED highbay là gì](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-la-gi/).
 
 ## Câu hỏi thường gặp
 

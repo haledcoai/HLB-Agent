@@ -159,7 +159,7 @@ Tóm lại, chọn đèn LED nhà xưởng 200w theo thứ tự: chiều cao l�
 
 Chưa chắc 200W đã đúng cho xưởng của bạn thì gửi HLB bản vẽ hoặc số đo dài, rộng, độ cao treo đèn, việc làm dưới đèn và tình trạng bụi, nước. Kỹ sư mô phỏng bằng DIALux miễn phí để xem nên giữ 200W hay đổi công suất, kết quả đi cùng báo giá.
 
-Bạn liên hệ qua hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Dự án, đại lý và nhà thầu được tư vấn chính sách chiết khấu theo số lượng.
+Bạn liên hệ qua hotline 0967569588 hoặc email denlednhaxuongcaocap@gmail.com. Dự án, đại lý và nhà thầu được tư vấn chính sách chiết khấu theo số lượng.
 
 ## Câu hỏi thường gặp
 

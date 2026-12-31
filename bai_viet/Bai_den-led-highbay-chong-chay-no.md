@@ -405,7 +405,7 @@ Tóm lại, đèn LED highbay chống cháy nổ nên chọn theo ba thứ theo 
 - **Nhà máy trần trên 10 m:** chọn mức 200W-250W, tính số bộ bằng lm như ví dụ ở trên.
 - **Ngân sách chặt, khu khô và bụi vừa:** chọn dòng IP54 hoặc IP65 ghi chiều cao lắp rõ. Khu rửa nước thì chọn IP66, khu bụi nhiều từ IP65 trở lên.
 
-Bạn gửi HLB loại khu vực (khí, hơi dung môi hay bụi), kích thước khu cần chiếu sáng và chiều cao lắp. Chúng tôi gợi ý mức công suất, số đèn và cách bố trí theo bảng trong bài. Nếu bạn chọn model HALEDCO HLEP1 hoặc HLEP2, HLB báo giá theo số lượng và tiến độ của dự án; với các hãng khác, HLB chỉ tư vấn cách chọn loại. Liên hệ qua [trang Liên hệ](https://denlednhaxuongcaocap.com/lien-he/) hoặc hotline, Zalo 0967569588.
+Bạn gửi HLB loại khu vực (khí, hơi dung môi hay bụi), kích thước khu cần chiếu sáng và chiều cao lắp. Chúng tôi gợi ý mức công suất, số đèn và cách bố trí theo bảng trong bài. Nếu bạn chọn model HALEDCO HLEP1 hoặc HLEP2, HLB báo giá theo số lượng và tiến độ của dự án; với các hãng khác, HLB chỉ tư vấn cách chọn loại. Liên hệ qua hotline, Zalo 0967569588.
 
 ## Câu hỏi thường gặp (FAQ)
 
@@ -438,7 +438,7 @@ Khoảng 46,8 kWh nếu bật 12 giờ mỗi ngày, 26 ngày mỗi tháng (giả
 
 Phép tính kiểm bằng Python: 200 x 240 / (0,8 x 0,7) = 85.714 lm; /13.000 = 6,59 (7 bộ, 700W); /19.500 = 4,40 (5 bộ, 750W); /26.000 = 3,30 (4 bộ, 800W); 0,15 x 12 x 26 = 46,8 kWh; 0,15 x 24 x 30 = 108 kWh.
 
-**3. Link chưa xác minh:** không có. 4 link nội bộ đã kiểm HTTP 200 ngày 09/12/2026: /tu-van/den-chong-chay-no-la-gi/, /tu-van/den-led-chong-chay-no-50w/, /tu-van/den-chong-chay-no-250w/, /den-led-nha-xuong-100w/ (link /den-led-nha-xuong-150w/ đã bỏ khỏi bài 11/12/2026), thêm /lien-he/ ở kết bài. Không có link ngoài.
+**3. Link chưa xác minh:** không có. 4 link nội bộ đã kiểm HTTP 200 ngày 09/12/2026: /tu-van/den-chong-chay-no-la-gi/, /tu-van/den-led-chong-chay-no-50w/, /tu-van/den-chong-chay-no-250w/, /den-led-nha-xuong-100w/ (link /den-led-nha-xuong-150w/ đã bỏ khỏi bài 11/12/2026). Không có link ngoài.
 
 **4. Đề xuất link từ bài cũ về bài này**
 

@@ -102,7 +102,7 @@ Xưởng khô, sạch, trần 3-5 m nên chọn model IP40, góc 120 độ cho x
 
 Ngân sách hạn chế thì chọn Điện Quang LEDBU10-50, mẫu có giá thấp nhất trong danh mục. Muốn mua theo thương hiệu Philips hoặc Rạng Đông thì chọn BNX-50 hoặc HB02L. Trần trên 6 m thì chuyển sang công suất lớn hơn.
 
-Bạn gửi cho HLB kích thước xưởng (dài x rộng), chiều cao trần, môi trường (khô, bụi, ẩm), số lượng và mức độ rọi mong muốn nếu có. HLB gửi lại đề xuất model, báo giá theo số lượng và bố trí đèn tính bằng DIALux miễn phí. Liên hệ hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc qua trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Dự án và đại lý được tư vấn chính sách chiết khấu theo số lượng.
+Bạn gửi cho HLB kích thước xưởng (dài x rộng), chiều cao trần, môi trường (khô, bụi, ẩm), số lượng và mức độ rọi mong muốn nếu có. HLB gửi lại đề xuất model, báo giá theo số lượng và bố trí đèn tính bằng DIALux miễn phí. Liên hệ hotline 0967569588 hoặc email denlednhaxuongcaocap@gmail.com. Dự án và đại lý được tư vấn chính sách chiết khấu theo số lượng.
 
 ## Câu hỏi thường gặp
 

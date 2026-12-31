@@ -113,7 +113,7 @@ Tóm lại, chọn đèn LED nhà xưởng 240w khi trần cao từ 10 m. BUFO1-
 - **Trần dưới 8 m:** 240W thừa sáng, nên xét đèn 100-150W.
 - **Trần trên 15 m:** nên xem đèn LED nhà xưởng 300w trở lên.
 
-Gửi cho HLB kích thước xưởng (dài, rộng), chiều cao trần, độ rọi mong muốn, môi trường (khô, bụi, ẩm) và số lượng dự kiến. Kỹ sư sẽ gợi ý cấu hình và tính số đèn bằng DIALux miễn phí, kết quả gửi kèm báo giá. Bạn liên hệ qua hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/).
+Gửi cho HLB kích thước xưởng (dài, rộng), chiều cao trần, độ rọi mong muốn, môi trường (khô, bụi, ẩm) và số lượng dự kiến. Kỹ sư sẽ gợi ý cấu hình và tính số đèn bằng DIALux miễn phí, kết quả gửi kèm báo giá. Bạn liên hệ qua hotline 0967569588 hoặc email denlednhaxuongcaocap@gmail.com.
 
 ## Câu hỏi thường gặp
 

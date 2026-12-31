@@ -185,7 +185,7 @@ Nắm được cách chọn và lắp, phần kế tiếp gợi ý chọn đèn 
 
 Giữa các hãng, bạn chọn mẫu theo ký hiệu Ex đúng vùng. Chúng tôi không kết luận hãng nào hơn.
 
-Bạn gửi HLB loại khu vực, kích thước khu và chiều cao lắp qua [trang Liên hệ](https://denlednhaxuongcaocap.com/lien-he/) hoặc hotline, Zalo 0967569588. Chúng tôi gợi ý công suất, số lượng và cách bố trí cho đèn chống cháy nổ 250W.
+Bạn gửi HLB loại khu vực, kích thước khu và chiều cao lắp qua hotline, Zalo 0967569588. Chúng tôi gợi ý công suất, số lượng và cách bố trí cho đèn chống cháy nổ 250W.
 
 ## Câu hỏi thường gặp về đèn chống cháy nổ 250W
 
@@ -222,7 +222,7 @@ Chọn đèn nhóm IIC. Nhóm khí được phân theo khí đại diện: IIC l
 
 Phép tính đã kiểm bằng Python: 200 x 600 / (0,8 x 0,7) = 214.286 lm; 214.286 / 30.000 = 7,14 (8 bộ, 2.000W); 214.286 / 18.000 = 11,9 (12 bộ, 1.800W); 280 x 16 x 26 / 1.000 = 116,48 kWh; 250 x 16 x 26 / 1.000 = 104 kWh, chênh 12,48 kWh.
 
-**3. Link chưa xác minh:** không có. 5 link nội bộ đã kiểm HTTP 200 ngày 25/11/2026 theo outline: /tu-van/tieu-chuan-den-chong-chay-no/, /tu-van/den-led-highbay-chong-chay-no/, /tu-van/den-pha-chong-chay-no/, /tu-van/den-cao-ap-chong-chay-no/, danh mục /den-led-nha-xuong-250w/, thêm trang /lien-he/ ở CTA. Không có link ngoài.
+**3. Link chưa xác minh:** không có. 5 link nội bộ đã kiểm HTTP 200 ngày 25/11/2026 theo outline: /tu-van/tieu-chuan-den-chong-chay-no/, /tu-van/den-led-highbay-chong-chay-no/, /tu-van/den-pha-chong-chay-no/, /tu-van/den-cao-ap-chong-chay-no/, danh mục /den-led-nha-xuong-250w/. Không có link ngoài.
 
 **4. Đề xuất link từ bài cũ về bài này**
 

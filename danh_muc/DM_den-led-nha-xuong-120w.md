@@ -116,7 +116,7 @@ Nhìn chung, chiều cao lắp và môi trường quyết định model, giá ch
 - **Xưởng bụi, ẩm:** Rạng Đông HB04 (1.566.000 đồng) nếu cần giá thấp, Philips BY688P-120 (trần thấp hơn) hoặc BY698P-120 G3 (trần cao hơn), đều IP65.
 - **Trần trên 8 m:** nên chuyển sang nhóm 150w thay vì kéo 120W lên cao.
 
-Bạn gửi diện tích, chiều cao trần, môi trường và số lượng qua hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). HLB tính bố trí đèn bằng DIALux miễn phí và gửi kèm báo giá. Dự án, đại lý được xem chính sách chiết khấu riêng.
+Bạn gửi diện tích, chiều cao trần, môi trường và số lượng qua hotline 0967569588 hoặc email denlednhaxuongcaocap@gmail.com. HLB tính bố trí đèn bằng DIALux miễn phí và gửi kèm báo giá. Dự án, đại lý được xem chính sách chiết khấu riêng.
 
 ## Câu hỏi thường gặp
 

@@ -132,7 +132,7 @@ Hàng giao toàn quốc từ kho Hà Nội, miễn phí với đơn trên 5 tri�
 
 Đèn led nhà xưởng 300w đáng chọn khi trần khoảng 13-15 m, mặt bằng rộng, khô, sạch và bạn muốn ít điểm treo. Xưởng trần thấp, nhiều kệ cao che khuất hoặc nhiều bụi, ẩm thì chưa nên. Đèn HLB được nhiều dự án tin dùng, nhưng phương án đúng vẫn bắt đầu từ mặt bằng của bạn.
 
-Gửi HLB kích thước xưởng, chiều cao lắp, độ rọi cần đạt, môi trường và số lượng dự kiến. Kỹ sư tính bố trí bằng DIALux miễn phí, gửi kèm báo giá. Liên hệ hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/).
+Gửi HLB kích thước xưởng, chiều cao lắp, độ rọi cần đạt, môi trường và số lượng dự kiến. Kỹ sư tính bố trí bằng DIALux miễn phí, gửi kèm báo giá. Liên hệ hotline 0967569588 hoặc email denlednhaxuongcaocap@gmail.com.
 
 ## Câu hỏi thường gặp
 

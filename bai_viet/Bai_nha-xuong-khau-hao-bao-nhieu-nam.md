@@ -130,7 +130,7 @@ Trong lúc chờ, doanh nghiệp nên giữ đủ hồ sơ nguyên giá và quy�
 
 Số năm khấu hao tùy loại công trình và hồ sơ của từng xưởng. Xưởng kiên cố chọn trong khung 25-50 năm, nhà phụ trợ và nhà cửa khác chọn trong khung 6-25 năm. Xưởng trên đất thuê cần xét thời hạn thuê còn lại, xưởng mua lại dùng công thức giá trị hợp lý. Đèn nên lập kế hoạch thay riêng vì tuổi thọ ngắn hơn nhiều so với kỳ khấu hao xưởng.
 
-Khi cần thay hoặc bổ sung đèn LED nhà xưởng, bạn có thể [liên hệ HLB](https://denlednhaxuongcaocap.com/lien-he/) qua hotline 0967569588. Gửi diện tích xưởng, chiều cao trần và số đèn đang dùng, HLB lập bảng báo giá và công suất đề xuất cho từng khu vực.
+Khi cần thay hoặc bổ sung đèn LED nhà xưởng, bạn có thể liên hệ HLB qua hotline 0967569588. Gửi diện tích xưởng, chiều cao trần và số đèn đang dùng, HLB lập bảng báo giá và công suất đề xuất cho từng khu vực.
 
 ## Câu hỏi thường gặp
 

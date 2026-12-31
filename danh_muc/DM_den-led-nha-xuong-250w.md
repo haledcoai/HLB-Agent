@@ -157,7 +157,7 @@ Tóm lại, đèn chiếu sáng nhà xưởng 250w hợp từng trường hợp 
 - **Khu cần nhìn đúng màu:** Philips hoặc Rạng Đông (Ra 80).
 - **Xưởng chạy nhiều ca:** ưu tiên mẫu 50.000 giờ trở lên.
 
-Đèn HLB phân phối được nhiều dự án nhà xưởng, nhà kho tin dùng. Cấp IP hoặc thông số bạn cần chưa có ở các mẫu trên thì gửi môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp. Bạn liên hệ qua hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/).
+Đèn HLB phân phối được nhiều dự án nhà xưởng, nhà kho tin dùng. Cấp IP hoặc thông số bạn cần chưa có ở các mẫu trên thì gửi môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp. Bạn liên hệ qua hotline 0967569588 hoặc email denlednhaxuongcaocap@gmail.com.
 
 ## Câu hỏi thường gặp
 

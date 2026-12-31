@@ -18,7 +18,7 @@ Người đọc đã tìm đến đúng một mẫu đèn, muốn biết đèn n
 | 4 | H2 Ứng dụng của đèn | Công trình phù hợp và lý do, rồi trường hợp nên chọn mẫu khác |
 | 5 | H2 Tư vấn chọn số lượng và bố trí đèn | Chọn chiều cao treo, góc chiếu; ví dụ tính nằm trong đoạn văn của phần này |
 | 6 | H2 Hướng dẫn lắp đặt và sử dụng | Treo, đấu điện, chia lộ, vệ sinh |
-| 7 | H2 Báo giá đèn | Giá (khi có), bảo hành 24 tháng, khách gửi gì và nhận gì, kêu gọi qua hotline, Zalo hay email đều được, không chèn link trang Liên hệ (file 2 mục 8.6, người dùng chốt 31/12/2026; câu "qua trang Liên hệ" ở bài mẫu BY778P là bản cũ, không theo) |
+| 7 | H2 Báo giá đèn | Giá (khi có), bảo hành 24 tháng, khách gửi gì và nhận gì, kêu gọi qua hotline, Zalo hay email đều được, không chèn link trang Liên hệ (file 2 mục 8.6, người dùng chốt 31/12/2026) |
 | 8 | H2 Chính sách đảm bảo của công ty | Khối dùng chung, chép nguyên |
 
 - Tên H2 được đổi chữ, gộp hoặc thêm một H2 "Cấu tạo" khi nguồn có đủ dữ liệu. Các sản phẩm được dùng khung H2 giống nhau; phần khác nhau nằm ở H3, ưu điểm được chọn và lời tư vấn.
