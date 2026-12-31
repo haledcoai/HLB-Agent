@@ -48,7 +48,7 @@ Người đọc đã tìm đến đúng một mẫu đèn, muốn biết đèn n
 | Bị bác | Viết lại |
 |---|---|
 | "Đèn dùng 155W để phát ra 30.000 lm, đạt 194 lm/W, trong khi nhiều đèn nhà xưởng phổ thông ở mức 130 lm/W. Mẫu này dành cho nhà máy chạy nhiều ca, nơi tiền điện và chi phí thay đèn lớn hơn tiền mua đèn." | "Đèn có công suất 155W, quang thông 30.000 lm, tức mỗi watt điện cho tới 194 lumen ánh sáng. Mức này cao hơn nhiều mẫu đèn nhà xưởng phổ thông (khoảng 130 lm/W), nhờ vậy nhà máy dùng ít điện hơn mà khu vực làm việc vẫn đủ sáng." |
-| "Mái nhẹ: 12 đèn chỉ thêm khoảng 17 kg lên cả hệ xà gồ." | "Đèn chỉ nặng 1,39 kg nên có thể treo trên mái tôn khung thép nhẹ mà không cần gia cố nhiều. Trọng lượng nhẹ cũng giúp thợ thao tác dễ hơn khi lắp hoặc thay đèn trên cao." |
+| "Mái nhẹ: 12 đèn chỉ thêm khoảng 17 kg lên cả hệ xà gồ." | "Đèn chỉ nặng 1,39 kg nên có thể treo trên mái tôn khung thép nhẹ mà không cần gia cố nhiều. Trọng lượng nhẹ cũng giúp thợ nâng và treo đèn trên cao dễ hơn." |
 | H2 "Ví dụ cho xưởng 360 m²" | H2 "Tư vấn chọn số lượng và bố trí đèn", trong đoạn văn: "Chẳng hạn, một xưởng rộng 360 m² cần độ rọi khoảng 300 lux sẽ dùng 15 đèn..." |
 
 ## 4.1 Ảnh trong mô tả (người dùng chốt 30/12/2026)

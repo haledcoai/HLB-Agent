@@ -316,7 +316,7 @@ Tiền điện = công suất (kW) x số giờ dùng mỗi ngày x số ngày x
 **Được dùng (người dùng chốt 08/12/2026):** cụm mở kết bài ("Tóm lại", "Nhìn chung", "Như vậy có thể thấy"), câu cuối kết bài ("Hy vọng bài viết đã giúp bạn", "Đừng ngần ngại liên hệ") và câu dẫn sang H2 sau ("Hãy cùng tìm hiểu ở phần tiếp theo", "Vậy ... là gì? Cùng xem ngay"). Kết bài vẫn phải tóm tắt, đánh giá cả bài; câu kết H2 vẫn chốt ý của phần đó.
 
 **Thay bằng:** vào thẳng ý, nêu số liệu hoặc tình huống cụ thể. Ví dụ:
-- Thay "Đèn LED nhà xưởng đóng vai trò quan trọng trong sản xuất" bằng "Xưởng thiếu sáng làm công nhân dễ thao tác sai và mỏi mắt khi làm ca đêm."
+- Thay "Đèn LED nhà xưởng đóng vai trò quan trọng trong sản xuất" bằng "Xưởng thiếu sáng làm công nhân dễ lắp nhầm, đọc sai nhãn và mỏi mắt khi làm ca đêm."
 - Thay "tiết kiệm điện vượt trội" bằng con số tính được ở ví dụ 8.2.
 
 ### 8.5 Bài toplist, bài so sánh, bài báo giá
