@@ -12,9 +12,8 @@
 # B. Nội dung danh mục
 
 [KHỐI TRÊN]
-Đèn LED nhà xưởng 100w trong danh mục này gồm đèn Philips, đèn Rạng Đông và hai dòng BUFO, B-series do HLB phân phối, tổng cộng 19 model 100W. Công suất này hợp xưởng sản xuất, kho hàng có trần khoảng 5-8 m, nơi cần ánh sáng phủ đều mà chưa cần tới đèn công suất lớn.
 
-Mỗi model có giá, góc chiếu và cấp bảo vệ riêng, nên phần bên dưới có bảng chọn theo chiều cao trần và bảng so sánh các dòng đang bán. Gọi hotline 0967569588 để nhận báo giá theo số lượng.
+Đèn LED nhà xưởng 100W là mức công suất dễ dùng cho xưởng sản xuất, xưởng cơ khí, kho hàng có trần khoảng 5-8 m, đủ sáng mà không bị chói. Tại HLB, bạn có thể chọn đèn Philips, Rạng Đông, MPE, Điện Quang hoặc các dòng đèn HLB phân phối, với cấp bảo vệ từ IP40 đến IP65 cho cả xưởng khô lẫn xưởng nhiều bụi. Phần lớn sản phẩm có chứng nhận CE, RoHS, bảo hành 24 tháng, giá tốt cho cả đơn lẻ và dự án. Gọi hotline 0967569588 để được tư vấn mẫu hợp với xưởng và nhận chiết khấu tới 45% theo số lượng.
 
 [KHỐI DƯỚI]
 Chọn đúng đèn 100W bắt đầu từ chiều cao trần và môi trường của xưởng, sau đó mới đến hãng và giá. Các phần dưới đi theo thứ tự đó, từ cách chọn, bảng so sánh, giá đến chính sách mua hàng.

@@ -13,9 +13,7 @@
 
 [KHỐI TRÊN]
 
-Đèn LED nhà xưởng 150w trong danh mục này gồm 30 model highbay (đèn treo trần cao) của Philips, Rạng Đông, Điện Quang, MPE và HLB. Các model hợp xưởng sản xuất, nhà kho có trần cao khoảng 6-10 m, giá từ 1,5 triệu đồng, quang thông (lượng ánh sáng đèn phát ra) 12.000-30.000 lm.
-
-Cấp IP cho biết mức chống bụi, chống nước của đèn. Xưởng khô, sạch dùng được các model IP40, xưởng bụi vừa chọn IP54, còn xưởng bụi nhiều, ẩm cao hoặc rửa nền bằng vòi chọn IP65. Cần báo giá theo số lượng hoặc tư vấn chọn model, gọi hotline 0967569588.
+Đèn LED nhà xưởng 150W được nhiều nhà xưởng, nhà kho có trần cao 6-10 m lựa chọn nhờ ánh sáng mạnh, phủ rộng và giảm được số đèn phải lắp. Bạn dễ chọn theo ngân sách với đủ thương hiệu Philips, Rạng Đông, Điện Quang, MPE cùng nhiều dòng đèn HLB, cấp bảo vệ từ IP40 đến IP66. Hầu hết các mẫu có chứng nhận CE, RoHS hoặc theo tiêu chuẩn TCVN, bảo hành 24 tháng. Cần giá tốt cho công trình, bạn gửi số lượng qua hotline 0967569588, HLB báo giá theo dự án với mức chiết khấu tới 45%.
 
 [KHỐI DƯỚI]
 

@@ -13,9 +13,7 @@
 
 [KHỐI TRÊN]
 
-**Đèn LED nhà xưởng 180w** gồm 6 model B-series do HLB phân phối, lắp ráp tại nhà máy HALEDCO. B1 và B11 dùng chip COB gom sáng thành vài khối lớn, B2, B3, B4 và B5 dùng chip SMD rải đều, tất cả cùng quang thông 23.400 lm.
-
-Sáu model này hợp xưởng sản xuất và kho khô, sạch, diện tích từ 1.000 m² trở lên, trần cao. Xưởng ẩm hoặc nhiều bụi, HLB nhận tìm model 180W cấp IP cao hơn của hãng khác. Gọi hotline 0967569588 để nhận báo giá theo số lượng, hoặc xem bảng chọn nhanh theo chiều cao trần bên dưới.
+Đèn LED nhà xưởng 180W dành cho xưởng sản xuất, kho hàng diện tích rộng, trần cao khoảng 10-13 m, cần sáng hơn đèn 150W mà chưa phải lên 200W. Các mẫu đèn của HLB có mức giá dễ đầu tư, hợp với xưởng khô, sạch, còn xưởng bụi, ẩm có thể chọn đèn Philips đạt IP65. Các mẫu đều có chứng nhận CE, RoHS và bảo hành 24 tháng. Liên hệ hotline 0967569588, bạn được tính số đèn theo diện tích xưởng và nhận ưu đãi chiết khấu tới 45% khi mua nhiều.
 
 [KHỐI DƯỚI]
 

@@ -13,9 +13,7 @@
 
 [KHỐI TRÊN]
 
-Đèn LED nhà xưởng 200w tại danh mục này có 29 lựa chọn highbay (đèn treo trần cao): 6 của Philips, 6 của Rạng Đông, 2 của MPE, 1 của Điện Quang, 14 thuộc B-series và BUFO do HLB phân phối. Mức 200W thường được tính đến khi đèn phải treo ở khoảng 8-12 m. Giá khởi điểm 2,0 triệu đồng. Tổng ánh sáng phát ra (quang thông) từ 18.000 đến 30.000 lm, riêng Philips BY778P 210W đạt 40.000 lm.
-
-Xưởng khô, sạch dùng được 12 model IP40 (cấp chống bụi, chống nước), xưởng bụi vừa chọn 4 model IP54, còn xưởng bụi nhiều hoặc ẩm chọn 10 model IP65 hoặc 1 model IP66. Cần báo giá theo số lượng hoặc tư vấn chọn model, gọi hotline 0967569588.
+Đèn LED nhà xưởng 200W đáp ứng tốt cho nhà máy, kho hàng lớn có trần cao khoảng 8-12 m, nơi cần ánh sáng mạnh và đều xuống tận mặt sàn. Danh mục có đủ từ đèn HLB giá rẻ đến các thương hiệu Rạng Đông, MPE, Điện Quang, Philips, cấp bảo vệ cao nhất đạt IP66. Đèn được bảo hành 24 tháng, đa số có chứng nhận CE, RoHS, giá khởi điểm chỉ khoảng 2 triệu đồng. Đơn hàng dự án được chiết khấu tới 45%, gọi ngay hotline 0967569588 để nhận báo giá.
 
 [KHỐI DƯỚI]
 

@@ -12,9 +12,8 @@
 # B. Nội dung danh mục
 
 [KHỐI TRÊN]
-Đèn LED nhà xưởng 120w trong danh mục này gồm 13 model highbay của Philips, Rạng Đông và dòng B-series do HLB phân phối, hợp nhất với xưởng, kho có trần khoảng 6-8 m. Các model cùng công suất 120W nhưng khác nhau về quang thông (từ 11.400 đến 16.000 lm), góc chiếu và giá.
 
-Xưởng khô, sạch chọn trong 8 model IP40, giá từ 1,5 đến 4,6 triệu đồng; xưởng bụi, ẩm nên chọn 5 model IP65 của Philips và Rạng Đông. Gọi hotline 0967569588 để nhận báo giá theo số lượng.
+Đèn LED nhà xưởng 120W phù hợp với xưởng và kho có trần khoảng 6-8 m, khi đèn 100W hơi thiếu sáng còn 150W lại dư. Bạn có thể chọn đèn highbay Philips, Rạng Đông hoặc đèn HLB giá mềm, trong đó Philips, Rạng Đông có mẫu IP65 chống bụi, chống nước tốt cho xưởng ẩm. Đèn bảo hành 24 tháng, nhiều mẫu đạt chứng nhận CE, RoHS, giá chỉ từ 1,5 triệu đồng. Mua số lượng lớn được chiết khấu tới 45%, liên hệ hotline 0967569588 để nhận bảng giá ưu đãi.
 
 [KHỐI DƯỚI]
 Phần dưới giúp bạn chọn model theo chiều cao lắp và diện tích, so sánh các dòng đèn, xem giá tham khảo và chính sách mua hàng.

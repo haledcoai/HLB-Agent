@@ -13,9 +13,7 @@
 
 [KHỐI TRÊN]
 
-Đèn led nhà xưởng 300w trong danh mục này là B11-300, mẫu highbay (đèn treo trần cao) chọn được chóa 90 hoặc 120 độ. Quang thông, tức lượng ánh sáng phát ra, đạt 39.000 lm. Đèn dành cho xưởng, kho rộng, trần cao khoảng 13-15 m, khô và sạch.
-
-Lý do để lên 300W là giảm số đèn phải treo trên mái. So với đèn LED cùng hiệu suất, công suất lớn không tự làm hóa đơn điện thấp đi. Bạn gửi kích thước xưởng qua hotline 0967569588 để được tính số đèn và báo giá.
+Đèn LED nhà xưởng 300W là lựa chọn cho nhà xưởng, kho hàng rất rộng có trần cao khoảng 13-15 m, giúp giảm số đèn phải treo trên mái. Mẫu B11-300 do HLB phân phối cho quang thông tới 39.000 lm, chọn được góc chiếu 90 hoặc 120 độ, phù hợp với xưởng khô, sạch. Đèn đạt chứng nhận CE, RoHS, bảo hành 24 tháng. Khách hàng dự án được chiết khấu tới 45%, bạn gọi hotline 0967569588 để được tính số đèn và nhận giá ưu đãi.
 
 [KHỐI DƯỚI]
 

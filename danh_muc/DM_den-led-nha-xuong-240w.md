@@ -13,9 +13,7 @@
 
 [KHỐI TRÊN]
 
-Đèn LED nhà xưởng 240w trong danh mục này là model highbay (đèn treo trần cao) BUFO1-240 do HLB phân phối. Đèn có quang thông (lượng ánh sáng đèn phát ra) 31.200 lm và chọn được góc chiếu 60, 90 hoặc 120 độ. Đèn hợp xưởng sản xuất, nhà kho có trần cao khoảng 10-15 m, kể cả nơi có bụi vừa (cấp bảo vệ IP54).
-
-Bạn xem bảng chọn góc chiếu theo chiều cao trần ở phần dưới. Cần báo giá theo số lượng hoặc tư vấn cấu hình, gọi hotline 0967569588.
+Đèn LED nhà xưởng 240W là giải pháp chiếu sáng cho nhà xưởng, nhà kho có trần cao khoảng 10-15 m, nơi đèn 200W dễ thiếu sáng. Bạn có hai lựa chọn: BUFO1-240 đạt IP54, chứng nhận CE, RoHS cho xưởng bụi vừa và MPE HBE-240T đạt IP65 cho nơi nhiều bụi, ẩm. Cả hai được bảo hành 24 tháng, giá từ 3,3 triệu đồng. Để có giá tốt hơn cho đơn số lượng lớn, bạn gọi hotline 0967569588, HLB tư vấn góc chiếu theo chiều cao trần và chiết khấu tới 45%.
 
 [KHỐI DƯỚI]
 
