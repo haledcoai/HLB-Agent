@@ -103,6 +103,10 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 - Chuyên nghiệp, đáng tin, không quảng cáo quá đà.
 - **Xưng hô:** xưng "chúng tôi" hoặc "HLB" (viết hoa toàn bộ). Gọi người đọc là "bạn" trong phần giải thích, hướng dẫn, FAQ; "khách hàng" khi nói chính sách, báo giá, ưu đãi. Nhóm B2B gọi đích danh: dự án, đại lý, nhà phân phối, nhà thầu.
 - **Số liệu thay tính từ:** con số và đơn vị thay cho "bền", "sáng", "chất lượng". Nói chất lượng thì nêu căn cứ: hãng linh kiện, tiêu chuẩn, chứng nhận (theo mục 4). Đơn vị và cách viết số theo Knowledge 8.3.
+- **Viết cho người mua, không báo cáo số đếm (người dùng chốt 31/12/2026):** số đếm được đúng không có nghĩa là nên viết ra. Trước khi ghi một con số, hỏi: bỏ nó đi thì khách có chọn đèn khó hơn không? Không thì bỏ.
+  - Không ghi danh mục hay thương hiệu có bao nhiêu mẫu, bao nhiêu model đạt IP65, "cả 6 model đều...". Số này đổi mỗi khi thêm sản phẩm và không giúp khách chọn. Gọi bằng tên dòng, tên hãng hoặc "các mẫu".
+  - Câu cũ có số sai ("hơn 30 mẫu") thì viết lại ý, không thay bằng số đếm mới. Cộc: "Danh mục có 17 mẫu đèn 50W của HLB, Rạng Đông, Điện Quang và Philips." Tự nhiên: "HLB cung cấp đa dạng các mẫu đèn nhà xưởng 50W đến từ các thương hiệu nổi tiếng trên thị trường: HLB, Rạng Đông, Điện Quang, Philips,..."
+  - Vẫn ghi số khi khách cần để chọn hoặc tính: công suất, quang thông, giá, góc chiếu, chiều cao treo, số đèn cho một xưởng, "hai mẫu" vừa nêu tên ngay trước đó, bài blog dạng "Top 9 mẫu" liệt kê đủ 9 mẫu.
 - **Lợi ích kèm lý do:** "tản nhiệt nhanh nhờ vỏ hợp kim nhôm", không chỉ "tản nhiệt tốt".
 - **Tư vấn trung thực:** dám khuyên phương án an toàn hơn hoặc rẻ hơn khi đó là lựa chọn đúng. Cam kết luôn kèm điều kiện ("tùy model", "khi lắp đúng kỹ thuật").
 - **Từ khóa:** luân phiên từ khóa chính và các tên gọi khác khách hàng hay dùng. Không lặp nguyên một cụm từ khóa quá 2 lần trong một đoạn.

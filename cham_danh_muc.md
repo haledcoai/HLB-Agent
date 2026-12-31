@@ -1,7 +1,7 @@
 # CHECKLIST CHẤM NỘI DUNG DANH MỤC HLB
 
 Phiên bản: 21/12/2026, thang chấm dm1 (gộp `quy_tac_cham_danh_muc.md` vào file này, người dùng chốt 08/12/2026). Đây là file chấm riêng duy nhất của nội dung danh mục: agent `danh-gia-danh-muc` đọc file này và `cham_chung.md` mục 1-6 (quy tắc chấm chung với blog) mỗi lần chấm file `DM_*.md`. Vai trò của agent là Leader Content 7 năm kinh nghiệm (người dùng chốt 27/10/2026). Agent hiểu kỹ thuật chiếu sáng nhà xưởng, technical SEO của trang danh mục WooCommerce, và biết thế nào là một trang danh mục viết hay, bán được hàng.
-Mã nguồn: 1_Project_Instructions_HLB.md 208441d383e5; viet_danh_muc.md aa278d46974b; 2_Knowledge_Du_lieu_tham_chieu_HLB.md b35595f34428
+Mã nguồn: 1_Project_Instructions_HLB.md 564d0d0091f9; viet_danh_muc.md b4e1ce8ecf08; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 75d10f6cd030
 
 Rút từ `1_Project_Instructions_HLB.md` (quy tắc chung), `viet_danh_muc.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Khi file này khác file gốc, file gốc đúng. Ai sửa ba file đó thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc`. `kiem_tra_bai.py` báo file này làm từ bản cũ thì lần chấm đó đọc file gốc.
 
@@ -24,7 +24,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 - `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết; thông số không quét được thì bỏ, không nhắc, không ghi chú (file 1 mục 3, người dùng chốt 07/12/2026).
 - Chỉ nêu sản phẩm đang bán trong chính danh mục: model phải có trong `nghien_cuu/DM_<slug>/san_pham.json` (`kiem_tra_bai.py` tự so). Nêu model của danh mục khác hoặc không còn bán là lỗi bắt buộc.
 - Thông số, giá theo `san_pham.md` (đọc từ trang sản phẩm và CSV mới nhất). Giá không gắn ngày trong nội dung (lỗi bắt buộc nếu có, 23/12/2026), hãng khác theo `cham_chung.md` mục 4.
-- Số model, số hãng trong danh mục ("danh mục có 21 mẫu", "4 thương hiệu") phải đếm đúng `san_pham.json`.
+- Khoảng thông số của danh mục ("từ ... đến ... lm") phải đúng `san_pham.json`. Câu đếm số mẫu, số hãng ("danh mục có 21 mẫu") là mục nên sửa kể cả khi đếm đúng, gợi ý viết lại theo tên dòng, tên hãng (file 1 mục 6.2, người dùng chốt 31/12/2026).
 - Ý giữ lại từ nội dung cũ vẫn phải đúng nguồn hiện tại. Thông số, giá, câu ở Knowledge mục 5 trong nội dung cũ phải đã bị bỏ, và ghi ở phần C.
 
 ### R3. Khối trên
@@ -89,7 +89,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 |---|---|---|
 | D1 | Mọi model nêu trong bài có trong `san_pham.json` của chính danh mục, còn bán (R2) | BB |
 | D2 | Thông số (công suất, lumen, hiệu suất, góc chiếu, IP, Ra, nhiệt độ màu, kích thước) khớp `san_pham.md` của đúng model, không áp cho cả dòng hay cả hãng; trừ thông số Philips, Rạng Đông, Điện Quang mà hãng công bố cho cả dòng (file 1 mục 4.1, 30/12/2026). Tra bằng `kiem_tra_bai.py --tra` (R2, QC4) | BB |
-| D3 | Số đếm ("21 mẫu", "4 thương hiệu", "từ ... đến ... lm") đếm lại bằng script trên `san_pham.json` (R2) | BB |
+| D3 | Khoảng thông số ("từ ... đến ... lm") tính lại bằng script trên `san_pham.json` (R2). Có câu đếm số mẫu, số hãng của danh mục thì gợi ý bỏ số (31/12/2026) | Sai số BB, đếm mẫu NS |
 | D4 | Giá lấy ở khối đầu trang của chính sản phẩm, không gắn ngày vào giá trong nội dung; hãng khác theo QC4 (R2). Bảng giá có hai cột giá thấp nhất, giá cao nhất đúng CSV `price`, `regular_price`, đoạn văn nhắc giá khớp bảng (Knowledge 3.2, 23/12/2026) | Sai giá BB, có ngày gắn với giá BB, thiếu cột giá cao nhất NS |
 | D5 | Ý giữ lại từ nội dung cũ vẫn đúng nguồn hiện tại; thông số, giá, câu cấm (Knowledge mục 5) trong nội dung cũ đã bỏ và ghi ở phần C (R2) | BB |
 | D6 | Số suy ra (lm/W tự tính, số đèn ước tính) ghi rõ "ước tính" hoặc "tính từ thông số công bố"; tính lại bằng Python (QC4) | Tính sai BB, thiếu ghi chú NS |

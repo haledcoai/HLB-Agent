@@ -97,6 +97,8 @@ GIONG_CANH_BAO = {
     r"nổi trội": "Tính từ quảng cáo, gắn với thông số hoặc căn cứ, hoặc bỏ",
     # 31/12/2026 (nguoi dung chot): duoc goi "den cao cap HLB", nhung khong di cung "gia re", "gia mem" trong mot doan
     r"cao cấp.*giá (rẻ|mềm)|giá (rẻ|mềm).*cao cấp": "\"cao cấp\" đi cùng \"giá rẻ\", \"giá mềm\" trong một đoạn, đổi thành \"giá tốt\"",
+    # 31/12/2026 (nguoi dung chot, file 1 muc 6.2): khong bao cao so dem mau, so hang
+    r"danh mục (hiện |đang )?(có|gồm)( hơn| tới)? \d+ (mẫu|model|thương hiệu|hãng)|(cả|toàn bộ) \d+ (mẫu|model)|\d+ (mẫu|model)( đạt)? ip\d\d": "Đếm số mẫu không giúp khách chọn đèn, gọi bằng tên dòng, tên hãng hoặc \"các mẫu\" (file 1 mục 6.2)",
     r"(trên|dưới|từ|hơn)\s*[<>≤≥]": "Lặp ký hiệu với chữ, viết \"trên 35.000 giờ\" (Knowledge 8.3)",
 }
 

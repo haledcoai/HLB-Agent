@@ -36,6 +36,7 @@ Người đọc đã tìm đến đúng một mẫu đèn, muốn biết đèn n
 ## 4. Văn phong
 
 - **Viết thành đoạn văn 2-4 câu, câu đủ chủ ngữ, vị ngữ, ý sau nối ý trước.** Đi từ đặc điểm, giải thích vì sao có, rồi tới lợi ích cho xưởng.
+- **Không báo cáo số đếm** ("dòng này có 6 mẫu", "một trong 4 model IP54"), theo file 1 mục 6.2 (người dùng chốt 31/12/2026).
 - **Không viết câu nhận định trống kiểu đối chiếu cho kêu:** "Mẫu này dành cho nhà máy chạy nhiều ca, nơi tiền điện và chi phí thay đèn lớn hơn tiền mua đèn", "nơi mỗi điểm treo đều tốn công", "Giá hai mẫu chỉ chênh 45.000 đồng, vì vậy câu hỏi quan trọng nhất là khi nào nên dừng ở 120W". Nói thẳng đèn có gì và giúp được gì.
 - **Gạch đầu dòng chỉ cho danh sách ngắn thật sự** (màu dây, các bước lắp). Không dùng gạch đầu dòng "nhãn: cụm từ cụt" để thay lời giải thích.
 - **Không kể thông số rồi bỏ đó.** Con số nào vào đoạn văn thì phải nói tác dụng; con số không giúp chọn đèn thì chỉ để trong bảng (mã đặt hàng, dòng khởi động, lệch góc bao nhiêu độ).

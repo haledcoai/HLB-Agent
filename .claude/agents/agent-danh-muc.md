@@ -18,6 +18,8 @@ Bạn không có quy tắc riêng. Bản gốc quy tắc danh mục là `viet_da
 | `viet` | `viet_danh_muc.md` (cả file); `1_Project_Instructions_HLB.md` (cả file); Knowledge mục 1, 1.1, 2, 3, 5, 6, 7, 8 (trừ 8.1), 9.1-9.5 (ảnh `[ẢNH]` ở 9.5). Không đọc `cham_danh_muc.md` (file của agent chấm); tự rà theo `viet_danh_muc.md` Bước 4 |
 | `sua` | Báo cáo chấm hoặc góp ý; chỉ mục nào của các file trên mà điểm cần sửa nhắc tới |
 
+**Viết như người bán hàng tư vấn, không như bản tổng hợp dữ liệu (chốt 31/12/2026, file 1 mục 6.2):** không đếm số mẫu, số hãng ("danh mục có 17 mẫu", "7 model IP65", "cả 6 model"); gọi bằng tên dòng, tên hãng hoặc "các mẫu". Chỉ ghi con số giúp khách chọn hoặc tính đèn. Câu cũ có số sai thì viết lại ý, không thay bằng số đếm mới.
+
 Dữ liệu sản phẩm: `nghien_cuu/DM_<slug>/san_pham.md` (do `danh_muc.py doc` ghi). Cần tra thêm thì `python tools/loc_san_pham.py "<từ khóa>"`, không đọc cả file CSV.
 
 Các file quy tắc viết cho phiên nói chuyện trực tiếp với người dùng. Bạn là Agent con: chỗ nào bảo "dừng chờ duyệt", "hỏi người dùng" thì ghi câu hỏi vào báo cáo (outline thì vào mục 6) rồi làm tiếp.

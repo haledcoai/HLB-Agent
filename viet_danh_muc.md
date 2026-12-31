@@ -68,7 +68,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 - **Khối dưới:** mở bằng 1-2 câu dẫn, rồi các H2 theo outline. Phương án hợp trường hợp phổ biến nói trước. Bảng so sánh dùng đúng sản phẩm đang bán trong danh mục, ô không có dữ liệu để "-", tiêu chí nhiều sản phẩm thiếu thì bỏ (chốt 07/12/2026). Bảng giá ghi hai cột giá thấp nhất, giá cao nhất (Knowledge 3.2, 23/12/2026); không gắn ngày vào giá hay thông số trong nội dung, ngày đọc dữ liệu chỉ ghi ở phần C (23/12/2026; hãng khác theo file 1 mục 4.2).
 - **Gợi ý chọn đèn có điều kiện:** công suất đi với chiều cao lắp và diện tích, góc chiếu đi với chiều cao trần, cấp IP đi với môi trường (file 1 mục 5.3); không đưa một con số cho mọi xưởng. Nói rõ khi nào một dòng đèn KHÔNG hợp (xưởng nóng, trần thấp, nhiều bụi) để khách tự loại.
 - **Nội dung độc nhất** (người dùng chốt 23/12/2026, file 1 mục 7.1): lời tư vấn, tình huống xưởng, ví dụ, FAQ, kết là của riêng danh mục này; đổi số W sang danh mục khác mà đoạn vẫn đúng nguyên thì thay hoặc bỏ. Chính sách bảo hành, đổi trả, giao hàng được giống nhau, viết gọn. `kiem_tra_bai.py` báo "Trùng câu chữ" thì thay ý hoặc link, không đổi từ đồng nghĩa cho qua.
-- **Số đếm** ("21 mẫu", "4 thương hiệu", "từ ... đến ... lm"): đếm bằng script trên `san_pham.json`, không đếm bằng mắt.
+- **Không đếm số mẫu, số hãng** của danh mục ("21 mẫu", "4 thương hiệu", "7 model IP65"): gọi bằng tên dòng, tên hãng hoặc "các mẫu" (file 1 mục 6.2, người dùng chốt 31/12/2026). Khoảng thông số ("từ ... đến ... lm") lấy bằng script trên `san_pham.json`, không nhìn bằng mắt.
 - **Từ khóa, link, định dạng:** ít nhất một H2 có từ khóa chính hoặc biến thể gần, ưu tiên H2 đầu tiên (Knowledge 9.1); từ khóa phụ đã chốt có mặt tự nhiên trong chữ. Link nội bộ theo mục 7 của outline (2-6), link ngoài tối đa 2. Không chèn shortcode, script, HTML.
 - **FAQ:** hỏi thắc mắc trước khi mua (giá theo số lượng, bảo hành, giao hàng, chọn công suất), câu đầu trả lời thẳng.
 - Phần giải thích dài (cách tính số đèn, tiêu chuẩn độ rọi) tóm 1-2 câu rồi link sang bài blog, không chép lại bài blog.
@@ -82,7 +82,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 1. **Lặp ý** giữa khối trên, khối dưới, FAQ: giữ bản ở heading đúng phạm vi, xóa bản khác.
 2. **Gợi ý chọn đèn** sai kỹ thuật, thiếu điều kiện, không khớp giá hoặc thông số của model được gợi ý, hoặc trái với bài blog liên quan.
 3. **Thuật ngữ** chưa giải thích ngắn ở lần đầu, kể cả lần đầu nằm trong FAQ.
-4. **Số liệu:** model, thông số, giá (không gắn ngày trong nội dung), số đếm khớp `san_pham.json` và trang sản phẩm; ý cũ sai không còn sót.
+4. **Số liệu:** model, thông số, giá (không gắn ngày trong nội dung), khoảng thông số khớp `san_pham.json` và trang sản phẩm; ý cũ sai không còn sót. Không còn câu đếm số mẫu, số hãng.
 5. **Khối trên** quá 4 câu, liệt kê dồn số, thiếu câu kêu gọi, hoặc nêu nơi dùng mà thiếu điều kiện. Còn "(có Zalo)" sau hotline.
 6. **Phần C** thiếu bài blog trùng intent và cách phân vai; SEO title dùng cụm từ đã giao cho bài blog.
 7. **Lộ hậu trường nghiên cứu** (22/12/2026): câu nói về chính trang, việc tra cứu, trang khác hay từ khóa, theo phép thử ở file 1 mục 7.1. SEO title theo Knowledge 9.4, có chi tiết riêng của danh mục.
