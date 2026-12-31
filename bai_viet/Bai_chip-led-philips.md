@@ -16,7 +16,7 @@
 
 Chip LED Philips gồm hai nhóm khác nhau: mô-đun Fortimo, CertaFlux của Signify (đơn vị dùng thương hiệu Philips) và chip LUXEON của Lumileds, công ty đã tách khỏi Philips. Với đèn nhà xưởng, dòng Signify làm riêng cho highbay là Fortimo High Bay. Bài giải thích từng nhóm, tính số mắt chip theo công suất đèn và hướng dẫn kiểm đèn ghi "chip Philips".
 
-Trả lời nhanh: chip Philips trong đèn nhà xưởng là mô-đun Fortimo của Signify hoặc chip LUXEON của Lumileds. Chip chỉ là nguồn sáng: LUXEON 3030 HE Plus đạt 214 lm/W (lumen trên mỗi watt) ở 25°C, còn một bộ đèn Philips 150W, 19.500 lm, tính ra 130 lm/W cả bộ. Khi mua, hãy xin mã chip và datasheet thay vì chỉ nghe chữ Philips.
+Trả lời nhanh: chip Philips trong đèn nhà xưởng là mô-đun Fortimo của Signify hoặc chip LUXEON của Lumileds. Chip chỉ là nguồn sáng: LUXEON 3030 HE Plus đạt 214 lm/W (lumen trên mỗi watt) ở 25°C, còn một bộ đèn Philips 150W, 18.000 lm, tính ra 120 lm/W cả bộ. Khi mua, hãy xin mã chip và datasheet thay vì chỉ nghe chữ Philips.
 
 HLB phân phối đèn nhiều thương hiệu và các dòng BUFO, B-series, nên bài viết theo góc người chọn đèn chứ không theo góc người mua chip rời. Nếu cần khái niệm nền, bạn xem trước bài [chip LED là gì](https://denlednhaxuongcaocap.com/tu-van/chip-led-la-gi/).
 
@@ -106,12 +106,12 @@ Chọn chip Philips khi dự án chỉ định mô-đun Signify hoặc LUXEON v�
 
 ### Từ lm/W của chip đến lm/W của bộ đèn
 
-[ẢNH: Sơ đồ lm/W giảm từ chip LUXEON 214 lm/W xuống đèn Philips 150W 130 lm/W và 104-78 lm/W sau khi bám bụi | alt: Sơ đồ lm/W từ chip LUXEON xuống bộ đèn Philips 150W và sau khi bám bụi | tên file: so-do-lm-w-tu-chip-luxeon-den-bo-den-150w.jpg]
+[ẢNH: Sơ đồ lm/W giảm từ chip LUXEON 214 lm/W xuống đèn Philips 150W 120 lm/W và 96-72 lm/W sau khi bám bụi | alt: Sơ đồ lm/W từ chip LUXEON xuống bộ đèn Philips 150W và sau khi bám bụi | tên file: so-do-lm-w-tu-chip-luxeon-den-bo-den-150w.jpg]
 
-Lấy đèn Philips BY239P LED180 PSU GM G2 làm ví dụ: 150W, quang thông 19.500 lm.
+Lấy đèn Philips BY239P LED180 PSU GM G2 làm ví dụ: 150W, quang thông 18.000 lm.
 
-1. Hiệu suất bộ đèn tính từ thông số công bố: 19.500 / 150 = 130 lm/W.
-2. So với chip LUXEON 3030 HE Plus 214 lm/W: 130 / 214 = 0,61, tức bộ đèn giữ khoảng 61% số của chip (ước tính).
+1. Hiệu suất bộ đèn tính từ thông số công bố: 18.000 / 150 = 120 lm/W.
+2. So với chip LUXEON 3030 HE Plus 214 lm/W: 120 / 214 = 0,56, tức bộ đèn giữ khoảng 56% số của chip (ước tính).
 3. Phần chênh đến từ ba nguồn: nhiệt độ mối nối cao hơn 25°C của phép đo chip, tổn hao ở driver và tổn hao ở quang học.
 
 Ví dụ chỉ minh họa mức chênh giữa chip và bộ đèn. Model này dùng chip nào là thông tin phải xin theo hồ sơ, bài không khẳng định nó dùng LUXEON.
@@ -124,11 +124,11 @@ Bụi bám làm giảm cả quang thông lẫn khả năng tản nhiệt. Hệ s
 
 | Môi trường | MF | Quang thông duy trì | lm/W duy trì |
 |---|---|---|---|
-| Sạch, lau dọn thường xuyên (điện tử, thực phẩm) | 0,8 | 15.600 lm | 104 |
-| Bụi trung bình (cơ khí, kho hàng) | 0,7 | 13.650 lm | 91 |
-| Bụi nhiều (gỗ, xi măng, dệt) | 0,6 | 11.700 lm | 78 |
+| Sạch, lau dọn thường xuyên (điện tử, thực phẩm) | 0,8 | 14.400 lm | 96 |
+| Bụi trung bình (cơ khí, kho hàng) | 0,7 | 12.600 lm | 84 |
+| Bụi nhiều (gỗ, xi măng, dệt) | 0,6 | 10.800 lm | 72 |
 
-Cùng một bộ đèn, lm/W duy trì chênh 26 lm/W giữa xưởng sạch và xưởng bụi nhiều, mà không liên quan đến hãng chip. Kết quả chỉ để ước lượng ban đầu; số đèn và vị trí chính xác cần tính bằng DIALux theo mặt bằng thực tế. Còn muốn biết đèn có đúng chip đã ghi hay không, bạn cần hồ sơ trong phần tiếp theo.
+Cùng một bộ đèn, lm/W duy trì chênh 24 lm/W giữa xưởng sạch và xưởng bụi nhiều, mà không liên quan đến hãng chip. Kết quả chỉ để ước lượng ban đầu; số đèn và vị trí chính xác cần tính bằng DIALux theo mặt bằng thực tế. Còn muốn biết đèn có đúng chip đã ghi hay không, bạn cần hồ sơ trong phần tiếp theo.
 
 ## Cách kiểm đèn nhà xưởng ghi "chip Philips"
 
@@ -154,7 +154,7 @@ Mã đúng định dạng chỉ là dấu hiệu ban đầu. Xác nhận cuối 
 ## Lỗi hay gặp khi mua đèn ghi "chip Philips"
 
 - **Chốt hợp đồng khi báo giá chỉ có thương hiệu:** hồ sơ chip phải được ghi vào hợp đồng, nếu không lô sau có thể đổi nguồn chip mà không ai hay.
-- **Lấy lm/W của chip ghi cho cả bộ đèn:** hai con số cách nhau gần 40%, như ví dụ tính ở phần trên.
+- **Lấy lm/W của chip ghi cho cả bộ đèn:** hai con số cách nhau hơn 40%, như ví dụ tính ở phần trên.
 - **Nhầm đèn Philips với đèn lắp chip Philips:** [đèn LED nhà xưởng Philips](https://denlednhaxuongcaocap.com/tu-van/den-led-nha-xuong-philips/) là đèn mang thương hiệu của Signify, còn đèn của hãng khác ghi chip Philips là đèn của hãng đó. Hai loại có hồ sơ và bảo hành riêng.
 - **So giá hai đèn không cùng dòng chạy chip:** cùng công suất, đèn ghép nhiều mắt chạy dòng thấp thường đắt hơn đèn ít mắt chạy dòng cao. Hỏi dòng chạy của từng đèn trước khi so giá.
 
@@ -202,8 +202,8 @@ Có, nếu cả bộ đèn đạt IP65 trở lên. Chip nằm trong thân đèn 
 - Signify: trang họ Fortimo SLM Gen 8 HE (tới 180 lm/W, 50.000 giờ, ứng dụng bán lẻ, khách sạn, nhà ở, văn phòng; mã SLM C 840 1203 L09 1619 G8 HE 1.790 lm, 172 lm/W); catalogue OEM Asia 01/2022 trang 47-48 (Fortimo High Bay G2: IP65, IK07, 10-25 klm, 145 và 170 lm/W ở mức mô-đun, 4000-6500K, Ra trên 80); catalogue OEM Signify (CertaFlux gồm strip, panel, downlight; tra 22/12/2026); thông cáo 16/05/2018 (đổi tên Signify, thương hiệu Philips theo giấy phép).
 - Wikipedia, trang Lumileds (22/12/2026): thành lập 11/1999, Apollo 80,1% ký 12/2016, hoàn tất 07/2017, Philips giữ 19,9%, Chapter 11 từ 29/08/2022 đến 01/11/2022.
 - Bảng so sánh hãng chip lấy từ các bài đã có trên website: chip LED Cree (XHP70.2 161 lm/W tính từ datasheet ở 85°C), Samsung (LM301B 220 lm/W, 65 mA, 25°C), Nichia (dòng 757 162-230 lm/W), Bridgelux (SMD 3030 166-236 lm/W ở 25°C), Epistar (Đài Loan; không có số lm/W nên để "-").
-- Trang sản phẩm HLB Philips BY239P LED180 PSU GM G2 (150W, 19.500 lm, IP65, Ra >80), mở 22/12/2026: https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/by239p-led180-psu-gm-g2/. Bảo hành Philips theo từng model (Knowledge 1.1); chính sách bảo hành tại HLB lấy ở Knowledge 1.1.
-- Phép tính chạy bằng Python: số mắt = công suất x 0,9 / 0,1755 = 256,4 / 512,8 / 769,2 / 1025,6, làm tròn lên 257 / 513 / 770 / 1.026; 19.500 / 150 = 130; 130 / 214 = 0,607; 19.500 x 0,8 / 0,7 / 0,6 = 15.600 / 13.650 / 11.700 (104 / 91 / 78 lm/W); 214 lm/W cũng khớp 37,6 / (2,70 x 0,065). Chênh 130 so với 214 là 84 lm/W (39%), nên bài viết "gần 40%".
+- Trang sản phẩm HLB Philips BY239P LED180 PSU GM G2 (150W, 18.000 lm, IP65, Ra >80), đọc lại 31/12/2026: https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/by239p-led180-psu-gm-g2/. Bảo hành Philips theo từng model (Knowledge 1.1); chính sách bảo hành tại HLB lấy ở Knowledge 1.1.
+- Phép tính chạy bằng Python: số mắt = công suất x 0,9 / 0,1755 = 256,4 / 512,8 / 769,2 / 1025,6, làm tròn lên 257 / 513 / 770 / 1.026; 18.000 / 150 = 120; 120 / 214 = 0,561; 18.000 x 0,8 / 0,7 / 0,6 = 14.400 / 12.600 / 10.800 (96 / 84 / 72 lm/W); 214 lm/W cũng khớp 37,6 / (2,70 x 0,065). Chênh 120 so với 214 là 94 lm/W (44%), nên bài viết "hơn 40%".
 
 **3. Link chưa xác minh:** không có (5 link nội bộ đã mở, trả 200 ngày 22/12/2026). Link ngoài: 0.
 
@@ -224,7 +224,7 @@ Có, nếu cả bộ đèn đạt IP65 trở lên. Chip nằm trong thân đèn 
 
 **6. Schema đề xuất:** Article, FAQPage.
 
-**7. Chênh lệch giữa các trang website:** trang BY239P ghi hiệu suất "120lm/w" ở mô tả ngắn và ">130lm/w" ở mục chip, bảng thông số 19.500 lm, 150W (130 lm/W tính được): bài dùng 130. Trang BY239P ghi bảo hành 24 tháng và "2 năm": bài không nêu thời hạn (Philips theo từng model). Ba trang Philips ghi chip không thống nhất (mục 1).
+**7. Chênh lệch giữa các trang website:** trang BY239P LED180 ghi 18.000 lm, 150W (120 lm/W tính được), người dùng chốt dùng 18.000 lm ngày 30/12/2026: bài dùng 120. Số 19.500 lm trước đây là của bản LED195. Trang BY239P ghi bảo hành 24 tháng và "2 năm": bài không nêu thời hạn (Philips theo từng model). Ba trang Philips ghi chip không thống nhất (mục 1).
 
 **8. Điểm cần người dùng quyết định:**
 - FAQ thứ tư của outline ("Chip Philips có đáng chọn cho xưởng chạy ít giờ không?") đã bỏ theo chỉ dẫn outline vì không có số liệu giờ chạy và giá điện để tính.
@@ -255,8 +255,8 @@ Có, nếu cả bộ đèn đạt IP65 trở lên. Chip nằm trong thân đèn 
 | COB dồn nhiệt, cần đế nhôm dày | đế nhôm dày; gom sáng về một điểm | Chip LUXEON 3030 và COB của Lumileds trong đèn highbay |
 | Số mắt chip ước tính theo công suất | 0,1755W mỗi mắt; số mắt làm tròn lên | Bảng ước tính số mắt chip theo công suất đèn |
 | Điều kiện đo giữa các hãng khác nhau | không dùng để xếp hạng | So sánh chip Philips với Cree, Samsung, Nichia, Bridgelux, Epistar |
-| lm/W chip và lm/W bộ đèn, ví dụ 130 lm/W | 130 / 214; bộ đèn giữ khoảng 61% | Từ lm/W của chip đến lm/W của bộ đèn |
-| MF theo môi trường | Hệ số bảo trì; lm/W duy trì chênh 26 lm/W | Tản nhiệt, môi trường xưởng và hệ số bảo trì |
+| lm/W chip và lm/W bộ đèn, ví dụ 120 lm/W | 120 / 214; bộ đèn giữ khoảng 56% | Từ lm/W của chip đến lm/W của bộ đèn |
+| MF theo môi trường | Hệ số bảo trì; lm/W duy trì chênh 24 lm/W | Tản nhiệt, môi trường xưởng và hệ số bảo trì |
 | Hồ sơ cần xin: mã chip, datasheet, báo cáo suy giảm quang thông | Mã chip đầy đủ; Báo cáo suy giảm quang thông | Hồ sơ cần xin trước khi đặt hàng |
 | Nhãn 7S7P, hàng OEM Philips, mã L130 | PHILIPS-7S7P; vẫn là hàng bán hợp lệ; L130 | Dấu hiệu chip Philips thật và chip OEM mang tên Philips |
 | Bốn đường mua chip, rủi ro sàn | Có bốn đường mua; không truy nguyên được lô hàng | Mua chip Philips rời hay mua đèn dùng chip Philips |

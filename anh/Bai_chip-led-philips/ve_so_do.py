@@ -8,6 +8,6 @@ from mau_anh import bieu_do_cot, luu  # noqa: E402
 
 if __name__ == "__main__":
     luu(bieu_do_cot(["Chip LUXEON 3030 HE Plus", "Bộ đèn 150W", "Đèn sạch (hệ số 0,8)", "Bụi nhiều (hệ số 0,6)"],
-                    [214, 130, 104, 78], "lm/W", "lm/W giảm từ chip xuống bộ đèn và sau khi bám bụi",
+                    [214, 120, 96, 72], "lm/W", "lm/W giảm từ chip xuống bộ đèn và sau khi bám bụi",
                     noi_bat=1),
         OUT, "so-do-lm-w-tu-chip-luxeon-den-bo-den-150w.jpg")
