@@ -158,7 +158,7 @@ Chừa khoảng trống phía trước đủ để mở cửa tủ và đứng t
 
 ## Giá tủ điện chiếu sáng tham khảo theo dòng điện
 
-HLB không bán tủ điện. Giá dưới đây là mức thị trường của các đơn vị cơ khí điện, để bạn lập ngân sách; tủ 50-100A dao động khoảng 5,5 đến 12,9 triệu đồng.
+HLB có cung cấp tủ điện chiếu sáng. Giá dưới đây là mức thị trường của các đơn vị cơ khí điện, để bạn lập ngân sách; tủ 50-100A dao động khoảng 5,5 đến 12,9 triệu đồng.
 
 | Loại tủ | Dòng | Giá tham khảo (đồng) |
 |---|---|---|

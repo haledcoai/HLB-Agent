@@ -126,7 +126,7 @@ Sau khi chọn đúng tải, ba điều cần soi thêm là miệng móc khớp 
 
 Chọn móc theo cân nặng đèn và điểm bắt, không theo số M. Xưởng khô, đèn dưới 4 kg như B3-50 hay B3-100: móc thép mạ kẽm điện phân có nhãn tải, bắt vào điểm chờ trên xà gồ hoặc bê tông là đủ. Xưởng ẩm, xưởng thực phẩm hoặc đèn trên 4 kg như B3-150: dùng bu lông mắt hoặc móc kín bằng thép mạ kẽm nhúng nóng hay inox 304. Thử tải trước khi treo.
 
-Gửi công suất và model đèn, chiều cao trần, loại xà gồ hoặc nền bê tông và môi trường xưởng qua hotline 0967569588. HLB tư vấn loại móc treo đèn nhà xưởng, cỡ ren, cách bắt và phương án chiếu sáng, kể cả khi bạn chuyển sang [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/).
+Gửi công suất và model đèn, chiều cao trần, loại xà gồ hoặc nền bê tông và môi trường xưởng qua hotline 0967569588. HLB có cung cấp móc, xích và ty treo khi bạn cần. Chúng tôi tư vấn loại móc treo đèn nhà xưởng, cỡ ren, cách bắt và phương án chiếu sáng, kể cả khi bạn chuyển sang [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/).
 
 ## Câu hỏi thường gặp về móc treo đèn nhà xưởng
 

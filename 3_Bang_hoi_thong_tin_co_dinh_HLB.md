@@ -65,22 +65,22 @@ Các thông tin dưới đây được chọn vì ít thay đổi và lặp lạ
 | # | Câu hỏi | Trả lời |
 |---|---|---|
 | 4.2.1 | Bảng 4.1 có đúng không? Sửa dòng nào sai | 12/12/2026: chốt mức chuẩn chung ở 4.1, B6, B7 giữ PF 0,8 |
-| 4.2.2 | Website không có model HLB nào từ IP65 trở lên. Đúng là HLB chưa có dòng IP65/IP66 cho xưởng bụi, ẩm? Có nhận làm IP65 theo đơn không? | |
-| 4.2.3 | Nhiệt độ môi trường làm việc cho phép (ví dụ -20 đến 50 độ C) của từng dòng | |
+| 4.2.2 | Website không có model HLB nào từ IP65 trở lên. Đúng là HLB chưa có dòng IP65/IP66 cho xưởng bụi, ẩm? Có nhận làm IP65 theo đơn không? | 31/12/2026: viết theo trang sản phẩm |
+| 4.2.3 | Nhiệt độ môi trường làm việc cho phép (ví dụ -20 đến 50 độ C) của từng dòng | 31/12/2026: viết theo trang sản phẩm |
 | 4.2.4 | Chip LED: dòng nào cho khách chọn hãng chip? Danh sách hãng (trang BUFO4-50 ghi Philips, Samsung, Cree, Bridgelux, Osram, Nichia, Epistar) | Đã trả lời 22/12/2026, xem Knowledge mục 1 |
 | 4.2.5 | Driver: dòng nào cho chọn hãng driver? Hãng mặc định là gì (trang BUFO4-50 ghi Meanwell, Done)? | Đã trả lời 22/12/2026 (danh sách hãng), xem Knowledge mục 1; hãng mặc định chưa có |
 | 4.2.6 | Mỗi dòng (B1 đến B11, BUFO1 đến BUFO4, DX) khác nhau ở đâu: kiểu dáng, chip SMD hay COB, phân khúc giá, hợp với loại xưởng nào | |
 | 4.2.7 | Có đèn nhà xưởng dạng dài (linear) không? | |
-| 4.2.8 | Có tời nâng hạ, chóa phản quang, phụ kiện treo không? | |
-| 4.2.9 | Dòng nào hỗ trợ dimming, cảm biến, điều khiển thông minh? | |
+| 4.2.8 | Có tời nâng hạ, chóa phản quang, phụ kiện treo không? | 31/12/2026: có chóa rời, xích, móc, ty treo khi khách cần; tời nâng chưa hỏi |
+| 4.2.9 | Dòng nào hỗ trợ dimming, cảm biến, điều khiển thông minh? | 31/12/2026: viết theo trang sản phẩm |
 
 ## 5. Chứng nhận và tài liệu
 
 | # | Câu hỏi | Agent thấy trên website | Trả lời |
 |---|---|---|---|
-| 5.1 | CE, RoHS của dòng BUFO, B-series do đơn vị nào cấp? Có file để khách xem không? | Trang sản phẩm ghi "CE, RoHS" | |
-| 5.2 | ISO 9001:2015 là chứng nhận của HLB, HALEDCO hay nhà máy? | Trang BUFO4-50 ghi chung với TCVN 7722-1:2009 | |
-| 5.3 | Đèn đã thử nghiệm theo TCVN 7722-1:2009 (IEC 60598-1) chưa? Ở đâu? | Trang BUFO4-50 có nhắc | |
+| 5.1 | CE, RoHS của dòng BUFO, B-series do đơn vị nào cấp? Có file để khách xem không? | Trang sản phẩm ghi "CE, RoHS" | 31/12/2026: viết theo trang sản phẩm |
+| 5.2 | ISO 9001:2015 là chứng nhận của HLB, HALEDCO hay nhà máy? | Trang BUFO4-50 ghi chung với TCVN 7722-1:2009 | 31/12/2026: viết theo trang sản phẩm |
+| 5.3 | Đèn đã thử nghiệm theo TCVN 7722-1:2009 (IEC 60598-1) chưa? Ở đâu? | Trang BUFO4-50 có nhắc | 31/12/2026: viết theo trang sản phẩm |
 | 5.4 | Có báo cáo đo quang thông thực tế, file IES cho DIALux không? | Chưa thấy | |
 | 5.5 | Được nêu "công nghệ tản nhiệt Graphene, TCPlus 5s" không? Nếu có, mô tả ngắn công nghệ này là gì | Trang BUFO có ghi "độc quyền của HALEDCO" | 08/12/2026: được nêu cho dòng BUFO, B-series, B8 DX, kèm "theo dây chuyền sản xuất của HALEDCO" (22/12/2026, thay "theo công bố của HALEDCO" vì là hàng OEM mang tên model riêng). Mô tả lấy từ trang Công nghệ của haledco.com, ghi ở Knowledge mục 5 |
 | 5.6 | Câu "tiết kiệm 70% điện năng" so với loại đèn nào? Có số liệu đo không? Nếu không, Agent sẽ không dùng câu này | Nhiều trang có câu này | 08/12/2026: được ghi, kèm "so với đèn cao áp, huỳnh quang cùng độ sáng" |

@@ -168,7 +168,7 @@ Sửa được bốn lỗi này thì hệ thống 12V mới chạy ổn định,
 
 Tóm lại, nguồn LED 12V đúng cho xưởng là nguồn đủ công suất theo tải, đi dây đủ ngắn và có vỏ hợp môi trường. Tủ điện kín hoặc xưởng sạch dùng nguồn tổ ong. Xưởng bụi, ẩm hoặc đặt ngoài trời dùng nguồn kín IP65-IP67. Tuyến dây dài hơn bảng khoảng cách thì đặt nguồn sát tải hoặc chuyển sang 24V.
 
-Gửi công suất tải (W hoặc tổng mét LED dây), khoảng cách từ nguồn đến tải và môi trường xưởng (bụi, ẩm, nhiệt). HLB phản hồi mức A và loại vỏ nên chọn, hotline 0967569588.
+Gửi công suất tải (W hoặc tổng mét LED dây), khoảng cách từ nguồn đến tải và môi trường xưởng (bụi, ẩm, nhiệt). HLB phản hồi mức A và loại vỏ nên chọn, hotline 0967569588. HLB có bán nguồn 12V rời và báo giá theo số lượng bạn cần.
 
 ## Câu hỏi thường gặp về nguồn LED 12V
 

@@ -120,7 +120,7 @@ Tóm lại, **nguồn Meanwell 24V cho đèn LED chọn theo tổng tải chia 0
 - **Tải đến khoảng 250W:** HLG-320H-24.
 - **Có tủ điện sạch, cần giá thấp:** LRS-350-24.
 
-Gửi tổng công suất tải 24V, loại tải (thanh, module hay đèn), chiều dài dây và môi trường xưởng qua hotline 0967569588, HLB trả mã nguồn đề xuất. Cần thay cả đèn thì HLB kèm báo giá [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/).
+Gửi tổng công suất tải 24V, loại tải (thanh, module hay đèn), chiều dài dây và môi trường xưởng qua hotline 0967569588, HLB trả mã nguồn đề xuất kèm báo giá. HLB có bán nguồn rời, không bắt buộc mua cùng đèn. Cần thay cả đèn thì HLB kèm báo giá [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/).
 
 ## Câu hỏi thường gặp về nguồn Meanwell 24V
 

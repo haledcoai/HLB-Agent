@@ -147,7 +147,7 @@ Tóm lại, nguồn Meanwell cho đèn nhà xưởng nên chọn theo công su�
 - **Xưởng khô, sạch, ngân sách chặt:** cân nhắc ELG hoặc XLG cùng công suất, giá thấp hơn.
 - **Dự án nhiều đèn:** xin hóa đơn, datasheet và kiểm serial mẫu trước khi nhận hàng loạt.
 
-Gửi HLB công suất đèn muốn dùng, điện áp lưới, môi trường xưởng (sạch, bụi, ẩm) và hãng nguồn mong muốn qua Zalo 0967569588. Chúng tôi báo giá, đề xuất dòng đèn như [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/) phù hợp và gửi thông tin nguồn theo từng dòng đèn.
+Gửi HLB công suất đèn muốn dùng, điện áp lưới, môi trường xưởng (sạch, bụi, ẩm) và hãng nguồn mong muốn qua Zalo 0967569588. Chúng tôi báo giá, đề xuất dòng đèn như [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/) phù hợp và gửi thông tin nguồn theo từng dòng đèn. HLB cũng bán nguồn Meanwell rời để thay cho đèn đang dùng.
 
 ## Câu hỏi thường gặp về nguồn Meanwell
 

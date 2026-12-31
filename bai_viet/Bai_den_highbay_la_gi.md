@@ -179,7 +179,7 @@ Với mức IP, các mẫu đang bán tại HLB phân bố như sau:
 
 Xưởng nóng, như gần lò, khu đúc hoặc mái tôn hấp nhiệt, nên chọn đèn có thân tản nhiệt lớn và treo cao hơn nguồn nhiệt. Kho lạnh có hơi nước ngưng khi cửa mở thì nên chọn mẫu từ IP65 trở lên. Với cả hai trường hợp, bạn hỏi hãng dải nhiệt độ làm việc cho phép của đúng model.
 
-Khí, hơi hoặc bụi dễ cháy là chuyện của đèn chống cháy nổ, không phải cấp IP. Bạn xem thêm bài [đèn LED highbay chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-chong-chay-no/); HLB không bán loại này. Với các tiêu chí còn lại như độ rọi theo từng khu vực, bài [cách chọn đèn LED nhà xưởng](https://denlednhaxuongcaocap.com/tu-van/cach-chon-den-led-nha-xuong/) trình bày đầy đủ hơn.
+Khí, hơi hoặc bụi dễ cháy là chuyện của đèn chống cháy nổ, không phải cấp IP. Bạn xem thêm bài [đèn LED highbay chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-chong-chay-no/); HLB nhận cung cấp loại này theo đơn. Với các tiêu chí còn lại như độ rọi theo từng khu vực, bài [cách chọn đèn LED nhà xưởng](https://denlednhaxuongcaocap.com/tu-van/cach-chon-den-led-nha-xuong/) trình bày đầy đủ hơn.
 
 [ẢNH: Xưởng gỗ nhiều bụi mịn bám trên thân đèn highbay | alt: Bụi bám trên đèn highbay trong xưởng gỗ | tên file: bui-bam-tren-den-highbay-xuong-go.jpg]
 

@@ -158,7 +158,7 @@ Cả bốn lỗi tránh được nếu kéo thử và đo kỹ trước khi treo
 
 Khi chọn dây xích treo đèn exit, hãy cân cả đèn lẫn pin trước khi nhìn giá. Cỡ xích theo khối lượng: đèn 1 đến 3 kg dùng 1,6 đến 2 mm, nặng hơn 3 kg dùng 3 mm. Chất liệu theo không khí xưởng: khô, mái kín dùng mạ kẽm; ẩm, rửa sàn, thực phẩm dùng inox 304; có clo, axit thì hỏi inox 316.
 
-Gửi cho HLB chiều cao trần, kết cấu trần, môi trường xưởng (khô, ẩm, hóa chất) và loại đèn exit đang dùng. Chúng tôi tư vấn cỡ xích, cách treo và phương án chiếu sáng xưởng, ví dụ với [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/), qua hotline 0967569588.
+Gửi cho HLB chiều cao trần, kết cấu trần, môi trường xưởng (khô, ẩm, hóa chất) và loại đèn exit đang dùng. HLB có cung cấp dây xích, móc treo khi bạn cần. Chúng tôi tư vấn cỡ xích, cách treo và phương án chiếu sáng xưởng, ví dụ với [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/), qua hotline 0967569588.
 
 ## Câu hỏi thường gặp về xích treo đèn exit
 

@@ -130,7 +130,7 @@ Treo và tháo xích trên cao là việc có rủi ro rơi ngã. Bạn dùng gi
 
 Chọn mạ kẽm khi xưởng khô, mái kín, chọn inox 304 khi xưởng ẩm, nước bắn hoặc làm thực phẩm. Cỡ xích chọn theo cân nặng thật của đèn nhân hệ số an toàn, đối chiếu với tải làm việc trên nhãn xích, không theo số W. Xích luôn đi kèm móc đóng kín và điểm treo trên xà gồ chịu lực.
 
-Bạn gửi công suất, model đèn đang dùng, chiều cao trần, loại xà gồ và môi trường xưởng qua hotline 0967569588, HLB tư vấn cỡ xích, cách treo và phương án chiếu sáng. Xưởng cần thay đèn mới xem nhóm [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/).
+Bạn gửi công suất, model đèn đang dùng, chiều cao trần, loại xà gồ và môi trường xưởng qua hotline 0967569588, HLB tư vấn cỡ xích, cách treo và phương án chiếu sáng. HLB có cung cấp xích, móc và ty treo khi bạn cần, báo cùng lúc đặt đèn để nhận báo giá chung. Xưởng cần thay đèn mới xem nhóm [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/).
 
 ## Câu hỏi thường gặp về xích treo đèn
 

@@ -29,7 +29,11 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
   - HLB có nhận lắp đặt.
   - **Tìm và phân phối model của hãng khác theo nhu cầu khách (người dùng chốt 23/12/2026):** website không đăng hết sản phẩm. Danh mục thiếu cấp IP, công suất hay thông số khách cần thì viết "gửi môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp"; không viết như HLB chỉ có hàng đang đăng, không nêu tên model hay hứa có sẵn.
   - Hàng mẫu cho dự án: trong bài chỉ viết "HLB cung cấp hàng mẫu cho dự án" hoặc "HLB gửi hàng mẫu cho dự án", không ghi số lượng và việc hoàn lại vì bộ phận kinh doanh linh hoạt theo từng dự án (người dùng chốt 30/12/2026). Mức nội bộ để tham khảo: tối đa 2 sản phẩm mỗi model, khách hoàn lại hàng mẫu.
+  - Thông số, chứng nhận, tính năng của BUFO, B-series (IP, CE, RoHS, ISO...): trang sản phẩm ghi gì thì viết theo, trang không ghi thì không nêu, không hỏi lại người dùng (người dùng chốt 31/12/2026).
   - Cấp bảo vệ: mọi model BUFO là IP54 (người dùng chốt 31/12/2026). Gặp chỗ nào ghi IP40 cho đèn BUFO thì sửa thành IP54.
+  - Phụ kiện treo (xích, móc, ty treo): có cung cấp khi khách cần (người dùng xác nhận 31/12/2026).
+  - Nguồn rời: có bán, gồm nguồn Meanwell và nguồn 12V (người dùng xác nhận 31/12/2026). Không ghi giá của HLB, mời khách gửi nhu cầu để báo giá. Chip rời thì không bán.
+  - Tủ điện: cần nhắc thì chỉ viết "HLB có cung cấp tủ điện chiếu sáng" (người dùng chốt 31/12/2026). Không viết HLB sản xuất tủ, không nói tủ do đơn vị khác làm.
   - Chóa rời: có bán, nhận đặt riêng chóa 90, 120 độ cho B3, B11. Không ghi giá vì giá đổi theo từng thời điểm, mời khách liên hệ (người dùng xác nhận 31/12/2026).
   - Đặt hàng theo yêu cầu (công suất, nhiệt độ màu, góc chiếu, IP, logo): không ghi số lượng tối thiểu trong nội dung (người dùng chốt 23/12/2026, bỏ mức 100 sản phẩm), mời khách gửi cấu hình và số lượng dự kiến để HLB xác nhận.
   - Không viết "kiểm định chất lượng tại nhà máy" cho HLB: HLB chủ yếu phân phối trung gian, chất lượng được kiểm tra tại nhà máy của hãng sản xuất (HALEDCO, Rạng Đông...).
@@ -37,9 +41,7 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
   - **Điểm khác biệt của đèn HLB (người dùng chốt 30/12/2026):** khách tự chọn linh kiện khi đặt, gồm loại chip (COB hoặc SMD), hãng chip và hãng nguồn. Mọi trang sản phẩm mang tên dòng của HLB và HALEDCO phải nêu điểm này.
   - Chip LED: Cree, Bridgelux, Osram, Philips, Samsung, Nichia, Epistar.
   - Nguồn (driver): Inventronics, Philips, Meanwell, Done.
-  - Chip Luxeon: nhận đặt cho dòng BUFO, B-series khi dự án yêu cầu (người dùng xác nhận 31/12/2026).
-  - Hồ sơ chip: HLB cấp được cho dự án chọn chip Osram (người dùng xác nhận 31/12/2026). Hãng chip khác chưa hỏi thì không khẳng định. Đèn Philips: không đề cập việc cấp mã chip, datasheet.
-  - Hãng khác ngoài các hãng trên: chỉ nêu cho model có ghi hãng đó trên trang sản phẩm. Không áp cho đèn mang tên hãng khác (đèn Philips, Rạng Đông, Điện Quang).
+  - HLB đặt lắp linh kiện, chip theo yêu cầu trong đơn đặt hàng của khách, gồm cả hãng ngoài danh sách trên như Luxeon (người dùng xác nhận 31/12/2026). Bài chỉ cần viết ý này, không liệt kê chi tiết việc cấp hồ sơ, mã chip cho từng hãng và không hỏi lại người dùng từng hãng. Không áp cho đèn mang tên hãng khác (đèn Philips, Rạng Đông, Điện Quang).
   - Đây là tùy chọn khi đặt, không viết thành "model này dùng chip Cree" khi trang sản phẩm không ghi.
 
 **Chỉ dùng khi người dùng cung cấp hoặc đã kiểm tra lại trên website:**
