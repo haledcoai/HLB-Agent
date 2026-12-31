@@ -130,7 +130,7 @@ Không ghi danh sách cố định ở đây vì website đổi thường xuyên
 |---|---|---|
 | Giới thiệu | https://denlednhaxuongcaocap.com/gioi-thieu/ | Nhắc tới HLB |
 | Dự án | https://denlednhaxuongcaocap.com/du-an/ | Nhắc tới công trình đã làm |
-| Liên hệ | https://denlednhaxuongcaocap.com/lien-he/ | CTA |
+| Liên hệ | https://denlednhaxuongcaocap.com/lien-he/ | Chỉ để tham chiếu, không chèn vào lời kêu gọi (mục 8.6) |
 | Bảo hành và Đổi trả | https://denlednhaxuongcaocap.com/chinh-sach-bao-hanh/ | Nhắc tới bảo hành |
 | Mua hàng và vận chuyển | https://denlednhaxuongcaocap.com/mua-hang-va-van-chuyen/ | Nhắc tới giao hàng |
 
@@ -334,7 +334,9 @@ Quy tắc so sánh thương hiệu (nguồn, cùng điều kiện, công bằng,
 
 ### 8.6 CTA
 
-Nội dung chốt ở Bước 2 mục CTA (blog mục 5), cách viết ở `1_Project_Instructions_HLB.md` mục 7.2 và `viet_blog/viet.md` mục 2.3. Đặt cuối kết bài, 1-2 câu, nói rõ khách gửi gì và nhận gì, chỉ nhắc dịch vụ ở mục 1, link về trang Liên hệ hoặc danh mục liên quan. Ví dụ: "Gửi kích thước nhà xưởng, chiều cao lắp và độ rọi mong muốn, HLB tính số lượng đèn bằng DIALux cho bạn."
+Nội dung chốt ở Bước 2 mục CTA (blog mục 5), cách viết ở `1_Project_Instructions_HLB.md` mục 7.2 và `viet_blog/viet.md` mục 2.3. Đặt cuối kết bài, 1-2 câu, nói rõ khách gửi gì và nhận gì, chỉ nhắc dịch vụ ở mục 1. Ví dụ: "Gửi kích thước nhà xưởng, chiều cao lắp và độ rọi mong muốn qua Zalo 0967569588, HLB tính số lượng đèn bằng DIALux cho bạn."
+
+**Kêu gọi qua hotline, Zalo 0967569588, không chèn link trang Liên hệ** (người dùng chốt 31/12/2026, áp cho danh mục, sản phẩm, blog). Mời khách gửi bản vẽ, ảnh, sơ đồ thì ghi Zalo hoặc email, vì form trang Liên hệ không đính kèm được file. Bài blog được link danh mục liên quan. Trang viết trước ngày này còn link thì giữ, không phải lỗi, khi nào người dùng yêu cầu mới sửa.
 
 ---
 

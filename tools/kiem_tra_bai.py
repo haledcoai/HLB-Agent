@@ -637,8 +637,8 @@ def check_trinh_bay(rep, body, kw, muc_anh=None):
             text = " ".join(l for _, l in lines)
             if kwn and kwn not in norm(strip_markup(ten + " " + text)):
                 rep.warn(no, "Kết bài chưa có từ khóa chính \"%s\"" % kw)
-            if not re.search(r"0967\s?569\s?588|/lien-he/", text):
-                rep.warn(no, "Kết bài chưa có lời kêu gọi hành động (hotline 0967569588 hoặc link trang Liên hệ)")
+            if not re.search(r"0967\s?569\s?588", text):
+                rep.warn(no, "Kết bài chưa có lời kêu gọi hành động (hotline, Zalo 0967569588)")
             for no_cta, n in ([] if DM else cta_qua_dai(lines)):
                 rep.truoc_cham(no_cta, "Lời kêu gọi hành động %d câu, cần 1-2 câu (Knowledge 8.6)" % n)
 
