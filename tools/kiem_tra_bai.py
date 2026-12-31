@@ -1202,7 +1202,7 @@ def chuan_dong_csv(row):
     """O CSV viet bang chu (mau dang tu 28/12/2026) ve dang so de so duoc: "13.000 lm (3000K), 14.000 lm (6500K)" ->
     "13000/14000"; "50.000 giờ (L70)" -> "50000"; "Từ 70" -> ">70"."""
     row = dict(row)
-    lm = re.findall(r"(\d[\d.]*)\s*lm\b", row.get("lm") or "")
+    lm = re.findall(r"(\d[\d.]*)\s*(?:lm\b|\(\d{4}K)", row.get("lm") or "")
     if lm:
         row["lm"] = "/".join(x.replace(".", "") for x in lm)
     m = re.match(r"(\d[\d.]*)\s*giờ", row.get("life") or "")

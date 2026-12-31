@@ -64,6 +64,7 @@ def test_mau_moi_doi_chieu_so():
          "lm": "9.500 lm (3000K), 10.000 lm (4000K, 6500K)", "life": "50.000 giờ (L70)", "ra": "Từ 70"}
     c = k.chuan_dong_csv(r)
     assert (c["lm"], c["life"], c["ra"], c["pf"]) == ("9500/10000", "50000", ">70", ">0.6"), c
+    assert k.chuan_dong_csv(dict(r, lm="21.000 (6500K, 4000K), 19.000 (3000K)"))["lm"] == "21000/19000"
     m = {"HB04 300/100W": c, "BY239P LED130": dict(c, lm="13000"), "BY239P LED260": dict(c, lm="26000")}
 
     def canh_bao(dong):
