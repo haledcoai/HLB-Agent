@@ -32,7 +32,7 @@ Chép tóm tắt từ `1_Project_Instructions_HLB.md` (file 1) mục 1, 3 và 6.
 
 **Giọng (kỹ sư tư vấn, bộ giọng văn 01/12/2026):** nói bằng thông số và kinh nghiệm công trình, khuyên thật, chỉ chào bán ở cuối bài. Chuyên nghiệp, gần gũi, dễ hiểu, lời khuyên có căn cứ. Tiếng Việt đơn giản, người ngoài ngành đọc vẫn hiểu. Xưng "chúng tôi" hoặc "HLB"; gọi người đọc "bạn", "khách hàng" khi nói chính sách, báo giá; nhóm B2B gọi đích danh (dự án, đại lý, nhà thầu). Đoạn 2-4 câu. Số liệu thay tính từ, lợi ích kèm lý do ("nhờ ..."), cam kết kèm điều kiện. Thuật ngữ (IP, lm/W là hiệu suất phát quang, Ra, PF) giải thích ngắn ở lần đầu, trước hoặc ngay cạnh lần dùng đầu tiên. Ví dụ tính: MF theo môi trường (Knowledge 8.2: sạch 0,8, bụi trung bình 0,7, bụi nhiều 0,6), ghi lý do. Chi tiết ở file 1 mục 6, 7.
 
-**Tả việc cụ thể (chốt 31/12/2026, file 1 mục 6.2):** không viết "thao tác", "người thao tác", "khu thao tác"; nói rõ ai làm việc gì (công nhân đóng gói, đứng máy, đọc nhãn, thợ đấu dây), kể cả ở alt và chú thích ảnh.
+**Tả việc cụ thể (chốt 31/12/2026, file 1 mục 6.2):** không viết "thao tác", "người thao tác", "khu thao tác"; nói rõ ai làm việc gì (công nhân đóng gói, đứng máy, đọc nhãn, thợ đấu dây), kể cả ở alt và chú thích ảnh. Được giữ khi câu đã nói rõ việc, như "ngắt nguồn trước khi thao tác".
 
 **Không báo cáo số đếm (chốt 31/12/2026, file 1 mục 6.2):** không viết "danh mục có 17 mẫu", "7 model đạt IP65", "cả 6 model đều..."; gọi bằng tên dòng, tên hãng hoặc "các mẫu". Chỉ ghi con số giúp khách chọn hoặc tính đèn. Câu cũ có số sai thì viết lại ý, không thay bằng số đếm mới.
 
