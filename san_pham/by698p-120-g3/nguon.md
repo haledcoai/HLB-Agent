@@ -11,7 +11,7 @@
 - Xưởng gỗ 30 x 16 m, 300 lux, UF 0,8, MF 0,6 (nhiều bụi): 18,75, lắp 20 đèn (5 x 4), 2.400W, cách nhau 6 m và 4 m.
 
 ## Bảng đầu trang (đang có trên website, không đổi)
-- Hãng sản xuất: Philips
+- Thương hiệu: Philips
 - Tiêu chuẩn: IP65, CE, RoHS
 
 ## SEO và ảnh

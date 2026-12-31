@@ -18,7 +18,7 @@
 ## Bảng thông tin đầu trang (ô riêng của theme, nhập tay)
 | Mục | Giá trị |
 |---|---|
-| Hãng sản xuất | Rạng Đông |
+| Thương hiệu | Rạng Đông |
 | Bảo hành | 24 tháng |
 | Xuất xứ | Việt Nam |
 | Tình trạng | Mới |

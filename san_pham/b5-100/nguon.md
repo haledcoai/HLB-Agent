@@ -12,7 +12,7 @@
 - Xưởng 20 x 15 m, 250 lux, UF 0,8, MF 0,7: 10,3, lắp 12 đèn (4 x 3), 1.200W, cách nhau 5 m.
 
 ## Bảng đầu trang (đang có trên website, không đổi)
-- Hãng sản xuất: Đèn led nhà xưởng cao cấp
+- Thương hiệu: HLB
 - Tiêu chuẩn: IP40, CE, RoHS
 
 ## SEO và ảnh

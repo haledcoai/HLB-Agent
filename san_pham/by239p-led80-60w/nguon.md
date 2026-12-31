@@ -9,7 +9,7 @@
 - Danh mục: website không có đúng mức công suất nên chỉ xếp vào mục thương hiệu gốc (người dùng chốt 28/12/2026).
 
 ## Bảng đầu trang (nhập tay)
-- Hãng sản xuất: Philips
+- Thương hiệu: Philips
 - Bảo hành: 24 tháng
 - Xuất xứ: Việt Nam
 - Tình trạng: Mới

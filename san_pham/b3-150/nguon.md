@@ -12,7 +12,7 @@
 - Xưởng 30 x 24 m, 300 lux, UF 0,8, MF 0,7: 19,8, lắp 20 đèn (5 x 4), 3.000W, cách nhau 6 m.
 
 ## Bảng đầu trang (đang có trên website, không đổi)
-- Hãng sản xuất: Đèn led nhà xưởng cao cấp
+- Thương hiệu: HLB
 - Tiêu chuẩn: IP40, CE, RoHS
 
 ## SEO và ảnh

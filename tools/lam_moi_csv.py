@@ -35,7 +35,7 @@ COLS = ["name", "price", "regular_price", "brand", "bh", "ip", "w", "pf", "lm", 
 NHAN = [
     ("hệ số công suất", "pf"), ("công suất", "w"), ("quang thông", "lm"), ("tuổi thọ", "life"),
     ("nhiệt độ màu", "cct"), ("chỉ số hoàn màu", "ra"), ("chứng nhận", "cert"), ("góc", "goc"),
-    ("bảo hành", "bh"), ("hãng sản xuất", "brand"),
+    ("bảo hành", "bh"), ("thương hiệu", "brand"),
 ]
 # Cot chi giu so (bo don vi viet lien: "26000lm", "50000 giờ", "85Ra", "250W"), bo dau cham hang nghin
 # ("26.000" -> "26000"). Tu 12/12/2026 bang HLB ghi muc chuan (nguoi dung chot): PF ">0,95" (B6, B7 "0,8"),

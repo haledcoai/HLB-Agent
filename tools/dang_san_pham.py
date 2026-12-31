@@ -25,7 +25,7 @@ import kiem_san_pham
 import wp_draft as w
 
 SP = os.path.join(w.ROOT, "san_pham")
-O_THEME = {"Hãng sản xuất": ("hsx", "field_5d2e7f52c7907"), "Bảo hành": ("bh", "field_5d2e7f5ec7908"),
+O_THEME = {"Thương hiệu": ("hsx", "field_5d2e7f52c7907"), "Bảo hành": ("bh", "field_5d2e7f5ec7908"),
            "Xuất xứ": ("xx", "field_5d2e7f74c7909"), "Tình trạng": ("tt", "field_5d2e7f7cc790a"),
            "Tiêu chuẩn": ("tc", "field_5d2e7f85c790b")}
 

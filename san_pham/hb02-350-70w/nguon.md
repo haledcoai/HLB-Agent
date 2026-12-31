@@ -7,7 +7,7 @@
 - Xuất xứ "Việt Nam": người dùng xác nhận 28/12/2026.
 
 ## Bảng đầu trang (nhập tay)
-- Hãng sản xuất: Rạng Đông
+- Thương hiệu: Rạng Đông
 - Bảo hành: 24 tháng
 - Xuất xứ: Việt Nam
 - Tình trạng: Mới

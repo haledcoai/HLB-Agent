@@ -12,7 +12,7 @@
 - Chiều cao treo, lời khuyên bố trí: kinh nghiệm chung.
 
 ## Bảng đầu trang (đang có trên website, không đổi)
-- Hãng sản xuất: Philips
+- Thương hiệu: Philips
 - Tiêu chuẩn: IP65, CE, RoHS
 
 ## SEO và ảnh

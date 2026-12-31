@@ -1351,7 +1351,7 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
             mau = r"(?<![\w-])%s(?![\w-])" % re.escape(c) + (r"(?!\s?\d)" if c == "ISO" else "")
             if re.search(mau, text) and c.lower() not in cho_phep:
                 if re.search(r"philips|rạng đông|điện quang|signify|\bmpe\b", text, re.I) and \
-                        not any(re.search(r"cao cấp|haledco", r.get("brand", ""), re.I) for r in ma):
+                        not any(re.search(r"^hlb$|haledco", r.get("brand", ""), re.I) for r in ma):
                     rep.warn(no, "Chứng nhận \"%s\" của hãng khác: chỉ giữ khi hãng công bố, ghi nguồn ở phần C" % c)
                     continue
                 if ma:
@@ -1385,7 +1385,7 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
         names = ", ".join(known)
         # Hang khac (Philips, Rang Dong, Dien Quang): thong so duoc lay theo hang cong bo, gia ghi khoang gia thi truong
         # (nguoi dung chot 26/10/2026), nen lech CSV chi canh bao, nguon ghi o phan C
-        hang_khac = all(not re.search(r"cao cấp|haledco", r.get("brand", ""), re.I) for r in known.values())
+        hang_khac = all(not re.search(r"^hlb$|haledco", r.get("brand", ""), re.I) for r in known.values())
         # Mot dong co the co nhieu gia tri va nhieu model: bao loi khi khong gia tri nao khop model nao trong dong
         # CSV co the ghi muc "tren X" (">0.95", ">70") hoac khoang ("50000-65000"), bang HLB tu 12/12/2026
         def khop(x, v):

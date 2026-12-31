@@ -12,7 +12,7 @@
 - Kho 32 x 20 m, 200 lux, UF 0,8, MF 0,7: 11,7, lắp 12 đèn (4 x 3), 1.800W, cách nhau 8 m và khoảng 6,7 m.
 
 ## Bảng đầu trang (đang có trên website, không đổi)
-- Hãng sản xuất: Đèn led nhà xưởng cao cấp
+- Thương hiệu: HLB
 - Tiêu chuẩn: IP54, CE, RoHS
 
 ## SEO và ảnh

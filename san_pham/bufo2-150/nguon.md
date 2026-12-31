@@ -12,7 +12,7 @@
 - Chiều cao treo, lời khuyên bố trí: kinh nghiệm chung.
 
 ## Bảng đầu trang (đang có trên website, không đổi)
-- Hãng sản xuất: Đèn led nhà xưởng cao cấp
+- Thương hiệu: HLB
 - Tiêu chuẩn: IP54, CE, RoHS
 
 ## SEO và ảnh

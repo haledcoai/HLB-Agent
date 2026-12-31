@@ -18,7 +18,7 @@
 - Khối chính sách: file 2 mục 1, 1.1 và khối đang dùng trên các sản phẩm đợt 1 đến 4.
 
 ## Bảng đầu trang (nhập tay)
-- Hãng sản xuất: Philips
+- Thương hiệu: Philips
 - Bảo hành: 24 tháng
 - Xuất xứ: Việt Nam
 - Tình trạng: Mới

@@ -12,7 +12,7 @@
 - Kho 32 x 21 m, 250 lux, UF 0,8, MF 0,8 (kho sạch): 13,5, lắp 15 đèn (5 x 3), 2.250W, cách nhau 6,4 m và 7 m.
 
 ## Bảng đầu trang (đang có trên website, không đổi)
-- Hãng sản xuất: Đèn led nhà xưởng cao cấp
+- Thương hiệu: HLB
 - Tiêu chuẩn: IP40, CE, RoHS
 
 ## SEO và ảnh

@@ -20,7 +20,7 @@
 - Khối chính sách: file 2 mục 1, 1.1 và khối đang dùng trên các sản phẩm đợt 1 đến 5.
 
 ## Bảng đầu trang (nhập tay)
-- Hãng sản xuất: MPE
+- Thương hiệu: MPE
 - Bảo hành: 24 tháng
 - Xuất xứ: Việt Nam
 - Tình trạng: Mới

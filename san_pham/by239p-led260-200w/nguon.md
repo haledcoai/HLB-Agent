@@ -8,7 +8,7 @@
 - Xuất xứ Việt Nam: theo các trang Philips đang bán (người dùng chốt 28/12/2026); chưa có tài liệu của hãng.
 
 ## Bảng đầu trang (nhập tay)
-- Hãng sản xuất: Philips
+- Thương hiệu: Philips
 - Bảo hành: 24 tháng
 - Xuất xứ: Việt Nam
 - Tình trạng: Mới

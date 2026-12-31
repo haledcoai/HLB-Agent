@@ -19,7 +19,7 @@
 - Khối chính sách: file 2 mục 1, 1.1 và khối đang dùng trên các sản phẩm đợt 1, 2.
 
 ## Bảng đầu trang (nhập tay)
-- Hãng sản xuất: Điện Quang
+- Thương hiệu: Điện Quang
 - Bảo hành: 24 tháng
 - Xuất xứ: Việt Nam
 - Tình trạng: Mới

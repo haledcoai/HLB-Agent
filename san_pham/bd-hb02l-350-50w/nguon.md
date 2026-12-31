@@ -13,7 +13,7 @@
 - Chiều cao treo, lời khuyên bố trí: kinh nghiệm chung, riêng mức "từ 8 m" của HB03 là khuyến nghị trên trang hãng.
 
 ## Bảng đầu trang (đang có trên website, không đổi)
-- Hãng sản xuất: Rạng Đông
+- Thương hiệu: Rạng Đông
 - Tiêu chuẩn: IP40, CE, RoHS
 
 ## SEO và ảnh
