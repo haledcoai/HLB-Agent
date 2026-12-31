@@ -89,6 +89,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **HLB có đại lý phân phối trung gian tại Phú Thọ, Bình Dương (31/12/2026, người dùng xác nhận trong chat):** ghi file 2 mục 1; sửa phần 1 của bài 4279, 4298 trên website, đổi chủ thể bán hàng từ Haledco sang HLB, sao lưu ở `2026-12-31-dai-ly-hlb`. Nhiều bài cũ khác còn ghi Haledco ở vai trò người bán, chờ người dùng quyết.
 - **Phụ kiện, nguồn rời, tủ điện, chip (31/12/2026, người dùng trả lời trong chat):** có cung cấp xích, móc, ty treo khi khách cần; có bán nguồn rời; có cung cấp tủ điện chiếu sáng; chip lắp theo yêu cầu đơn hàng, không liệt kê từng hãng; thông số BUFO, B-series viết theo trang sản phẩm. Sửa file 2 mục 1, `cham_chung.md`, file 3 và các bài liên quan, sao lưu website ở `2026-12-31-phu-kien-nguon-tu-dien`.
 - **Mọi đèn BUFO là IP54 (31/12/2026, người dùng chốt trong chat):** sửa file 2, file 3, bài chip Nichia (repo và bài 9095 trên website, bỏ câu "trừ BUFO1-240 IP40"), mô tả Google danh mục 240W, sao lưu ở `2026-12-31-bufo-ip54`.
 - **Thời gian giao hàng (31/12/2026, người dùng chốt trong chat):** đơn lẻ trong 24 giờ sau khi xuất hóa đơn, hàng dự án theo thỏa thuận hoặc tiến độ dự án. Sửa file 2 mục 1, 1.1, `cham_chung.md`, file 3; trên website sửa trang 721 và 6 bài (1210, 1205, 1197, 4314, 4298, 4279), sao lưu ở `2026-12-31-giao-24-gio`.
