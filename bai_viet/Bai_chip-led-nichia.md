@@ -107,7 +107,7 @@ Môi trường quyết định cấp bảo vệ IP, tức mức chống bụi (s
 | Môi trường | IP tối thiểu | Mẫu đang bán đạt mức |
 |---|---|---|
 | Xưởng, kho khô, sạch, mái kín | IP40 | Mọi mẫu đang bán, gồm B-series, B8 DX có Nichia trong danh sách chip |
-| Bụi vừa, nước bắn khi vệ sinh | IP54 | Các model BUFO có Nichia trong danh sách chip (trừ BUFO1-240 IP40), và các mẫu IP65 |
+| Bụi vừa, nước bắn khi vệ sinh | IP54 | Các model BUFO có Nichia trong danh sách chip, và các mẫu IP65 |
 | Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng, bột) | IP65 | Philips BY688P-120, BY698P-120 G3, BY239P, BPLCE-200w, BPLCE-250; Rạng Đông BD HB03L 290/100W, 350/150W, 390/250W |
 
 Nơi rửa bằng vòi áp lực hoặc ẩm cao cần IP65 trở lên, dùng nhóm mẫu IP65 ở dòng cuối. Kho lạnh nên chọn từ IP54, vì hơi nước ngưng tụ trên thân đèn mỗi khi mở cửa.
@@ -162,7 +162,7 @@ B1-100 dùng chip COB gom sáng, hợp điểm cần chiếu tập trung ở tr�
 
 [ẢNH: Đèn LED nhà xưởng Highbay BUFO1-100 dạng đĩa bay | alt: Đèn LED nhà xưởng BUFO1-100 dạng đĩa bay | tên file: bufo1-100-den-led-nha-xuong-dia-bay-anh-san-pham.jpg]
 
-Các model BUFO đạt IP54 (trừ BUFO1-240 IP40), hợp xưởng có bụi vừa. BUFO1-100 dùng 100 chip SMD, tức khoảng 1W mỗi chip. BUFO4-150 hợp treo ở độ cao 8-10 m, BUFO4-200 hợp trần trên 10 m; hai model nằm trong danh mục [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/) và [đèn LED nhà xưởng 200W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/). BUFO4-100 và các mẫu 100W xem tại danh mục [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/).
+Các model BUFO đạt IP54, hợp xưởng có bụi vừa. BUFO1-100 dùng 100 chip SMD, tức khoảng 1W mỗi chip. BUFO4-150 hợp treo ở độ cao 8-10 m, BUFO4-200 hợp trần trên 10 m; hai model nằm trong danh mục [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/) và [đèn LED nhà xưởng 200W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/). BUFO4-100 và các mẫu 100W xem tại danh mục [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/).
 
 Đèn Philips, Rạng Đông, Điện Quang dùng chip theo thiết kế của hãng, không có Nichia trong danh sách chip. Philips BPLCE-200w dùng chip Philips hoặc Luxeon, còn Rạng Đông BD HB03L 290/100W dùng chip Samsung.
 

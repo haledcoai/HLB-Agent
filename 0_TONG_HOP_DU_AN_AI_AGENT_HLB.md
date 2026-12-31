@@ -77,7 +77,6 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 6. Phát hiện trên website cần người dùng xử lý
 
-- BUFO1-200, BUFO3-200 ghi IP40, các model BUFO khác ghi IP54.
 - 4 model 150W của hãng khác cùng ghi 16.500 lm, PF 0,9, Ra 80, có thể dùng chung mẫu bảng.
 - Trang chính sách bảo hành ghi "đổi trả trong vòng tuần", thiếu số ngày.
 - Danh mục Điện Quang 150W trống.
@@ -90,6 +89,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **Mọi đèn BUFO là IP54 (31/12/2026, người dùng chốt trong chat):** sửa file 2, file 3, bài chip Nichia (repo và bài 9095 trên website, bỏ câu "trừ BUFO1-240 IP40"), mô tả Google danh mục 240W, sao lưu ở `2026-12-31-bufo-ip54`.
 - **Thời gian giao hàng (31/12/2026, người dùng chốt trong chat):** đơn lẻ trong 24 giờ sau khi xuất hóa đơn, hàng dự án theo thỏa thuận hoặc tiến độ dự án. Sửa file 2 mục 1, 1.1, `cham_chung.md`, file 3; trên website sửa trang 721 và 6 bài (1210, 1205, 1197, 4314, 4298, 4279), sao lưu ở `2026-12-31-giao-24-gio`.
 - **Trả lời các ghi chú còn treo trong bài (31/12/2026, người dùng trả lời trong chat):** nhận đơn đèn chống cháy nổ, có chóa rời và đặt riêng chóa cho B3, B11 (giá liên hệ), nhận đặt chip Luxeon cho BUFO, B-series, cấp hồ sơ chip Osram; model Philips cấp mã chip thì không đề cập. Sửa file 2 mục 1 và mục Đèn chống cháy nổ, `cham_chung.md`, 6 file bài; trên website sửa 5 bài (2063, 2076, 4103, 4157, 9277), sao lưu ở `2026-12-31-tra-loi-ghi-chu`.
 - **Có kho hàng HCM (31/12/2026, người dùng xác nhận trong chat):** 329 Lê Trọng Tấn, Tân Sơn Nhì, cùng địa chỉ chi nhánh HCM của HALEDCO, có xuất hàng cho đơn HLB. Thay quy tắc 11/11/2026 "không có kho phía Nam". Sửa file 2 mục 1, 1.1, file 3 câu 1.5, `cham_chung.md` (chép luôn quy tắc "thao tác" còn thiếu). Miễn phí giao hàng (đơn trên 5 triệu đồng, bán kính 10 km) tính từ văn phòng Xuân Đỉnh hoặc kho HCM. Đã sửa câu giao hàng ở sản phẩm, danh mục, 2 bài blog chống cháy nổ trong repo, không chấm lại vì sửa nhỏ. Trên website đã sửa mọi trang sản phẩm (người dùng cho phép 31/12/2026), sao lưu ở `Documents\sao-luu-website\2026-12-31-kho-hcm-san-pham`; trang Liên hệ và trang Mua hàng và vận chuyển cũng đã sửa, sao lưu ở `2026-12-31-kho-hcm-trang`; danh mục 50W-300W, bài blog và dự án có câu giao hàng cũng đã sửa trực tiếp (người dùng cho phép 31/12/2026), sao lưu ở `2026-12-31-kho-hcm-con-lai`. Cùng lượt này đổi địa chỉ chi nhánh HCM của HALEDCO từ 546 sang 329 Lê Trọng Tấn ở 4 bài, gỡ `[CẦN BỔ SUNG]` lộ công khai ở 5 bài (4103, 9277, 2063, 2076, 2015); câu hỏi vẫn giữ trong file bài ở repo.

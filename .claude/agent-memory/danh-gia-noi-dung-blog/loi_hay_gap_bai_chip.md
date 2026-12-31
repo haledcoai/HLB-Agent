@@ -6,7 +6,7 @@ metadata:
 ---
 
 Bài chip LED Epistar (vòng 1, 17/12/2026): ví dụ gọi "xưởng lắp ráp" là sạch để dùng MF 0,8 (Knowledge 8.2 xếp lắp ráp 0,7); "Philips Lumileds" là tên cũ (Wikipedia: Apollo 80,1%, Philips 19,9%); "lớn nhất Đài Loan" chỉ có nguồn 2009; bảng so sánh hãng chip mỏng (cột giá giống nhau).
-Bài Nichia (vòng 1, 17/12/2026): "dòng BUFO đạt IP54" sai vì BUFO1-240 IP40; "các model đều công bố 130 lm/W" nhưng trang B1-100 không ghi lm/W; trang led-ld.nichia.co.jp WebFetch đọc được đủ mã. Lệnh `phieu_duyet.py ghi --van-de` cần tên tiêu chí (du_lieu), không nhận mã D1.
+Bài Nichia (vòng 1, 17/12/2026): mọi model BUFO là IP54 (người dùng chốt 31/12/2026); "các model đều công bố 130 lm/W" nhưng trang B1-100 không ghi lm/W; trang led-ld.nichia.co.jp WebFetch đọc được đủ mã. Lệnh `phieu_duyet.py ghi --van-de` cần tên tiêu chí (du_lieu), không nhận mã D1.
 Bài Cree (vòng 1, 17/12/2026): bảng so sánh ghi Lumileds "Mỹ (San Jose)" (Wikipedia: trụ sở Schiphol), Bridgelux "Livermore" (bridgelux.com/contact: Fremont); số mắt chip ở dòng bin gọi là "tối thiểu". Datasheet Cree PDF: WebFetch không đọc nhưng lưu file vào tool-results, đọc bằng pypdf; cree-led.com/products/leds/... đọc được bảng.
 **Why:** agent viết bám nguồn Wikipedia nhưng không đọc năm của nguồn; chọn loại xưởng theo cảm giác, không theo bảng MF.
 **How to apply:** bài chip/kiến thức: WebFetch Wikipedia Epistar, Lumileds đọc được; trang LED Samsung (led.samsung.com) chuyển hướng về semiconductor.samsung.com, dễ 404. Luôn đối chiếu loại xưởng trong ví dụ với bảng MF 8.2.

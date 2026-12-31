@@ -29,7 +29,7 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
   - HLB có nhận lắp đặt.
   - **Tìm và phân phối model của hãng khác theo nhu cầu khách (người dùng chốt 23/12/2026):** website không đăng hết sản phẩm. Danh mục thiếu cấp IP, công suất hay thông số khách cần thì viết "gửi môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp"; không viết như HLB chỉ có hàng đang đăng, không nêu tên model hay hứa có sẵn.
   - Hàng mẫu cho dự án: trong bài chỉ viết "HLB cung cấp hàng mẫu cho dự án" hoặc "HLB gửi hàng mẫu cho dự án", không ghi số lượng và việc hoàn lại vì bộ phận kinh doanh linh hoạt theo từng dự án (người dùng chốt 30/12/2026). Mức nội bộ để tham khảo: tối đa 2 sản phẩm mỗi model, khách hoàn lại hàng mẫu.
-  - Cấp bảo vệ BUFO1-240 là IP54 như các model BUFO khác (người dùng chốt 23/12/2026); CSV đã sửa, trang sản phẩm còn ghi IP40 ở ô Tiêu chuẩn và mô tả, không dùng. Làm mới CSV từ website khi trang chưa sửa thì sửa lại ô này.
+  - Cấp bảo vệ: mọi model BUFO là IP54 (người dùng chốt 31/12/2026). Gặp chỗ nào ghi IP40 cho đèn BUFO thì sửa thành IP54.
   - Chóa rời: có bán, nhận đặt riêng chóa 90, 120 độ cho B3, B11. Không ghi giá vì giá đổi theo từng thời điểm, mời khách liên hệ (người dùng xác nhận 31/12/2026).
   - Đặt hàng theo yêu cầu (công suất, nhiệt độ màu, góc chiếu, IP, logo): không ghi số lượng tối thiểu trong nội dung (người dùng chốt 23/12/2026, bỏ mức 100 sản phẩm), mời khách gửi cấu hình và số lượng dự kiến để HLB xác nhận.
   - Không viết "kiểm định chất lượng tại nhà máy" cho HLB: HLB chủ yếu phân phối trung gian, chất lượng được kiểm tra tại nhà máy của hãng sản xuất (HALEDCO, Rạng Đông...).
