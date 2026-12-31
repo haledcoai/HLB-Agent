@@ -159,7 +159,7 @@ Tóm lại, chọn đèn led chống cháy nổ 100W theo nhãn Ex khớp khu l�
 - **Chọn Athaco HBCN100W-SMD** khi ngân sách hạn chế, trần dưới 5 m, và chứng nhận đúng phiên bản đã được xác nhận.
 - **Không cần đèn Ex (Duhal DCN1002 hoặc đèn thường)** khi khu không có khí, hơi, bụi cháy; lúc đó danh mục [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/) là phương án gọn hơn.
 
-Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp, chúng tôi gợi ý dạng đèn, số lượng và cách bố trí. Liên hệ HLB qua hotline 0967569588 (có Zalo cùng số) để được tư vấn chọn đèn chống cháy nổ 100W phù hợp khu của bạn, và báo giá khi bạn chọn model HALEDCO HLEP1-100w.
+Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp, chúng tôi gợi ý dạng đèn, số lượng và cách bố trí. Liên hệ HLB qua hotline 0967569588 để được tư vấn chọn đèn chống cháy nổ 100W phù hợp khu của bạn, và báo giá khi bạn chọn model HALEDCO HLEP1-100w.
 
 ## Câu hỏi thường gặp (FAQ)
 

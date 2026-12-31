@@ -14,7 +14,7 @@
 [KHỐI TRÊN]
 Đèn LED nhà xưởng 100w trong danh mục này gồm đèn Philips, đèn Rạng Đông và hai dòng BUFO, B-series do HLB phân phối, tổng cộng 19 model 100W. Công suất này hợp xưởng sản xuất, kho hàng có trần khoảng 5-8 m, nơi cần ánh sáng phủ đều mà chưa cần tới đèn công suất lớn.
 
-Mỗi model có giá, góc chiếu và cấp bảo vệ riêng, nên phần bên dưới có bảng chọn theo chiều cao trần và bảng so sánh các dòng đang bán. Gọi hotline 0967569588 (có Zalo) để nhận báo giá theo số lượng.
+Mỗi model có giá, góc chiếu và cấp bảo vệ riêng, nên phần bên dưới có bảng chọn theo chiều cao trần và bảng so sánh các dòng đang bán. Gọi hotline 0967569588 để nhận báo giá theo số lượng.
 
 [KHỐI DƯỚI]
 Chọn đúng đèn 100W bắt đầu từ chiều cao trần và môi trường của xưởng, sau đó mới đến hãng và giá. Các phần dưới đi theo thứ tự đó, từ cách chọn, bảng so sánh, giá đến chính sách mua hàng.
@@ -107,7 +107,7 @@ Tóm lại, **đèn LED nhà xưởng 100w hợp trần khoảng 5-8 m**. Trần
 - **Xưởng bụi hoặc ẩm:** mẫu IP54 hoặc IP65 như phần cấp IP ở trên.
 - **Cần phân biệt màu hoặc dự án chỉ định thương hiệu:** Philips BNX-100 hoặc đèn Rạng Đông có Ra 80.
 
-Gửi diện tích, chiều cao trần, môi trường, độ rọi mong muốn (nếu có) và số lượng qua hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Kỹ sư HLB tư vấn model, tính bố trí đèn bằng DIALux miễn phí và gửi báo giá kèm chính sách cho dự án, đại lý.
+Gửi diện tích, chiều cao trần, môi trường, độ rọi mong muốn (nếu có) và số lượng qua hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Kỹ sư HLB tư vấn model, tính bố trí đèn bằng DIALux miễn phí và gửi báo giá kèm chính sách cho dự án, đại lý.
 
 ## Câu hỏi thường gặp
 

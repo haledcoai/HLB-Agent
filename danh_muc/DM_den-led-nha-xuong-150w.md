@@ -15,7 +15,7 @@
 
 Đèn LED nhà xưởng 150w trong danh mục này gồm 30 model highbay (đèn treo trần cao) của Philips, Rạng Đông, Điện Quang, MPE và HLB. Các model hợp xưởng sản xuất, nhà kho có trần cao khoảng 6-10 m, giá từ 1,5 triệu đồng, quang thông (lượng ánh sáng đèn phát ra) 12.000-30.000 lm.
 
-Cấp IP cho biết mức chống bụi, chống nước của đèn. Xưởng khô, sạch dùng được các model IP40, xưởng bụi vừa chọn IP54, còn xưởng bụi nhiều, ẩm cao hoặc rửa nền bằng vòi chọn IP65. Cần báo giá theo số lượng hoặc tư vấn chọn model, gọi hotline 0967569588 (có Zalo).
+Cấp IP cho biết mức chống bụi, chống nước của đèn. Xưởng khô, sạch dùng được các model IP40, xưởng bụi vừa chọn IP54, còn xưởng bụi nhiều, ẩm cao hoặc rửa nền bằng vòi chọn IP65. Cần báo giá theo số lượng hoặc tư vấn chọn model, gọi hotline 0967569588.
 
 [KHỐI DƯỚI]
 
@@ -133,7 +133,7 @@ Tóm lại, với đèn LED nhà xưởng 150w, bạn dựa vào độ cao treo 
 - **Xưởng khô, trần 8-10 m:** model góc 90 độ như B-series, Philips BNX-150 hoặc Rạng Đông BD HB02L 430/150W.
 - **Trần 10-12 m, cần góc chiếu hẹp:** model có góc 55-60 độ như dòng BUFO, Philips BPLCE-150, BY239P LED180, BY698P hoặc BY778P, nên tính độ rọi trước khi đặt.
 
-Muốn biết xưởng cần bao nhiêu bộ 150W, bạn nhắn cho HLB mặt bằng, độ cao trần, độ rọi cần đạt, môi trường xưởng và số bộ dự kiến. Kỹ sư chọn model, tính số đèn bằng DIALux miễn phí và gửi kết quả cùng báo giá. Bạn liên hệ qua hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Dự án, đại lý và nhà thầu được tư vấn chính sách chiết khấu theo số lượng.
+Muốn biết xưởng cần bao nhiêu bộ 150W, bạn nhắn cho HLB mặt bằng, độ cao trần, độ rọi cần đạt, môi trường xưởng và số bộ dự kiến. Kỹ sư chọn model, tính số đèn bằng DIALux miễn phí và gửi kết quả cùng báo giá. Bạn liên hệ qua hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Dự án, đại lý và nhà thầu được tư vấn chính sách chiết khấu theo số lượng.
 
 ## Câu hỏi thường gặp
 

@@ -203,7 +203,7 @@ Tóm lại, đèn highbay là gì? Là loại đèn LED làm riêng cho gian nh�
 
 HLB phân phối đèn LED nhà xưởng của nhiều thương hiệu (HALEDCO, Philips, Rạng Đông, Điện Quang) cùng các dòng BUFO, B-series, B8 DX. Nhờ vậy bạn có thể so sánh nhiều model cùng công suất trước khi mua.
 
-Bạn gửi diện tích, chiều cao trần và loại xưởng, HLB sẽ tính số bộ đèn bằng DIALux miễn phí và gửi kèm báo giá theo model đang có. Liên hệ HLB qua hotline 0967569588 (có Zalo) để được tư vấn.
+Bạn gửi diện tích, chiều cao trần và loại xưởng, HLB sẽ tính số bộ đèn bằng DIALux miễn phí và gửi kèm báo giá theo model đang có. Liên hệ HLB qua hotline 0967569588 để được tư vấn.
 
 ## Câu hỏi thường gặp
 

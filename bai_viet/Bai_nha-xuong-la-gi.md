@@ -146,7 +146,7 @@ Giá từ 2,0 đến 3,3 triệu đồng, mức thực tế nằm giữa hai s�
 
 [ẢNH: Đèn LED công nghiệp B2-100 100W cho nhà xưởng | alt: Đèn LED công nghiệp B2-100 100W treo nhà xưởng | tên file: den-led-cong-nghiep-b2-100-100w.jpg]
 
-Gửi khẩu độ, bước cột, chiều cao và môi trường xưởng (bụi, ẩm) tới hotline 0967569588 (Zalo cùng số), HLB sẽ đề xuất đèn, cách bố trí và báo giá.
+Gửi khẩu độ, bước cột, chiều cao và môi trường xưởng (bụi, ẩm) tới hotline 0967569588, HLB sẽ đề xuất đèn, cách bố trí và báo giá.
 
 ## Câu hỏi thường gặp về nhà xưởng
 

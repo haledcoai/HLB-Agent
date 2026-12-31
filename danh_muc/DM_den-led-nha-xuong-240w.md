@@ -15,7 +15,7 @@
 
 Đèn LED nhà xưởng 240w trong danh mục này là model highbay (đèn treo trần cao) BUFO1-240 do HLB phân phối. Đèn có quang thông (lượng ánh sáng đèn phát ra) 31.200 lm và chọn được góc chiếu 60, 90 hoặc 120 độ. Đèn hợp xưởng sản xuất, nhà kho có trần cao khoảng 10-15 m, kể cả nơi có bụi vừa (cấp bảo vệ IP54).
 
-Bạn xem bảng chọn góc chiếu theo chiều cao trần ở phần dưới. Cần báo giá theo số lượng hoặc tư vấn cấu hình, gọi hotline 0967569588 (có Zalo).
+Bạn xem bảng chọn góc chiếu theo chiều cao trần ở phần dưới. Cần báo giá theo số lượng hoặc tư vấn cấu hình, gọi hotline 0967569588.
 
 [KHỐI DƯỚI]
 
@@ -115,7 +115,7 @@ Tóm lại, chọn đèn LED nhà xưởng 240w khi trần cao từ 10 m. BUFO1-
 - **Trần dưới 8 m:** 240W thừa sáng, nên xét đèn 100-150W.
 - **Trần trên 15 m:** nên xem đèn LED nhà xưởng 300w trở lên.
 
-Gửi cho HLB kích thước xưởng (dài, rộng), chiều cao trần, độ rọi mong muốn, môi trường (khô, bụi, ẩm) và số lượng dự kiến. Kỹ sư sẽ gợi ý cấu hình và tính số đèn bằng DIALux miễn phí, kết quả gửi kèm báo giá. Bạn liên hệ qua hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/).
+Gửi cho HLB kích thước xưởng (dài, rộng), chiều cao trần, độ rọi mong muốn, môi trường (khô, bụi, ẩm) và số lượng dự kiến. Kỹ sư sẽ gợi ý cấu hình và tính số đèn bằng DIALux miễn phí, kết quả gửi kèm báo giá. Bạn liên hệ qua hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/).
 
 ## Câu hỏi thường gặp
 

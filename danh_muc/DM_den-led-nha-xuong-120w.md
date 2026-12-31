@@ -14,7 +14,7 @@
 [KHỐI TRÊN]
 Đèn LED nhà xưởng 120w trong danh mục này gồm 13 model highbay của Philips, Rạng Đông và dòng B-series do HLB phân phối, hợp nhất với xưởng, kho có trần khoảng 6-8 m. Các model cùng công suất 120W nhưng khác nhau về quang thông (từ 11.400 đến 16.000 lm), góc chiếu và giá.
 
-Xưởng khô, sạch chọn trong 8 model IP40, giá từ 1,5 đến 4,6 triệu đồng; xưởng bụi, ẩm nên chọn 5 model IP65 của Philips và Rạng Đông. Gọi hotline 0967569588 (có Zalo cùng số) để nhận báo giá theo số lượng.
+Xưởng khô, sạch chọn trong 8 model IP40, giá từ 1,5 đến 4,6 triệu đồng; xưởng bụi, ẩm nên chọn 5 model IP65 của Philips và Rạng Đông. Gọi hotline 0967569588 để nhận báo giá theo số lượng.
 
 [KHỐI DƯỚI]
 Phần dưới giúp bạn chọn model theo chiều cao lắp và diện tích, so sánh các dòng đèn, xem giá tham khảo và chính sách mua hàng.
@@ -117,7 +117,7 @@ Nhìn chung, chiều cao lắp và môi trường quyết định model, giá ch
 - **Xưởng bụi, ẩm:** Rạng Đông HB04 (1.566.000 đồng) nếu cần giá thấp, Philips BY688P-120 (trần thấp hơn) hoặc BY698P-120 G3 (trần cao hơn), đều IP65.
 - **Trần trên 8 m:** nên chuyển sang nhóm 150w thay vì kéo 120W lên cao.
 
-Bạn gửi diện tích, chiều cao trần, môi trường và số lượng qua hotline 0967569588 (Zalo cùng số), email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). HLB tính bố trí đèn bằng DIALux miễn phí và gửi kèm báo giá. Dự án, đại lý được xem chính sách chiết khấu riêng.
+Bạn gửi diện tích, chiều cao trần, môi trường và số lượng qua hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). HLB tính bố trí đèn bằng DIALux miễn phí và gửi kèm báo giá. Dự án, đại lý được xem chính sách chiết khấu riêng.
 
 ## Câu hỏi thường gặp
 

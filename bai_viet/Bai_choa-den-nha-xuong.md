@@ -137,7 +137,7 @@ Xưởng dưới 5 m nên chọn chóa nông 100-120 độ; trần 5-8 m chọn 
 
 B3-80 và B11-80 là hai đèn highbay trong nhóm [đèn LED nhà xưởng 80W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/), HLB phân phối, lắp ráp tại nhà máy HALEDCO, có chóa 90 và 120 độ tháo rời. Cả hai có giá từ 1,3 đến 2,1 triệu đồng, giá thực tế nằm giữa hai mức, tùy số lượng và thời điểm đặt hàng. [CẦN BỔ SUNG: HLB có bán chóa rời hoặc đặt riêng chóa 90 và 120 độ cho B3, B11 không, giá bao nhiêu]
 
-Gửi HLB qua hotline 0967569588 (có Zalo cùng số) chiều cao trần, công suất đèn đang dùng và môi trường xưởng (bụi, ẩm). HLB sẽ đề xuất đèn, góc chóa kèm báo giá.
+Gửi HLB qua hotline 0967569588 chiều cao trần, công suất đèn đang dùng và môi trường xưởng (bụi, ẩm). HLB sẽ đề xuất đèn, góc chóa kèm báo giá.
 
 ## Câu hỏi thường gặp về chóa đèn nhà xưởng
 

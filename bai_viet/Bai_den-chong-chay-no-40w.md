@@ -170,7 +170,7 @@ Sau khi tránh các lỗi trên, bước tiếp theo là chọn mẫu theo từn
 - **Cân nhắc công suất lớn hơn** khi phòng rộng hoặc cần trên 5 bộ cho một khu.
 - **Không cần đèn Ex** khi khu không có khí, hơi, bụi cháy; lúc đó đèn LED nhà xưởng thường như [đèn LED nhà xưởng 50W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/) là phương án gọn hơn.
 
-Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp, chúng tôi gợi ý dạng đèn, số lượng và cách bố trí. Nếu bạn chọn HALEDCO HLEP1-40w, HLB báo giá theo số lượng; với các mẫu hãng khác, chúng tôi tư vấn chọn loại phù hợp. Liên hệ HLB qua hotline 0967569588 (có Zalo cùng số) để được tư vấn đèn chống cháy nổ 40W phù hợp khu của bạn.
+Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp, chúng tôi gợi ý dạng đèn, số lượng và cách bố trí. Nếu bạn chọn HALEDCO HLEP1-40w, HLB báo giá theo số lượng; với các mẫu hãng khác, chúng tôi tư vấn chọn loại phù hợp. Liên hệ HLB qua hotline 0967569588 để được tư vấn đèn chống cháy nổ 40W phù hợp khu của bạn.
 
 ## Câu hỏi thường gặp (FAQ)
 

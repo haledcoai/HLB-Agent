@@ -15,7 +15,7 @@
 
 Đèn led nhà xưởng 300w trong danh mục này là B11-300, mẫu highbay (đèn treo trần cao) chọn được chóa 90 hoặc 120 độ. Quang thông, tức lượng ánh sáng phát ra, đạt 39.000 lm. Đèn dành cho xưởng, kho rộng, trần cao khoảng 13-15 m, khô và sạch.
 
-Lý do để lên 300W là giảm số đèn phải treo trên mái. So với đèn LED cùng hiệu suất, công suất lớn không tự làm hóa đơn điện thấp đi. Bạn gửi kích thước xưởng qua hotline 0967569588 (có Zalo) để được tính số đèn và báo giá.
+Lý do để lên 300W là giảm số đèn phải treo trên mái. So với đèn LED cùng hiệu suất, công suất lớn không tự làm hóa đơn điện thấp đi. Bạn gửi kích thước xưởng qua hotline 0967569588 để được tính số đèn và báo giá.
 
 [KHỐI DƯỚI]
 
@@ -134,7 +134,7 @@ Hàng giao toàn quốc từ kho Hà Nội, miễn phí với đơn trên 5 tri�
 
 Đèn led nhà xưởng 300w đáng chọn khi trần khoảng 13-15 m, mặt bằng rộng, khô, sạch và bạn muốn ít điểm treo. Xưởng trần thấp, nhiều kệ cao che khuất hoặc nhiều bụi, ẩm thì chưa nên. Đèn HLB được nhiều dự án tin dùng, nhưng phương án đúng vẫn bắt đầu từ mặt bằng của bạn.
 
-Gửi HLB kích thước xưởng, chiều cao lắp, độ rọi cần đạt, môi trường và số lượng dự kiến. Kỹ sư tính bố trí bằng DIALux miễn phí, gửi kèm báo giá. Liên hệ hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/).
+Gửi HLB kích thước xưởng, chiều cao lắp, độ rọi cần đạt, môi trường và số lượng dự kiến. Kỹ sư tính bố trí bằng DIALux miễn phí, gửi kèm báo giá. Liên hệ hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/).
 
 ## Câu hỏi thường gặp
 

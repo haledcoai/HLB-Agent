@@ -166,7 +166,7 @@ Philips BNX-100 là một ví dụ về chip hãng khác: đèn 100W dùng chip 
 
 Chip LED Samsung có số đo rõ ràng, nhưng bạn nên chọn đèn theo quang thông cả bộ và mã chip trong tài liệu từng lô. Xưởng chạy 2-3 ca, đèn lắp cao cần tài liệu ghi rõ mã chip. Kho ít giờ, trần thấp có thể chọn chip hãng khác nếu quang thông và bảo hành đạt.
 
-Bạn gửi công suất, chiều cao lắp, diện tích và môi trường xưởng (bụi, nóng, ẩm) qua hotline 0967569588 (có Zalo). HLB sẽ tư vấn đèn phù hợp và báo giá theo từng model, nêu rõ hãng và bảo hành.
+Bạn gửi công suất, chiều cao lắp, diện tích và môi trường xưởng (bụi, nóng, ẩm) qua hotline 0967569588. HLB sẽ tư vấn đèn phù hợp và báo giá theo từng model, nêu rõ hãng và bảo hành.
 
 ## Câu hỏi thường gặp
 

@@ -15,7 +15,7 @@
 
 Đèn LED nhà xưởng 200w tại danh mục này có 29 lựa chọn highbay (đèn treo trần cao): 6 của Philips, 6 của Rạng Đông, 2 của MPE, 1 của Điện Quang, 14 thuộc B-series và BUFO do HLB phân phối. Mức 200W thường được tính đến khi đèn phải treo ở khoảng 8-12 m. Giá khởi điểm 2,0 triệu đồng. Tổng ánh sáng phát ra (quang thông) từ 18.000 đến 30.000 lm, riêng Philips BY778P 210W đạt 40.000 lm.
 
-Xưởng khô, sạch dùng được 12 model IP40 (cấp chống bụi, chống nước), xưởng bụi vừa chọn 4 model IP54, còn xưởng bụi nhiều hoặc ẩm chọn 10 model IP65 hoặc 1 model IP66. Cần báo giá theo số lượng hoặc tư vấn chọn model, gọi hotline 0967569588 (có Zalo).
+Xưởng khô, sạch dùng được 12 model IP40 (cấp chống bụi, chống nước), xưởng bụi vừa chọn 4 model IP54, còn xưởng bụi nhiều hoặc ẩm chọn 10 model IP65 hoặc 1 model IP66. Cần báo giá theo số lượng hoặc tư vấn chọn model, gọi hotline 0967569588.
 
 [KHỐI DƯỚI]
 
@@ -161,7 +161,7 @@ Tóm lại, chọn đèn LED nhà xưởng 200w theo thứ tự: chiều cao l�
 
 Chưa chắc 200W đã đúng cho xưởng của bạn thì gửi HLB bản vẽ hoặc số đo dài, rộng, độ cao treo đèn, việc làm dưới đèn và tình trạng bụi, nước. Kỹ sư mô phỏng bằng DIALux miễn phí để xem nên giữ 200W hay đổi công suất, kết quả đi cùng báo giá.
 
-Bạn liên hệ qua hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Dự án, đại lý và nhà thầu được tư vấn chính sách chiết khấu theo số lượng.
+Bạn liên hệ qua hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Dự án, đại lý và nhà thầu được tư vấn chính sách chiết khấu theo số lượng.
 
 ## Câu hỏi thường gặp
 

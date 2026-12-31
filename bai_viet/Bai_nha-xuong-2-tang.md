@@ -173,7 +173,7 @@ Bạn có thể xem thêm các mẫu khác trong danh mục [đèn LED nhà xư�
 
 Với nhà xưởng 2 tầng, hãy chốt tải sàn và chiều cao tầng 1 theo máy lớn nhất trước, rồi mới chọn kết cấu và đèn. Xưởng máy nhẹ đến trung bình hợp khung thép sàn deck, xưởng máy nặng cần sàn bê tông cốt thép, còn máy rung mạnh thì xưởng một tầng hợp hơn. Về chiếu sáng, tầng 1 trần thấp, nhiều dầm hợp đèn nhỏ góc rộng đặt giữa hai dầm, còn tầng 2 dưới mái hợp đèn công suất lớn hơn. Văn phòng ở tầng 2 tính mức lux riêng, xưởng bụi nhiều đổi cấp IP trước khi tính số lượng.
 
-Bạn gửi kích thước mặt bằng, chiều cao hai tầng và loại công việc từng tầng qua hotline 0967569588 (có Zalo). HLB sẽ tính số lượng và vị trí đèn từng tầng bằng DIALux.
+Bạn gửi kích thước mặt bằng, chiều cao hai tầng và loại công việc từng tầng qua hotline 0967569588. HLB sẽ tính số lượng và vị trí đèn từng tầng bằng DIALux.
 
 ## Câu hỏi thường gặp về nhà xưởng 2 tầng
 

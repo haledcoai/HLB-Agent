@@ -168,7 +168,7 @@ Các model BUFO đạt IP54 (trừ BUFO1-240 IP40), hợp xưởng có bụi v�
 
 Tóm lại, chip LED Nichia đáng chọn khi bạn cần chỉ định mã chip hoặc Ra từ 90 cho xưởng so màu sơn, kiểm màu chuẩn. Độ sáng của đèn phải đọc ở quang thông của cả bộ. Xưởng khô, sạch dùng B-series hoặc B8 DX IP40 là đủ. Xưởng bụi vừa nên chuyển sang BUFO IP54, xưởng bụi nhiều cần IP65 và cần hỏi HLB về chip trước khi đặt.
 
-Gửi diện tích, chiều cao trần, loại xưởng và hãng chip muốn dùng cho HLB qua hotline 0967569588 (có Zalo cùng số) để nhận tư vấn công suất, model và báo giá. Kèm độ rọi mong muốn, HLB tính bố trí đèn bằng DIALux miễn phí.
+Gửi diện tích, chiều cao trần, loại xưởng và hãng chip muốn dùng cho HLB qua hotline 0967569588 để nhận tư vấn công suất, model và báo giá. Kèm độ rọi mong muốn, HLB tính bố trí đèn bằng DIALux miễn phí.
 
 ## Câu hỏi thường gặp
 

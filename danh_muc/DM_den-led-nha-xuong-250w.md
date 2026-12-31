@@ -15,7 +15,7 @@
 
 Đèn chiếu sáng nhà xưởng 250w trong danh mục này gồm 10 mẫu highbay (đèn treo trần cao) của Philips, Rạng Đông và ba dòng B-series, BUFO2, B8 do HLB phân phối. Quang thông (lượng ánh sáng đèn phát ra) chỉ chênh từ 30.000 đến 32.500 lm, còn cấp bảo vệ IP40, IP54, IP65 và giá khác nhau rõ.
 
-Các mẫu hợp kho và xưởng có trần cao khoảng 8-16 m. Bảng giá từng mẫu nằm ngay bên dưới, cần báo giá theo số lượng bạn gọi hotline 0967569588 (có Zalo).
+Các mẫu hợp kho và xưởng có trần cao khoảng 8-16 m. Bảng giá từng mẫu nằm ngay bên dưới, cần báo giá theo số lượng bạn gọi hotline 0967569588.
 
 [KHỐI DƯỚI]
 
@@ -159,7 +159,7 @@ Tóm lại, đèn chiếu sáng nhà xưởng 250w hợp từng trường hợp 
 - **Khu cần nhìn đúng màu:** Philips hoặc Rạng Đông (Ra 80).
 - **Xưởng chạy nhiều ca:** ưu tiên mẫu 50.000 giờ trở lên.
 
-Đèn HLB phân phối được nhiều dự án nhà xưởng, nhà kho tin dùng. Cấp IP hoặc thông số bạn cần chưa có ở các mẫu trên thì gửi môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp. Bạn liên hệ qua hotline 0967569588 (có Zalo), email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/).
+Đèn HLB phân phối được nhiều dự án nhà xưởng, nhà kho tin dùng. Cấp IP hoặc thông số bạn cần chưa có ở các mẫu trên thì gửi môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp. Bạn liên hệ qua hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc trang [Liên hệ](https://denlednhaxuongcaocap.com/lien-he/).
 
 ## Câu hỏi thường gặp
 

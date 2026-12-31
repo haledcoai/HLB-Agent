@@ -148,7 +148,7 @@ Chọn đèn LED chống cháy nổ 80W theo nhãn Ex của khu trước, rồi 
 
 Bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp, chúng tôi gợi ý dạng đèn, số lượng và cách bố trí.
 
-Nếu chọn mẫu HALEDCO HLEP1-80w hoặc HLEP2-80, bạn liên hệ HLB để được báo giá theo số lượng; với các hãng khác, HLB tư vấn cách chọn loại đèn phù hợp. Liên hệ HLB qua hotline 0967569588 (có Zalo cùng số) để được tư vấn đèn chống cháy nổ 80W phù hợp khu của bạn.
+Nếu chọn mẫu HALEDCO HLEP1-80w hoặc HLEP2-80, bạn liên hệ HLB để được báo giá theo số lượng; với các hãng khác, HLB tư vấn cách chọn loại đèn phù hợp. Liên hệ HLB qua hotline 0967569588 để được tư vấn đèn chống cháy nổ 80W phù hợp khu của bạn.
 
 ## Câu hỏi thường gặp (FAQ)
 

@@ -15,7 +15,7 @@
 
 **Đèn LED nhà xưởng 180w** gồm 6 model B-series do HLB phân phối, lắp ráp tại nhà máy HALEDCO. B1 và B11 dùng chip COB gom sáng thành vài khối lớn, B2, B3, B4 và B5 dùng chip SMD rải đều, tất cả cùng quang thông 23.400 lm.
 
-Sáu model này hợp xưởng sản xuất và kho khô, sạch, diện tích từ 1.000 m² trở lên, trần cao. Xưởng ẩm hoặc nhiều bụi, HLB nhận tìm model 180W cấp IP cao hơn của hãng khác. Gọi hotline 0967569588 (Zalo cùng số) để nhận báo giá theo số lượng, hoặc xem bảng chọn nhanh theo chiều cao trần bên dưới.
+Sáu model này hợp xưởng sản xuất và kho khô, sạch, diện tích từ 1.000 m² trở lên, trần cao. Xưởng ẩm hoặc nhiều bụi, HLB nhận tìm model 180W cấp IP cao hơn của hãng khác. Gọi hotline 0967569588 để nhận báo giá theo số lượng, hoặc xem bảng chọn nhanh theo chiều cao trần bên dưới.
 
 [KHỐI DƯỚI]
 
@@ -72,7 +72,7 @@ Giá đèn LED nhà xưởng 180w đi từ khoảng 1,7 đến 7,0 triệu đồ
 
 HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu. HLB cũng gửi hàng mẫu cho dự án.
 
-Để nhận báo giá theo số lượng, khách hàng chỉ cần gửi model quan tâm và số bộ qua hotline 0967569588 (Zalo cùng số). Trước khi chốt model, hãy xem môi trường lắp cần cấp IP nào.
+Để nhận báo giá theo số lượng, khách hàng chỉ cần gửi model quan tâm và số bộ qua hotline 0967569588. Trước khi chốt model, hãy xem môi trường lắp cần cấp IP nào.
 
 [ẢNH: Đèn LED nhà xưởng 180w model B2-180 | alt: Đèn LED nhà xưởng 180w B2-180 | tên file: den-nha-xuong-180w-model-b2-180.jpg]
 
@@ -106,7 +106,7 @@ Nhìn chung, đèn LED nhà xưởng 180w hợp xưởng trần 10-13 m. Xưởn
 - **Cần sáng đều, ưu tiên thân đèn chắc:** B3-180 hoặc B2-180 (SMD).
 - **Muốn kiểu chip COB chiếu rọi tập trung:** B1-180 hoặc B11-180 (giá từ khoảng 4,1 triệu đồng), chọn chóa theo chiều cao ở bảng trên.
 
-Gửi cho HLB kích thước xưởng (dài x rộng), chiều cao trần, độ rọi mong muốn nếu có, môi trường (khô, ẩm hay nhiều bụi) và số lượng. Kỹ sư HLB tính bố trí đèn bằng DIALux miễn phí, kết quả gửi kèm báo giá. Liên hệ hotline 0967569588 (Zalo cùng số), email denlednhaxuongcaocap@gmail.com hoặc để lại thông tin ở trang [liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Muốn hiểu thêm về kiểu đèn treo trần cao, xem bài [đèn LED highbay là gì](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-la-gi/).
+Gửi cho HLB kích thước xưởng (dài x rộng), chiều cao trần, độ rọi mong muốn nếu có, môi trường (khô, ẩm hay nhiều bụi) và số lượng. Kỹ sư HLB tính bố trí đèn bằng DIALux miễn phí, kết quả gửi kèm báo giá. Liên hệ hotline 0967569588, email denlednhaxuongcaocap@gmail.com hoặc để lại thông tin ở trang [liên hệ](https://denlednhaxuongcaocap.com/lien-he/). Muốn hiểu thêm về kiểu đèn treo trần cao, xem bài [đèn LED highbay là gì](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-la-gi/).
 
 ## Câu hỏi thường gặp
 
