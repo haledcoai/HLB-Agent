@@ -126,7 +126,7 @@
       "ghi_chu_duoi_anh": "Số 96 và 72 là ước tính theo hệ số bảo trì 0,8 và 0,6",
       "mo_ta": "Sơ đồ lm/W giảm từ chip LUXEON 214 lm/W xuống đèn Philips 150W 120 lm/W và 96-72 lm/W sau khi bám bụi",
       "url_website": null,
-      "media_id": 9169,
+      "media_id": 9884,
       "dai_dien": false,
       "ghi_chu": "Số: Knowledge và bài (214, 120, 96, 72)",
       "prompt": "",
@@ -137,9 +137,9 @@
       "khop_ngu_canh": "Đoạn tính 18.000/150=120 lm/W so với chip 214 và bảng hệ số bảo trì 0,8 và 0,6",
       "trang_thai": "duyet",
       "ghi_chu_duyet": "",
-      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-lm-w-tu-chip-luxeon-den-bo-den-150w.jpg",
-      "sha_da_tai": "0626821779a176092f7051984973cf83ed78e7ee9770378ad7b5c15ac708d61f",
-      "chu_thich_da_ghi": "Biểu đồ cột lm/W: chip LUXEON 3030 HE Plus 214, bộ đèn 150W 130, đèn sạch 104, bụi nhiều 78"
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-lm-w-tu-chip-luxeon-den-bo-den-150w-1.jpg",
+      "sha_da_tai": "88c59380f8d5229ae324e8acc06cebf88b934d8a655edaa79b8dbd64f3a50d23",
+      "chu_thich_da_ghi": "Biểu đồ cột lm/W: chip LUXEON 3030 HE Plus 214, bộ đèn 150W 120, đèn sạch 96, bụi nhiều 72"
     }
   ]
 }
