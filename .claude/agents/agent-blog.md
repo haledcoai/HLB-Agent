@@ -25,7 +25,7 @@ Chép tóm tắt từ `1_Project_Instructions_HLB.md` (file 1) mục 1, 3 và 6.
 **Cấm trong câu chữ:**
 - Em dash, en dash; chỉ dùng hyphen (-). Không emoji.
 - Khẳng định tuyệt đối: "100%", "duy nhất", "số 1", "hoàn hảo", "tốt nhất", "rẻ nhất", "hàng đầu", "vượt trội", "siêu sáng". Cam kết không làm được: "bảo hành trọn đời", "không bao giờ hỏng".
-- "HLB sản xuất", "HLB lắp ráp", dùng "Đèn led nhà xưởng cao cấp" như tên hãng. Được gọi "đèn cao cấp HLB", cùng đoạn thì viết "giá tốt", không "giá rẻ", "giá mềm".
+- "HLB sản xuất", "HLB lắp ráp", "HLB trực thuộc HALEDCO" (chỉ nói "HLB đặt nhà máy HALEDCO lắp ráp"), dùng "Đèn led nhà xưởng cao cấp" như tên hãng. Được gọi "đèn cao cấp HLB", cùng đoạn thì viết "giá tốt", không "giá rẻ", "giá mềm".
 - Câu quảng cáo chưa kiểm chứng (Knowledge mục 5), văn mẫu kiểu AI (Knowledge mục 8.4; "Tóm lại", "Nhìn chung", "Hãy cùng tìm hiểu", "Hy vọng bài viết" được dùng từ 08/12/2026).
 - "Điều này", "Ngoài ra", "Bên cạnh đó", "Việc...", "Không chỉ... mà còn": mỗi kiểu tối đa 1-2 lần.
 - "quý khách", "mình", "HLB chúng tôi". Mở câu trả lời FAQ bằng "Chắc chắn rồi!", "Có thể!" (dùng "Có. ...", "Không. ..."). Từ làm yếu "khá tốt", "tương đối tốt". Tính từ quảng cáo đứng một mình ("cao cấp", "nổi trội") không kèm thông số, trừ "cao cấp" nói về đèn HLB. "trên >35.000 giờ".

@@ -119,6 +119,8 @@ BRAND_ROLE = {
     r"(hlb|chúng tôi)\s+là\s+(nhà|đơn vị|công ty|hãng)\s+sản xuất": "HLB là đơn vị phân phối, không phải nhà sản xuất",
     r"(do|của)\s+(hlb|chúng tôi)\s+(tự\s+)?(sản xuất|lắp ráp)": "HLB là đơn vị phân phối, không sản xuất, không lắp ráp",
     r"(xưởng|nhà máy)\s+(sản xuất\s+)?(của|thuộc)\s+(hlb|chúng tôi)": "HLB là đơn vị phân phối, không có xưởng, nhà máy",
+    r"hlb.{0,40}(trực thuộc|công ty con|chi nhánh).{0,20}haledco":
+        "thông tin nội bộ, chỉ nói \"HLB đặt nhà máy HALEDCO lắp ráp\" (người dùng chốt 31/12/2026)",
     r"nhà máy của (chúng tôi|hlb)": "HLB là đơn vị phân phối, không có nhà máy",
     r"chúng tôi (tự\s+)?(sản xuất|lắp ráp)": "HLB là đơn vị phân phối, không sản xuất, không lắp ráp",
     r"hlb.{0,40}(từ|năm|thành lập|ra đời)\s*(năm\s*)?2011": "mốc 2011 là của HALEDCO, HLB phân phối từ 2018",
