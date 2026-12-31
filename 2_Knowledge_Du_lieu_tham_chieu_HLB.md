@@ -19,6 +19,7 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
   - Hotline bán hàng, ưu tiên dùng trong bài và CTA: 0967569588, số này dùng cả Zalo. **Trong mọi nội dung chỉ viết "hotline 0967569588", không kèm ngoặc "(có Zalo)", "(Zalo cùng số)"** (người dùng chốt 31/12/2026). CTA cuối trang cần nhắc Zalo thì viết thành chữ: "gọi hotline hoặc nhắn Zalo 0967569588".
   - Hotline kỹ thuật và bảo hành: 02437 918 122. Dùng trong phần nói về bảo hành, sự cố, hỗ trợ kỹ thuật.
   - Email: denlednhaxuongcaocap@gmail.com.
+  - Giờ làm việc: thứ 2 đến thứ 7, 08h00-12h00 và 13h00-17h00 (người dùng cung cấp 31/12/2026).
 - **Mốc thời gian:** HALEDCO sản xuất đèn LED từ năm 2011; HLB phân phối đèn LED nhà xưởng từ năm 2018. Gắn mỗi mốc với đúng chủ thể. Không viết "HLB có kinh nghiệm từ 2011", không cộng gộp, không tự tính "X năm kinh nghiệm", ghi năm bắt đầu.
 - **Kỹ sư được nhắc trong bài blog kỹ thuật (người dùng cung cấp 24/12/2026):** Quốc Việt, kỹ sư hơn 9 năm kinh nghiệm trong lĩnh vực Điện - Điện tử. Số năm là của cá nhân, không gắn cho HLB hay HALEDCO, không ghi rộng hơn ("chuyên gia chiếu sáng", bằng cấp, công trình đã làm) khi chưa có thông tin. Cách dùng ở mục 9.9.
 - **Đại lý phân phối trung gian:** HLB có đại lý tại Phú Thọ, Bình Dương (người dùng xác nhận 31/12/2026). Tỉnh khác chưa xác nhận thì không ghi. Chủ thể bán hàng, đại lý, chính sách là HLB, không ghi HALEDCO; HALEDCO chỉ dùng khi nói về thương hiệu đèn hoặc nhà máy.
