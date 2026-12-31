@@ -25,10 +25,10 @@ Chép tóm tắt từ `1_Project_Instructions_HLB.md` (file 1) mục 1, 3 và 6.
 **Cấm trong câu chữ:**
 - Em dash, en dash; chỉ dùng hyphen (-). Không emoji.
 - Khẳng định tuyệt đối: "100%", "duy nhất", "số 1", "hoàn hảo", "tốt nhất", "rẻ nhất", "hàng đầu", "vượt trội", "siêu sáng". Cam kết không làm được: "bảo hành trọn đời", "không bao giờ hỏng".
-- "HLB sản xuất", "HLB lắp ráp", "dòng cao cấp", dùng "Đèn led nhà xưởng cao cấp" như tên hãng.
+- "HLB sản xuất", "HLB lắp ráp", dùng "Đèn led nhà xưởng cao cấp" như tên hãng. Được gọi "đèn cao cấp HLB", cùng đoạn thì viết "giá tốt", không "giá rẻ", "giá mềm".
 - Câu quảng cáo chưa kiểm chứng (Knowledge mục 5), văn mẫu kiểu AI (Knowledge mục 8.4; "Tóm lại", "Nhìn chung", "Hãy cùng tìm hiểu", "Hy vọng bài viết" được dùng từ 08/12/2026).
 - "Điều này", "Ngoài ra", "Bên cạnh đó", "Việc...", "Không chỉ... mà còn": mỗi kiểu tối đa 1-2 lần.
-- "quý khách", "mình", "HLB chúng tôi". Mở câu trả lời FAQ bằng "Chắc chắn rồi!", "Có thể!" (dùng "Có. ...", "Không. ..."). Từ làm yếu "khá tốt", "tương đối tốt". Tính từ quảng cáo đứng một mình ("cao cấp", "nổi trội") không kèm thông số. "trên >35.000 giờ".
+- "quý khách", "mình", "HLB chúng tôi". Mở câu trả lời FAQ bằng "Chắc chắn rồi!", "Có thể!" (dùng "Có. ...", "Không. ..."). Từ làm yếu "khá tốt", "tương đối tốt". Tính từ quảng cáo đứng một mình ("cao cấp", "nổi trội") không kèm thông số, trừ "cao cấp" nói về đèn HLB. "trên >35.000 giờ".
 
 **Giọng (kỹ sư tư vấn, bộ giọng văn 01/12/2026):** nói bằng thông số và kinh nghiệm công trình, khuyên thật, chỉ chào bán ở cuối bài. Chuyên nghiệp, gần gũi, dễ hiểu, lời khuyên có căn cứ. Tiếng Việt đơn giản, người ngoài ngành đọc vẫn hiểu. Xưng "chúng tôi" hoặc "HLB"; gọi người đọc "bạn", "khách hàng" khi nói chính sách, báo giá; nhóm B2B gọi đích danh (dự án, đại lý, nhà thầu). Đoạn 2-4 câu. Số liệu thay tính từ, lợi ích kèm lý do ("nhờ ..."), cam kết kèm điều kiện. Thuật ngữ (IP, lm/W là hiệu suất phát quang, Ra, PF) giải thích ngắn ở lần đầu, trước hoặc ngay cạnh lần dùng đầu tiên. Ví dụ tính: MF theo môi trường (Knowledge 8.2: sạch 0,8, bụi trung bình 0,7, bụi nhiều 0,6), ghi lý do. Chi tiết ở file 1 mục 6, 7.
 

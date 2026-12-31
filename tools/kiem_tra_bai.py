@@ -94,7 +94,9 @@ GIONG_LOI = {
 }
 GIONG_CANH_BAO = {
     r"khá tốt|tương đối (tốt|bền|ổn|sáng|cao)": "Từ làm yếu sản phẩm, nêu thông số đạt được",
-    r"cao cấp|nổi trội": "Tính từ quảng cáo, gắn với thông số hoặc căn cứ, hoặc bỏ",
+    r"nổi trội": "Tính từ quảng cáo, gắn với thông số hoặc căn cứ, hoặc bỏ",
+    # 31/12/2026 (nguoi dung chot): duoc goi "den cao cap HLB", nhung khong di cung "gia re", "gia mem" trong mot doan
+    r"cao cấp.*giá (rẻ|mềm)|giá (rẻ|mềm).*cao cấp": "\"cao cấp\" đi cùng \"giá rẻ\", \"giá mềm\" trong một đoạn, đổi thành \"giá tốt\"",
     r"(trên|dưới|từ|hơn)\s*[<>≤≥]": "Lặp ký hiệu với chữ, viết \"trên 35.000 giờ\" (Knowledge 8.3)",
 }
 
@@ -125,10 +127,10 @@ BRAND_ROLE = {
 }
 
 # HALEDCO la don vi san xuat va phan phoi (nhac lai 26/10/2026): "den do HALEDCO san xuat" la dung.
-# 11/11/2026: bo khai niem "dong cao cap". 08/12/2026: model chi co ten dong la den HLB phan phoi, lap rap tai nha may HALEDCO.
+# 31/12/2026: bo lenh cam "dong cao cap" (11/11/2026), chi con cam ghi nhu ten hang. 08/12/2026: model chi co ten dong la den HLB phan phoi, lap rap tai nha may HALEDCO.
 BRAND_ROLE_WARN = {
-    r"\bdòng\s+(đèn\s+)?(led\s+)?(nhà xưởng\s+)?cao cấp":
-        "không dùng \"dòng cao cấp\" (người dùng chốt 11/11/2026): gọi theo tên dòng BUFO, B-series, B8 DX (HLB phân phối, lắp ráp tại nhà máy HALEDCO)",
+    r"(hãng|thương hiệu)(\s+sản xuất)?\s*[:|]?\s*đèn led nhà xưởng cao cấp":
+        "\"Đèn led nhà xưởng cao cấp\" không phải tên hãng, ghi \"HLB\" (HLB đặt nhà máy HALEDCO lắp ráp)",
 }
 
 # Thuat ngu thong nhat (Knowledge muc 7)
