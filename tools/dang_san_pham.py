@@ -55,6 +55,9 @@ def doc(slug):
     if thieu:
         sys.exit("dang.json cua %s thieu: %s" % (slug, ", ".join(thieu)))
     luu.setdefault("id", None)
+    # Chi chan mau moi: mot so mau cu (2021) con ma co khoang trang
+    if not luu["id"] and not re.fullmatch(r"[A-Z0-9]+(-[A-Z0-9]+)*", luu["sku"]):
+        sys.exit("Ma SP phai viet lien, noi bang dau - (viet_san_pham.md muc 5): %s" % luu["sku"])
     luu.setdefault("anh", {})
     # Muc thong so: h2 roi bang co dong Model. Bang nam o o rieng cua theme nen bo ca muc khoi mo ta.
     m = re.findall(r"<h2>[^<]*</h2>\s*<table>(?:\s*<tbody>)?\s*<tr>\s*<t[dh]>Model</t[dh]>.*?</table>", mo, re.S)
