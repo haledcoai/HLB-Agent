@@ -177,7 +177,7 @@ Xưởng lắp ráp đèn mua chip rời theo lô từ nhà phân phối có h�
 
 Mã chip Philips chỉ là một mục trong hồ sơ đèn, chưa đủ để quyết định mua. Xưởng lắp ráp nên xin mã mô-đun Fortimo High Bay hoặc chip LUXEON theo lô. Nhà thầu và chủ xưởng nên chọn đèn theo công suất, chiều cao lắp và môi trường trước, rồi mới hỏi hãng chip và hồ sơ đi kèm. Đại lý cần bản hồ sơ chip đi cùng từng lô hàng.
 
-Gửi HLB diện tích xưởng, chiều cao lắp và hãng chip mong muốn qua hotline 0967569588 để nhận báo giá, dòng đèn Philips, BUFO, B-series hợp xưởng, kèm [CẦN BỔ SUNG: model Philips nào HLB cấp được mã chip và datasheet theo dự án]. Các mẫu cùng mức công suất xem ở nhóm [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/).
+Gửi HLB diện tích xưởng, chiều cao lắp và hãng chip mong muốn qua hotline 0967569588 để nhận báo giá, dòng đèn Philips, BUFO, B-series hợp xưởng. Các mẫu cùng mức công suất xem ở nhóm [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/).
 
 ## Câu hỏi thường gặp về chip LED Philips
 
@@ -195,7 +195,7 @@ Có, nếu cả bộ đèn đạt IP65 trở lên. Chip nằm trong thân đèn 
 
 # C. Ghi chú cho người duyệt
 
-**1. Placeholder `[CẦN BỔ SUNG]` (1 chỗ):** H2 "Chọn đèn nhà xưởng dùng chip Philips cùng HLB", câu CTA: cần HLB cho biết model Philips nào cấp được mã chip và datasheet theo dự án. Ba trang Philips ghi chip không thống nhất (BY239P "chip SMD hãng Philips", BNX-150 "3 chip COB Bridgelux", BPLCE-200 "SMD3030 Philips hoặc Luxeon"), nên bài không khẳng định model nào dùng chip nào. Chưa có trả lời cho câu hỏi 1 của outline; có trả lời thì thay placeholder bằng tên model.
+**1. Đã xử lý 31/12/2026, người dùng chốt không cần đề cập, đã bỏ khỏi bài. Ghi chú cũ, placeholder `[CẦN BỔ SUNG]` (1 chỗ):** H2 "Chọn đèn nhà xưởng dùng chip Philips cùng HLB", câu CTA: cần HLB cho biết model Philips nào cấp được mã chip và datasheet theo dự án. Ba trang Philips ghi chip không thống nhất (BY239P "chip SMD hãng Philips", BNX-150 "3 chip COB Bridgelux", BPLCE-200 "SMD3030 Philips hoặc Luxeon"), nên bài không khẳng định model nào dùng chip nào. Chưa có trả lời cho câu hỏi 1 của outline; có trả lời thì thay placeholder bằng tên model.
 
 **2. Nguồn đã dùng (truy cập 21-22/12/2026):**
 - Lumileds DS267 LUXEON 3030 HE / HE Plus bản 01/07/2026 (Vf điển hình 2,70 V, 37,6 lm điển hình ở 65 mA, 214 lm/W, xung 20 ms, Tj 25°C, Tj tối đa 125°C, ứng dụng chính panel, spotlight, linear, troffer, downlight, wall pack); lumileds.com trang mid-power (3030 2D Plus cho ngoài trời và công nghiệp) và CoB Core Range (2200-6500K, Ra 70-95). Mã L130-3080HA30000B1 theo ví dụ trong datasheet DS267 (tra lại bản 2020 ngày 22/12/2026, mã tiền tố L130, "HA" là HE Plus).

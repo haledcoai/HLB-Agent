@@ -27,7 +27,7 @@ Bạn có hai nguồn nên liên hệ trước, vì cả hai đều có địa c
 - **Hotline bán hàng và Zalo:** 0967569588.
 - **Email:** denlednhaxuongcaocap@gmail.com.
 
-Website HLB chưa đăng đèn chống cháy nổ, nên bạn gửi khu vực lắp và số lượng qua hotline hoặc Zalo để được tư vấn loại đèn và nhóm Ex. [CẦN BỔ SUNG: HLB có nhận cung cấp đèn chống cháy nổ theo đơn cho khách Hà Nội không, và hàng có giao từ kho Hà Nội không]
+HLB nhận cung cấp đèn chống cháy nổ theo đơn. Website chưa đăng sẵn các mẫu này, nên bạn gửi khu vực lắp và số lượng qua hotline hoặc Zalo để được tư vấn loại đèn, nhóm Ex và báo giá.
 
 ### Điểm bán chính hãng của từng hãng tại Hà Nội
 
@@ -186,7 +186,7 @@ Không. Đèn highbay thường có driver và mối nối hở, có thể phát
 
 # C. Ghi chú cho người duyệt
 
-**1. Placeholder (1):** H3 "Địa chỉ HLB tại Hà Nội", cuối đoạn sau danh sách liên hệ: `[CẦN BỔ SUNG: HLB có nhận cung cấp đèn chống cháy nổ theo đơn cho khách Hà Nội không, và hàng có giao từ kho Hà Nội không]` (câu hỏi 3 của outline chưa được xác nhận). Bài không khẳng định HLB cung cấp đèn chống cháy nổ; H2 "Giao hàng, bảo hành, khảo sát" mở bằng "Đơn ... do HLB nhận" nên đúng cả khi xác nhận là có. Nếu HLB không nhận cung cấp thì phải sửa H2 đó, mục CTA, sapo ("nên hỏi trước ở HLB tại Xuân Đỉnh") và câu "HLB hợp khi bạn cần tư vấn nhóm Ex" ở đoạn đầu H2 đầu.
+**1. Đã xử lý 31/12/2026, người dùng trả lời "Có", đã sửa trong bài và trên website. Ghi chú cũ, placeholder (1):** H3 "Địa chỉ HLB tại Hà Nội", cuối đoạn sau danh sách liên hệ: `[CẦN BỔ SUNG: HLB có nhận cung cấp đèn chống cháy nổ theo đơn cho khách Hà Nội không, và hàng có giao từ kho Hà Nội không]` (câu hỏi 3 của outline chưa được xác nhận). Bài không khẳng định HLB cung cấp đèn chống cháy nổ; H2 "Giao hàng, bảo hành, khảo sát" mở bằng "Đơn ... do HLB nhận" nên đúng cả khi xác nhận là có. Nếu HLB không nhận cung cấp thì phải sửa H2 đó, mục CTA, sapo ("nên hỏi trước ở HLB tại Xuân Đỉnh") và câu "HLB hợp khi bạn cần tư vấn nhóm Ex" ở đoạn đầu H2 đầu.
 
 **2. Nguồn đã dùng (truy cập 24/12/2026)**
 - HALEDCO, dải công suất và giá hai mức của ba dạng (tuýp TL1, TL2, TL3 từ TL3-9 đến TL2-80; tròn và ốp trần HLEP3, HLEP2; pha FL3-30 đến FL3-500), Ex, IP, quang thông, bảo hành 2 năm: danh mục con den-tuyp, den-pha, den-op-tran và từng trang model trên haledco.com (đã tra lại 24/12/2026 sau chấm vòng 1); không link trong bài. HLEP1, HLEP4, đèn ốp tường HLEP OP1 có trên hãng nhưng bài chỉ so ba dạng trong bảng.

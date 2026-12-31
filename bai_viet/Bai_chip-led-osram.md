@@ -176,7 +176,7 @@ Chip LED Osram chỉ phát huy khi tản nhiệt và driver của bộ đèn ph�
 
 - **Đèn công suất lớn như [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/):** hỏi bộ đèn dùng chip chịu dòng cao như OSCONIQ P 3030 hoặc OSLON Square để giảm số mắt, và kiểm tản nhiệt.
 - **Xưởng cần sáng đều hoặc phân biệt màu với Ra 90:** hỏi bộ đèn ghép nhiều mắt chạy nhẹ tải như OSCONIQ S 3030.
-- **Dự án cần hồ sơ:** xin đủ bộ hồ sơ ở phần kiểm chip trước khi đặt. [CẦN BỔ SUNG: HLB có cấp được hồ sơ chip (datasheet, báo cáo duy trì quang thông, xác nhận của HALEDCO) cho dự án chọn chip Osram hay không]
+- **Dự án cần hồ sơ:** xin đủ bộ hồ sơ ở phần kiểm chip trước khi đặt. HLB cấp được hồ sơ chip cho dự án chọn chip Osram.
 
 Các model BUFO2-150 (150W, 19.500 lm), BUFO3-100 và B2-100 (100W, 13.000 lm) cho khách yêu cầu hãng chip theo từng dự án, trong đó có Osram. Khi đặt, bạn nêu mã chip mong muốn theo bảng ở trên.
 
@@ -200,7 +200,7 @@ Có, khi thân đèn đạt IP65 trở lên. Chip LED không có cấp IP; cấp
 
 # C. Ghi chú cho người duyệt
 
-**1. Placeholder (1 chỗ `[CẦN BỔ SUNG]`, 0 chỗ `[CẦN KIỂM TRA]`), ở H2 "Chọn đèn nhà xưởng dùng chip Osram cùng HLB":**
+**1. Đã xử lý 31/12/2026, người dùng trả lời "Có", đã sửa trong bài và trên website. Ghi chú cũ, placeholder (1 chỗ `[CẦN BỔ SUNG]`, 0 chỗ `[CẦN KIỂM TRA]`), ở H2 "Chọn đèn nhà xưởng dùng chip Osram cùng HLB":**
 - Gạch đầu dòng "Dự án cần hồ sơ": HLB có cấp được hồ sơ chip (datasheet, báo cáo duy trì quang thông, xác nhận của HALEDCO) cho dự án chọn chip Osram không.
 Là thông tin nội bộ HLB. Nếu trả lời "không cấp được hồ sơ", bỏ gạch đầu dòng đó và sửa câu CTA "đề xuất dòng đèn" cho khớp. Placeholder mã chip Osram cụ thể (OSCONIQ, DURIS, OSLON) đã bỏ ở vòng sửa 1: bài chỉ nói khách nêu mã chip khi đặt.
 

@@ -135,7 +135,7 @@ Xưởng dưới 5 m nên chọn chóa nông 100-120 độ; trần 5-8 m chọn 
 
 [ẢNH: Đèn LED công nghiệp B3-80 chóa nhôm cho nhà xưởng nhỏ | alt: Đèn LED công nghiệp B3-80 chóa nhôm cho nhà xưởng quy mô nhỏ | tên file: den-led-cong-nghiep-b3-80-choa-nhom.jpg]
 
-B3-80 và B11-80 là hai đèn highbay trong nhóm [đèn LED nhà xưởng 80W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/), HLB phân phối, lắp ráp tại nhà máy HALEDCO, có chóa 90 và 120 độ tháo rời. Cả hai có giá từ 1,3 đến 2,1 triệu đồng, giá thực tế nằm giữa hai mức, tùy số lượng và thời điểm đặt hàng. [CẦN BỔ SUNG: HLB có bán chóa rời hoặc đặt riêng chóa 90 và 120 độ cho B3, B11 không, giá bao nhiêu]
+B3-80 và B11-80 là hai đèn highbay trong nhóm [đèn LED nhà xưởng 80W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/), HLB phân phối, lắp ráp tại nhà máy HALEDCO, có chóa 90 và 120 độ tháo rời. Cả hai có giá từ 1,3 đến 2,1 triệu đồng, giá thực tế nằm giữa hai mức, tùy số lượng và thời điểm đặt hàng. HLB có bán chóa rời và nhận đặt riêng chóa 90, 120 độ cho B3, B11. Giá chóa thay đổi theo từng thời điểm, bạn liên hệ để nhận báo giá.
 
 Gửi HLB qua hotline 0967569588 chiều cao trần, công suất đèn đang dùng và môi trường xưởng (bụi, ẩm). HLB sẽ đề xuất đèn, góc chóa kèm báo giá.
 
@@ -155,7 +155,7 @@ Không. Chóa đèn cao áp làm cho bóng đui E40 treo giữa lòng chóa, cò
 
 # C. Ghi chú cho người duyệt
 
-**1. Placeholder (1):** H2 "Mua đèn có chóa 90 và 120 độ tại HLB", đoạn thứ hai: `[CẦN BỔ SUNG: HLB có bán chóa rời hoặc đặt riêng chóa 90 và 120 độ cho B3, B11 không, giá bao nhiêu]`. Nếu không bán thì xóa câu này; bài đã viết để chóa chỉ đi kèm đèn nguyên bộ.
+**1. Đã xử lý 31/12/2026, người dùng trả lời "Có", đã sửa trong bài và trên website. Ghi chú cũ, placeholder (1):** H2 "Mua đèn có chóa 90 và 120 độ tại HLB", đoạn thứ hai: `[CẦN BỔ SUNG: HLB có bán chóa rời hoặc đặt riêng chóa 90 và 120 độ cho B3, B11 không, giá bao nhiêu]`. Nếu không bán thì xóa câu này; bài đã viết để chóa chỉ đi kèm đèn nguyên bộ.
 
 **2. Nguồn đã dùng (truy cập 23/12/2026)**
 - B3-80 (chóa tháo rời 90/120 độ, chip SMD, IP40, giá 1.272.000 / 2.120.000): https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/b3-80/

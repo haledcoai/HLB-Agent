@@ -195,7 +195,7 @@ Nhà thầu, đại lý cần đèn nhà xưởng chip Luxeon thì đi đường
 
 Đèn Philips BPLCE-200W (200W, 26.000 lm, IP65) trên website HLB dùng chip SMD 3030 hãng Philips hoặc Luxeon. Cách ghi "hoặc" không cho biết từng lô dùng chip nào, nên khi đặt bạn hỏi mã chip của đúng lô.
 
-Đèn BUFO4-100 cho khách chọn hãng chip theo dự án, danh sách hãng hiện gồm Cree, Bridgelux, Samsung, Osram, Philips, Nichia và Epistar. [CẦN BỔ SUNG: HLB có nhận đơn chỉ định chip Luxeon (Lumileds) cho dòng BUFO, B-series không, kèm điều kiện số lượng]
+Đèn BUFO4-100 cho khách chọn hãng chip theo dự án, danh sách hãng hiện gồm Cree, Bridgelux, Samsung, Osram, Philips, Nichia và Epistar. Dự án cần chip Luxeon, HLB cũng nhận đặt cho dòng BUFO, B-series.
 
 Với cả hai mẫu, căn cứ để chốt là mã chip của đúng lô hàng; có căn cứ đó rồi thì chọn đèn theo mặt bằng xưởng.
 
@@ -207,11 +207,11 @@ Chip LED Luxeon đáng cân nhắc khi mã chip và datasheet đúng dòng nằm
 - **Xưởng thấp tới vừa, cần sáng đều:** hỏi bộ đèn 3030 HE Plus ghép nhiều mắt.
 - **Dự án cần hồ sơ:** xin mã chip, datasheet và báo cáo duy trì quang thông trước khi đặt.
 
-BUFO4-100 (100W, 13.000 lm, IP54) chỉ là mẫu tham khảo thông số bộ đèn; với chip Luxeon, bạn hỏi HLB trước.
+BUFO4-100 (100W, 13.000 lm, IP54) chỉ là mẫu tham khảo thông số bộ đèn; dự án cần chip Luxeon thì bạn nêu rõ khi đặt hàng.
 
 [ẢNH: Đèn LED nhà xưởng BUFO4-100 kiểu đĩa bay, thân đen có vòng treo | alt: Đèn LED nhà xưởng BUFO4-100 kiểu đĩa bay thân đen có vòng treo | tên file: den-led-nha-xuong-bufo4-100-kieu-dia-bay-than-den.jpg]
 
-Gửi HLB diện tích xưởng, chiều cao lắp, độ rọi yêu cầu và hãng chip mong muốn qua Zalo 0967569588. Chúng tôi trả lời khả năng đáp ứng đèn LED nhà xưởng chip Luxeon, báo giá dòng đèn phù hợp như [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/) và tính số đèn bằng DIALux.
+Gửi HLB diện tích xưởng, chiều cao lắp, độ rọi yêu cầu và hãng chip mong muốn qua Zalo 0967569588. Chúng tôi nhận đặt đèn LED nhà xưởng chip Luxeon, báo giá dòng đèn phù hợp như [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/) và tính số đèn bằng DIALux.
 
 ## Câu hỏi thường gặp về chip LED Luxeon
 
@@ -231,7 +231,7 @@ Không. Chip thay phải đúng mã, đúng dòng chạy của driver, rồi hà
 
 # C. Ghi chú cho người duyệt
 
-**1. Placeholder:** phần B có 1 chỗ `[CẦN BỔ SUNG]`, ở H2 "Mua chip Luxeon rời hay mua đèn dùng chip Luxeon": HLB có nhận đơn chỉ định chip Luxeon (Lumileds) cho dòng BUFO, B-series không, kèm điều kiện số lượng (thông tin nội bộ, outline câu hỏi 1 chưa được trả lời). Mặc định đã áp dụng cho các câu hỏi còn lại của outline: bỏ câu "HaLEDco là đơn vị cung cấp chip Luxeon chính hãng" và mọi nhắc haledco của bài cũ; không nêu giá chip rời; CTA chỉ viết "trả lời khả năng đáp ứng" và "trao đổi" chứ không khẳng định HLB cấp hồ sơ chip hay nhận đơn Luxeon (câu hỏi 2 chưa được trả lời, nên bài không nêu HLB cấp datasheet, LM-80 hay xác nhận của HALEDCO).
+**1. Đã xử lý 31/12/2026, người dùng trả lời "Có", đã sửa trong bài và trên website. Ghi chú cũ, placeholder:** phần B có 1 chỗ `[CẦN BỔ SUNG]`, ở H2 "Mua chip Luxeon rời hay mua đèn dùng chip Luxeon": HLB có nhận đơn chỉ định chip Luxeon (Lumileds) cho dòng BUFO, B-series không, kèm điều kiện số lượng (thông tin nội bộ, outline câu hỏi 1 chưa được trả lời). Mặc định đã áp dụng cho các câu hỏi còn lại của outline: bỏ câu "HaLEDco là đơn vị cung cấp chip Luxeon chính hãng" và mọi nhắc haledco của bài cũ; không nêu giá chip rời; CTA chỉ viết "trả lời khả năng đáp ứng" và "trao đổi" chứ không khẳng định HLB cấp hồ sơ chip hay nhận đơn Luxeon (câu hỏi 2 chưa được trả lời, nên bài không nêu HLB cấp datasheet, LM-80 hay xác nhận của HALEDCO).
 
 **2. Nguồn đã dùng (truy cập 22/12/2026)**
 - Datasheet Lumileds tải từ lumileds.com (liên kết DS... chuyển tới otmm.lumileds.com): DS174 LUXEON 5050 (bản 20261217), DS288 LUXEON HL2X (bản 20261012), DS550 LUXEON HL4X (bản 20261012), DS267 LUXEON 3030 HE và HE Plus (bản 20260701). Outline ghi "DS415" cho 5050 HE Plus: sai số, datasheet đúng là DS174; số dòng tối đa 1.200 mA, mối nối 125 độ C, vỏ -40 đến 105 độ C nay đã đối chiếu PDF hãng.

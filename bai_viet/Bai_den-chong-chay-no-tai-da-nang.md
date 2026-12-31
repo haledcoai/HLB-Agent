@@ -88,9 +88,7 @@ Ba lỗi này đều tránh được nếu bộ hồ sơ được đòi đủ tr
 
 HLB bán và giao hàng toàn quốc, hàng đi từ kho Hà Nội và kho HCM, thời gian giao tùy khu vực. Với đèn LED nhà xưởng thường đang đăng trên website, lỗi trong 15 ngày đầu và còn nguyên tem nhãn thì được đổi mới. Sau đó, trong thời hạn bảo hành, HLB sửa chữa hoặc thay linh kiện lỗi, xử lý khoảng 10-15 ngày và chịu chi phí tháo lắp, vận chuyển khi bảo hành.
 
-[CẦN BỔ SUNG: HLB có nhận báo giá đèn chống cháy nổ cho khách ở Đà Nẵng không; nếu có thì chính sách bảo hành ở trên có áp cho đèn Ex không và thời gian giao cụ thể]
-
-Dù HLB có báo giá hay không, bạn vẫn dùng được bộ sáu câu hỏi và bảng so báo giá ở trên cho mọi nhà bán, kể cả HLB.
+Bạn vẫn dùng được bộ sáu câu hỏi và bảng so báo giá ở trên cho mọi nhà bán, kể cả HLB.
 
 ## Chọn nơi mua đèn chống cháy nổ theo từng trường hợp
 
@@ -116,11 +114,11 @@ Cần hỏi nhà bán thêm vật liệu vỏ, gioăng và ốc vít, vì hơi m
 
 ### HLB có bán đèn chống cháy nổ tại Đà Nẵng không?
 
-Website HLB hiện không đăng bán đèn chống cháy nổ, chỉ đăng đèn nhà xưởng thường. HLB không có điểm bán tại Đà Nẵng. Cần tư vấn trước khi đặt hàng thì bạn gọi hotline 0967569588.
+Có. HLB nhận cung cấp đèn chống cháy nổ theo đơn và giao tới Đà Nẵng, dù website chưa đăng sẵn các mẫu này. HLB không có điểm bán tại Đà Nẵng, nên bạn gọi hotline 0967569588 để được tư vấn và báo giá trước khi đặt.
 
 # C. Ghi chú cho người duyệt
 
-**1. Placeholder (1):** Mục "HLB giao hàng và hỗ trợ xưởng ở Đà Nẵng thế nào": `[CẦN BỔ SUNG: HLB có nhận báo giá đèn chống cháy nổ cho khách Đà Nẵng không; chính sách bảo hành áp cho đèn Ex không; thời gian giao]`. Đây là câu hỏi 2 mục 4 outline, người dùng chưa trả lời. Khi có trả lời thì sửa câu CTA ở H2 "Chọn nơi mua..." (hiện chỉ nói gợi ý loại đèn và danh sách hồ sơ, không hứa báo giá) và FAQ cuối.
+**1. Đã xử lý 31/12/2026, người dùng trả lời "Có", đã sửa trong bài và trên website. Ghi chú cũ, placeholder (1):** Mục "HLB giao hàng và hỗ trợ xưởng ở Đà Nẵng thế nào": `[CẦN BỔ SUNG: HLB có nhận báo giá đèn chống cháy nổ cho khách Đà Nẵng không; chính sách bảo hành áp cho đèn Ex không; thời gian giao]`. Đây là câu hỏi 2 mục 4 outline, người dùng chưa trả lời. Khi có trả lời thì sửa câu CTA ở H2 "Chọn nơi mua..." (hiện chỉ nói gợi ý loại đèn và danh sách hồ sơ, không hứa báo giá) và FAQ cuối.
 
 **2. Nguồn đã dùng (truy cập 24/12/2026)**
 - Chính sách giao hàng, bảo hành, hotline, kho Hà Nội và kho HCM: Knowledge mục 1, 1.1.

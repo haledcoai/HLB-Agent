@@ -30,13 +30,16 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
   - **Tìm và phân phối model của hãng khác theo nhu cầu khách (người dùng chốt 23/12/2026):** website không đăng hết sản phẩm. Danh mục thiếu cấp IP, công suất hay thông số khách cần thì viết "gửi môi trường lắp và số lượng, HLB tìm model của hãng khác để cung cấp"; không viết như HLB chỉ có hàng đang đăng, không nêu tên model hay hứa có sẵn.
   - Hàng mẫu cho dự án: trong bài chỉ viết "HLB cung cấp hàng mẫu cho dự án" hoặc "HLB gửi hàng mẫu cho dự án", không ghi số lượng và việc hoàn lại vì bộ phận kinh doanh linh hoạt theo từng dự án (người dùng chốt 30/12/2026). Mức nội bộ để tham khảo: tối đa 2 sản phẩm mỗi model, khách hoàn lại hàng mẫu.
   - Cấp bảo vệ BUFO1-240 là IP54 như các model BUFO khác (người dùng chốt 23/12/2026); CSV đã sửa, trang sản phẩm còn ghi IP40 ở ô Tiêu chuẩn và mô tả, không dùng. Làm mới CSV từ website khi trang chưa sửa thì sửa lại ô này.
+  - Chóa rời: có bán, nhận đặt riêng chóa 90, 120 độ cho B3, B11. Không ghi giá vì giá đổi theo từng thời điểm, mời khách liên hệ (người dùng xác nhận 31/12/2026).
   - Đặt hàng theo yêu cầu (công suất, nhiệt độ màu, góc chiếu, IP, logo): không ghi số lượng tối thiểu trong nội dung (người dùng chốt 23/12/2026, bỏ mức 100 sản phẩm), mời khách gửi cấu hình và số lượng dự kiến để HLB xác nhận.
   - Không viết "kiểm định chất lượng tại nhà máy" cho HLB: HLB chủ yếu phân phối trung gian, chất lượng được kiểm tra tại nhà máy của hãng sản xuất (HALEDCO, Rạng Đông...).
 - **Chọn hãng chip, hãng nguồn (người dùng xác nhận 22/12/2026):** mọi model mang tên dòng của HLB (BUFO, B-series, B8 DX) và mọi model thương hiệu HALEDCO đều cho khách chọn theo dự án, không cần trang sản phẩm của model đó có ghi. **Lý do nói với khách (người dùng giải thích 31/12/2026):** HLB đặt nhà máy HALEDCO lắp ráp nên thay được linh kiện theo yêu cầu; viết thành lợi ích, ví dụ "Nhờ đặt nhà máy HALEDCO lắp ráp, HLB nhận đổi chip LED, bộ nguồn theo yêu cầu dự án". Không áp dụng cho đèn Philips, Rạng Đông, Điện Quang, MPE.
   - **Điểm khác biệt của đèn HLB (người dùng chốt 30/12/2026):** khách tự chọn linh kiện khi đặt, gồm loại chip (COB hoặc SMD), hãng chip và hãng nguồn. Mọi trang sản phẩm mang tên dòng của HLB và HALEDCO phải nêu điểm này.
   - Chip LED: Cree, Bridgelux, Osram, Philips, Samsung, Nichia, Epistar.
   - Nguồn (driver): Inventronics, Philips, Meanwell, Done.
-  - Hãng ngoài danh sách (ví dụ chip Luxeon): chỉ nêu cho model có ghi hãng đó trên trang sản phẩm. Không áp cho đèn mang tên hãng khác (đèn Philips, Rạng Đông, Điện Quang).
+  - Chip Luxeon: nhận đặt cho dòng BUFO, B-series khi dự án yêu cầu (người dùng xác nhận 31/12/2026).
+  - Hồ sơ chip: HLB cấp được cho dự án chọn chip Osram (người dùng xác nhận 31/12/2026). Hãng chip khác chưa hỏi thì không khẳng định. Đèn Philips: không đề cập việc cấp mã chip, datasheet.
+  - Hãng khác ngoài các hãng trên: chỉ nêu cho model có ghi hãng đó trên trang sản phẩm. Không áp cho đèn mang tên hãng khác (đèn Philips, Rạng Đông, Điện Quang).
   - Đây là tùy chọn khi đặt, không viết thành "model này dùng chip Cree" khi trang sản phẩm không ghi.
 
 **Chỉ dùng khi người dùng cung cấp hoặc đã kiểm tra lại trên website:**
@@ -164,7 +167,7 @@ Không ghi danh sách cố định ở đây vì website đổi thường xuyên
 
 **Chủ đề phụ đã có bài:** kiến thức LED cơ bản, đèn chống cháy nổ, đèn UV công nghiệp. Viết thêm được nếu gắn với nhà xưởng, nhà máy.
 
-**Đèn chống cháy nổ (người dùng chốt 08/12/2026):** HLB không đăng bán đèn chống cháy nổ, website chỉ có đèn nhà xưởng thường. Bài cần thông tin sản phẩm chống cháy nổ thì Agent tự nghiên cứu nguồn bên ngoài (website hãng, văn bản tiêu chuẩn), không lấy đèn nhà xưởng thường của HLB làm đèn chống cháy nổ.
+**Đèn chống cháy nổ (người dùng chốt 08/12/2026):** HLB nhận cung cấp đèn chống cháy nổ theo đơn (người dùng xác nhận 31/12/2026), website chưa đăng sẵn mẫu nào, chỉ có đèn nhà xưởng thường. Không viết "HLB không bán đèn chống cháy nổ". Bài cần thông tin sản phẩm chống cháy nổ thì Agent tự nghiên cứu nguồn bên ngoài (website hãng, văn bản tiêu chuẩn), không lấy đèn nhà xưởng thường của HLB làm đèn chống cháy nổ.
 
 **Ngoài phạm vi:** đèn dân dụng, đèn trang trí, đèn đường, đèn sân vườn, đèn hồ bơi. Gặp từ khóa loại này thì báo người dùng ở Bước 1.
 
