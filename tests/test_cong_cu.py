@@ -950,6 +950,24 @@ def test_sapo_cau_gioi_thieu():
     assert loi("Chủ xưởng " + "rất " * 40 + "cần đèn nhà xưởng.")
 
 
+def test_sapo_mau():
+    """5 sapo mau nguoi dung chot 31/12/2026 (viet.md 2.1) khong bi bao loi, dung do dai; qua ngan, qua dai thi nhac."""
+    def chay(sapo, kw):
+        body = list(enumerate(["# Tiêu đề", "", sapo, "", "## Mục", "", "Nội dung."], 1))
+        rep = k.Report()
+        k.check_text(rep, body, k.cau_gioi_thieu(body))
+        k.check_hau_truong(rep, body)
+        k.check_trinh_bay(rep, body, kw)
+        return [e for _, e in rep.items["LỖI"]], [e for _, e in rep.items["CẢNH BÁO"] if e.startswith("Sapo")]
+    with open(os.path.join(k.ROOT, "viet_blog", "viet.md"), encoding="utf-8") as fh:
+        mau = re.findall(r'^- "(.+)" \(([^()]+)\)$', fh.read().split("**Ví dụ đúng** (người dùng chốt 31/12/2026")[1].split("### 2.2")[0], re.M)
+    assert len(mau) == 5
+    for sapo, kw in mau:
+        assert chay(sapo, kw) == ([], []), kw
+    assert chay("Chọn đèn nhà xưởng sai thì nền tối.", "đèn nhà xưởng")[1]
+    assert chay("Chọn đèn nhà xưởng sai thì nền tối. " * 12, "đèn nhà xưởng")[1]
+
+
 def test_doan_trung_phai_lien_tiep():
     """Cac cum 10 tu nam rai rac trong nguon khong duoc ghep thanh mot doan dai (29/12/2026)."""
     import nghien_cuu

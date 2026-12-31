@@ -202,7 +202,7 @@ Website có một số câu quảng cáo và điểm chưa thống nhất. Khôn
 
 Mục đích: người đọc có câu trả lời ngay, Google và công cụ AI dễ trích dẫn.
 
-- **Vị trí:** ngay sau sapo, trước H2 đầu tiên. Sapo đã trả lời thẳng câu hỏi chính thì gộp làm một, không viết thêm đoạn nói lại; đoạn gộp theo cách viết của sapo (2-4 câu, không giới hạn số từ, `viet.md` 2.1), độ dài và hình thức ở dưới chỉ áp cho đoạn trả lời nhanh đứng riêng. Có cả hai thì đoạn này phải thêm thông tin sapo chưa có (người dùng chốt 22/12/2026).
+- **Vị trí:** ngay sau sapo, trước H2 đầu tiên. Sapo đã trả lời thẳng câu hỏi chính thì gộp làm một, không viết thêm đoạn nói lại; đoạn gộp theo cách viết của sapo (2-4 câu, 220-330 ký tự, `viet.md` 2.1, 31/12/2026), độ dài và hình thức ở dưới chỉ áp cho đoạn trả lời nhanh đứng riêng. Có cả hai thì đoạn này phải thêm thông tin sapo chưa có (người dùng chốt 22/12/2026).
 - **Độ dài:** 40-60 từ.
 - **Nội dung:** trả lời đúng câu hỏi của từ khóa chính, có con số hoặc tiêu chí cụ thể kèm điều kiện áp dụng. Đọc tách riêng vẫn hiểu.
 - **Hình thức theo loại truy vấn:**
@@ -279,7 +279,7 @@ Tiền điện = công suất (kW) x số giờ dùng mỗi ngày x số ngày x
 ### 8.4 Cụm văn mẫu kiểu AI cần tránh
 
 **Không dùng:**
-- Mở bài: "Trong thời đại công nghệ phát triển", "Ngày nay", "Hiện nay, ... ngày càng phổ biến", "... không còn xa lạ", "Bạn đang băn khoăn", "Bài viết dưới đây sẽ giúp bạn", "Trong bài viết này", "Bài nêu/so/gom...", "Qua bài, bạn sẽ..." (22/12/2026). Riêng sapo bài blog được có một câu giới thiệu bài kiểu "Bài viết này giúp bạn..." nêu cách làm và lợi ích cụ thể (`viet_blog/viet.md` 2.1, 24/12/2026).
+- Mở bài: "Trong thời đại công nghệ phát triển", "Ngày nay", "Hiện nay, ... ngày càng phổ biến", "... không còn xa lạ", "Bạn đang băn khoăn", "Bài viết dưới đây sẽ giúp bạn", "Trong bài viết này", "Bài nêu/so/gom...", "Qua bài, bạn sẽ..." (22/12/2026). Riêng sapo bài blog được có một câu mời xem ngắn, đổi cách nói theo bài: "Dưới đây là...", "HLB chia sẻ...", "Mời bạn xem...", "Bài viết này..." (`viet_blog/viet.md` 2.1, 31/12/2026).
 - Thân bài: "đóng vai trò quan trọng", "không thể phủ nhận", "có thể nói", "đáng chú ý là", "một cách hiệu quả", "đáp ứng mọi nhu cầu", "giải pháp tối ưu", "lựa chọn hàng đầu", "mang lại hiệu quả vượt trội", "nâng tầm", "trải nghiệm tuyệt vời", "xu hướng tất yếu", "chìa khóa", "bí quyết", "khám phá", "tất tần tật".
 - Từ tuyệt đối, câu nối giới hạn số lần: `1_Project_Instructions_HLB.md` mục 6.3.
 

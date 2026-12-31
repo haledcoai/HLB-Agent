@@ -465,6 +465,7 @@ def check_structure(rep, body):
 CAU_DAI = 35       # cau tot nhat khoang 20 tu, tuy ngu canh; tu 35 tu chi nhac doc lai, khong bat sua (25/12/2026)
 DOAN_TOI_DA = 4    # so cau: moi doan nen 2-4 cau, khong gioi han so tu; chi nhac, khong chan (25/12/2026)
 SAPO_KY_TU = 150
+SAPO_DAI = (220, 330)  # ky tu, nen 250-300 (nguoi dung chot 31/12/2026, viet.md muc 2.1); chi nhac
 FAQ_H = re.compile(r"câu hỏi thường gặp|hỏi đáp|\bfaq\b", re.I)
 
 
@@ -544,7 +545,11 @@ def check_trinh_bay(rep, body, kw, muc_anh=None):
         phan = body[h1 + 1:] if h1 is not None else body
         phan = phan[:next((i for i, (_, l) in enumerate(phan) if re.match(r"^## ", l)), len(phan))]
     doan = doan_van(phan)
-    # Sapo: tu khoa chinh o cau dau tien; khong gioi han so tu (nguoi dung chot 25/12/2026)
+    # Sapo: tu khoa chinh o cau dau tien; do dai blog chi nhac (nguoi dung chot 31/12/2026)
+    if doan and not DM:
+        dai_sapo = len(strip_markup(doan[0][1]).strip())
+        if not SAPO_DAI[0] <= dai_sapo <= SAPO_DAI[1]:
+            rep.warn(doan[0][0], "Sapo %d ký tự, nên 250-300, được %d-%d (viet.md mục 2.1)" % ((dai_sapo,) + SAPO_DAI))
     if doan and kwn:
         no, text = doan[0]
         dau = cau(text)[:1]
@@ -1124,7 +1129,7 @@ def check_quick_answer(rep, body):
     n = len(norm(strip_markup(" ".join(s for _, s in qa))).split())
     gop = " (gộp với mở bài)" if len(blocks) == 1 else ""
     tran = 60
-    if len(blocks) > 1 and not 40 <= n <= tran:  # doan gop voi sapo khong gioi han so tu (25/12/2026)
+    if len(blocks) > 1 and not 40 <= n <= tran:  # doan gop voi sapo tinh theo do dai sapo
         rep.truoc_cham(qa[0][0], "Đoạn trả lời nhanh%s có %d từ, cần 40-%d (Knowledge 8.1)" % (gop, n, tran))
     else:
         rep.info(qa[0][0], "Đoạn trả lời nhanh%s %d từ" % (gop, n))

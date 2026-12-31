@@ -1,6 +1,6 @@
 # Quy tắc Agent Blog: viết bài
 
-Phiên bản: 22/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trước:** quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn, phần Cấm, trình bày chung nằm ở đó, áp cho cả blog và danh mục. File này chỉ ghi phần riêng của bài blog: quy trình viết, sapo, đoạn trả lời nhanh, kết bài, SEO, đầu ra. Bước nghiên cứu ở `viet_blog/nghien_cuu.md`, bước sửa ở `viet_blog/sua.md`.
+Phiên bản: 31/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trước:** quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn, phần Cấm, trình bày chung nằm ở đó, áp cho cả blog và danh mục. File này chỉ ghi phần riêng của bài blog: quy trình viết, sapo, đoạn trả lời nhanh, kết bài, SEO, đầu ra. Bước nghiên cứu ở `viet_blog/nghien_cuu.md`, bước sửa ở `viet_blog/sua.md`.
 
 ## 1. Quy trình viết (tiếp theo `viet_blog/nghien_cuu.md`)
 
@@ -43,8 +43,8 @@ Phiên bản: 22/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trư
 2. **Câu kết H2 rỗng:** câu kết phải chốt một ý cụ thể của phần đó rồi mới gợi sang H2 sau (file 1 mục 7).
 3. **Khẳng định chưa có nguồn:** mỗi con số, khẳng định về hãng, về HLB phải có nguồn và đúng phạm vi cột "Đúng cho" của `ghi_chu_viet.md`; không so hoặc trừ hai số khác phạm vi. Không có nguồn thì bỏ.
 4. **Diễn đạt kỹ thuật chưa chặt:** đúng tên đại lượng, điều kiện đo, chiều tăng giảm; hai mục không nói trái nhau. Câu văn đủ chủ ngữ, vị ngữ, đúng chính tả (file 1 mục 7.2).
-5. **Lộ hậu trường nghiên cứu:** đọc từng câu phần B theo phép thử ở file 1 mục 7.1; câu nói về bài viết (trừ một câu giới thiệu bài trong sapo, mục 2.1), việc tra cứu, trang khác hay từ khóa thì bỏ hoặc viết lại.
-6. **Title và sapo yếu:** đọc riêng SEO title và sapo như người vừa tìm trên Google. Title theo Knowledge 9.4, sapo theo mục 2.1 (đủ 3 câu hỏi: viết cho ai, giúp thế nào, lợi ích gì). Sapo còn dùng được nguyên cho sản phẩm khác khi thay từ khóa, hoặc bỏ đi không mất gì, thì viết lại.
+5. **Lộ hậu trường nghiên cứu:** đọc từng câu phần B theo phép thử ở file 1 mục 7.1; câu nói về bài viết (trừ một câu mời xem trong sapo, mục 2.1), việc tra cứu, trang khác hay từ khóa thì bỏ hoặc viết lại.
+6. **Title và sapo yếu:** đọc riêng SEO title và sapo như người vừa tìm trên Google. Title theo Knowledge 9.4, sapo theo mục 2.1 (đủ 3 câu hỏi: viết cho ai, giúp thế nào, lợi ích gì; liền mạch, không giải thích, 220-330 ký tự). Sapo còn dùng được nguyên cho sản phẩm khác khi thay từ khóa, hoặc bỏ đi không mất gì, thì viết lại.
 7. **Văn cộc, thiếu liên kết** (25/12/2026): đọc lại riêng một lượt từ đầu đến cuối, chỉ xét văn phong theo file 1 mục 7.2.1. Sửa câu cụt, câu rời rạc, đoạn chỉ xếp thông số cạnh nhau; được viết lại cả đoạn nhưng giữ nguyên số liệu và điều kiện.
 
 Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md --truoc-cham` tới khi 0 LỖI và hết dòng `[SỬA TRƯỚC KHI CHẤM]` (đoạn trả lời nhanh ngoài 40-60 từ, CTA quá 2 câu, ý lặp theo bảng ý; 22/12/2026). Cảnh báo bảng ý ("Ý ... nằm ở N H2") phải xử lý hết như lỗi: xóa bản thừa hoặc rút thành nửa câu dẫn không chứa cụm nhận diện (chốt 08/12/2026). Không in checklist ra, chỉ báo ở phần C những điểm còn cần người dùng xử lý.
@@ -53,56 +53,63 @@ Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md --truoc-cham` tới khi
 
 ### 2.1 Đoạn mở đầu (sapo)
 
-Người dùng chốt 22/12/2026, bổ sung 24/12/2026. Sapo nằm ngay dưới tiêu đề, là đoạn cần viết chỉn chu nhất bài: tóm lược thông tin cốt lõi của bài, làm người vừa bấm vào thấy đúng chuyện của mình, nhận được ngay một điều dùng được và muốn đọc tiếp.
+Người dùng chốt 31/12/2026 (thay bản 22/12, 24/12, 25/12). Sapo là đoạn mở đầu nằm ngay dưới tiêu đề, cần viết chỉn chu nhất bài. Việc của sapo: tóm lược điều cốt lõi của bài và khơi gợi để người vừa bấm vào muốn đọc tiếp. **Sapo nêu vấn đề và dẫn vào bài, không phải chỗ giải thích:** "vì sao", "làm thế nào" để thân bài trả lời.
 
-**Sapo trả lời 3 câu hỏi** (24/12/2026):
+**Sapo trả lời 3 câu hỏi:**
 
 | Câu hỏi | Viết gì |
 |---|---|
-| Viết cho ai? (vấn đề) | Chỉ ra người đọc (chủ xưởng, nhà thầu, người phụ trách điện...) và nỗi lo hoặc nhu cầu của họ. Không bắt buộc gọi tên, miễn đọc tình huống là họ nhận ra mình |
-| Giúp họ như thế nào? (giải pháp) | Tóm lược điều cốt lõi: cách làm hoặc tiêu chí giải quyết vấn đề đó, có con số hoặc điều kiện cụ thể |
-| Mang lại lợi ích gì? (kết quả) | Kết quả cụ thể người đọc có được: chọn đúng công suất, tính được số đèn, tránh mua thừa. Chỉ hứa điều thân bài làm được |
+| Viết cho ai? (vấn đề) | Người đọc và nỗi lo hoặc nhu cầu của họ, qua một tình huống họ nhận ra ngay. Không bắt buộc gọi tên |
+| Giúp họ như thế nào? (giải pháp) | Giới thiệu ngắn gọn bài cung cấp cái gì: "5 cách đấu kèm sơ đồ", "7 lỗi thường gặp", "giá theo từng hãng" |
+| Mang lại lợi ích gì? (hứa hẹn) | Người đọc được gì sau khi đọc: chọn đúng loại, dự trù chi phí, tránh tốn tiền thay oan. Chỉ hứa điều thân bài làm được |
 
-**Cấu trúc**, 2-4 câu, không giới hạn số từ (người dùng chốt 25/12/2026):
-1. **Câu đầu, có từ khóa chính, nằm trọn trong 150 ký tự đầu của sapo** (khoảng 1,5 dòng; thiếu hoặc quá là LỖI): nêu vấn đề của người đọc, vào thẳng quyết định, rủi ro hoặc câu trả lời, theo bảng dưới.
-2. **Câu giữa:** giải pháp, là điều quan trọng nhất của bài kèm con số hoặc điều kiện, để người chỉ đọc sapo vẫn làm được một việc đúng.
-3. **Câu cuối:** lợi ích và điều còn phải quyết hoặc dễ sai tiếp theo, khơi tò mò để người đọc kéo xuống.
+Ba câu hỏi là để kiểm lại, không phải khuôn ba câu văn: một câu trả lời được hai ý, miễn cả đoạn đọc liền mạch.
 
-**Câu giới thiệu bài** (24/12/2026): sapo được có **tối đa một câu** kiểu "Bài viết này giúp bạn/hướng dẫn bạn...", khi câu đó nêu cả cách làm và lợi ích cụ thể. Không bắt buộc; bài cùng loạt đã dùng thì diễn đạt khác để không trùng khuôn. Chỉ áp cho đoạn sapo, thân bài vẫn cấm (file 1 mục 7.1).
+**Mạch viết:** tình huống quen thuộc, điều đáng lo hoặc bất ngờ, rồi câu mời xem kèm lợi ích. Câu sau nối ý câu trước ("nhưng", "thế nhưng", "nên", "chẳng hạn"...); đọc thành tiếng thấy cụt hoặc rời thì viết lại.
+
+- **Từ khóa chính** ở câu đầu tiên, nằm trọn trong 150 ký tự đầu của sapo (khoảng 1,5 dòng; thiếu hoặc quá là LỖI).
+- **Độ dài:** 2-4 câu, khoảng 2,5-3 dòng (250-300 ký tự); được trong khoảng 220-330 ký tự để không phải cắt cụt câu. Script nhắc khi ra ngoài khoảng này.
+- **Lý do, con số:** không bắt buộc. Chỉ nêu ngắn khi chính nó làm người đọc muốn xem tiếp (lỗi không nằm ở bóng, giá chênh gấp đôi), thường một ý, tối đa 1-2 con số.
+- **Câu mời xem** ở cuối, ngắn, không kể lể mục lục. Đổi cách nói theo bài, không có cụm mặc định; ví dụ "Dưới đây là...", "HLB chia sẻ...", "Mời bạn xem...", "Cùng HLB tìm...", "Tham khảo...", "Bài viết này...". Cụm "Bài viết này..." tối đa một câu và không dùng ở mọi bài. Bài cùng loạt không kết cùng một kiểu.
 
 | Từ khóa | Câu đầu mở bằng |
 |---|---|
-| "... là gì" | Định nghĩa bằng lời thường, kèm ngay lúc nào cần dùng |
-| Cách chọn, công suất | Lỗi chọn sai hay gặp và hậu quả ở xưởng, hoặc tiêu chí quyết định |
-| Hãng, linh kiện (chip, nguồn) | Điều người mua hay nhầm, hoặc trường hợp nên chọn |
-| Toplist, so sánh | Điểm khiến các mẫu cùng công suất khác hẳn nhau khi dùng |
-| Giá | Khoảng giá từ mức thấp nhất đến cao nhất (Knowledge 3.2) và yếu tố làm giá chênh (không gắn ngày vào giá, thông số; người dùng chốt 23/12/2026) |
+| "... là gì" | Định nghĩa một câu bằng lời thường, kèm nơi dùng. Trả lời ngay, không giảng thêm |
+| Giá, báo giá | Mức chênh làm người mua bất ngờ, kèm giá thấp nhất và cao nhất của một loại (Knowledge 3.2; không gắn ngày). Bài ghi giá tham khảo thì không hứa "giá ưu đãi" |
+| Cách làm, sửa chữa | Chỗ người đọc lúng túng hoặc thói quen làm sai |
+| Cách chọn, công suất | Lỗi chọn sai hay gặp ở xưởng |
+| Hãng, linh kiện (chip, nguồn) | Điều người mua hay nhầm, chỉ đúng với hãng đó |
+| Toplist, so sánh | Điều kiện nơi dùng hoặc điểm khác khiến không chọn đại được |
+| Mẫu, bản vẽ, tiêu chuẩn | Việc người đọc sắp làm và nhu cầu có mẫu để tham khảo |
 
-Title là câu hỏi thì sapo phải trả lời hoặc nêu tiêu chí để trả lời. Câu đầu chỉ nêu công dụng chung ("hợp kho, xưởng...") không tính là đúng kiểu trong bảng.
+Title là câu hỏi thì sapo trả lời ngắn hoặc nêu tiêu chí để trả lời.
 
 **Không viết:**
+- Câu giải thích nguyên nhân, cách làm từng bước, chuỗi mã model, thông số dồn liền nhau.
 - Câu chỉ liệt kê mục lục: "Bài nêu/so/gom/chia/liệt kê..." (script báo LỖI).
 - Câu đầu kiểu "X là chip của hãng Y" khi người tìm không hỏi "là gì" hay "của nước nào".
-- Chuỗi mã model, thông số dồn liền nhau. Chỉ giữ con số giúp người đọc quyết định.
-- Giới thiệu chung về đèn LED, giới thiệu HLB, câu "Nếu chưa rõ khái niệm nền, bạn xem trước..." ở phần mở đầu. Link kiến thức nền đặt trong thân bài, đúng chỗ nhắc khái niệm.
-- Tình huống phổ thông đúng với mọi sản phẩm cùng loại ("báo giá chỉ ghi tên hãng, không có mã"). Bài hãng nào thì mở bằng điều chỉ đúng với hãng đó.
-- Khơi tò mò bằng giật tít, úp mở, hứa quá điều bài làm được; cụm ở Knowledge 8.4 ("bí quyết", "khám phá", "bạn đang băn khoăn"...) vẫn cấm.
+- Đoạn giới thiệu công ty HLB hoặc đèn LED nói chung (nhắc tên HLB trong câu mời thì được), câu "Nếu chưa rõ khái niệm nền, bạn xem trước...". Link kiến thức nền đặt trong thân bài.
+- Tình huống đúng với mọi sản phẩm cùng loại: đổi từ khóa mà cả sapo vẫn dùng được nguyên thì viết lại.
+- Lời tuyệt đối ("là không thể"), giật tít, úp mở, hứa quá điều bài làm được; cụm ở Knowledge 8.4 ("bí quyết", "khám phá", "bạn đang băn khoăn"...) vẫn cấm.
 - Tình huống dọa quá mức hoặc số liệu, trải nghiệm không có nguồn.
 
 **Thuật ngữ:** sapo chỉ dùng thuật ngữ bắt buộc phải có. Thuật ngữ là trọng tâm của bài (nhãn Ex) thì giải thích vài chữ ngay tại đó; thuật ngữ phổ biến (IP, lm/W, W, lux) được giải thích ở lần đầu trong thân bài, không tính lỗi. Title không cần giải thích.
 
-**Cách làm:** viết sapo **sau cùng**, khi thân bài đã xong. Viết nháp 3 câu đầu khác kiểu (tình huống, câu trả lời thẳng, điều hay nhầm), chọn câu cụ thể nhất rồi viết tiếp; không chép bản nháp vào file. Bài cùng loạt đã có thì Grep sapo của các bài đó, không mở giống nhau.
+**Cách làm:** viết sapo **sau cùng**, khi thân bài đã xong. Viết nháp 3 câu đầu khác kiểu (tình huống, câu hỏi, điều bất ngờ), chọn câu sát người đọc nhất rồi viết tiếp; không chép bản nháp vào file. Bài cùng loạt đã có thì Grep sapo của các bài đó, không mở và không kết giống nhau.
 
-**Ví dụ sai:** "Chip LED Luxeon là chip của hãng Lumileds. Với đèn nhà xưởng, bốn dòng đáng biết là 5050 HE Plus, HL2X, HL4X... Bài so các dòng đó, tính số mắt chip theo công suất đèn và chỉ cách kiểm chip thật." (định nghĩa không ai hỏi, dồn mã, kết bằng mục lục)
+**Ví dụ sai:**
+- "Chip LED Luxeon là chip của hãng Lumileds. Với đèn nhà xưởng, bốn dòng đáng biết là 5050 HE Plus, HL2X, HL4X... Bài so các dòng đó, tính số mắt chip theo công suất đèn và chỉ cách kiểm chip thật." (định nghĩa không ai hỏi, dồn mã, kết bằng mục lục)
+- "Khoảng chênh đó thường đến từ chip LED, vật liệu làm đèn và chính sách của từng nơi bán, nên nếu chỉ nhìn số W thì khó biết mức giá nào là hợp lý." (câu giải thích, để thân bài)
 
-**Ví dụ đúng** (học cách nghĩ, không chép khuôn câu; script cảnh báo khi câu đầu sapo giống bài khác):
-- "Đèn highbay là đèn LED công suất lớn, thường từ 100W, treo ở trần cao từ khoảng 6 m trong nhà xưởng, nhà kho. Trần thấp hơn mức đó mà vẫn dùng highbay thì dễ chói. Vì vậy hãy đo chiều cao lắp trước, rồi mới chọn công suất và góc chiếu." (từ khóa "là gì")
-- "Chọn nguồn Meanwell vừa khít công suất đèn thì nguồn phải chạy đầy tải giữa xưởng mái tôn nóng. Đèn 100W nên đi với nguồn từ 125W, đèn 150W nên lên loại 240W. Chọn đúng công suất rồi, bạn còn phải tránh hàng nhái, vì chính hãng cũng cảnh báo có nguồn giả trên thị trường."
-
-- "Chọn công suất đèn nhà xưởng theo cảm tính, chủ xưởng dễ gặp cảnh trần cao mà nền vẫn tối, hoặc trần thấp mà đèn chói. Nên chốt chiều cao lắp trước, rồi mới tính theo diện tích và độ rọi cần có. Bài viết này hướng dẫn bạn tính từ ba số đo đó, để biết cần mua bao nhiêu đèn trước khi xin báo giá." (có câu giới thiệu bài, đủ vấn đề, giải pháp, lợi ích)
+**Ví dụ đúng** (người dùng chốt 31/12/2026; học giọng và cách nối ý, không chép khuôn câu; script cảnh báo khi câu đầu sapo giống bài khác):
+- "Cách đấu LED nguồn 12V không quá khó, nhưng người lần đầu tự làm vẫn dễ lúng túng vì sợ nối nhầm dây hoặc chọn sai bộ nguồn. HLB chia sẻ 5 cách đấu kèm sơ đồ và các bước thực hiện chi tiết, để bạn làm theo và tự lắp đèn tại nhà." (cách đấu LED nguồn 12V)
+- "Đèn chiếu sáng kho lạnh phải hoạt động trong môi trường nhiệt độ thấp, hơi ẩm cao và thường xuyên đọng sương, nên không thể chọn như đèn cho kho thường. Dưới đây là 8 mẫu đèn kèm thông số và độ sáng cần có ở từng khu vực, giúp chủ kho chọn được loại phù hợp." (đèn chiếu sáng kho lạnh)
+- "Khi tham khảo báo giá đèn LED chống cháy nổ, nhiều người bất ngờ vì hai bộ đèn cùng công suất lại có giá cách nhau rất xa. Chẳng hạn, đèn highbay 100W có loại khoảng 4,5 triệu đồng, có loại lên tới 9 triệu đồng một bộ. Mời bạn xem giá tham khảo theo từng hãng, từng loại đèn dưới đây để dễ so sánh và dự trù chi phí." (báo giá đèn LED chống cháy nổ)
+- "Khi thấy đèn nhấp nháy, sáng mờ hoặc đang sáng thì tắt, nhiều người chưa tìm cách sửa chữa bóng đèn cao áp mà thay ngay bóng mới. Thế nhưng không ít trường hợp thay xong đèn vẫn không sáng, vì lỗi nằm ở chấn lưu, dây dẫn hoặc nguồn điện. Cùng HLB tìm đúng nguyên nhân qua 7 lỗi thường gặp để tránh tốn tiền thay bóng oan." (sửa chữa bóng đèn cao áp)
+- "Bạn chuẩn bị xây xưởng và cần một bản vẽ nhà xưởng 18m để hình dung trước khi làm việc với đơn vị thiết kế? Một sai sót nhỏ trên giấy, nếu đến lúc thi công mới phát hiện, sẽ tốn kém và kéo dài tiến độ. Tham khảo 3 bản vẽ mẫu và những tiêu chuẩn quan trọng dưới đây để bạn tự tin hơn khi kiểm tra bản vẽ." (bản vẽ nhà xưởng 18m)
 
 ### 2.2 Đoạn trả lời nhanh, ví dụ tính toán
-- Đoạn trả lời nhanh (Knowledge 8.1) đặt ngay sau sapo, hoặc gộp với sapo khi sapo đã trả lời thẳng câu hỏi chính.
+- Đoạn trả lời nhanh (Knowledge 8.1) đặt ngay sau sapo, hoặc gộp với sapo khi sapo đã trả lời thẳng câu hỏi chính (thường là từ khóa "là gì", giá). Không nhồi câu trả lời vào sapo chỉ để gộp.
 - Phần trước H2 đầu tiên chỉ có sapo, đoạn trả lời nhanh và ảnh đầu bài, không thêm đoạn dẫn link hay giới thiệu HLB (22/12/2026).
 - Video, khối trích dẫn (không bắt buộc) theo Knowledge 9.8; nhắc kỹ sư Quốc Việt một lần khi người dùng đã xác nhận ý đó ở outline (9.9, 24/12/2026).
 - Ví dụ tính toán theo Knowledge 8.2 (MF theo môi trường, làm tròn số đèn lên).
