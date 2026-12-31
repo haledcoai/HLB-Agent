@@ -46,7 +46,7 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
 - Số dự án, tên công trình, tên khách hàng. Trang Dự án hiện có rất ít bài, không tự suy ra quy mô. Câu chung "được nhiều dự án tin dùng" thì được dùng (file 1 mục 3).
 - Chứng nhận, kết quả thử nghiệm của từng model.
 - Giá đại lý, giá dự án.
-- Quy mô, năng lực sản xuất, thời gian giao hàng cụ thể.
+- Quy mô, năng lực sản xuất, thời gian giao hàng cụ thể ngoài mức ở mục 1.1.
 - Người duyệt kỹ thuật.
 
 **Không dùng:** các câu ở mục 5.
@@ -66,7 +66,7 @@ Thông tin HLB cần cho bài mà thiếu thì để `[CẦN BỔ SUNG: ...]` (t
 
 **Đổi trả theo nhu cầu khách hàng:** đổi công suất, model, linh kiện... trong vòng 15 ngày, khách chịu phí 10% giá trị hàng hóa.
 
-**Giao hàng:** giao toàn quốc từ kho Hà Nội và kho HCM, thời gian tùy khu vực (không nêu số ngày cụ thể). Miễn phí giao hàng khi đơn trên 5 triệu đồng và trong bán kính 10 km tính từ văn phòng Xuân Đỉnh (Hà Nội) hoặc từ kho hàng HCM (người dùng chốt 31/12/2026).
+**Giao hàng:** giao toàn quốc từ kho Hà Nội và kho HCM. Đơn hàng lẻ giao nhanh nhất trong vòng 24 giờ sau khi xuất hóa đơn; hàng dự án giao theo thỏa thuận hoặc theo tiến độ bên dự án yêu cầu (người dùng chốt 31/12/2026, thay quy tắc "không nêu số ngày"). Nhắc mốc 24 giờ thì phải nói rõ là đơn hàng lẻ, không hứa 24 giờ cho dự án. Bài đã viết "thời gian tùy khu vực" thì giữ, không cần sửa. Miễn phí giao hàng khi đơn trên 5 triệu đồng và trong bán kính 10 km tính từ văn phòng Xuân Đỉnh (Hà Nội) hoặc từ kho hàng HCM (người dùng chốt 31/12/2026).
 
 **Thời hạn bảo hành: 24 tháng (2 năm) cho mọi thương hiệu HLB phân phối** (người dùng chốt 30/12/2026): HALEDCO, dòng BUFO, B-series, B8 DX, Philips, Rạng Đông, Điện Quang, MPE. Đây là chính sách của HLB, áp dụng cho đèn mua tại HLB.
 
