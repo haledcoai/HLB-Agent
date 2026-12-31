@@ -38,7 +38,7 @@ Việt Nam có bộ TCVN 10888 dựa trên bản IEC cũ hơn. Đèn đạt chu�
 
 Loại đơn lắp 1 bóng, loại đôi lắp 2 bóng trong cùng một thân. Với cùng loại bóng, quang thông (lượng ánh sáng đèn phát ra, đơn vị lm) của bộ đôi gần gấp đôi bộ đơn. Đổi lại, bộ đôi to và nặng hơn, cần giá treo hoặc điểm bắt trần chắc hơn.
 
-- **Loại đơn** hợp với hành lang, phòng ắc quy, trạm bơm, kho nhỏ trần 3-4 m, nơi chỉ cần đủ sáng để đi lại và thao tác đơn giản.
+- **Loại đơn** hợp với hành lang, phòng ắc quy, trạm bơm, kho nhỏ trần 3-4 m, nơi chỉ cần đủ sáng để đi lại và kiểm tra thiết bị.
 - **Đèn chống cháy nổ 1m2 đôi** hợp với kho có kệ, phòng pha chế sơn, khu cân trộn hóa chất, nơi người làm cần nhìn rõ nhãn thùng, vạch chia trên dụng cụ.
 
 [ẢNH: Bộ đèn chống nổ 1m2 loại đơn và loại đôi đặt cạnh nhau để so sánh kích thước | alt: Đèn chống cháy nổ 1m2 đơn và đôi đặt cạnh nhau | tên file: den-chong-no-1m2-don-va-doi-so-sanh.jpg]
@@ -183,7 +183,7 @@ Bảng dưới là kinh nghiệm phổ biến khi chúng tôi tư vấn cho kho 
 | Chiều cao lắp | Loại khu | Gợi ý | Lý do |
 |---|---|---|---|
 | 3-4 m | Hành lang, trạm bơm, phòng ắc quy | Loại đơn | Cần đủ sáng để đi lại, phòng hẹp |
-| 3-4 m | Kho có kệ, phòng pha chế | Loại đôi | Cần đọc nhãn, thao tác cân đong |
+| 3-4 m | Kho có kệ, phòng pha chế | Loại đôi | Cần đọc nhãn, cân đong |
 | 4-6 m | Kho hóa chất, kho sơn rộng | Loại đôi, bố trí dày hơn | Ánh sáng bóng tuýp tỏa rộng, xuống sàn yếu dần khi treo cao |
 | Trên 6 m | Kho cao, xưởng sản xuất | Cân nhắc đèn kiểu highbay chống nổ | Bộ 1m2 phải lắp rất dày mới đủ độ rọi |
 

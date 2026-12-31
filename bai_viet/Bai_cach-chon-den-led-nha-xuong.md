@@ -52,11 +52,11 @@ Giá trị trên là mức tối thiểu cho từng loại công việc. Các ng
 
 ### Vì sao không nên dùng một mức độ rọi cho cả xưởng
 
-Một xưởng thường có kho, lối đi và khu thao tác nằm chung một mái. Nếu lấy mức 500 lux của khu lắp ráp tinh áp cho cả kho, bạn sẽ lắp thừa đèn ở phần diện tích chỉ cần 100 lux.
+Một xưởng thường có kho, lối đi và khu đứng máy, lắp ráp nằm chung một mái. Nếu lấy mức 500 lux của khu lắp ráp tinh áp cho cả kho, bạn sẽ lắp thừa đèn ở phần diện tích chỉ cần 100 lux.
 
 Cách làm hợp lý là chia mặt bằng thành các vùng, tính riêng từng vùng, rồi bổ sung đèn cục bộ tại bàn thao tác nếu một vài vị trí cần sáng hơn hẳn. Cách này thường rẻ hơn nâng độ rọi chung cho toàn xưởng.
 
-[ẢNH: Sơ đồ mặt bằng xưởng chia vùng kho, lối đi, khu thao tác, mỗi vùng một màu | alt: Sơ đồ chia mặt bằng nhà xưởng thành các vùng theo độ rọi | tên file: so-do-chia-vung-do-roi-mat-bang-xuong.jpg]
+[ẢNH: Sơ đồ mặt bằng xưởng chia vùng kho, lối đi, khu đứng máy, mỗi vùng một màu | alt: Sơ đồ chia mặt bằng nhà xưởng thành các vùng theo độ rọi | tên file: so-do-chia-vung-do-roi-mat-bang-xuong.jpg]
 
 Có độ rọi từng vùng rồi, câu hỏi tiếp theo là treo đèn ở độ cao nào thì cần bao nhiêu W.
 

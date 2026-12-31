@@ -39,7 +39,7 @@ Bốn tên gọi này hay bị dùng lẫn. Bảng dưới chỉ ra mỗi tên n
 
 Cách nhớ nhanh là nhà xưởng và nhà kho nói về cái nhà, còn nhà máy nói về cả cơ sở. Một nhà máy cơ khí, chẳng hạn, gồm nhà sản xuất chính, kho hàng, tòa nhà văn phòng và sân bãi, mỗi công trình có chiều cao và mặt bằng riêng.
 
-Sự khác biệt này ảnh hưởng tới đèn. Xưởng có người thao tác trên máy suốt ca nên cần ánh sáng đều và đủ mạnh ở mặt làm việc, còn kho thường đặt mức sáng thấp hơn khu thao tác. Khi nhờ tư vấn hay xin báo giá, bạn nên nói rõ cần đèn cho công trình nào trong cơ sở của mình.
+Sự khác biệt này ảnh hưởng tới đèn. Xưởng có công nhân đứng máy suốt ca nên cần ánh sáng đều và đủ mạnh ở mặt làm việc, còn kho thường đặt mức sáng thấp hơn khu sản xuất. Khi nhờ tư vấn hay xin báo giá, bạn nên nói rõ cần đèn cho công trình nào trong cơ sở của mình.
 
 Tên gọi đã rõ, bước tiếp theo là đọc bản vẽ của một nhà xưởng, bắt đầu từ ba con số khẩu độ, bước cột và cao độ.
 

@@ -19,7 +19,7 @@
 ## SEO và ảnh
 - Từ khóa chính (Rank Math): Đèn LED nhà xưởng B3-120
 - SEO title: Đèn LED nhà xưởng B3-120 chóa sâu, cánh nhôm dài, 120W
-- Meta description: Đèn LED nhà xưởng B3-120 công suất 120W, 15.600 lm, chóa sâu giảm chói cho khu thao tác, thân cánh nhôm dài. Xem cách chọn chóa, số đèn và nhận báo giá.
+- Meta description: Đèn LED nhà xưởng B3-120 công suất 120W, 15.600 lm, chóa sâu giảm chói cho người đứng máy, thân cánh nhôm dài. Xem cách chọn chóa, số đèn và nhận báo giá.
 - `den-led-nha-xuong-B3-120-choa-90.jpg`: alt "Chóa nhôm sâu 90 độ của đèn LED nhà xưởng B3-120"
 - `canh-tan-nhiet-cua-den-led-nha-xuong-B3-120.jpg`: alt "Cánh tản nhiệt nhôm dài của đèn LED nhà xưởng B3-120 khi chưa lắp chóa"
 - `den-led-nha-xuong-B3-120-than-nhom.jpg`: alt "Đèn LED nhà xưởng B3-120 treo thẳng đứng với móc xích trên đỉnh"

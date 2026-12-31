@@ -60,7 +60,7 @@ Chip Epistar tốt ở mức tầm trung, và độ phù hợp phụ thuộc và
 
 - **Nguồn cung rộng:** nhiều hãng đèn dùng chip này nên dễ có hàng, dễ thay thế khi cần bảo hành.
 - **Giá chip thấp hơn:** theo mặt bằng chung của thị trường, chip Epistar rẻ hơn chip của Cree, Bridgelux, Lumileds hay Samsung, nên đèn cùng công suất thường có giá thấp hơn.
-- **Đủ dùng cho xưởng khô:** xưởng, kho thao tác trong nhà, nhiệt độ ổn định không đòi hỏi chip chịu tải khắt khe.
+- **Đủ dùng cho xưởng khô:** xưởng, kho trong nhà, nhiệt độ ổn định không đòi hỏi chip chịu tải khắt khe.
 
 **Hạn chế:**
 

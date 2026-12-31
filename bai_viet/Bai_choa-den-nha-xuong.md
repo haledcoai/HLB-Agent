@@ -67,7 +67,7 @@ Chóa nhôm phổ biến chia thành sáu góc. Góc ghi trên chóa là căn c�
 
 ### Chóa sâu 45-90 độ cho trần cao
 
-Chóa từ 45 đến 90 độ gom ánh sáng thành chùm hẹp, nên hợp trần cao và khu thao tác cần sáng tập trung như bàn máy, dây chuyền lắp ráp. Theo kinh nghiệm phổ biến, trần 8-12 m dùng chóa 45-80 độ, còn chóa 90 độ dùng cho trần 5-8 m.
+Chóa từ 45 đến 90 độ gom ánh sáng thành chùm hẹp, nên hợp trần cao và nơi cần sáng tập trung như bàn máy, dây chuyền lắp ráp. Theo kinh nghiệm phổ biến, trần 8-12 m dùng chóa 45-80 độ, còn chóa 90 độ dùng cho trần 5-8 m.
 
 Giá phải trả là mỗi đèn phủ vùng sàn nhỏ hơn, nên phải lắp dày hơn để không còn khoảng tối giữa các đèn.
 
