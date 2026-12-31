@@ -49,10 +49,31 @@ def test_cach_viet_model():
     assert k.tim_model("Highbay B11-200w") == ["B11-200"]
     assert k.tim_model("B11-200W và B1-200") == ["B11-200", "B1-200"]
     assert k.tim_model("BUFO1-200W") == ["BUFO1-200"]
-    assert k.tim_model("Philips BY239P LED180 PSU GM G2") == ["BY239P"]
+    assert k.tim_model("Philips BY239P LED180 PSU GM G2") == ["BY239P LED180"]
+    assert k.tim_model("Philips BY698P G5 LED200 121W, BY518P SE LED140, BY239P") == ["BY698P LED200", "BY518P LED140", "BY239P"]
+    assert k.tim_model("MPE HBE2-100T, LHB-200T, HERA 1-100") == ["HBE2-100T", "LHB-200T", "HERA 1-100"]
+    assert k.tim_model("HB03 PLUS 290/100W và HB04 300/100W") == ["HB03 PLUS 290/100W", "HB04 300/100W"]
     assert k.tim_model("BY698P-120 G3") == ["BY698P-120"]
     assert k.tim_model("BD HB02L 430/100W") == ["HB02L 430/100W"]
     assert k.tim_model("https://x.com/den-led-nha-xuong-100w/") == []  # slug viet thuong khong phai model
+
+
+def test_mau_moi_doi_chieu_so():
+    """31/12/2026: O CSV viet bang chu phai so duoc; "BY239P" viet tat so voi ca dong, ma day du chi so voi chinh no."""
+    r = {"name": "", "brand": "Rạng Đông", "cert": "", "ip": "IP65", "price": "1143000", "w": "100", "pf": "từ 0,6",
+         "lm": "9.500 lm (3000K), 10.000 lm (4000K, 6500K)", "life": "50.000 giờ (L70)", "ra": "Từ 70"}
+    c = k.chuan_dong_csv(r)
+    assert (c["lm"], c["life"], c["ra"], c["pf"]) == ("9500/10000", "50000", ">70", ">0.6"), c
+    m = {"HB04 300/100W": c, "BY239P LED130": dict(c, lm="13000"), "BY239P LED260": dict(c, lm="26000")}
+
+    def canh_bao(dong):
+        rep = k.Report()
+        k.check_against_csv(rep, [(1, dong)], m, "csv")
+        return " ".join(x for t in ("LỖI", "CẢNH BÁO") for _, x in rep.items[t])
+    assert not canh_bao("HB04 300/100W cho 10.000 lm, Ra 80, tuổi thọ 50.000 giờ.")
+    assert "quang thông" in canh_bao("HB04 300/100W cho 12.000 lm.")
+    assert not canh_bao("Philips BY239P cho 26.000 lm.")
+    assert "quang thông" in canh_bao("Philips BY239P LED130 cho 26.000 lm.")
 
 
 def _models():
@@ -889,7 +910,9 @@ def test_get_rut_gon_giu_loi_nguoi_dung():
 def test_dem_dong_den_da_dung():
     """Luan phien model: dem so bai co nhac dong den trong phan B, khong tinh phan C, khong nham B1 voi B11, L70B10."""
     ten = {"Đèn LED highbay BUFO4-50": "BUFO4", "Đèn B5-100": "B5", "Đèn B8 DX-150": "B8 DX",
-           "Philips BY698P-120 G3": "BY698P", "Rạng Đông BD HB02L 430/100W": "HB02L"}
+           "Philips BY698P-120 G3": "BY698P", "Rạng Đông BD HB02L 430/100W": "HB02L",
+           "Rạng Đông HB03 PLUS 290/100W": "HB03 PLUS", "Rạng Đông HB04 300/100W": "HB04", "Điện Quang HERA 1-100": "HERA",
+           "MPE HBE2-100T 100W": "HBE2"}
     for t, d in ten.items():
         assert loc_san_pham.dong_den(t) == d, (t, loc_san_pham.dong_den(t))
     with tempfile.TemporaryDirectory() as d:

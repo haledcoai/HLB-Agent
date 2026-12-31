@@ -47,7 +47,7 @@ def file_moi_nhat():
 
 def dong_den(ten):
     """Ten dong cua model: BUFO4-50 -> BUFO4, B5-100 -> B5, BY698P-120 G3 -> BY698P, BD HB02L 430/100W -> HB02L."""
-    m = re.search(r"\b(B8 DX|BUFO\d|BY\d+P|HB\d{2}L|[A-Z]+\d{0,2}(?=-\d{2,3}))", ten.upper())
+    m = re.search(r"\b(B8 DX|BUFO\d|BY\d+P|HB\d{2}(?:L| PLUS)?|HERA|[A-Z]+\d{0,2}(?=-\d{2,3}))", ten.upper())
     return m.group(1) if m else None
 
 
@@ -59,7 +59,7 @@ def so_bai_da_dung(dong, thu_muc=None):
             t = fh.read().upper()
         t = re.split(r"^# C\.", re.split(r"^# B\.[^\n]*", t, maxsplit=1, flags=re.M)[-1], maxsplit=1, flags=re.M)[0]
         for d in dem:
-            duoi = r"\b" if re.match(r"B8 DX|BUFO\d|BY\d+P|HB\d{2}L", d) else r"-\d{2,3}"
+            duoi = r"\b(?! PLUS)" if re.match(r"B8 DX|BUFO\d|BY\d+P|HB\d{2}|HERA", d) else r"-\d{2,3}"
             dem[d] += bool(re.search(r"\b" + d + duoi, t))
     return dem
 

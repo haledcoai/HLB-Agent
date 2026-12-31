@@ -968,7 +968,7 @@ def check_san_pham_dm(rep, article, body):
         rep.error(None, "Chưa có danh sách sản phẩm của danh mục. Chạy python tools/danh_muc.py doc <slug> trước khi viết")
         return
     ten = set(tim_model(" ".join(s["ten"] for s in sp)))
-    ten |= {m.group(1) for m in (re.match(r"(BY\d{3}P)-", c) for c in ten) if m}  # bai ghi tat "BY218P"
+    ten |= {m.group(1) for m in (re.match(r"(BY\d{3}P)[ -]", c) for c in ten) if m}  # bai ghi tat "BY218P"
     for no, line in body:
         for code in sorted(set(tim_model(PLACEHOLDER.sub(" ", line)))):
             if code not in ten:
@@ -1181,12 +1181,16 @@ def check_placeholders(rep, body, notes):
 # Ma model: chu hoa dau, chu hoa/so, gach, so, "w"/"W" tuy y (B1-100, B11-200w, BUFO1-200w, BY218P-200w, HLEP1-80w);
 # den Rang Dong "HB02L 430/100W"; Philips "BY239P" (CSV ghi "BY239P LED180 PSU GM G2", khong co gach).
 # Truoc 21/12/2026 regex doi 2 chu cai dau va chi nhan "W" hoa nen bo sot 73/113 dong CSV (ca dong B1..B11).
+# 31/12/2026: them MPE "HBE2-100T", Dien Quang "HERA 1-100", Rang Dong "HB03 PLUS 290/100W", "HB04 300/100W"; Philips moi
+# "BY698P G5 LED200" la mot ma rieng theo so LED (truoc day moi "BY239P LED..." gop chung mot dong). Viet tat "BY239P" la ca dong.
 # Ma tieu chuan viet co gach (ISO-9001, LM-80, IP-65) khong phai model (22/12/2026).
-MODEL = re.compile(r"\b(?!(?:ISO|IEC|TCVN|QCVN|EN|CIE|LM|TM|IP|IK|CRI|RA)-)(?:[A-Z][A-Z0-9]*-\d+[Ww]?|HB0\dL \d+/\d+W|BY\d{3}P(?![\w-]))\b")
+MODEL = re.compile(r"\b(?!(?:ISO|IEC|TCVN|QCVN|EN|CIE|LM|TM|IP|IK|CRI|RA)-)(?:(?:HBE\d?|LHB)-\d+T|HERA \d-\d+[Ww]?|"
+                   r"[A-Z][A-Z0-9]*-\d+[Ww]?|HB0\d(?:L| PLUS)? \d+/\d+W|BY\d{3}P(?: SE| G\d)? LED\d+|BY\d{3}P(?![\w-]))\b")
 
 
 def chuan_model(code):
     """Ma so sanh: bo chu W cuoi sau gach (CSV ghi lan "B1-200" va "B11-200w", bai co the ghi "B11-200W")."""
+    code = re.sub(r"^(BY\d{3}P)(?: SE| G\d)? (LED\d+)$", r"\1 \2", code)
     return re.sub(r"(-\d+)[Ww]$", r"\1", code)
 
 
@@ -1194,15 +1198,40 @@ def tim_model(text):
     return [chuan_model(c) for c in MODEL.findall(text)]
 
 
+def chuan_dong_csv(row):
+    """O CSV viet bang chu (mau dang tu 28/12/2026) ve dang so de so duoc: "13.000 lm (3000K), 14.000 lm (6500K)" ->
+    "13000/14000"; "50.000 giờ (L70)" -> "50000"; "Từ 70" -> ">70"."""
+    row = dict(row)
+    lm = re.findall(r"(\d[\d.]*)\s*lm\b", row.get("lm") or "")
+    if lm:
+        row["lm"] = "/".join(x.replace(".", "") for x in lm)
+    m = re.match(r"(\d[\d.]*)\s*giờ", row.get("life") or "")
+    if m:
+        row["life"] = m.group(1).replace(".", "")
+    for cot in ("ra", "pf"):
+        m = re.match(r"từ\s+(\d+(?:[.,]\d+)?)$", (row.get(cot) or "").strip(), re.I)
+        if m:
+            row[cot] = ">" + m.group(1).replace(",", ".")
+    return row
+
+
+def dong_cua(models, codes):
+    """{ma: dong CSV} cua cac ma co trong CSV. Viet tat ca dong Philips ("BY239P") thi lay moi mau cua dong do."""
+    out = {}
+    for code in codes:
+        if code in models:
+            out[code] = models[code]
+        elif re.fullmatch(r"BY\d{3}P", code):
+            out.update({c: r for c, r in models.items() if re.match(code + r"[ -]", c)})
+    return out
+
+
 def load_csv(path):
     models = {}
     with open(path, encoding="utf-8-sig") as f:
         for row in csv.DictReader(f):
             for code in tim_model(row["name"]):
-                models[code] = row
-                m = re.match(r"(BY\d{3}P)-", code)
-                if m:
-                    models.setdefault(m.group(1), row)  # bai ghi tat "BY218P"
+                models[code] = chuan_dong_csv(row)
     return models
 
 
@@ -1315,19 +1344,20 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
         # Dong co model: so voi chung nhan cua chinh model do (it nhat mot model trong dong co); dong khong co model
         # (cau chung ve hang): so voi ca CSV. Truoc 21/12/2026 luon so voi ca CSV nen model chi co CE, RoHS
         # van gan duoc ISO. "ISO 9001" la tieu chuan he thong, de check_standard xu ly.
-        ma = [models[x] for x in dict.fromkeys(tim_model(text)) if x in models]
+        ma_dong = dong_cua(models, dict.fromkeys(tim_model(text)))
+        ma = list(ma_dong.values())
         cho_phep = certs_cua(ma) if ma else certs_csv
         for c in CERTS:
             mau = r"(?<![\w-])%s(?![\w-])" % re.escape(c) + (r"(?!\s?\d)" if c == "ISO" else "")
             if re.search(mau, text) and c.lower() not in cho_phep:
-                if re.search(r"philips|rạng đông|điện quang|signify", text, re.I) and \
+                if re.search(r"philips|rạng đông|điện quang|signify|\bmpe\b", text, re.I) and \
                         not any(re.search(r"cao cấp|haledco", r.get("brand", ""), re.I) for r in ma):
                     rep.warn(no, "Chứng nhận \"%s\" của hãng khác: chỉ giữ khi hãng công bố, ghi nguồn ở phần C" % c)
                     continue
                 if ma:
                     rep.error(no, "Chứng nhận \"%s\" không có trong %s cho %s (CSV ghi: %s). Chỉ nêu chứng nhận trang "
                                   "sản phẩm công bố, chưa có nguồn thì để [CẦN KIỂM TRA]"
-                              % (c, csv_name, ", ".join(x for x in dict.fromkeys(tim_model(text)) if x in models),
+                              % (c, csv_name, ", ".join(ma_dong),
                                  "; ".join(dict.fromkeys(r.get("cert", "") for r in ma))))
                 else:
                     rep.error(no, "Chứng nhận \"%s\" không có trong %s. Chỉ nêu chứng nhận trang sản phẩm công bố, "
@@ -1345,9 +1375,9 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
             continue
         known = {}
         for code in codes:
-            if code in models:
-                known[code] = models[code]
-            else:
+            dong = dong_cua(models, [code])
+            known.update(dong)
+            if not dong:
                 goc = {chuan_model(c): c for c in MODEL.findall(text)}  # bao dung cach viet trong bai (TL3-9W)
                 rep.warn(no, "Model %s không có trong %s, kiểm tra lại tên model" % (goc.get(code, code), csv_name))
         if not known:
