@@ -11,7 +11,7 @@ SP = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "
 CHINH_SACH = "<h2>Chính sách đảm bảo của công ty</h2>"
 # Vi du, phep tinh, tinh huong gia dinh khong duoc lam heading (nguoi dung chot 30/12/2026)
 HEADING_VI_DU = r"\bví dụ\b|^tính |^xếp |^áp dụng cho|phương án cho|\bm²|\d+ x \d+|cần bao nhiêu đèn|cần mấy đèn|\d+ đèn\b"
-CAM = (r"—|–|100%|duy nhất|hoàn hảo|tốt nhất|rẻ nhất|hàng đầu|vượt trội|siêu sáng|quý khách|haledco\.com|đáng chú ý là"
+CAM = (r"\([^()]*zalo[^()]*\)|—|–|100%|duy nhất|hoàn hảo|tốt nhất|rẻ nhất|hàng đầu|vượt trội|siêu sáng|quý khách|haledco\.com|đáng chú ý là"
        r"|của trang này|file đo|hãng không công bố|hỏi thêm hãng|hỏi lại hãng|giải pháp tối ưu|đóng vai trò quan trọng"
        r"|Ngoài ra, .*Ngoài ra, .*Ngoài ra, ")
 

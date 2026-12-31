@@ -1,6 +1,6 @@
 # VIẾT MÔ TẢ SẢN PHẨM CHO DENLEDNHAXUONGCAOCAP.COM
 
-Phiên bản: 30/12/2026 (file mới, lập sau khi người dùng bác nội dung sản phẩm đợt 1-6: "văn phong cộc lốc, dạng tổng hợp thông tin", "không thấy bài viết SEO nào lại để ví dụ làm Heading 2").
+Phiên bản: 31/12/2026, mở đầu theo file 2 mục 1.2. Bản đầu: 30/12/2026 (file mới, lập sau khi người dùng bác nội dung sản phẩm đợt 1-6: "văn phong cộc lốc, dạng tổng hợp thông tin", "không thấy bài viết SEO nào lại để ví dụ làm Heading 2").
 
 Đọc `1_Project_Instructions_HLB.md` (file 1) trước: quy tắc cốt lõi, dữ liệu, giọng văn, phần Cấm, mục 7.2.1 Diễn đạt liền mạch áp nguyên cho mô tả sản phẩm. File này chỉ ghi phần riêng. Mẫu để theo: `san_pham/by778p-led300-155w/mo_ta.html`.
 
@@ -12,7 +12,7 @@ Người đọc đã tìm đến đúng một mẫu đèn, muốn biết đèn n
 
 | Thứ tự | Phần | Nội dung |
 |---|---|---|
-| 1 | Mở đầu, 2 đoạn, không heading | Đoạn 1: sản phẩm là gì, thuộc dòng nào của hãng, điểm mạnh nhất và lợi ích của điểm đó. Đoạn 2: phù hợp với công trình nào, vì sao. Câu đầu có từ khóa chính |
+| 1 | Mở đầu, một đoạn 3-4 câu (60-110 từ), không heading | Theo file 2 mục 1.2 (người dùng chốt 31/12/2026): đặc điểm nổi bật kèm lợi ích, nơi phù hợp, chứng nhận, bảo hành, câu cuối nêu ưu đãi và kêu gọi kèm hotline, khác cách nói với các mẫu cùng dòng. Câu đầu có từ khóa chính. Lý do hợp từng công trình nói kỹ ở phần Ứng dụng |
 | 2 | H2 Đặc điểm nổi bật (hoặc Ưu điểm) của đèn | 3-4 H3, mỗi H3 một ưu điểm thật của mẫu, viết thành đoạn |
 | 3 | H2 Thông số kỹ thuật | Chỉ có bảng, dòng đầu là Model. Ngay sau bảng phải là H2 khác (công cụ chuyển bảng sang ô riêng của theme) |
 | 4 | H2 Ứng dụng của đèn | Công trình phù hợp và lý do, rồi trường hợp nên chọn mẫu khác |

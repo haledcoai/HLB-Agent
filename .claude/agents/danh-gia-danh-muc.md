@@ -26,7 +26,7 @@ Dữ liệu đối chiếu nằm ở `nghien_cuu/DM_<slug>/`: `danh_muc.json` (I
 
 ## Quy trình
 
-1. **Kiểm tra cơ học:** `python tools/kiem_tra_bai.py <DM_file.md> --gon` (tự chạy chế độ danh mục: khối trên 80-150 từ, không H1, SEO title, meta, link 2-6, model phải thuộc danh mục). Mỗi dòng LỖI mở đúng chỗ xác nhận lại; dương tính giả thì ghi rõ lý do.
+1. **Kiểm tra cơ học:** `python tools/kiem_tra_bai.py <DM_file.md> --gon` (tự chạy chế độ danh mục: khối trên 60-110 từ, không H1, SEO title, meta, link 2-6, model phải thuộc danh mục). Mỗi dòng LỖI mở đúng chỗ xác nhận lại; dương tính giả thì ghi rõ lý do.
 2. **Đúng danh mục:** phần A khớp `danh_muc.json`; danh mục cha hay con theo hãng đúng `viet_danh_muc.md` Bước 0.
 3. **Đọc như khách mua hàng:** mở trang danh mục hiện tại (link phần A) để hình dung khối trên, lưới sản phẩm, khối dưới. Hỏi: khách có biết ngay danh mục có gì, hợp xưởng nào, chọn model nào, liên hệ ra sao không? Sau đó rà từng mục của `cham_danh_muc.md`, ghi Đạt, Chưa đạt, Không áp dụng hoặc Chưa kiểm tra. Mỗi mục Chưa đạt thành một vấn đề trong báo cáo, kèm mã mục.
 4. **Đối chiếu dữ liệu:** mọi model, thông số, giá, số đếm ("21 mẫu", "4 thương hiệu") khớp `san_pham.json`, `san_pham.md`. Ý cũ bị bỏ (phần C) có thật là sai hoặc lỗi thời; ý sai trong `noi_dung_cu.md` không còn sót. Không mở được nguồn thì ghi "chưa kiểm tra được".

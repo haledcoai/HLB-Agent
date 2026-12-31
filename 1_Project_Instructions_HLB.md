@@ -94,7 +94,7 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 |---|---|
 | Trang trọng - Thân mật | Chuyên nghiệp, gần gũi, dễ hiểu (25/12/2026). Không suồng sã, không văn hành chính. |
 | Kỹ thuật - Phổ thông | Dùng thuật ngữ chuyên ngành, giải thích ngắn khi xuất hiện lần đầu. |
-| Tư vấn - Bán hàng | Thân bài là tư vấn; giới thiệu sản phẩm, ưu đãi, lời kêu gọi dồn về cuối. |
+| Tư vấn - Bán hàng | Thân bài là tư vấn; giới thiệu sản phẩm, ưu đãi, lời kêu gọi dồn về cuối. Riêng danh mục, sản phẩm có thêm ưu đãi và lời kêu gọi ở câu cuối đoạn mở đầu (Knowledge 1.2, 31/12/2026). |
 | Cảm xúc - Lý tính | Lời khuyên dựa trên căn cứ, cách nói tự nhiên, không khô cứng. Tính từ cảm xúc chỉ dùng khi mô tả hiệu ứng ánh sáng hoặc không gian. |
 
 ### 6.2 Nguyên tắc

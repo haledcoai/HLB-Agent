@@ -968,6 +968,26 @@ def test_sapo_mau():
     assert chay("Chọn đèn nhà xưởng sai thì nền tối. " * 12, "đèn nhà xưởng")[1]
 
 
+def test_mo_dau_danh_muc_san_pham():
+    """Knowledge 1.2 (31/12/2026): vi du mau dung do dai, khong loi; ngoac Zalo sau hotline bi nhac."""
+    import kiem_san_pham
+    with open(os.path.join(k.ROOT, "2_Knowledge_Du_lieu_tham_chieu_HLB.md"), encoding="utf-8") as fh:
+        muc = fh.read().split("### 1.2 ")[1].split("\n## ")[0]
+    mau = re.findall(r'^- (?:Danh mục|Sản phẩm): "(.+)"$', muc, re.M)
+    assert len(mau) == 2
+
+    def chay(s):
+        rep = k.Report()
+        k.check_text(rep, [(1, s)])
+        return rep.items["LỖI"], rep.items["CẢNH BÁO"]
+    for s in mau:
+        assert 60 <= len(s.split()) <= 110 and chay(s) == ([], []), chay(s)
+        assert not re.search(kiem_san_pham.CAM, s, re.I)
+    for s in ("Gọi hotline 0967569588 (có Zalo).", "Gọi hotline 0967569588 (Zalo cùng số)."):
+        assert chay(s)[1] and re.search(kiem_san_pham.CAM, s, re.I)
+    assert not chay("Gọi hotline hoặc nhắn Zalo 0967569588.")[1]
+
+
 def test_doan_trung_phai_lien_tiep():
     """Cac cum 10 tu nam rai rac trong nguon khong duoc ghep thanh mot doan dai (29/12/2026)."""
     import nghien_cuu

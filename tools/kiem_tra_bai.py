@@ -15,7 +15,7 @@ heading voi outline da chot va doan trung voi bai top SERP (tools/nghien_cuu.py)
 Ma thoat: 0 = khong co LOI, 1 = co LOI can sua, 2 = file sai cau truc.
 
 File DM_<slug>.md (noi dung danh muc, Agent Danh muc, viet_danh_muc.md) kiem theo che do danh muc: khong co H1,
-phan B chia [KHỐI TRÊN] / [KHỐI DƯỚI], khoi tren 80-150 tu co tu khoa chinh, model nhac trong bai phai thuoc danh muc
+phan B chia [KHỐI TRÊN] / [KHỐI DƯỚI], khoi tren 60-110 tu co tu khoa chinh, model nhac trong bai phai thuoc danh muc
 (nghien_cuu/DM_<slug>/san_pham.json do tools/danh_muc.py doc ghi), link noi bo 2-6, khong link ve chinh danh muc.
 """
 import argparse
@@ -334,6 +334,9 @@ def check_hau_truong(rep, body):
                               "(file 1 mục 7.1): %s" % (loai, m.group(0).strip(" .,:;!?"), short(line)))
 
 
+NGOAC_ZALO = re.compile(r"\([^()]*zalo[^()]*\)", re.I)  # nguoi dung chot 31/12/2026
+
+
 def check_text(rep, lines, gioi_thieu=(None, "")):
     """Dau gach, emoji, tu cam, thuat ngu, so dien thoai. Ap dung cho phan A va B."""
     for no, line in lines:
@@ -342,6 +345,8 @@ def check_text(rep, lines, gioi_thieu=(None, "")):
         if EMOJI.search(line):
             rep.error(no, "Có emoji: " + short(line))
         text = norm(strip_markup(line))
+        if NGOAC_ZALO.search(text):
+            rep.truoc_cham(no, "Bỏ ngoặc Zalo sau hotline, chỉ viết \"hotline 0967569588\" (Knowledge mục 1): " + short(line))
         for pat in ABSOLUTE:
             m = re.search(pat, text)
             if m:
@@ -934,10 +939,13 @@ def check_khoi(rep, body):
     tren, duoi = khoi(body)
     for no, l in tren:
         if re.match(r"^#", l):
-            rep.error(no, "Khối trên không dùng heading, chỉ 1-2 đoạn văn ngắn")
+            rep.error(no, "Khối trên không dùng heading, chỉ một đoạn 3-4 câu")
     n = len(norm(strip_markup(" ".join(l for _, l in tren if not IMAGE.search(l)))).split())
-    if not 80 <= n <= 150:
-        rep.error(tren[0][0] if tren else None, "Khối trên có %d từ, cần 80-150 (hiện trên lưới sản phẩm, dài quá đẩy sản phẩm xuống)" % n)
+    # Nguoi dung chot 31/12/2026 (Knowledge 1.2): 3-4 cau, 60-110 tu. Noi dung cu viet theo muc 80-150 chi bi nhac
+    if not 60 <= n <= 150:
+        rep.error(tren[0][0] if tren else None, "Khối trên có %d từ, cần 60-110 (hiện trên lưới sản phẩm, dài quá đẩy sản phẩm xuống)" % n)
+    elif n > 110:
+        rep.truoc_cham(tren[0][0], "Khối trên có %d từ, nên 60-110, 3-4 câu (Knowledge 1.2)" % n)
     else:
         rep.info(None, "Khối trên %d từ" % n)
     n2 = len(norm(strip_markup(" ".join(l for _, l in duoi))).split())

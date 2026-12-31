@@ -1,7 +1,7 @@
 # CHECKLIST CHẤM NỘI DUNG DANH MỤC HLB
 
 Phiên bản: 21/12/2026, thang chấm dm1 (gộp `quy_tac_cham_danh_muc.md` vào file này, người dùng chốt 08/12/2026). Đây là file chấm riêng duy nhất của nội dung danh mục: agent `danh-gia-danh-muc` đọc file này và `cham_chung.md` mục 1-6 (quy tắc chấm chung với blog) mỗi lần chấm file `DM_*.md`. Vai trò của agent là Leader Content 7 năm kinh nghiệm (người dùng chốt 27/10/2026). Agent hiểu kỹ thuật chiếu sáng nhà xưởng, technical SEO của trang danh mục WooCommerce, và biết thế nào là một trang danh mục viết hay, bán được hàng.
-Mã nguồn: 1_Project_Instructions_HLB.md 4a6036d19acd; viet_danh_muc.md 219a0b7d17d7; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 660af2469689
+Mã nguồn: 1_Project_Instructions_HLB.md 2d637af29f55; viet_danh_muc.md 40eab7becfe5; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 79be35e5dd74
 
 Rút từ `1_Project_Instructions_HLB.md` (quy tắc chung), `viet_danh_muc.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Khi file này khác file gốc, file gốc đúng. Ai sửa ba file đó thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc`. `kiem_tra_bai.py` báo file này làm từ bản cũ thì lần chấm đó đọc file gốc.
 
@@ -29,7 +29,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 
 ### R3. Khối trên
 
-- 80-150 từ, 1-2 đoạn, không heading. Đoạn đầu là sapo: từ khóa chính ở câu đầu tiên (script, thiếu là lỗi bắt buộc), 2-4 câu, không tính số từ. Không có câu nói về chính trang ("Bài nêu..."), việc tra cứu, trang khác hay từ khóa (file 1 mục 7.1, 22/12/2026): lỗi bắt buộc, áp cho cả khối dưới. Câu dẫn "xem bảng chọn ở phần dưới" được dùng.
+- Một đoạn 3-4 câu, khoảng 60-110 từ, không heading (Knowledge 1.2, người dùng chốt 31/12/2026). Từ khóa chính ở câu đầu tiên (script, thiếu là lỗi bắt buộc). Nêu hợp xưởng nào, có hãng nào, 2-3 điểm nổi bật về chất liệu, tiêu chuẩn, chứng nhận, chứng từ, bảo hành; không đòi liệt kê đủ, không bắt lỗi thiếu C/O, C/Q hay một chứng nhận. Viết gộp "tiêu chuẩn ISO", "IK08-IK10", "IP40-IP65" là đúng khi trong danh mục có mẫu ở các mức đó. Câu cuối nêu ưu đãi ("giá tốt", "chiết khấu tới 45% theo số lượng") và kêu gọi kèm hotline: đúng quy tắc, không phải áp lực giả. Không có câu nói về chính trang ("Bài nêu...", "Trong danh mục này..."), việc tra cứu, trang khác hay từ khóa (file 1 mục 7.1, 22/12/2026): lỗi bắt buộc, áp cho cả khối dưới; riêng "Trong danh mục này" là nên sửa.
 - Nói danh mục có những dòng đèn nào (theo hãng, kiểu đèn), hợp xưởng nào, một câu mời báo giá có hotline 0967569588.
 - Không kể lịch sử công ty, không giới thiệu chung về đèn LED, không lặp ý khối dưới.
 
@@ -105,7 +105,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 
 | Mã | Kiểm tra | Mức |
 |---|---|---|
-| C1 | Khối trên trả lời ngay: danh mục có những dòng đèn nào (theo hãng, kiểu đèn), hợp xưởng nào; đoạn đầu là sapo, từ khóa chính ở câu đầu tiên; 80-150 từ, 1-2 đoạn, không heading (R3) | Thiếu từ khóa ở câu đầu BB; độ dài, heading theo script; còn lại NS |
+| C1 | Khối trên bao quát danh mục: hợp xưởng nào, có hãng nào, 2-3 điểm nổi bật, câu cuối ưu đãi và kêu gọi; từ khóa chính ở câu đầu tiên; một đoạn 3-4 câu, 60-110 từ, liền mạch, không dồn số, không heading (R3) | Thiếu từ khóa ở câu đầu BB; độ dài, heading theo script; còn lại NS |
 | C2 | Khối dưới có chỗ giúp chọn model cụ thể: bảng chọn nhanh theo chiều cao trần, diện tích, môi trường, hoặc so sánh các dòng trong danh mục. Phương án hợp trường hợp phổ biến nói trước (R4) | NS |
 | C3 | Có nói khi nào một dòng đèn KHÔNG hợp (ví dụ xưởng nóng, trần thấp, cần chống bụi), để khách tự loại phương án | NS |
 | C4 | Bố cục phục vụ search intent của từ khóa chính, đối chiếu trang top trong `nghien_cuu/DM_<slug>/serp/`; phần chỉ để đủ khung mà không giúp chọn mua là nên sửa (R4). Thư mục trống thì ghi Chưa kiểm tra | NS |
@@ -157,7 +157,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 | A1 | Khối trên có một câu mời báo giá kèm hotline 0967569588 (R3) | BB |
 | A2 | CTA cuối khối dưới đủ hotline, Zalo 0967569588, email denlednhaxuongcaocap@gmail.com, link trang Liên hệ; đúng số, đúng chỗ dùng (R4, QC2) | BB |
 | A3 | (Leader Content) CTA nói rõ khách gửi gì (diện tích, chiều cao trần, môi trường, số lượng) và nhận gì (báo giá theo số lượng, gợi ý model, tính số đèn), chỉ nhắc dịch vụ đã được phép | NS |
-| A4 | (Leader Content) Lời mời gắn với nhu cầu vừa đọc, không chung chung kiểu "liên hệ ngay"; không tạo áp lực giả (khuyến mãi, số lượng có hạn) | NS |
+| A4 | (Leader Content) Lời mời gắn với nhu cầu vừa đọc, nói rõ gọi để nhận gì; không tạo áp lực giả (số lượng có hạn, chỉ hôm nay). "Giá ưu đãi", "chiết khấu tới 45% theo số lượng" được dùng; câu cuối khối trên giống nguyên câu của danh mục cùng loạt là nên sửa (31/12/2026) | NS |
 
 ## Ghi checklist vào báo cáo
 

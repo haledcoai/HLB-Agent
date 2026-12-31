@@ -16,13 +16,13 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
 - **Vai trò:** **HLB phân phối đèn LED của nhiều thương hiệu, gồm HALEDCO, Philips, Rạng Đông, Điện Quang.** **HALEDCO là đơn vị sản xuất và phân phối đèn LED**, và là một trong các thương hiệu HLB phân phối. Viết "đèn HALEDCO", "đèn do HALEDCO sản xuất" cho sản phẩm thương hiệu HALEDCO là đúng. Không viết "HLB sản xuất", "HLB lắp ráp", "nhà máy của chúng tôi". Không dùng "dòng cao cấp", "dòng đèn cao cấp HLB". Website ghi "Hãng sản xuất: Đèn led nhà xưởng cao cấp" cho các model BUFO1-4, B1-B11, B8 DX: đây không phải tên thương hiệu, không chép vào bài. Gọi các model này theo tên dòng (BUFO, B-series, B8 DX). Cách nhận biết theo tên sản phẩm trên website (người dùng chốt 08/12/2026): tên có ghi hãng (ví dụ "Đèn led nhà xưởng Rạng Đông BD HB02L 430/100W") là sản phẩm của hãng đó; tên chỉ có model (BUFO1-4, B1-B11, B8 DX) là đèn HLB phân phối, lắp ráp tại nhà máy HALEDCO, ứng dụng công nghệ tản nhiệt Graphene, TCPlus 5s của HALEDCO. Viết "lắp ráp tại nhà máy HALEDCO", "HLB phân phối" là đúng; vẫn sai: "HLB sản xuất", "HLB lắp ráp", "nhà máy của chúng tôi".
 - Văn phòng: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Hà Nội. Trụ sở chính: Số 42 Phùng Hưng, Phường Sơn Tây, Thành phố Hà Nội. Bán hàng và giao hàng toàn quốc, hàng vận chuyển trực tiếp từ kho Hà Nội (không viết có kho hoặc văn phòng phía Nam).
 - **Liên hệ:**
-  - Hotline bán hàng, ưu tiên dùng trong bài và CTA: 0967569588 (có Zalo cùng số).
+  - Hotline bán hàng, ưu tiên dùng trong bài và CTA: 0967569588, số này dùng cả Zalo. **Trong mọi nội dung chỉ viết "hotline 0967569588", không kèm ngoặc "(có Zalo)", "(Zalo cùng số)"** (người dùng chốt 31/12/2026). CTA cuối trang cần nhắc Zalo thì viết thành chữ: "gọi hotline hoặc nhắn Zalo 0967569588".
   - Hotline kỹ thuật và bảo hành: 02437 918 122. Dùng trong phần nói về bảo hành, sự cố, hỗ trợ kỹ thuật.
   - Email: denlednhaxuongcaocap@gmail.com.
 - **Mốc thời gian:** HALEDCO sản xuất đèn LED từ năm 2011; HLB phân phối đèn LED nhà xưởng từ năm 2018. Gắn mỗi mốc với đúng chủ thể. Không viết "HLB có kinh nghiệm từ 2011", không cộng gộp, không tự tính "X năm kinh nghiệm", ghi năm bắt đầu.
 - **Kỹ sư được nhắc trong bài blog kỹ thuật (người dùng cung cấp 24/12/2026):** Quốc Việt, kỹ sư hơn 9 năm kinh nghiệm trong lĩnh vực Điện - Điện tử. Số năm là của cá nhân, không gắn cho HLB hay HALEDCO, không ghi rộng hơn ("chuyên gia chiếu sáng", bằng cấp, công trình đã làm) khi chưa có thông tin. Cách dùng ở mục 9.9.
 - **Bảo hành, đổi trả, giao hàng:** mục 1.1.
-- **Chiết khấu:** được nhắc "có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu". Không nêu mức cụ thể.
+- **Chiết khấu:** được nhắc "có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu". Được ghi "chiết khấu tới 45%" ở mọi trang của website, kể cả trang đang giảm ít hoặc không giảm, vì đây là mức tối đa thương lượng được khi mua nhiều (người dùng chốt 31/12/2026); luôn gắn với số lượng hoặc dự án: "chiết khấu tới 45% theo số lượng". Không nêu mức khác, không viết thành mức giảm chắc chắn của một mẫu.
 - **Dịch vụ:**
   - Tính toán bố trí đèn bằng DIALux miễn phí khi khách gửi kích thước nhà xưởng và độ rọi yêu cầu; kết quả gửi kèm báo giá.
   - Đội ngũ kỹ sư HLB khảo sát công trình thực tế trên toàn quốc. Khách có thể gửi file thiết kế để được tư vấn, báo giá ngay.
@@ -70,6 +70,36 @@ Thông tin HLB cần cho bài mà thiếu thì để `[CẦN BỔ SUNG: ...]` (t
 - Viết thẳng "bảo hành 24 tháng" hoặc "2 năm" ở trang sản phẩm, danh mục, bài blog. Không viết "Philips theo từng model", "hỏi HLB thời hạn", không treo lại để hỏi người dùng.
 - Trang hãng hoặc catalogue ghi thời hạn khác (ví dụ MPE HBE, HBE2, LHB 5 năm) thì vẫn ghi 24 tháng khi nói về đèn mua tại HLB.
 
+### 1.2 Đoạn mở đầu của danh mục và sản phẩm
+
+Người dùng chốt 31/12/2026. Chỉ áp cho danh mục và sản phẩm; sapo bài blog theo `viet_blog/viet.md` 2.1.
+
+- **Độ dài:** một đoạn 3-4 câu, khoảng 60-110 từ, câu sau nối ý câu trước.
+- **Từ khóa chính** ở câu đầu, trong khoảng 150 ký tự đầu, không nhồi nhét.
+- **Danh mục:** bao quát danh mục: hợp với xưởng nào, có hãng nào, rồi điểm nổi bật về chất liệu, tiêu chuẩn, chứng từ, chứng nhận, bảo hành.
+- **Sản phẩm:** đặc điểm nổi bật kèm lợi ích, nơi phù hợp, chất lượng, chứng nhận nổi bật, bảo hành. Mẫu của HLB, HALEDCO nhắc thêm quyền chọn chip, nguồn.
+- **Chọn 2-3 điểm mạnh nhất, không liệt kê cho đủ.** Trang nào có thì ghi, không có thì bỏ, không để chỗ trống. Nhiều tiêu chuẩn thì viết gộp, mã đầy đủ để bảng thông số hoặc phần dưới:
+
+  | Thông tin đầy đủ | Viết ở đoạn mở đầu |
+  |---|---|
+  | ISO 9001:2015, ISO 14001:2015 | sản xuất theo tiêu chuẩn ISO (chứng nhận của nhà máy, không viết "đèn đạt chứng nhận ISO") |
+  | TCVN 8781:2015, TCVN 7722-1:2017, TCVN 7722-2-3:2019 | tiêu chuẩn TCVN |
+  | IK08, IK10; các mẫu từ IP40 đến IP65 | IK08-IK10; IP40-IP65 |
+  | Chứng nhận xuất xứ, chứng nhận chất lượng | C/O, C/Q |
+
+- **Câu cuối kêu gọi hành động** kèm hotline 0967569588 và ưu đãi. **Đổi cách nói giữa các trang** (người dùng chốt 31/12/2026): mỗi trang chọn một ưu đãi và một lời mời hợp với người mua của trang đó, các trang cùng loạt (cùng hãng, công suất gần nhau) không kết cùng một câu. Gợi ý, được diễn đạt khác:
+
+  | Phần | Cách nói |
+  |---|---|
+  | Ưu đãi | giá tốt cho dự án; ưu đãi theo số lượng; chiết khấu tới 45% theo số lượng; giá ưu đãi cho nhà thầu, đại lý; mua càng nhiều, chiết khấu càng cao; giá rẻ, dễ đầu tư cho xưởng nhỏ |
+  | Lời mời | gọi ngay để nhận báo giá; gửi kích thước xưởng để được tính số đèn; liên hệ để được tư vấn chọn mẫu; gửi bản vẽ để nhận phương án bố trí và báo giá; gọi để nhận bảng giá theo số lượng; trao đổi với HLB để đặt hàng mẫu cho dự án |
+
+  "Giá rẻ" chỉ dùng cho mẫu giá thấp thật. Không trang nào cũng ghi 45%. "Báo giá trong ngày", "giao ngay" chỉ dùng khi người dùng xác nhận HLB làm được. Không tạo áp lực giả (số lượng có hạn, chỉ hôm nay).
+
+**Ví dụ** (học cách chọn ý và nối ý, không chép khuôn câu):
+- Danh mục: "Đèn LED nhà xưởng 150W phù hợp với xưởng sản xuất, nhà kho có trần cao khoảng 6-10 m. HLB phân phối nhiều mẫu của Philips, Rạng Đông, Điện Quang, MPE và các dòng khác, đạt tiêu chuẩn IP40-IP65, dùng được cho cả xưởng khô sạch lẫn nơi nhiều bụi, ẩm. Đèn bảo hành 24 tháng, giá tốt, chiết khấu tới 45% theo số lượng. Gọi ngay hotline 0967569588 để được tư vấn và nhận báo giá ưu đãi."
+- Sản phẩm: "Đèn LED nhà xưởng Highbay B4-120 có công suất 120W, quang thông 15.600 lm, góc chiếu 90 độ gom ánh sáng xuống khu vực làm việc, phù hợp với xưởng trần cao 7-8 m. Đèn đạt chứng nhận CE, RoHS, bảo hành 24 tháng và cho bạn chọn loại chip, hãng chip, hãng nguồn theo nhu cầu. Liên hệ ngay hotline 0967569588 để nhận giá ưu đãi, chiết khấu tới 45% cho đơn số lượng lớn."
+
 ---
 
 ## 2. Danh mục sản phẩm, URL và bài viết đã có
@@ -116,7 +146,7 @@ Không ghi danh sách cố định ở đây vì website đổi thường xuyên
 ### 3.2 Cách dùng số liệu
 - Thông số là của **một model**. Không áp cho cả dòng hoặc cả mức công suất.
 - Hiệu suất phát quang: được tính bằng quang thông chia công suất nếu trang có đủ hai số, ghi "tính từ thông số công bố".
-- **Giá lấy từ website HLB và haledco.com luôn ghi hai mức, giá thấp nhất và giá cao nhất (người dùng chốt 23/12/2026), ở mọi bài blog và danh mục:** giá thấp nhất là giá đang bán (`prices.price`, cột `price` của CSV), giá cao nhất là giá gốc gạch ngang (`prices.regular_price`, cột `regular_price`). Sản phẩm chỉ có một giá thì ghi một giá, "Liên hệ" thì không nêu giá. Không gọi giá thấp nhất là "giá niêm yết". Không gắn ngày vào giá, không nhắc phần trăm giảm giá.
+- **Giá lấy từ website HLB và haledco.com luôn ghi hai mức, giá thấp nhất và giá cao nhất (người dùng chốt 23/12/2026), ở mọi bài blog và danh mục:** giá thấp nhất là giá đang bán (`prices.price`, cột `price` của CSV), giá cao nhất là giá gốc gạch ngang (`prices.regular_price`, cột `regular_price`). Sản phẩm chỉ có một giá thì ghi một giá, "Liên hệ" thì không nêu giá. Không gọi giá thấp nhất là "giá niêm yết". Không gắn ngày vào giá, không nhắc phần trăm giảm giá của từng mẫu (câu "chiết khấu tới 45% theo số lượng" ở mục 1 thì được).
   - Trong đoạn văn: "giá từ 1,7 đến 2,9 triệu đồng"; chỉ cần một số thì viết "giá từ ...". Khoảng giá của một nhóm tính từ mức thấp nhất đến mức cao nhất của cả nhóm.
   - Nhắc một lần trong bài: giá thực tế nằm giữa hai mức, tùy số lượng và thời điểm đặt hàng.
   - Giá từ haledco.com vẫn theo mục 2.2: không link, không nhắc tên website, nguồn ghi ở phần C.

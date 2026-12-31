@@ -14,7 +14,7 @@ Agent Danh mục viết lại nội dung cho **danh mục sản phẩm đã có*
 |---|---|---|
 | Người đọc | Đang tìm hiểu, so sánh | Đã ở bước chọn mua, muốn xem sản phẩm |
 | Vị trí | Bài riêng ở mục Tư vấn | Hai khối quanh lưới sản phẩm của danh mục |
-| Độ dài | Đủ trả lời intent | Khối trên 80-150 từ, khối dưới ngắn hơn bài blog, không lan man |
+| Độ dài | Đủ trả lời intent | Khối trên 3-4 câu (60-110 từ), khối dưới ngắn hơn bài blog, không lan man |
 | Thông số | Trang sản phẩm, website hãng (file 1 mục 4) | Chỉ sản phẩm đang bán trong chính danh mục, theo trang sản phẩm |
 | Đưa lên web | Bản nháp bài viết | Chỉ Trang nháp, kể cả sau khi duyệt. Agent không ghi vào danh mục (người dùng chốt 26/11/2026) |
 | File | `bai_viet/Bai_<slug>.md` | `danh_muc/DM_<slug danh mục>.md` |
@@ -63,7 +63,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 
 - Lưu outline đã duyệt: `python tools/nghien_cuu.py luu-outline DM_<slug>.md --tu <file>` (heading khối dưới phải đúng outline).
 - Viết file `danh_muc/DM_<slug>.md` theo mục 3. Chỉ dùng số liệu từ trang sản phẩm đã mở (danh sách ở `san_pham.md`), Knowledge mục 1 và người dùng trả lời. Trước khi viết quét đủ nguồn cho từng heading; thông số không quét được thì bỏ, không nhắc, không ghi chú (người dùng chốt 07/12/2026). `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết. Lập bảng ý trước khi viết, mỗi ý một chỗ (file 1 mục 3, quy tắc 5).
-- **Khối trên:** 80-150 từ, 1-2 đoạn, không heading. Đoạn đầu là sapo: **từ khóa chính ở câu đầu tiên**, 2-4 câu, nêu khái quát danh mục. Nói danh mục có những dòng đèn nào (theo hãng, kiểu đèn), hợp với xưởng nào, một câu mời gọi báo giá có hotline (Knowledge mục 1). Không kể lịch sử công ty, không giới thiệu chung về đèn LED.
+- **Khối trên:** một đoạn 3-4 câu, khoảng 60-110 từ, không heading, theo Knowledge 1.2 (người dùng chốt 31/12/2026): **từ khóa chính ở câu đầu tiên**, hợp với xưởng nào, có hãng nào, 2-3 điểm nổi bật (chất liệu, tiêu chuẩn, chứng nhận, chứng từ, bảo hành), câu cuối nêu ưu đãi và kêu gọi kèm hotline, khác cách nói với các danh mục cùng loạt (Grep khối trên của chúng trước khi viết). Không đếm số mẫu từng hãng, không kể chuỗi mã model, không mở bằng "Trong danh mục này"; cách chọn theo IP, chiều cao để khối dưới. Không kể lịch sử công ty, không giới thiệu chung về đèn LED.
 - **Đánh số heading** (người dùng chốt 28/12/2026, file 1 mục 7.1): không gõ số vào heading trong `DM_*.md`, `danh_muc.py nhap` tự đánh số H2, H3 khối dưới, trừ FAQ.
 - **Khối dưới:** mở bằng 1-2 câu dẫn, rồi các H2 theo outline. Phương án hợp trường hợp phổ biến nói trước. Bảng so sánh dùng đúng sản phẩm đang bán trong danh mục, ô không có dữ liệu để "-", tiêu chí nhiều sản phẩm thiếu thì bỏ (chốt 07/12/2026). Bảng giá ghi hai cột giá thấp nhất, giá cao nhất (Knowledge 3.2, 23/12/2026); không gắn ngày vào giá hay thông số trong nội dung, ngày đọc dữ liệu chỉ ghi ở phần C (23/12/2026; hãng khác theo file 1 mục 4.2).
 - **Gợi ý chọn đèn có điều kiện:** công suất đi với chiều cao lắp và diện tích, góc chiếu đi với chiều cao trần, cấp IP đi với môi trường (file 1 mục 5.3); không đưa một con số cho mọi xưởng. Nói rõ khi nào một dòng đèn KHÔNG hợp (xưởng nóng, trần thấp, nhiều bụi) để khách tự loại.
@@ -73,7 +73,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 - **FAQ:** hỏi thắc mắc trước khi mua (giá theo số lượng, bảo hành, giao hàng, chọn công suất), câu đầu trả lời thẳng.
 - Phần giải thích dài (cách tính số đèn, tiêu chuẩn độ rọi) tóm 1-2 câu rồi link sang bài blog, không chép lại bài blog.
 - Mỗi H2 khối dưới (trừ FAQ, kết) có câu kết chốt ý, dẫn sang H2 sau (file 1 mục 7.2).
-- **Kết khối dưới** (ngay trước FAQ; FAQ là H2 cuối, người dùng chốt 07/12/2026): tóm tắt, đánh giá các lựa chọn trong danh mục theo trường hợp, có từ khóa chính, rồi CTA: hotline, Zalo, email (Knowledge mục 1), link trang Liên hệ, kèm chính sách cho dự án, đại lý. Nói rõ khách gửi gì (diện tích, chiều cao trần, môi trường, số lượng) và nhận gì, chỉ nhắc dịch vụ ở Knowledge mục 1; không tạo áp lực giả (khuyến mãi, số lượng có hạn).
+- **Kết khối dưới** (ngay trước FAQ; FAQ là H2 cuối, người dùng chốt 07/12/2026): tóm tắt, đánh giá các lựa chọn trong danh mục theo trường hợp, có từ khóa chính, rồi CTA: hotline, Zalo, email (Knowledge mục 1), link trang Liên hệ, kèm chính sách cho dự án, đại lý. Nói rõ khách gửi gì (diện tích, chiều cao trần, môi trường, số lượng) và nhận gì, chỉ nhắc dịch vụ ở Knowledge mục 1; không tạo áp lực giả (số lượng có hạn, chỉ hôm nay).
 - **Ảnh** (28/10/2026): khối dưới theo file 1 mục 7.2 và Knowledge 9.5, H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh, trừ FAQ, kết và heading mà outline đã duyệt không có chỗ ảnh (22/12/2026). Đặt chỗ ảnh đúng theo mục 8 Ảnh của outline đã duyệt (ảnh cũ đã chọn, chỗ ảnh mới, nguồn), ghi phần C mục Ảnh như Knowledge 9.5. Ảnh hợp danh mục: ảnh sản phẩm đang bán trong danh mục (lấy từ trang sản phẩm), sơ đồ chọn công suất, ảnh lắp đặt minh họa. Đặt `[ẢNH: ... | alt: ... | tên file: ....jpg]`, ảnh làm như bài blog (agent `tao-anh`). Khối trên không đặt ảnh (đẩy lưới sản phẩm xuống).
 
 ### Bước 4: Tự kiểm tra và chấm
@@ -83,7 +83,7 @@ Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, g
 2. **Gợi ý chọn đèn** sai kỹ thuật, thiếu điều kiện, không khớp giá hoặc thông số của model được gợi ý, hoặc trái với bài blog liên quan.
 3. **Thuật ngữ** chưa giải thích ngắn ở lần đầu, kể cả lần đầu nằm trong FAQ.
 4. **Số liệu:** model, thông số, giá (không gắn ngày trong nội dung), số đếm khớp `san_pham.json` và trang sản phẩm; ý cũ sai không còn sót.
-5. **Khối trên** một đoạn quá 4 câu, hoặc nêu nơi dùng mà thiếu điều kiện.
+5. **Khối trên** quá 4 câu, liệt kê dồn số, thiếu câu kêu gọi, hoặc nêu nơi dùng mà thiếu điều kiện. Còn "(có Zalo)" sau hotline.
 6. **Phần C** thiếu bài blog trùng intent và cách phân vai; SEO title dùng cụm từ đã giao cho bài blog.
 7. **Lộ hậu trường nghiên cứu** (22/12/2026): câu nói về chính trang, việc tra cứu, trang khác hay từ khóa, theo phép thử ở file 1 mục 7.1. SEO title theo Knowledge 9.4, có chi tiết riêng của danh mục.
 8. **Văn cộc, thiếu liên kết** (25/12/2026): đọc lại riêng một lượt về văn phong theo file 1 mục 7.2.1. Sửa câu cụt, câu rời rạc, đoạn chỉ xếp thông số cạnh nhau; giữ nguyên số liệu và điều kiện.
@@ -107,7 +107,7 @@ Rồi chạy `python tools/kiem_tra_bai.py DM_<slug>.md --truoc-cham` (tự ch�
 # B. Nội dung danh mục
 
 [KHỐI TRÊN]
-<80-150 từ>
+<một đoạn 3-4 câu, 60-110 từ>
 
 [KHỐI DƯỚI]
 <1-2 câu dẫn>
