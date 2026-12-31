@@ -94,7 +94,7 @@ Bảo hành áp dụng cho driver (bộ nguồn) và chip LED, cần giấy tờ
 
 Thời hạn bảo hành là 24 tháng cho mọi thương hiệu trong danh mục, gồm dòng BUFO, B-series, Philips và Rạng Đông. Đổi công suất hoặc model theo nhu cầu trong 15 ngày khi đèn còn mới nguyên, chưa qua sử dụng, khách chịu phí 10% giá trị hàng hóa. Hàng lỗi do nhà sản xuất đổi trả miễn phí.
 
-HLB giao hàng toàn quốc từ kho Hà Nội, thời gian tùy khu vực. Đơn trên 5 triệu đồng trong bán kính 10 km từ văn phòng Xuân Đỉnh được miễn phí giao hàng.
+HLB giao hàng toàn quốc từ kho Hà Nội và kho HCM, thời gian tùy khu vực. Đơn trên 5 triệu đồng trong bán kính 10 km từ văn phòng Xuân Đỉnh (Hà Nội) hoặc kho HCM được miễn phí giao hàng.
 
 Nắm chính sách rồi, bước cuối là gom các lựa chọn lại theo từng loại xưởng.
 

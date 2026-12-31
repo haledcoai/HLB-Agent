@@ -105,7 +105,7 @@ HLB chịu chi phí tháo lắp và vận chuyển khi bảo hành, thời gian 
 
 Nếu sản phẩm không lỗi mà bạn muốn đổi công suất, model hay linh kiện trong 15 ngày, hàng phải còn mới nguyên, chưa qua sử dụng. Trường hợp này khách hàng chịu phí 10% giá trị hàng hóa. Hàng lỗi do nhà sản xuất đổi trả miễn phí.
 
-HLB giao toàn quốc từ kho Hà Nội, thời gian tùy khu vực. Đơn trên 5 triệu đồng trong bán kính 10 km tính từ văn phòng Xuân Đỉnh được miễn phí giao hàng.
+HLB giao toàn quốc từ kho Hà Nội và kho HCM, thời gian tùy khu vực. Đơn trên 5 triệu đồng trong bán kính 10 km tính từ văn phòng Xuân Đỉnh (Hà Nội) hoặc kho HCM được miễn phí giao hàng.
 
 ## Chọn đèn LED nhà xưởng 80w nào cho xưởng của bạn
 

@@ -141,7 +141,7 @@ Giá thực tế nằm giữa hai mức, tùy số lượng và thời điểm �
 
 ## Giao hàng, bảo hành, khảo sát tại Hà Nội của HLB
 
-Đơn đèn chống cháy nổ do HLB nhận đi theo chính sách chung của HLB. Hàng vận chuyển trực tiếp từ kho Hà Nội, giao toàn quốc, thời gian tùy khu vực. Đơn trên 5 triệu đồng và trong bán kính 10 km từ văn phòng HLB được miễn phí giao hàng.
+Đơn đèn chống cháy nổ do HLB nhận đi theo chính sách chung của HLB. Hàng giao toàn quốc từ kho Hà Nội và kho HCM, thời gian tùy khu vực. Đơn trên 5 triệu đồng và trong bán kính 10 km từ văn phòng HLB được miễn phí giao hàng.
 
 - **Bảo hành:** đèn lỗi trong 15 ngày đầu, còn nguyên tem nhãn, được đổi mới. Sau 15 ngày và trong thời hạn bảo hành, HLB sửa hoặc thay linh kiện lỗi, xử lý khoảng 10-15 ngày, HLB chịu chi phí tháo lắp và vận chuyển. Phạm vi gồm driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành.
 - **Thời hạn:** HALEDCO, Philips, Rạng Đông mua tại HLB 2 năm, hãng khác theo giấy bảo hành của mã đó. Hotline kỹ thuật và bảo hành là 02437 918 122.

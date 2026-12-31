@@ -105,7 +105,7 @@ Cần đèn 120W cấp IP54, IP66 hoặc mẫu IP65 khác, bạn gửi môi trư
 
 **Đổi theo nhu cầu:** đổi công suất, model hoặc linh kiện trong 15 ngày thì khách chịu phí 10% giá trị hàng hóa, hàng phải còn mới, chưa qua sử dụng.
 
-**Giao hàng:** giao toàn quốc từ kho Hà Nội, thời gian tùy khu vực. Đơn trên 5 triệu đồng trong bán kính 10 km từ văn phòng Xuân Đỉnh được miễn phí giao hàng. Cần hỗ trợ kỹ thuật hoặc bảo hành, gọi 02437 918 122.
+**Giao hàng:** giao toàn quốc từ kho Hà Nội và kho HCM, thời gian tùy khu vực. Đơn trên 5 triệu đồng trong bán kính 10 km từ văn phòng Xuân Đỉnh (Hà Nội) hoặc kho HCM được miễn phí giao hàng. Cần hỗ trợ kỹ thuật hoặc bảo hành, gọi 02437 918 122.
 
 ## Chọn đèn LED nhà xưởng 120w nào cho xưởng của bạn
 

@@ -63,7 +63,7 @@ Thông tin HLB cần cho bài mà thiếu thì để `[CẦN BỔ SUNG: ...]` (t
 
 **Đổi trả theo nhu cầu khách hàng:** đổi công suất, model, linh kiện... trong vòng 15 ngày, khách chịu phí 10% giá trị hàng hóa.
 
-**Giao hàng:** giao toàn quốc từ kho Hà Nội và kho HCM, thời gian tùy khu vực (không nêu số ngày cụ thể). Miễn phí giao hàng khi đơn trên 5 triệu đồng và trong bán kính 10 km tính từ văn phòng Xuân Đỉnh.
+**Giao hàng:** giao toàn quốc từ kho Hà Nội và kho HCM, thời gian tùy khu vực (không nêu số ngày cụ thể). Miễn phí giao hàng khi đơn trên 5 triệu đồng và trong bán kính 10 km tính từ văn phòng Xuân Đỉnh (Hà Nội) hoặc từ kho hàng HCM (người dùng chốt 31/12/2026).
 
 **Thời hạn bảo hành: 24 tháng (2 năm) cho mọi thương hiệu HLB phân phối** (người dùng chốt 30/12/2026): HALEDCO, dòng BUFO, B-series, B8 DX, Philips, Rạng Đông, Điện Quang, MPE. Đây là chính sách của HLB, áp dụng cho đèn mua tại HLB.
 

@@ -101,7 +101,7 @@ BUFO1-240 bảo hành 24 tháng, chính sách đổi mới, bảo hành và đ�
 - **Hàng lỗi do nhà sản xuất:** đổi trả hoàn toàn miễn phí.
 - **Đổi theo nhu cầu (đổi công suất, model):** trong 15 ngày, sản phẩm còn mới nguyên, chưa qua sử dụng, khách chịu phí 10% giá trị hàng hóa.
 
-HLB giao hàng toàn quốc từ kho Hà Nội, thời gian tùy khu vực. Đơn trên 5 triệu đồng trong bán kính 10 km tính từ văn phòng Xuân Đỉnh được miễn phí giao hàng. Cần hỗ trợ kỹ thuật hoặc bảo hành, bạn gọi hotline 02437 918 122.
+HLB giao hàng toàn quốc từ kho Hà Nội và kho HCM, thời gian tùy khu vực. Đơn trên 5 triệu đồng trong bán kính 10 km tính từ văn phòng Xuân Đỉnh (Hà Nội) hoặc kho HCM được miễn phí giao hàng. Cần hỗ trợ kỹ thuật hoặc bảo hành, bạn gọi hotline 02437 918 122.
 
 ## Chọn đèn LED nhà xưởng 240w cho xưởng của bạn
 

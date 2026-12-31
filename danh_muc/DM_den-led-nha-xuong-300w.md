@@ -126,7 +126,7 @@ B11-300 bảo hành 24 tháng cho chip LED và driver, cần giấy tờ bảo h
 - **Lỗi do nhà sản xuất:** đổi trả hoàn toàn miễn phí.
 - **Đặt nhầm, muốn đổi model:** trong 15 ngày, đèn còn mới nguyên, chưa sử dụng, phí 10% giá trị hàng.
 
-Hàng giao toàn quốc từ kho Hà Nội, miễn phí với đơn trên 5 triệu đồng trong bán kính 10 km từ văn phòng Xuân Đỉnh. Hỗ trợ kỹ thuật và bảo hành qua số 02437 918 122.
+Hàng giao toàn quốc từ kho Hà Nội và kho HCM, miễn phí với đơn trên 5 triệu đồng trong bán kính 10 km từ văn phòng Xuân Đỉnh (Hà Nội) hoặc kho HCM. Hỗ trợ kỹ thuật và bảo hành qua số 02437 918 122.
 
 ## Khi nào xưởng của bạn nên lên đèn 300w
 

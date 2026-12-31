@@ -94,7 +94,7 @@ Sau 15 ngày, trong thời hạn bảo hành, HLB sửa chữa hoặc thay linh 
 
 Khách đổi ý, đổi công suất hoặc model trong 15 ngày chịu phí 10% giá trị hàng hóa, hàng phải còn mới, chưa qua sử dụng. Hàng lỗi do nhà sản xuất đổi trả miễn phí.
 
-HLB giao hàng toàn quốc từ kho Hà Nội, thời gian tùy khu vực. Đơn trên 5 triệu đồng trong bán kính 10 km tính từ văn phòng Xuân Đỉnh được miễn phí giao hàng, xem thêm [mua hàng và vận chuyển](https://denlednhaxuongcaocap.com/mua-hang-va-van-chuyen/). Chính sách giống nhau cho cả 6 model, nên chọn model chỉ cần dựa vào chiều cao trần, môi trường và ngân sách.
+HLB giao hàng toàn quốc từ kho Hà Nội và kho HCM, thời gian tùy khu vực. Đơn trên 5 triệu đồng trong bán kính 10 km tính từ văn phòng Xuân Đỉnh (Hà Nội) hoặc kho HCM được miễn phí giao hàng, xem thêm [mua hàng và vận chuyển](https://denlednhaxuongcaocap.com/mua-hang-va-van-chuyen/). Chính sách giống nhau cho cả 6 model, nên chọn model chỉ cần dựa vào chiều cao trần, môi trường và ngân sách.
 
 ## Chọn đèn LED nhà xưởng 180w nào cho xưởng của bạn
 

@@ -86,7 +86,7 @@ Ba lỗi này đều tránh được nếu bộ hồ sơ được đòi đủ tr
 
 ## HLB giao hàng và hỗ trợ xưởng ở Đà Nẵng thế nào
 
-HLB bán và giao hàng toàn quốc, hàng đi thẳng từ kho Hà Nội, thời gian giao tùy khu vực. Với đèn LED nhà xưởng thường đang đăng trên website, lỗi trong 15 ngày đầu và còn nguyên tem nhãn thì được đổi mới. Sau đó, trong thời hạn bảo hành, HLB sửa chữa hoặc thay linh kiện lỗi, xử lý khoảng 10-15 ngày và chịu chi phí tháo lắp, vận chuyển khi bảo hành.
+HLB bán và giao hàng toàn quốc, hàng đi từ kho Hà Nội và kho HCM, thời gian giao tùy khu vực. Với đèn LED nhà xưởng thường đang đăng trên website, lỗi trong 15 ngày đầu và còn nguyên tem nhãn thì được đổi mới. Sau đó, trong thời hạn bảo hành, HLB sửa chữa hoặc thay linh kiện lỗi, xử lý khoảng 10-15 ngày và chịu chi phí tháo lắp, vận chuyển khi bảo hành.
 
 [CẦN BỔ SUNG: HLB có nhận báo giá đèn chống cháy nổ cho khách ở Đà Nẵng không; nếu có thì chính sách bảo hành ở trên có áp cho đèn Ex không và thời gian giao cụ thể]
 
@@ -123,7 +123,7 @@ Website HLB hiện không đăng bán đèn chống cháy nổ, chỉ đăng đ�
 **1. Placeholder (1):** Mục "HLB giao hàng và hỗ trợ xưởng ở Đà Nẵng thế nào": `[CẦN BỔ SUNG: HLB có nhận báo giá đèn chống cháy nổ cho khách Đà Nẵng không; chính sách bảo hành áp cho đèn Ex không; thời gian giao]`. Đây là câu hỏi 2 mục 4 outline, người dùng chưa trả lời. Khi có trả lời thì sửa câu CTA ở H2 "Chọn nơi mua..." (hiện chỉ nói gợi ý loại đèn và danh sách hồ sơ, không hứa báo giá) và FAQ cuối.
 
 **2. Nguồn đã dùng (truy cập 24/12/2026)**
-- Chính sách giao hàng, bảo hành, hotline, kho Hà Nội: Knowledge mục 1, 1.1.
+- Chính sách giao hàng, bảo hành, hotline, kho Hà Nội và kho HCM: Knowledge mục 1, 1.1.
 - Cấp IP: TCVN 4255:2025 (IEC 60529) trong `tieu_chuan_da_kiem.csv`, viết không kèm năm.
 - IEC 60079-0 (nhóm khí IIA-IIC, cấp T), IEC 60079-10-1 (phân vùng, Zone 1, Zone 2; việc phân vùng do chủ cơ sở hoặc kỹ sư xác định): `tieu_chuan_da_kiem.csv` mục tương ứng.
 - Cách đọc nhãn mẫu và Zone 1, Zone 2: paragonmall.vn/den-phong-chong-chay-no-eew-bhy-q1-paragon (đọc bằng WebFetch, chỉ dùng làm tham khảo kiểm ý, không nêu hãng trong bài).
@@ -165,7 +165,7 @@ Bỏ 12 ý. Sai hoặc không kiểm chứng (8): "IECEx, ATEX" không kèm hồ
 | Thay bóng LED vào chụp cũ | chụp chống nổ cũ; nguồn sáng ghi trong hồ sơ | Lỗi hay gặp khi mua đèn chống cháy nổ |
 | Giữ hồ sơ cho nghiệm thu | bộ hồ sơ; biên bản bàn giao | Lỗi hay gặp khi mua đèn chống cháy nổ |
 | So báo giá cùng điều kiện | chênh nhau vì; phụ kiện đấu nối | So sánh báo giá đèn chống cháy nổ cùng điều kiện |
-| HLB giao từ kho Hà Nội | kho Hà Nội; HLB bán và giao hàng toàn quốc | HLB giao hàng và hỗ trợ xưởng ở Đà Nẵng thế nào (chỉ ở đây; FAQ 3 không nhắc lại kho) |
+| HLB giao từ kho Hà Nội và kho HCM | kho Hà Nội và kho HCM; HLB bán và giao hàng toàn quốc | HLB giao hàng và hỗ trợ xưởng ở Đà Nẵng thế nào (chỉ ở đây; FAQ 3 không nhắc lại kho) |
 | Bóng LED rời cho chụp cũ: báo giá chỉ ghi bóng | báo giá chỉ ghi bóng; bóng LED rời | Lỗi hay gặp khi mua đèn chống cháy nổ |
 | Kho sơn cần đèn Ex, không chỉ kín bụi nước | nhóm khí và cấp T của dung môi | Câu hỏi thường gặp (FAQ), IP65 và kho sơn |
 | Phân vùng nguy hiểm do chủ cơ sở xác định | phân vùng nguy hiểm; đơn vị an toàn xác định | Chọn nơi mua đèn chống cháy nổ theo từng trường hợp |
