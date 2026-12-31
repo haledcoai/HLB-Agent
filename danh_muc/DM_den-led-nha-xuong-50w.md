@@ -13,9 +13,7 @@
 
 [KHỐI TRÊN]
 
-Đèn LED nhà xưởng 50w hợp với xưởng nhỏ, kho và khu lắp ráp có trần thấp, treo ở độ cao khoảng 3-5 m. Danh mục gồm đèn highbay 50w, đèn lowbay 50w và đèn công nghiệp 50w của Philips, Rạng Đông, Điện Quang. Đi cùng ba hãng này là 14 model HLB phân phối, trong đó 4 model BUFO đạt IP54 cho khu vực bụi vừa hoặc có nước bắn.
-
-Gửi kích thước xưởng, chiều cao trần và số lượng qua hotline 0967569588, chúng tôi tư vấn model phù hợp và báo giá theo số lượng.
+Đèn LED nhà xưởng 50W là lựa chọn hợp lý cho xưởng nhỏ, nhà kho, khu lắp ráp có trần thấp khoảng 3-5 m, nơi đèn công suất lớn dễ gây chói. HLB phân phối nhiều mẫu highbay, lowbay của Philips, Rạng Đông, Điện Quang cùng các dòng BUFO, B-series, đạt tiêu chuẩn IP40-IP54, chứng nhận CE, RoHS. Đèn được bảo hành 24 tháng, giá rẻ, dễ đầu tư cho xưởng nhỏ, chiết khấu tới 45% khi mua số lượng lớn. Gửi kích thước xưởng qua hotline 0967569588 để được tính số đèn cần lắp và nhận báo giá tốt.
 
 [KHỐI DƯỚI]
 
