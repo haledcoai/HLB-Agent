@@ -79,9 +79,9 @@ def test_mau_moi_doi_chieu_so():
 
 def _models():
     return {
-        "B1-100": {"name": "B1-100", "brand": "Đèn led nhà xưởng cao cấp", "cert": "ISO, CE, RoHS", "ip": "IP40",
+        "B1-100": {"name": "B1-100", "brand": "HLB", "cert": "ISO, CE, RoHS", "ip": "IP40",
                    "price": "2297700", "w": "100", "lm": "13000", "life": "50000-65000", "ra": ">70", "pf": ">0.95"},
-        "B4-100": {"name": "B4-100", "brand": "Đèn led nhà xưởng cao cấp", "cert": "CE, RoHS", "ip": "IP40",
+        "B4-100": {"name": "B4-100", "brand": "HLB", "cert": "CE, RoHS", "ip": "IP40",
                    "price": "1509600", "w": ">100", "lm": "12000-13000", "life": "50000", "ra": ">80", "pf": ">0.95"},
     }
 
@@ -110,6 +110,13 @@ def test_cot_chi_so_dang_khoang_khong_crash():
     assert not any("quang thông" in m for _, m in loi), loi
     loi, _ = _loi(["B4-100 cho 15.000 lm."])
     assert any("quang thông" in m for _, m in loi), loi
+
+
+def test_so_sai_cua_den_hlb_la_loi_voi_csv_that():
+    """31/12/2026: CSV doi ten hang thi den HLB van phai bao LỖI khi sai so, khong tut xuong canh bao nhu hang khac."""
+    rep = k.Report()
+    k.check_against_csv(rep, [(1, "B4-100 cho 99.000 lm.")], k.load_csv(k.tim_csv(k.ROOT)), "csv")
+    assert any("quang thông" in m for _, m in rep.items["LỖI"]), rep.items
 
 
 def test_ghi_phieu_khong_xoa_dau_dang_cham_cua_bai_khac():
